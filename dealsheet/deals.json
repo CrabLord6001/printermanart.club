@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T11:49:30Z",
+ "updated": "2026-11-28T15:51:04Z",
  "chains": [
   {
    "name": "7 Brew",
@@ -54,6 +54,16 @@
    "web": "https://br.coffee/",
    "types": [
     "Coffee & Breakfast"
+   ]
+  },
+  {
+   "name": "Blaze Pizza",
+   "osm": [
+    "Blaze Pizza"
+   ],
+   "web": "https://www.blazepizza.com/",
+   "types": [
+    "Pizza & Italian"
    ]
   },
   {
@@ -2651,6 +2661,105 @@
     "name": "Nation's Restaurant News, Nov 18, 2026",
     "url": "https://www.nrn.com/quick-service/el-pollo-loco-s-holiday-promotion-includes-coupon-wrapping-paper"
    }
+  },
+  {
+   "ongoing": false,
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "official": null,
+   "added": "2026-11-28",
+   "source": {
+    "name": "Brand Eating, Nov 26, 2026",
+    "url": "https://www.brandeating.com/2026/11/2026-black-friday-cyber-monday-deals.html"
+   },
+   "id": "hardees-cyber-double-half",
+   "chain": "Hardee's",
+   "title": "Half-price Double Cheeseburger",
+   "details": "Double Cheeseburgers are half price for one day.",
+   "price": "Half off",
+   "price_value": null,
+   "start": "2026-11-30",
+   "end": "2026-11-30",
+   "how": [
+    "in-store",
+    "drive-thru"
+   ],
+   "fine_print": "Cyber Monday only. The source does not say how to order or whether rewards membership is needed."
+  },
+  {
+   "ongoing": false,
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "official": null,
+   "added": "2026-11-28",
+   "source": {
+    "name": "Brand Eating, Nov 26, 2026",
+    "url": "https://www.brandeating.com/2026/11/2026-black-friday-cyber-monday-deals.html"
+   },
+   "id": "carlsjr-cyber-double-half",
+   "chain": "Carl's Jr.",
+   "title": "Half-price Double Cheeseburger",
+   "details": "Double Cheeseburgers are half price for one day.",
+   "price": "Half off",
+   "price_value": null,
+   "start": "2026-11-30",
+   "end": "2026-11-30",
+   "how": [
+    "in-store",
+    "drive-thru"
+   ],
+   "fine_print": "Cyber Monday only. The source does not say how to order or whether rewards membership is needed."
+  },
+  {
+   "ongoing": false,
+   "app_only": false,
+   "rewards": false,
+   "code": "CYBERBLAZE",
+   "official": null,
+   "added": "2026-11-28",
+   "source": {
+    "name": "Brand Eating, Nov 26, 2026",
+    "url": "https://www.brandeating.com/2026/11/2026-black-friday-cyber-monday-deals.html"
+   },
+   "id": "blaze-cyberblaze",
+   "chain": "Blaze Pizza",
+   "title": "Free large pizza with $20",
+   "details": "Get a free large one-topping pizza when you spend $20 or more.",
+   "price": "Free with $20",
+   "price_value": 0,
+   "start": null,
+   "end": "2026-11-30",
+   "how": [
+    "online",
+    "app"
+   ],
+   "fine_print": "Use the code. The source does not give a start date or say where the code works."
+  },
+  {
+   "ongoing": false,
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "official": null,
+   "added": "2026-11-28",
+   "source": {
+    "name": "Brand Eating, Nov 26, 2026",
+    "url": "https://www.brandeating.com/2026/11/2026-black-friday-cyber-monday-deals.html"
+   },
+   "id": "krispykreme-bf-12-dozens",
+   "chain": "Krispy Kreme",
+   "title": "Dozens for $12 each",
+   "details": "Buy up to four Original Glazed or Assorted dozens for $12 each.",
+   "price": "$12 a dozen",
+   "price_value": 12,
+   "start": "2026-11-27",
+   "end": "2026-11-29",
+   "how": [
+    "in-store"
+   ],
+   "fine_print": "Limit four dozens. The source does not say whether it works online or in the app."
   }
  ]
 }
