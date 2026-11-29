@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T15:55:13Z",
+ "updated": "2026-11-29T19:50:32Z",
  "chains": [
   {
    "name": "&pizza",
@@ -3413,6 +3413,32 @@
     "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
    },
    "ongoing": false,
+   "official": null,
+   "added": "2026-11-29"
+  },
+  {
+   "id": "shakeshack-bogoshack",
+   "chain": "Shake Shack",
+   "title": "BOGO Single ShackBurger",
+   "details": "Buy one Single ShackBurger and get a second one free with a promo code.",
+   "price": "BOGO",
+   "price_value": null,
+   "start": null,
+   "end": "2026-11-30",
+   "ongoing": false,
+   "how": [
+    "app",
+    "online",
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": "BOGOSHACK",
+   "fine_print": "Add two Single ShackBurgers and enter the code in the app, online, or at an in-store kiosk. One free burger per order, savings up to $9.99. Not valid at the drive-thru or on delivery apps; most airport and stadium shacks are excluded. Start date not given.",
+   "source": {
+    "name": "Pirates & Princesses, Nov 28, 2026",
+    "url": "https://piratesandprincesses.net/cyber-monday-food-deals-4-99-chicken-bogo-burgers-and-more/"
+   },
    "official": null,
    "added": "2026-11-29"
   }
