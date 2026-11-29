@@ -1,6 +1,16 @@
 {
- "updated": "2026-11-29T11:52:42Z",
+ "updated": "2026-11-29T15:55:13Z",
  "chains": [
+  {
+   "name": "&pizza",
+   "osm": [
+    "&pizza"
+   ],
+   "web": "https://andpizza.com/",
+   "types": [
+    "Pizza & Italian"
+   ]
+  },
   {
    "name": "7 Brew",
    "osm": [
@@ -251,6 +261,27 @@
    ]
   },
   {
+   "name": "Corner Bakery Cafe",
+   "osm": [
+    "Corner Bakery Cafe",
+    "Corner Bakery"
+   ],
+   "web": "https://cornerbakerycafe.com/",
+   "types": [
+    "Sandwiches"
+   ]
+  },
+  {
+   "name": "Cowboy Chicken",
+   "osm": [
+    "Cowboy Chicken"
+   ],
+   "web": "https://www.cowboychicken.com/",
+   "types": [
+    "Chicken & Wings"
+   ]
+  },
+  {
    "name": "Crisp & Green",
    "osm": [
     "Crisp & Green"
@@ -317,6 +348,16 @@
    "web": "https://www.deltaco.com/",
    "types": [
     "Mexican"
+   ]
+  },
+  {
+   "name": "Dog Haus",
+   "osm": [
+    "Dog Haus"
+   ],
+   "web": "https://doghaus.com/",
+   "types": [
+    "Burgers"
    ]
   },
   {
@@ -452,6 +493,17 @@
    ]
   },
   {
+   "name": "Good Times",
+   "osm": [
+    "Good Times Burgers & Frozen Custard",
+    "Good Times"
+   ],
+   "web": "https://goodtimesburgers.com/",
+   "types": [
+    "Burgers"
+   ]
+  },
+  {
    "name": "Habit Burger & Grill",
    "osm": [
     "The Habit Burger Grill"
@@ -541,6 +593,16 @@
    ]
   },
   {
+   "name": "Just Salad",
+   "osm": [
+    "Just Salad"
+   ],
+   "web": "https://www.justsalad.com/",
+   "types": [
+    "Salads & Smoothies"
+   ]
+  },
+  {
    "name": "KFC",
    "osm": [
     "KFC"
@@ -582,6 +644,16 @@
    "web": "https://laspalapas.com/",
    "types": [
     "Mexican"
+   ]
+  },
+  {
+   "name": "Lee's Famous Recipe Chicken",
+   "osm": [
+    "Lee's Famous Recipe Chicken"
+   ],
+   "web": "https://www.leesfamousrecipe.com/",
+   "types": [
+    "Chicken & Wings"
    ]
   },
   {
@@ -660,6 +732,26 @@
    ]
   },
   {
+   "name": "Mountain Mike's Pizza",
+   "osm": [
+    "Mountain Mike's Pizza"
+   ],
+   "web": "https://www.mountainmikespizza.com/",
+   "types": [
+    "Pizza & Italian"
+   ]
+  },
+  {
+   "name": "Noodles & Company",
+   "osm": [
+    "Noodles & Company"
+   ],
+   "web": "https://www.noodles.com/",
+   "types": [
+    "Pizza & Italian"
+   ]
+  },
+  {
    "name": "Nothing Bundt Cakes",
    "osm": [
     "Nothing Bundt Cakes"
@@ -668,6 +760,17 @@
    "web": "https://www.nothingbundtcakes.com/",
    "types": [
     "Sweets"
+   ]
+  },
+  {
+   "name": "Pancheros",
+   "osm": [
+    "Pancheros Mexican Grill",
+    "Pancheros"
+   ],
+   "web": "https://pancheros.com/",
+   "types": [
+    "Mexican"
    ]
   },
   {
@@ -714,16 +817,6 @@
    "web": "https://parisbaguette.com/",
    "types": [
     "Coffee & Breakfast"
-   ]
-  },
-  {
-   "name": "&pizza",
-   "osm": [
-    "&pizza"
-   ],
-   "web": "https://andpizza.com/",
-   "types": [
-    "Pizza & Italian"
    ]
   },
   {
@@ -919,6 +1012,16 @@
    "web": "https://www.tacocabana.com/",
    "types": [
     "Mexican"
+   ]
+  },
+  {
+   "name": "The Melt",
+   "osm": [
+    "The Melt"
+   ],
+   "web": "https://melt.com/",
+   "types": [
+    "Burgers"
    ]
   },
   {
@@ -2911,7 +3014,8 @@
     "online",
     "in-store"
    ],
-   "fine_print": "Sundays only. The source gives no end date."
+   "fine_print": "Sundays only. The source gives no end date.",
+   "end": null
   },
   {
    "ongoing": false,
@@ -2961,6 +3065,356 @@
     "app"
    ],
    "fine_print": "My Rewards members, one per order. The source gives no end date."
+  },
+  {
+   "id": "chipotle-hot-streak-bogo",
+   "chain": "Chipotle",
+   "title": "BOGO entree from PGA TOUR keywords",
+   "details": "Text a keyword posted by @PGATOUR during select broadcasts to 888222 to get a buy-one-get-one entree code.",
+   "price": "BOGO",
+   "price_value": null,
+   "start": null,
+   "end": "2026-12-31",
+   "how": [
+    "app",
+    "online",
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "5,000 codes per keyword drop, up to 50 drops, while codes last. Needs a text message from your phone.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Nov 29, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+   },
+   "ongoing": false,
+   "official": "https://www.chipotle.com/hotstreak",
+   "added": "2026-11-29"
+  },
+  {
+   "id": "dq-members-week",
+   "chain": "Dairy Queen",
+   "title": "DQ Rewards Members Week",
+   "details": "A new surprise offer each day in the DQ app.",
+   "price": "Varies",
+   "price_value": null,
+   "start": "2026-11-30",
+   "end": "2026-12-06",
+   "how": [
+    "app"
+   ],
+   "app_only": true,
+   "rewards": true,
+   "code": null,
+   "fine_print": "DQ Rewards members only. Offers change daily.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Nov 29, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+   },
+   "ongoing": false,
+   "official": null,
+   "added": "2026-11-29"
+  },
+  {
+   "id": "cornerbakery-choose-2",
+   "chain": "Corner Bakery Cafe",
+   "title": "Choose 2 meal for $8.99",
+   "details": "Pick two items for one price.",
+   "price": "$8.99",
+   "price_value": 8.99,
+   "start": null,
+   "end": "2026-12-31",
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "$9.99 in California. Participating company-owned cafes only.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Nov 29, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+   },
+   "ongoing": false,
+   "official": null,
+   "added": "2026-11-29"
+  },
+  {
+   "id": "cowboychicken-turkey",
+   "chain": "Cowboy Chicken",
+   "title": "Holiday turkey plate and family meal",
+   "details": "Turkey Plate for $13, or a Turkey Family Meal for four for $47.50.",
+   "price": "$13 / $47.50",
+   "price_value": 13,
+   "start": null,
+   "end": "2026-12-31",
+   "how": [
+    "in-store",
+    "online",
+    "app"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Holiday menu items.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Nov 29, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+   },
+   "ongoing": false,
+   "official": null,
+   "added": "2026-11-29"
+  },
+  {
+   "id": "doghaus-catering-20",
+   "chain": "Dog Haus",
+   "title": "20% off catering",
+   "details": "Take 20% off a catering order with a code.",
+   "price": "20% off",
+   "price_value": null,
+   "start": null,
+   "end": "2026-12-31",
+   "how": [
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": "FEASTMODE",
+   "fine_print": "Catering orders only.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Nov 29, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+   },
+   "ongoing": false,
+   "official": null,
+   "added": "2026-11-29"
+  },
+  {
+   "id": "jasonsdeli-50th-cookie",
+   "chain": "Jason's Deli",
+   "title": "Free cookie for the 50th anniversary",
+   "details": "Get a free Deli-bration Cookie with any dine-in entree.",
+   "price": "Free",
+   "price_value": 0,
+   "start": "2026-11-30",
+   "end": "2026-11-30",
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Dine-in only. Deli Dollars members also earn double points that day.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Nov 29, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+   },
+   "ongoing": false,
+   "official": null,
+   "added": "2026-11-29"
+  },
+  {
+   "id": "justsalad-impossible",
+   "chain": "Just Salad",
+   "title": "Free Impossible Chicken add-on",
+   "details": "Add Impossible Chicken to any order at no charge.",
+   "price": "Free",
+   "price_value": 0,
+   "start": null,
+   "end": "2026-11-30",
+   "how": [
+    "app",
+    "online",
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "JS Rewards members only.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Nov 29, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+   },
+   "ongoing": false,
+   "official": null,
+   "added": "2026-11-29"
+  },
+  {
+   "id": "melt-free-shake",
+   "chain": "The Melt",
+   "title": "Free shake with a MeltBurger",
+   "details": "Use the code to get a free shake when you buy a MeltBurger.",
+   "price": "Free",
+   "price_value": 0,
+   "start": null,
+   "end": "2026-11-30",
+   "how": [
+    "app",
+    "online",
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": "HIGHESTRATED",
+   "fine_print": "Works in the app, online, at a kiosk, or at the counter.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Nov 29, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+   },
+   "ongoing": false,
+   "official": null,
+   "added": "2026-11-29"
+  },
+  {
+   "id": "noodles-catering-15",
+   "chain": "Noodles & Company",
+   "title": "15% off catering of $150+",
+   "details": "Take 15% off a catering order of $150 or more.",
+   "price": "15% off",
+   "price_value": null,
+   "start": null,
+   "end": "2026-12-31",
+   "how": [
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": "JOY2026",
+   "fine_print": "Order at catering.noodles.com.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Nov 29, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+   },
+   "ongoing": false,
+   "official": null,
+   "added": "2026-11-29"
+  },
+  {
+   "id": "pancheros-thank5",
+   "chain": "Pancheros",
+   "title": "$5 off $10",
+   "details": "Take $5 off an order of $10 or more.",
+   "price": "$5 off",
+   "price_value": null,
+   "start": null,
+   "end": "2026-11-30",
+   "how": [
+    "app",
+    "online",
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": "THANK5",
+   "fine_print": "Redeem the coupon in the app before ordering. One per guest per device.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Nov 29, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+   },
+   "ongoing": false,
+   "official": null,
+   "added": "2026-11-29"
+  },
+  {
+   "id": "krystal-holiday-haul",
+   "chain": "Krystal",
+   "title": "Holiday Haul: 10 sliders for $9.94",
+   "details": "Ten Krystal sliders for one price on weekends.",
+   "price": "$9.94",
+   "price_value": 9.94,
+   "start": null,
+   "end": "2027-01-03",
+   "how": [
+    "in-store",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Saturdays and Sundays only.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Nov 29, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+   },
+   "ongoing": true,
+   "official": null,
+   "added": "2026-11-29"
+  },
+  {
+   "id": "mountainmikes-calzone",
+   "chain": "Mountain Mike's Pizza",
+   "title": "$7.99 calzone add-on",
+   "details": "Add a 10-inch build-your-own calzone for $7.99 to any medium, large, or 20-inch pizza.",
+   "price": "$7.99",
+   "price_value": 7.99,
+   "start": null,
+   "end": "2026-12-31",
+   "how": [
+    "in-store",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Must be added to a pizza order.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Nov 29, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+   },
+   "ongoing": false,
+   "official": null,
+   "added": "2026-11-29"
+  },
+  {
+   "id": "lees-prize-wheel",
+   "chain": "Lee's Famous Recipe Chicken",
+   "title": "60th anniversary prize wheel",
+   "details": "Spin once a day on the website or app for an instant prize.",
+   "price": "Free",
+   "price_value": 0,
+   "start": null,
+   "end": "2026-12-06",
+   "how": [
+    "online",
+    "app"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "No purchase needed to spin. Redeem prizes within three days.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Nov 29, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+   },
+   "ongoing": false,
+   "official": null,
+   "added": "2026-11-29"
+  },
+  {
+   "id": "goodtimes-2-cold-brew",
+   "chain": "Good Times",
+   "title": "$2 small cold brew at breakfast",
+   "details": "Small cold brew for $2 during breakfast hours.",
+   "price": "$2",
+   "price_value": 2,
+   "start": null,
+   "end": "2027-01-31",
+   "how": [
+    "in-store",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "GT Rewards members with a linked card. Once per day.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Nov 29, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+   },
+   "ongoing": false,
+   "official": null,
+   "added": "2026-11-29"
   }
  ]
 }
