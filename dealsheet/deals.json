@@ -1,3028 +1,3077 @@
 {
- "updated": "2026-11-30T11:51:06Z",
- "chains": [
-  {
-   "name": "&pizza",
-   "osm": [
-    "&pizza"
-   ],
-   "web": "https://andpizza.com/",
-   "types": [
-    "Pizza & Italian"
-   ]
-  },
-  {
-   "name": "7 Brew",
-   "osm": [
-    "7 Brew"
-   ],
-   "ios": 6762023973,
-   "web": "https://7brew.com/",
-   "types": [
-    "Coffee & Breakfast"
-   ]
-  },
-  {
-   "name": "7-Eleven",
-   "osm": [
-    "7-Eleven"
-   ],
-   "ios": 589653414,
-   "web": "https://www.7-eleven.com/",
-   "types": [
-    "Convenience"
-   ]
-  },
-  {
-   "name": "Arby's",
-   "osm": [
-    "Arby's"
-   ],
-   "ios": 1348507359,
-   "web": "https://www.arbys.com/",
-   "types": [
-    "Sandwiches"
-   ]
-  },
-  {
-   "name": "Baja Fresh",
-   "osm": [
-    "Baja Fresh"
-   ],
-   "types": [
-    "Mexican"
-   ]
-  },
-  {
-   "name": "Biggby Coffee",
-   "osm": [
-    "Biggby Coffee"
-   ],
-   "ios": 907566791,
-   "web": "https://www.biggby.com/",
-   "types": [
-    "Coffee & Breakfast"
-   ]
-  },
-  {
-   "name": "Black Rock Coffee Bar",
-   "osm": [
-    "Black Rock Coffee Bar"
-   ],
-   "ios": 6483943441,
-   "web": "https://br.coffee/",
-   "types": [
-    "Coffee & Breakfast"
-   ]
-  },
-  {
-   "name": "Blaze Pizza",
-   "osm": [
-    "Blaze Pizza"
-   ],
-   "web": "https://www.blazepizza.com/",
-   "types": [
-    "Pizza & Italian"
-   ]
-  },
-  {
-   "name": "Blimpie",
-   "osm": [
-    "Blimpie"
-   ],
-   "ios": 1511175953,
-   "web": "https://www.blimpie.com/",
-   "types": [
-    "Sandwiches"
-   ]
-  },
-  {
-   "name": "Bojangles",
-   "osm": [
-    "Bojangles",
-    "Bojangles'"
-   ],
-   "ios": 1564685788,
-   "web": "https://www.bojangles.com/",
-   "types": [
-    "Chicken & Wings"
-   ]
-  },
-  {
-   "name": "Bubbakoo's Burritos",
-   "osm": [
-    "Bubbakoo's Burritos"
-   ],
-   "web": "https://www.bubbakoos.com/",
-   "types": [
-    "Mexican"
-   ]
-  },
-  {
-   "name": "Burger King",
-   "osm": [
-    "Burger King"
-   ],
-   "ios": 638323895,
-   "web": "https://www.bk.com/",
-   "types": [
-    "Burgers"
-   ]
-  },
-  {
-   "name": "Capriotti's",
-   "osm": [
-    "Capriotti's"
-   ],
-   "types": [
-    "Sandwiches"
-   ]
-  },
-  {
-   "name": "Carl's Jr.",
-   "osm": [
-    "Carl's Jr.",
-    "Carl's Jr"
-   ],
-   "ios": 1577790958,
-   "web": "https://carlsjr.com/",
-   "types": [
-    "Burgers"
-   ]
-  },
-  {
-   "name": "Casey's",
-   "osm": [
-    "Casey's"
-   ],
-   "ios": 1470522110,
-   "web": "https://www.caseys.com/",
-   "types": [
-    "Pizza & Italian",
-    "Convenience"
-   ]
-  },
-  {
-   "name": "CAVA",
-   "osm": [
-    "CAVA"
-   ],
-   "ios": 726270499,
-   "web": "https://cava.com/",
-   "types": [
-    "Mediterranean"
-   ]
-  },
-  {
-   "name": "Checkers",
-   "osm": [
-    "Checkers",
-    "Rally's"
-   ],
-   "ios": 1531948632,
-   "web": "https://www.checkersandrallys.com/",
-   "types": [
-    "Burgers"
-   ]
-  },
-  {
-   "name": "Chick-fil-A",
-   "osm": [
-    "Chick-fil-A"
-   ],
-   "ios": 488818252,
-   "web": "https://www.chick-fil-a.com/",
-   "types": [
-    "Chicken & Wings"
-   ]
-  },
-  {
-   "name": "Chicken Salad Chick",
-   "osm": [
-    "Chicken Salad Chick"
-   ],
-   "types": [
-    "Sandwiches"
-   ]
-  },
-  {
-   "name": "Chipotle",
-   "osm": [
-    "Chipotle",
-    "Chipotle Mexican Grill"
-   ],
-   "ios": 327228455,
-   "web": "https://www.chipotle.com/",
-   "types": [
-    "Mexican"
-   ]
-  },
-  {
-   "name": "Chronic Tacos",
-   "osm": [
-    "Chronic Tacos"
-   ],
-   "ios": 1610719960,
-   "web": "https://chronictacos.com/",
-   "types": [
-    "Mexican"
-   ]
-  },
-  {
-   "name": "Church's Texas Chicken",
-   "osm": [
-    "Church's Texas Chicken",
-    "Church's Chicken"
-   ],
-   "ios": 653653356,
-   "web": "https://www.churchs.com/",
-   "types": [
-    "Chicken & Wings"
-   ]
-  },
-  {
-   "name": "Cinnabon",
-   "osm": [
-    "Cinnabon"
-   ],
-   "ios": 1532016072,
-   "web": "https://www.cinnabon.com/",
-   "types": [
-    "Sweets"
-   ]
-  },
-  {
-   "name": "Clean Juice",
-   "osm": [
-    "Clean Juice"
-   ],
-   "types": [
-    "Salads & Smoothies"
-   ]
-  },
-  {
-   "name": "Corner Bakery Cafe",
-   "osm": [
-    "Corner Bakery Cafe",
-    "Corner Bakery"
-   ],
-   "web": "https://cornerbakerycafe.com/",
-   "types": [
-    "Sandwiches"
-   ]
-  },
-  {
-   "name": "Cowboy Chicken",
-   "osm": [
-    "Cowboy Chicken"
-   ],
-   "web": "https://www.cowboychicken.com/",
-   "types": [
-    "Chicken & Wings"
-   ]
-  },
-  {
-   "name": "Crisp & Green",
-   "osm": [
-    "Crisp & Green"
-   ],
-   "ios": 1180644340,
-   "web": "https://www.crispandgreen.com/",
-   "types": [
-    "Salads & Smoothies"
-   ]
-  },
-  {
-   "name": "Crumbl",
-   "osm": [
-    "Crumbl Cookies"
-   ],
-   "ios": 1438166219,
-   "web": "https://crumbl.com/",
-   "types": [
-    "Sweets"
-   ]
-  },
-  {
-   "name": "Culver's",
-   "osm": [
-    "Culver's"
-   ],
-   "ios": 6450863099,
-   "web": "https://www.culvers.com/",
-   "types": [
-    "Burgers"
-   ]
-  },
-  {
-   "name": "Dairy Queen",
-   "osm": [
-    "Dairy Queen",
-    "DQ"
-   ],
-   "ios": 1359480496,
-   "web": "https://www.dairyqueen.com/",
-   "types": [
-    "Sweets",
-    "Burgers",
-    "Chicken & Wings"
-   ]
-  },
-  {
-   "name": "Dave's Hot Chicken",
-   "osm": [
-    "Dave's Hot Chicken"
-   ],
-   "ios": 1668228991,
-   "web": "https://www.daveshotchicken.com/",
-   "types": [
-    "Chicken & Wings"
-   ]
-  },
-  {
-   "name": "Del Taco",
-   "osm": [
-    "Del Taco"
-   ],
-   "ios": 1114398020,
-   "web": "https://www.deltaco.com/",
-   "types": [
-    "Mexican"
-   ]
-  },
-  {
-   "name": "Dog Haus",
-   "osm": [
-    "Dog Haus"
-   ],
-   "web": "https://doghaus.com/",
-   "types": [
-    "Burgers"
-   ]
-  },
-  {
-   "name": "Domino's",
-   "osm": [
-    "Domino's",
-    "Domino's Pizza"
-   ],
-   "ios": 436491861,
-   "web": "https://www.dominos.com/",
-   "types": [
-    "Pizza & Italian"
-   ]
-  },
-  {
-   "name": "Dunkin'",
-   "osm": [
-    "Dunkin'",
-    "Dunkin",
-    "Dunkin' Donuts"
-   ],
-   "ios": 1056813463,
-   "web": "https://www.dunkindonuts.com/",
-   "types": [
-    "Coffee & Breakfast"
-   ]
-  },
-  {
-   "name": "Dunn Brothers Coffee",
-   "osm": [
-    "Dunn Brothers Coffee"
-   ],
-   "web": "https://dunnbrothers.com/",
-   "types": [
-    "Coffee & Breakfast"
-   ]
-  },
-  {
-   "name": "Dutch Bros",
-   "osm": [
-    "Dutch Bros. Coffee"
-   ],
-   "ios": 1529179884,
-   "web": "https://www.dutchbros.com/",
-   "types": [
-    "Coffee & Breakfast"
-   ]
-  },
-  {
-   "name": "El Pollo Loco",
-   "osm": [
-    "El Pollo Loco"
-   ],
-   "ios": 1138437085,
-   "web": "https://www.elpolloloco.com/",
-   "types": [
-    "Mexican",
-    "Chicken & Wings"
-   ]
-  },
-  {
-   "name": "Fazoli's",
-   "osm": [
-    "Fazoli's"
-   ],
-   "ios": 1258045562,
-   "web": "https://fazolis.com/",
-   "types": [
-    "Pizza & Italian"
-   ]
-  },
-  {
-   "name": "Feng Cha",
-   "osm": [
-    "Feng Cha"
-   ],
-   "types": [
-    "Sweets"
-   ]
-  },
-  {
-   "name": "Firehouse Subs",
-   "osm": [
-    "Firehouse Subs"
-   ],
-   "ios": 894658475,
-   "web": "https://www.firehousesubs.com/",
-   "types": [
-    "Sandwiches"
-   ]
-  },
-  {
-   "name": "Five Guys",
-   "osm": [
-    "Five Guys"
-   ],
-   "ios": 457494327,
-   "web": "https://www.fiveguys.com/",
-   "types": [
-    "Burgers"
-   ]
-  },
-  {
-   "name": "Freddy's",
-   "osm": [
-    "Freddy's"
-   ],
-   "ios": 1463076279,
-   "web": "https://freddys.com/",
-   "types": [
-    "Burgers",
-    "Sweets"
-   ]
-  },
-  {
-   "name": "Freebirds World Burrito",
-   "osm": [
-    "Freebirds World Burrito"
-   ],
-   "ios": 1079328303,
-   "web": "https://www.freebirds.com/",
-   "types": [
-    "Mexican"
-   ]
-  },
-  {
-   "name": "Frutta Bowls",
-   "osm": [
-    "Frutta Bowls"
-   ],
-   "types": [
-    "Salads & Smoothies"
-   ]
-  },
-  {
-   "name": "Good Times",
-   "osm": [
-    "Good Times Burgers & Frozen Custard",
-    "Good Times"
-   ],
-   "web": "https://goodtimesburgers.com/",
-   "types": [
-    "Burgers"
-   ]
-  },
-  {
-   "name": "Habit Burger & Grill",
-   "osm": [
-    "The Habit Burger Grill"
-   ],
-   "ios": 1398002552,
-   "web": "https://www.habitburger.com/",
-   "types": [
-    "Burgers"
-   ]
-  },
-  {
-   "name": "Hardee's",
-   "osm": [
-    "Hardee's"
-   ],
-   "ios": 1577790947,
-   "web": "https://hardees.com/",
-   "types": [
-    "Burgers"
-   ]
-  },
-  {
-   "name": "In-N-Out Burger",
-   "osm": [
-    "In-N-Out Burger"
-   ],
-   "web": "https://www.in-n-out.com/",
-   "types": [
-    "Burgers"
-   ]
-  },
-  {
-   "name": "Jack in the Box",
-   "osm": [
-    "Jack in the Box"
-   ],
-   "ios": 1283768751,
-   "web": "https://www.jackinthebox.com/",
-   "types": [
-    "Burgers"
-   ]
-  },
-  {
-   "name": "Jamba",
-   "osm": [
-    "Jamba",
-    "Jamba Juice"
-   ],
-   "ios": 932885438,
-   "web": "https://www.jamba.com/",
-   "types": [
-    "Salads & Smoothies"
-   ]
-  },
-  {
-   "name": "Jason's Deli",
-   "osm": [
-    "Jason's Deli"
-   ],
-   "ios": 1225753298,
-   "web": "https://www.jasonsdeli.com/",
-   "types": [
-    "Sandwiches"
-   ]
-  },
-  {
-   "name": "Jersey Mike's",
-   "osm": [
-    "Jersey Mike's",
-    "Jersey Mike's Subs"
-   ],
-   "ios": 718290805,
-   "web": "https://www.jerseymikes.com/",
-   "types": [
-    "Sandwiches"
-   ]
-  },
-  {
-   "name": "Jimmy John's",
-   "osm": [
-    "Jimmy John's"
-   ],
-   "ios": 409366411,
-   "web": "https://www.jimmyjohns.com/",
-   "types": [
-    "Sandwiches"
-   ]
-  },
-  {
-   "name": "Just Salad",
-   "osm": [
-    "Just Salad"
-   ],
-   "web": "https://www.justsalad.com/",
-   "types": [
-    "Salads & Smoothies"
-   ]
-  },
-  {
-   "name": "KFC",
-   "osm": [
-    "KFC"
-   ],
-   "ios": 1538999662,
-   "web": "https://www.kfc.com/",
-   "types": [
-    "Chicken & Wings"
-   ]
-  },
-  {
-   "name": "Krispy Kreme",
-   "osm": [
-    "Krispy Kreme"
-   ],
-   "ios": 482752836,
-   "web": "https://www.krispykreme.com/",
-   "types": [
-    "Coffee & Breakfast",
-    "Sweets"
-   ]
-  },
-  {
-   "name": "Krystal",
-   "osm": [
-    "Krystal"
-   ],
-   "ios": 1577457805,
-   "web": "https://www.krystal.com/",
-   "types": [
-    "Burgers"
-   ]
-  },
-  {
-   "name": "Las Palapas",
-   "osm": [
-    "Las Palapas"
-   ],
-   "web": "https://laspalapas.com/",
-   "types": [
-    "Mexican"
-   ]
-  },
-  {
-   "name": "Lee's Famous Recipe Chicken",
-   "osm": [
-    "Lee's Famous Recipe Chicken"
-   ],
-   "web": "https://www.leesfamousrecipe.com/",
-   "types": [
-    "Chicken & Wings"
-   ]
-  },
-  {
-   "name": "Little Caesars",
-   "osm": [
-    "Little Caesars"
-   ],
-   "ios": 992600579,
-   "web": "https://www.littlecaesars.com/",
-   "types": [
-    "Pizza & Italian"
-   ]
-  },
-  {
-   "name": "Long John Silver's",
-   "osm": [
-    "Long John Silver's"
-   ],
-   "ios": 6473635406,
-   "web": "https://www.ljsilvers.com/",
-   "types": [
-    "Seafood"
-   ]
-  },
-  {
-   "name": "Marco's Pizza",
-   "osm": [
-    "Marco's Pizza"
-   ],
-   "ios": 1437373132,
-   "web": "https://www.marcos.com/",
-   "types": [
-    "Pizza & Italian"
-   ]
-  },
-  {
-   "name": "McAlister's Deli",
-   "osm": [
-    "McAlister's Deli"
-   ],
-   "ios": 475738160,
-   "web": "https://www.mcalistersdeli.com/",
-   "types": [
-    "Sandwiches"
-   ]
-  },
-  {
-   "name": "McDonald's",
-   "osm": [
-    "McDonald's"
-   ],
-   "ios": 922103212,
-   "web": "https://www.mcdonalds.com/",
-   "types": [
-    "Burgers"
-   ]
-  },
-  {
-   "name": "Moe's Southwest Grill",
-   "osm": [
-    "Moe's Southwest Grill"
-   ],
-   "ios": 1008719375,
-   "web": "https://moes.com/",
-   "types": [
-    "Mexican"
-   ]
-  },
-  {
-   "name": "MOOYAH",
-   "osm": [
-    "MOOYAH"
-   ],
-   "types": [
-    "Burgers"
-   ]
-  },
-  {
-   "name": "Mountain Mike's Pizza",
-   "osm": [
-    "Mountain Mike's Pizza"
-   ],
-   "web": "https://www.mountainmikespizza.com/",
-   "types": [
-    "Pizza & Italian"
-   ]
-  },
-  {
-   "name": "Noodles & Company",
-   "osm": [
-    "Noodles & Company"
-   ],
-   "web": "https://www.noodles.com/",
-   "types": [
-    "Pizza & Italian"
-   ]
-  },
-  {
-   "name": "Nothing Bundt Cakes",
-   "osm": [
-    "Nothing Bundt Cakes"
-   ],
-   "ios": 6473964435,
-   "web": "https://www.nothingbundtcakes.com/",
-   "types": [
-    "Sweets"
-   ]
-  },
-  {
-   "name": "Pancheros",
-   "osm": [
-    "Pancheros Mexican Grill",
-    "Pancheros"
-   ],
-   "web": "https://pancheros.com/",
-   "types": [
-    "Mexican"
-   ]
-  },
-  {
-   "name": "Panda Express",
-   "osm": [
-    "Panda Express"
-   ],
-   "ios": 903990394,
-   "web": "https://www.pandaexpress.com/",
-   "types": [
-    "Asian"
-   ]
-  },
-  {
-   "name": "Panera Bread",
-   "osm": [
-    "Panera Bread",
-    "Panera"
-   ],
-   "ios": 692365393,
-   "web": "https://www.panerabread.com/",
-   "types": [
-    "Sandwiches",
-    "Coffee & Breakfast"
-   ]
-  },
-  {
-   "name": "Papa Johns",
-   "osm": [
-    "Papa John's"
-   ],
-   "ios": 407517450,
-   "web": "https://www.papajohns.com/",
-   "types": [
-    "Pizza & Italian"
-   ]
-  },
-  {
-   "name": "Paris Baguette",
-   "osm": [
-    "Paris Baguette"
-   ],
-   "ios": 1435128100,
-   "web": "https://parisbaguette.com/",
-   "types": [
-    "Coffee & Breakfast"
-   ]
-  },
-  {
-   "name": "Pizza Hut",
-   "osm": [
-    "Pizza Hut"
-   ],
-   "ios": 321560858,
-   "web": "https://www.pizzahut.com/",
-   "types": [
-    "Pizza & Italian"
-   ]
-  },
-  {
-   "name": "Pizza Inn",
-   "osm": [
-    "Pizza Inn"
-   ],
-   "web": "https://www.pizzainn.com/",
-   "types": [
-    "Pizza & Italian"
-   ]
-  },
-  {
-   "name": "Pokeworks",
-   "osm": [
-    "Pokeworks"
-   ],
-   "ios": 1591233747,
-   "web": "https://pokeworks.com/",
-   "types": [
-    "Asian"
-   ]
-  },
-  {
-   "name": "Popeyes",
-   "osm": [
-    "Popeyes",
-    "Popeyes Louisiana Kitchen"
-   ],
-   "ios": 1386566985,
-   "web": "https://www.popeyes.com/",
-   "types": [
-    "Chicken & Wings"
-   ]
-  },
-  {
-   "name": "Port of Subs",
-   "osm": [
-    "Port of Subs"
-   ],
-   "ios": 953131651,
-   "web": "https://portofsubs.com/",
-   "types": [
-    "Sandwiches"
-   ]
-  },
-  {
-   "name": "Potbelly",
-   "osm": [
-    "Potbelly"
-   ],
-   "ios": 835528979,
-   "web": "https://www.potbelly.com/",
-   "types": [
-    "Sandwiches"
-   ]
-  },
-  {
-   "name": "Qdoba",
-   "osm": [
-    "Qdoba"
-   ],
-   "ios": 1172435208,
-   "web": "https://www.qdoba.com/",
-   "types": [
-    "Mexican"
-   ]
-  },
-  {
-   "name": "Raising Cane's",
-   "osm": [
-    "Raising Cane's",
-    "Raising Cane's Chicken Fingers"
-   ],
-   "ios": 1530642656,
-   "web": "https://www.raisingcanes.com/",
-   "types": [
-    "Chicken & Wings"
-   ]
-  },
-  {
-   "name": "Round Table Pizza",
-   "osm": [
-    "Round Table Pizza",
-    "Round Table"
-   ],
-   "types": [
-    "Pizza & Italian"
-   ]
-  },
-  {
-   "name": "Rusty Taco",
-   "osm": [
-    "Rusty Taco"
-   ],
-   "types": [
-    "Mexican"
-   ]
-  },
-  {
-   "name": "Schlotzsky's",
-   "osm": [
-    "Schlotzsky's"
-   ],
-   "types": [
-    "Sandwiches"
-   ]
-  },
-  {
-   "name": "Scooter's Coffee",
-   "osm": [
-    "Scooter's Coffee"
-   ],
-   "ios": 1151532978,
-   "web": "https://scooterscoffee.com/",
-   "types": [
-    "Coffee & Breakfast"
-   ]
-  },
-  {
-   "name": "Shake Shack",
-   "osm": [
-    "Shake Shack"
-   ],
-   "ios": 317279545,
-   "web": "https://www.shakeshack.com/",
-   "types": [
-    "Burgers"
-   ]
-  },
-  {
-   "name": "Sonic",
-   "osm": [
-    "Sonic",
-    "Sonic Drive-In"
-   ],
-   "ios": 867827909,
-   "web": "https://www.sonicdrivein.com/",
-   "types": [
-    "Burgers"
-   ]
-  },
-  {
-   "name": "Starbucks",
-   "osm": [
-    "Starbucks"
-   ],
-   "ios": 331177714,
-   "web": "https://www.starbucks.com/",
-   "types": [
-    "Coffee & Breakfast"
-   ]
-  },
-  {
-   "name": "Subway",
-   "osm": [
-    "Subway"
-   ],
-   "ios": 901941015,
-   "web": "https://www.subway.com/",
-   "types": [
-    "Sandwiches"
-   ]
-  },
-  {
-   "name": "Taco Bell",
-   "osm": [
-    "Taco Bell"
-   ],
-   "ios": 497387361,
-   "web": "https://www.tacobell.com/",
-   "types": [
-    "Mexican"
-   ]
-  },
-  {
-   "name": "Taco Cabana",
-   "osm": [
-    "Taco Cabana"
-   ],
-   "ios": 1012035722,
-   "web": "https://www.tacocabana.com/",
-   "types": [
-    "Mexican"
-   ]
-  },
-  {
-   "name": "The Melt",
-   "osm": [
-    "The Melt"
-   ],
-   "web": "https://melt.com/",
-   "types": [
-    "Burgers"
-   ]
-  },
-  {
-   "name": "Tijuana Flats",
-   "osm": [
-    "Tijuana Flats"
-   ],
-   "ios": 1491125522,
-   "web": "https://www.tijuanaflats.com/",
-   "types": [
-    "Mexican"
-   ]
-  },
-  {
-   "name": "Tocaya",
-   "osm": [
-    "Tocaya"
-   ],
-   "ios": 1192424606,
-   "web": "https://tocayaorganica.com/",
-   "types": [
-    "Mexican"
-   ]
-  },
-  {
-   "name": "Tropical Smoothie Cafe",
-   "osm": [
-    "Tropical Smoothie Cafe"
-   ],
-   "ios": 1470030691,
-   "web": "https://www.tropicalsmoothiecafe.com/",
-   "types": [
-    "Salads & Smoothies"
-   ]
-  },
-  {
-   "name": "Wayback Burgers",
-   "osm": [
-    "Wayback Burgers"
-   ],
-   "ios": 966235042,
-   "web": "https://waybackburgers.com/",
-   "types": [
-    "Burgers"
-   ]
-  },
-  {
-   "name": "Wendy's",
-   "osm": [
-    "Wendy's"
-   ],
-   "ios": 540518599,
-   "web": "https://www.wendys.com/",
-   "types": [
-    "Burgers"
-   ]
-  },
-  {
-   "name": "Whataburger",
-   "osm": [
-    "Whataburger"
-   ],
-   "ios": 1141643627,
-   "web": "https://whataburger.com/",
-   "types": [
-    "Burgers"
-   ]
-  },
-  {
-   "name": "White Castle",
-   "osm": [
-    "White Castle"
-   ],
-   "web": "https://www.whitecastle.com/",
-   "types": [
-    "Burgers"
-   ]
-  },
-  {
-   "name": "Wienerschnitzel",
-   "osm": [
-    "Wienerschnitzel"
-   ],
-   "ios": 6448481896,
-   "web": "https://www.wienerschnitzel.com/",
-   "types": [
-    "Burgers"
-   ]
-  },
-  {
-   "name": "Wingstop",
-   "osm": [
-    "Wingstop"
-   ],
-   "ios": 454719277,
-   "web": "https://www.wingstop.com/",
-   "types": [
-    "Chicken & Wings"
-   ]
-  },
-  {
-   "name": "Yogurtland",
-   "osm": [
-    "Yogurtland"
-   ],
-   "ios": 604968321,
-   "web": "https://www.yogurtland.com/",
-   "types": [
-    "Sweets"
-   ]
-  },
-  {
-   "name": "Zaxby's",
-   "osm": [
-    "Zaxby's"
-   ],
-   "ios": 480603264,
-   "web": "https://www.zaxbys.com/",
-   "types": [
-    "Chicken & Wings"
-   ]
-  }
- ],
- "deals": [
-  {
-   "id": "bk-free-sandwich",
-   "chain": "Burger King",
-   "title": "Free sandwich every day",
-   "details": "Pick a free Cheeseburger, Original Chicken Sandwich, or Croissan'wich, once per day.",
-   "price": "Free",
-   "price_value": 0,
-   "start": "2026-11-27",
-   "end": "2026-11-30",
-   "how": [
-    "app",
-    "online"
-   ],
-   "app_only": false,
-   "rewards": true,
-   "code": null,
-   "fine_print": "Rewards members only. $5 minimum purchase. Order online or in the app. Limit one free sandwich per day.",
-   "source": {
-    "name": "Spoon University, Nov 24, 2026",
-    "url": "https://spoonuniversity.com/news/black-friday-fast-food-deals-2026/"
-   },
-   "ongoing": false,
-   "official": null,
-   "added": "2026-11-26"
-  },
-  {
-   "id": "chipotle-cyber26",
-   "chain": "Chipotle",
-   "title": "$0 delivery fee",
-   "details": "No delivery fee on orders of $10 or more.",
-   "price": "$0 fee",
-   "price_value": null,
-   "start": "2026-11-27",
-   "end": "2026-11-30",
-   "how": [
-    "app",
-    "online",
-    "delivery"
-   ],
-   "app_only": false,
-   "rewards": false,
-   "code": "CYBER26",
-   "fine_print": "Order online or in the Chipotle app with code CYBER26. $10 minimum.",
-   "source": {
-    "name": "Spoon University, Nov 24, 2026",
-    "url": "https://spoonuniversity.com/news/black-friday-fast-food-deals-2026/"
-   },
-   "ongoing": false,
-   "official": null,
-   "added": "2026-11-26"
-  },
-  {
-   "id": "dunkin-donut-fridays",
-   "chain": "Dunkin'",
-   "title": "Free Donut Fridays",
-   "details": "A free classic donut with any drink, every Friday.",
-   "price": "Free",
-   "price_value": 0,
-   "start": "2026-11-27",
-   "end": "2026-12-11",
-   "ongoing": true,
-   "how": [],
-   "app_only": false,
-   "rewards": true,
-   "code": null,
-   "fine_print": "Dunkin' Rewards members only, one per member each Friday, with any drink. Runs Fridays from Nov 27 through Dec 11.",
-   "source": {
-    "name": "The Krazy Coupon Lady, Nov 25, 2026",
-    "url": "https://thekrazycouponlady.com/tips/money/free-food-on-black-friday"
-   },
-   "official": "https://www.dunkindonuts.com/",
-   "added": "2026-11-26"
-  },
-  {
-   "id": "jamba-focker",
-   "chain": "Jamba",
-   "title": "$5 small Bananas Focker smoothie",
-   "details": "The Banana Cream Pie Smoothie, renamed for a movie tie-in, in a small size for $5.",
-   "price": "$5",
-   "price_value": 5,
-   "start": "2026-11-25",
-   "end": "2026-12-01",
-   "how": [],
-   "app_only": false,
-   "rewards": false,
-   "code": "FOCKER",
-   "fine_print": "Use promo code FOCKER. Small size only.",
-   "source": {
-    "name": "Spoon University, Nov 24, 2026",
-    "url": "https://spoonuniversity.com/news/black-friday-fast-food-deals-2026/"
-   },
-   "ongoing": false,
-   "official": null,
-   "added": "2026-11-26"
-  },
-  {
-   "id": "whataburger-hbcb",
-   "chain": "Whataburger",
-   "title": "BOGO Honey Butter Chicken Biscuit",
-   "details": "Buy a Honey Butter Chicken Biscuit and get a second one free.",
-   "price": "BOGO",
-   "price_value": null,
-   "start": "2026-11-25",
-   "end": "2026-11-30",
-   "how": [],
-   "app_only": false,
-   "rewards": false,
-   "code": null,
-   "fine_print": "Breakfast hours only.",
-   "source": {
-    "name": "Spoon University, Nov 24, 2026",
-    "url": "https://spoonuniversity.com/news/black-friday-fast-food-deals-2026/"
-   },
-   "ongoing": false,
-   "official": null,
-   "added": "2026-11-26"
-  },
-  {
-   "id": "churchs-3pc-feast",
-   "chain": "Church's Texas Chicken",
-   "title": "Texas 3-piece Feast",
-   "details": "A three-piece chicken meal at a value price.",
-   "price": "$4.49",
-   "price_value": 4.49,
-   "end": "2026-12-27",
-   "how": [
-    "in-store"
-   ],
-   "fine_print": "Valid through December 27 at your local restaurant.",
-   "source": {
-    "name": "Sporked, Nov 7, 2026",
-    "url": "https://sporked.com/article/every-fast-food-deal-this-week-9/"
-   },
-   "start": null,
-   "ongoing": false,
-   "app_only": false,
-   "rewards": false,
-   "code": null,
-   "official": null,
-   "added": "2026-11-26"
-  },
-  {
-   "id": "churchs-6wings",
-   "chain": "Church's Texas Chicken",
-   "title": "6-piece wings with a dipping sauce",
-   "details": "Six wings and one dipping sauce. A 9-piece with two sauces is $8.99.",
-   "price": "$5.99",
-   "price_value": 5.99,
-   "end": "2026-12-27",
-   "how": [
-    "in-store"
-   ],
-   "fine_print": "Valid through December 27. Combos run $9.99 (6-piece) and $12.99 (9-piece).",
-   "source": {
-    "name": "Sporked, Nov 7, 2026",
-    "url": "https://sporked.com/article/every-fast-food-deal-this-week-9/"
-   },
-   "start": null,
-   "ongoing": false,
-   "app_only": false,
-   "rewards": false,
-   "code": null,
-   "official": null,
-   "added": "2026-11-26"
-  },
-  {
-   "id": "churchs-family",
-   "chain": "Church's Texas Chicken",
-   "title": "10-piece Family Meal",
-   "details": "Ten pieces of chicken for the table. A 24-piece wing pack with four sauces is the same price.",
-   "price": "$19.99",
-   "price_value": 19.99,
-   "end": "2026-12-27",
-   "how": [
-    "in-store"
-   ],
-   "fine_print": "Valid through December 27.",
-   "source": {
-    "name": "Sporked, Nov 7, 2026",
-    "url": "https://sporked.com/article/every-fast-food-deal-this-week-9/"
-   },
-   "start": null,
-   "ongoing": false,
-   "app_only": false,
-   "rewards": false,
-   "code": null,
-   "official": null,
-   "added": "2026-11-26"
-  },
-  {
-   "id": "cinnabon-5-reward",
-   "chain": "Cinnabon",
-   "title": "$5 reward with any CinnaPack",
-   "details": "Buy a CinnaPack of any size and get $5 toward a future visit.",
-   "price": "$5 back",
-   "price_value": null,
-   "end": "2026-12-31",
-   "how": [
-    "in-store"
-   ],
-   "rewards": true,
-   "fine_print": "Cinnabon Rewards members. Reward is for a future purchase, through December 31.",
-   "source": {
-    "name": "Sporked, Nov 7, 2026",
-    "url": "https://sporked.com/article/every-fast-food-deal-this-week-9/"
-   },
-   "start": null,
-   "ongoing": false,
-   "app_only": false,
-   "code": null,
-   "official": null,
-   "added": "2026-11-26"
-  },
-  {
-   "id": "cinnabon-tue-20",
-   "chain": "Cinnabon",
-   "title": "20% off CinnaPacks on Tuesdays",
-   "details": "Every Tuesday, 20% off any CinnaPack.",
-   "price": "20% off",
-   "price_value": null,
-   "ongoing": true,
-   "how": [
-    "app",
-    "online"
-   ],
-   "rewards": true,
-   "fine_print": "Cinnabon Rewards members, online or app orders, Tuesdays. The source gives no end date and was published Nov 7, so confirm it is still running.",
-   "source": {
-    "name": "Sporked, Nov 7, 2026",
-    "url": "https://sporked.com/article/every-fast-food-deal-this-week-9/"
-   },
-   "start": null,
-   "end": null,
-   "app_only": false,
-   "code": null,
-   "official": null,
-   "added": "2026-11-26"
-  },
-  {
-   "id": "jitb-tacos",
-   "chain": "Jack in the Box",
-   "title": "Two tacos for 75 cents on Tuesdays",
-   "details": "Every Tuesday, two tacos for $0.75 with any app purchase.",
-   "price": "$0.75",
-   "price_value": 0.75,
-   "ongoing": true,
-   "end": "2026-12-27",
-   "how": [
-    "app"
-   ],
-   "app_only": true,
-   "rewards": true,
-   "fine_print": "Jack Pack members, with any in-app purchase. Tuesdays through December 27.",
-   "source": {
-    "name": "Sporked, Nov 7, 2026",
-    "url": "https://sporked.com/article/every-fast-food-deal-this-week-9/"
-   },
-   "start": null,
-   "code": null,
-   "official": null,
-   "added": "2026-11-26"
-  },
-  {
-   "id": "popeyes-mon-wings",
-   "chain": "Popeyes",
-   "title": "Free 6-piece wings on Mondays",
-   "details": "Every Monday, free 6-piece wings with a $10 order. Pick your sauce.",
-   "price": "Free",
-   "price_value": 0,
-   "ongoing": true,
-   "end": "2027-01-04",
-   "how": [
-    "app",
-    "online"
-   ],
-   "fine_print": "$10 minimum. Online or app orders only. Mondays through January 4, 2027.",
-   "source": {
-    "name": "Sporked, Nov 7, 2026",
-    "url": "https://sporked.com/article/every-fast-food-deal-this-week-9/"
-   },
-   "start": null,
-   "app_only": false,
-   "rewards": false,
-   "code": null,
-   "official": null,
-   "added": "2026-11-26"
-  },
-  {
-   "id": "popeyes-20-box",
-   "chain": "Popeyes",
-   "title": "3 proteins and 2 sides for $20",
-   "details": "Mix chicken sandwiches, 3-piece tenders, 6-piece wings, or 2-piece chicken, plus two regular sides.",
-   "price": "$20",
-   "price_value": 20,
-   "how": [
-    "app",
-    "online"
-   ],
-   "fine_print": "Online and app orders. The source gives no end date and was published Nov 7, so confirm it is still running.",
-   "source": {
-    "name": "Sporked, Nov 7, 2026",
-    "url": "https://sporked.com/article/every-fast-food-deal-this-week-9/"
-   },
-   "start": null,
-   "end": null,
-   "ongoing": false,
-   "app_only": false,
-   "rewards": false,
-   "code": null,
-   "official": null,
-   "added": "2026-11-26"
-  },
-  {
-   "id": "shakeshack-sundays",
-   "chain": "Shake Shack",
-   "title": "Free sandwich on Sundays",
-   "details": "Every Sunday, a free Chicken Shack, ShackBurger, or 6-piece chicken bites with a $10 order.",
-   "price": "Free",
-   "price_value": 0,
-   "ongoing": true,
-   "end": "2026-12-27",
-   "how": [
-    "app",
-    "online",
-    "in-store"
-   ],
-   "code": "SHACKSUNDAY",
-   "fine_print": "$10 minimum. Use code SHACKSUNDAY online, in the app, or at a kiosk. Sundays through December 27.",
-   "source": {
-    "name": "Sporked, Nov 7, 2026",
-    "url": "https://sporked.com/article/every-fast-food-deal-this-week-9/"
-   },
-   "start": null,
-   "app_only": false,
-   "rewards": false,
-   "official": null,
-   "added": "2026-11-26"
-  },
-  {
-   "id": "wendys-daves-half",
-   "chain": "Wendy's",
-   "title": "Half off a Dave's Single",
-   "details": "50% off a Dave's Single with any purchase, once a week.",
-   "price": "50% off",
-   "price_value": null,
-   "end": "2026-12-04",
-   "how": [
-    "app",
-    "online"
-   ],
-   "rewards": true,
-   "code": "FOXBIGNOON",
-   "fine_print": "Wendy's Rewards members, once per week, online or app orders with code FOXBIGNOON. Through December 4.",
-   "source": {
-    "name": "Sporked, Nov 7, 2026",
-    "url": "https://sporked.com/article/every-fast-food-deal-this-week-9/"
-   },
-   "start": null,
-   "ongoing": false,
-   "app_only": false,
-   "official": null,
-   "added": "2026-11-26"
-  },
-  {
-   "id": "subway-happy-hour",
-   "chain": "Subway",
-   "title": "Happy Hour: second Footlong half off",
-   "details": "Buy a Footlong, get the second half off, from 4 PM to close or all day on weekends.",
-   "price": "50% off",
-   "price_value": null,
-   "ongoing": true,
-   "how": [
-    "in-store",
-    "app",
-    "online"
-   ],
-   "code": "BOGO50",
-   "fine_print": "4 PM to close local time, or all day Saturday and Sunday. Use BOGO50 online or in the app. The source gives no end date and was published Nov 7, so confirm it is still running.",
-   "source": {
-    "name": "Sporked, Nov 7, 2026",
-    "url": "https://sporked.com/article/every-fast-food-deal-this-week-9/"
-   },
-   "start": null,
-   "end": null,
-   "app_only": false,
-   "rewards": false,
-   "official": null,
-   "added": "2026-11-26"
-  },
-  {
-   "id": "bojangles-iced-coffee",
-   "chain": "Bojangles",
-   "title": "Free iced coffee, 2 to 4 PM",
-   "details": "A free iced coffee with any purchase of $1 or more in the afternoon window.",
-   "price": "Free",
-   "price_value": 0,
-   "ongoing": true,
-   "how": [
-    "in-store",
-    "app",
-    "online"
-   ],
-   "code": "ICEICEBABY",
-   "fine_print": "2 to 4 PM with a $1 purchase. Online or app orders need code ICEICEBABY. The source gives no end date and was published Nov 7, so confirm it is still running.",
-   "source": {
-    "name": "Sporked, Nov 7, 2026",
-    "url": "https://sporked.com/article/every-fast-food-deal-this-week-9/"
-   },
-   "start": null,
-   "end": null,
-   "app_only": false,
-   "rewards": false,
-   "official": null,
-   "added": "2026-11-26"
-  },
-  {
-   "id": "ljs-thursday",
-   "chain": "Long John Silver's",
-   "title": "2-piece Chicken Basket on Thursdays",
-   "details": "Weekly Thursday price on a 2-piece chicken basket. Other days have their own codes.",
-   "price": "$3.99",
-   "price_value": 3.99,
-   "ongoing": true,
-   "how": [
-    "app",
-    "online"
-   ],
-   "code": "THURSCKN",
-   "fine_print": "Online or app orders. Other weekly codes: MONDAY (2 meals $11.99), 10TUES ($10 Variety Platter, limit six), WED25 (25% off), DTFISH ($30 Date Night), WKNDFAM ($25 family meal on weekends). The source gives no end date and was published Nov 7, so confirm it is still running.",
-   "source": {
-    "name": "Sporked, Nov 7, 2026",
-    "url": "https://sporked.com/article/every-fast-food-deal-this-week-9/"
-   },
-   "start": null,
-   "end": null,
-   "app_only": false,
-   "rewards": false,
-   "official": null,
-   "added": "2026-11-26"
-  },
-  {
-   "id": "blimpie-best-meal",
-   "chain": "Blimpie",
-   "title": "Best Meal Deal",
-   "details": "A regular sub, chips, and a drink, with a different sub featured each day.",
-   "price": "$7.99",
-   "price_value": 7.99,
-   "ongoing": true,
-   "how": [
-    "in-store"
-   ],
-   "fine_print": "$11.99 with a large sub. Featured sub rotates daily. The source gives no end date and was published Nov 7, so confirm it is still running.",
-   "source": {
-    "name": "Sporked, Nov 7, 2026",
-    "url": "https://sporked.com/article/every-fast-food-deal-this-week-9/"
-   },
-   "start": null,
-   "end": null,
-   "app_only": false,
-   "rewards": false,
-   "code": null,
-   "official": null,
-   "added": "2026-11-26"
-  },
-  {
-   "id": "7eleven-loadup",
-   "chain": "7-Eleven",
-   "title": "$25 off a $50 delivery order",
-   "details": "Take $25 off a 7NOW delivery order of $50 or more.",
-   "price": "$25 off",
-   "price_value": null,
-   "start": "2026-11-30",
-   "end": "2026-11-30",
-   "ongoing": false,
-   "how": [
-    "app",
-    "delivery"
-   ],
-   "app_only": true,
-   "rewards": false,
-   "code": "LOADUP",
-   "fine_print": "Nov 30 only. 7NOW delivery orders of $50 or more at participating 7-Eleven, Speedway, and Stripes stores.",
-   "source": {
-    "name": "The Krazy Coupon Lady, Nov 25, 2026",
-    "url": "https://thekrazycouponlady.com/tips/money/free-food-on-black-friday"
-   },
-   "official": "https://www.7now.com/",
-   "added": "2026-11-26",
-   "app_ios": 1316244211
-  },
-  {
-   "id": "dunkin-6-meal",
-   "chain": "Dunkin'",
-   "title": "$6 breakfast meal",
-   "details": "A medium coffee, bacon, egg and cheese sandwich, and hash browns for $6.",
-   "price": "$6",
-   "price_value": 6,
-   "start": null,
-   "end": "2026-12-29",
-   "ongoing": false,
-   "how": [],
-   "app_only": false,
-   "rewards": false,
-   "code": null,
-   "fine_print": "Runs through Dec 29. The source gives no start date.",
-   "source": {
-    "name": "The Krazy Coupon Lady, Nov 25, 2026",
-    "url": "https://thekrazycouponlady.com/tips/money/free-food-on-black-friday"
-   },
-   "official": "https://www.dunkindonuts.com/",
-   "added": "2026-11-26"
-  },
-  {
-   "id": "churchs-8pc-499",
-   "chain": "Church's Texas Chicken",
-   "title": "8 pieces for $4.99",
-   "details": "Eight pieces of chicken for $4.99.",
-   "price": "$4.99",
-   "price_value": 4.99,
-   "start": "2026-11-30",
-   "end": "2026-11-30",
-   "ongoing": false,
-   "how": [
-    "online",
-    "app"
-   ],
-   "app_only": false,
-   "rewards": true,
-   "code": null,
-   "fine_print": "Nov 30 only. Real Rewards members, online or in the app.",
-   "source": {
-    "name": "The Krazy Coupon Lady, Nov 25, 2026",
-    "url": "https://thekrazycouponlady.com/tips/money/free-food-on-black-friday"
-   },
-   "official": "https://www.churchs.com/",
-   "added": "2026-11-26"
-  },
-  {
-   "id": "hardees-5-off-15",
-   "chain": "Hardee's",
-   "title": "$5 off $15",
-   "details": "Take $5 off an order of $15 or more.",
-   "price": "$5 off",
-   "price_value": null,
-   "start": null,
-   "end": "2026-11-30",
-   "ongoing": false,
-   "how": [
-    "online",
-    "app",
-    "in-store"
-   ],
-   "app_only": false,
-   "rewards": true,
-   "code": null,
-   "fine_print": "My Rewards members; scan at checkout in store. One per day. Runs through Nov 30.",
-   "source": {
-    "name": "The Krazy Coupon Lady, Nov 25, 2026",
-    "url": "https://thekrazycouponlady.com/tips/money/free-food-on-black-friday"
-   },
-   "official": "https://www.hardees.com/",
-   "added": "2026-11-26"
-  },
-  {
-   "id": "chronic-bogo-burrito",
-   "chain": "Chronic Tacos",
-   "title": "Second burrito half off",
-   "details": "Buy a burrito, get the second one 50% off.",
-   "price": "50% off",
-   "price_value": null,
-   "start": "2026-11-27",
-   "end": "2026-11-30",
-   "ongoing": false,
-   "how": [
-    "app"
-   ],
-   "app_only": true,
-   "rewards": true,
-   "code": null,
-   "fine_print": "Rewards members, in the app.",
-   "source": {
-    "name": "The Krazy Coupon Lady, Nov 25, 2026",
-    "url": "https://thekrazycouponlady.com/tips/money/free-food-on-black-friday"
-   },
-   "official": "https://www.chronictacos.com/",
-   "added": "2026-11-26"
-  },
-  {
-   "id": "fazolis-free-pizza",
-   "chain": "Fazoli's",
-   "title": "Free pizza with a family meal",
-   "details": "A free whole pizza with a Fresh Tossed Family Meal.",
-   "price": "Free",
-   "price_value": 0,
-   "start": "2026-11-25",
-   "end": "2026-12-01",
-   "ongoing": false,
-   "how": [],
-   "app_only": false,
-   "rewards": false,
-   "code": "THANKS26",
-   "fine_print": "Use code THANKS26.",
-   "source": {
-    "name": "The Krazy Coupon Lady, Nov 25, 2026",
-    "url": "https://thekrazycouponlady.com/tips/money/free-food-on-black-friday"
-   },
-   "official": "https://fazolis.com",
-   "added": "2026-11-26"
-  },
-  {
-   "id": "fazolis-bogo-alfredo",
-   "chain": "Fazoli's",
-   "title": "BOGO fettuccine Alfredo",
-   "details": "Buy one fettuccine Alfredo, get one free.",
-   "price": "BOGO",
-   "price_value": null,
-   "start": "2026-11-27",
-   "end": "2026-12-01",
-   "ongoing": false,
-   "how": [],
-   "app_only": false,
-   "rewards": false,
-   "code": "SHOP26",
-   "fine_print": "Use code SHOP26.",
-   "source": {
-    "name": "The Krazy Coupon Lady, Nov 25, 2026",
-    "url": "https://thekrazycouponlady.com/tips/money/free-food-on-black-friday"
-   },
-   "official": "https://fazolis.com",
-   "added": "2026-11-26"
-  },
-  {
-   "id": "freddys-8-off-30",
-   "chain": "Freddy's",
-   "title": "$8 off $30 online",
-   "details": "Take $8 off an online order of $30 or more.",
-   "price": "$8 off",
-   "price_value": null,
-   "start": "2026-11-30",
-   "end": "2026-11-30",
-   "ongoing": false,
-   "how": [
-    "online"
-   ],
-   "app_only": false,
-   "rewards": false,
-   "code": null,
-   "fine_print": "Nov 30 only. One per guest.",
-   "source": {
-    "name": "The Krazy Coupon Lady, Nov 25, 2026",
-    "url": "https://thekrazycouponlady.com/tips/money/free-food-on-black-friday"
-   },
-   "official": "https://www.freddys.com/",
-   "added": "2026-11-26"
-  },
-  {
-   "id": "habit-30-off",
-   "chain": "Habit Burger & Grill",
-   "title": "30% off $10",
-   "details": "Take 30% off an order of $10 or more.",
-   "price": "30% off",
-   "price_value": null,
-   "start": "2026-11-25",
-   "end": "2026-12-01",
-   "ongoing": false,
-   "how": [],
-   "app_only": false,
-   "rewards": true,
-   "code": null,
-   "fine_print": "MyHabit Rewards members only.",
-   "source": {
-    "name": "The Krazy Coupon Lady, Nov 25, 2026",
-    "url": "https://thekrazycouponlady.com/tips/money/free-food-on-black-friday"
-   },
-   "official": "https://www.habitburger.com",
-   "added": "2026-11-26"
-  },
-  {
-   "id": "parisbaguette-cyber",
-   "chain": "Paris Baguette",
-   "title": "Free coffee or pastry",
-   "details": "A free medium coffee or pastry with any purchase.",
-   "price": "Free",
-   "price_value": 0,
-   "start": "2026-11-30",
-   "end": "2026-11-30",
-   "ongoing": false,
-   "how": [
-    "app"
-   ],
-   "app_only": false,
-   "rewards": true,
-   "code": null,
-   "fine_print": "Cyber Monday only. PB Rewards members; joining in the app is free.",
-   "source": {
-    "name": "The Krazy Coupon Lady, Nov 25, 2026",
-    "url": "https://thekrazycouponlady.com/tips/money/free-food-on-black-friday"
-   },
-   "official": "https://parisbaguette.com/",
-   "added": "2026-11-26"
-  },
-  {
-   "id": "pokeworks-half-points",
-   "chain": "Pokeworks",
-   "title": "Rewards at half the points",
-   "details": "Rewards in the marketplace cost half the usual points.",
-   "price": "Half points",
-   "price_value": null,
-   "start": "2026-11-27",
-   "end": "2026-12-06",
-   "ongoing": false,
-   "how": [
-    "in-store",
-    "online"
-   ],
-   "app_only": false,
-   "rewards": true,
-   "code": null,
-   "fine_print": "Rewards members only.",
-   "source": {
-    "name": "The Krazy Coupon Lady, Nov 25, 2026",
-    "url": "https://thekrazycouponlady.com/tips/money/free-food-on-black-friday"
-   },
-   "official": "https://pokeworks.com/",
-   "added": "2026-11-26"
-  },
-  {
-   "id": "portofsubs-25-off",
-   "chain": "Port of Subs",
-   "title": "25% off your order",
-   "details": "Take 25% off an order.",
-   "price": "25% off",
-   "price_value": null,
-   "start": "2026-11-27",
-   "end": "2026-11-30",
-   "ongoing": false,
-   "how": [],
-   "app_only": false,
-   "rewards": false,
-   "code": null,
-   "fine_print": "The source does not say how to redeem.",
-   "source": {
-    "name": "The Krazy Coupon Lady, Nov 25, 2026",
-    "url": "https://thekrazycouponlady.com/tips/money/free-food-on-black-friday"
-   },
-   "official": "https://portofsubs.com/",
-   "added": "2026-11-26"
-  },
-  {
-   "id": "potbelly-cyber-20",
-   "chain": "Potbelly",
-   "title": "20% off $15",
-   "details": "Take 20% off an online or app order of $15 or more.",
-   "price": "20% off",
-   "price_value": null,
-   "start": "2026-11-30",
-   "end": "2026-11-30",
-   "ongoing": false,
-   "how": [
-    "online",
-    "app"
-   ],
-   "app_only": false,
-   "rewards": true,
-   "code": null,
-   "fine_print": "Cyber Monday only. Perks members.",
-   "source": {
-    "name": "The Krazy Coupon Lady, Nov 25, 2026",
-    "url": "https://thekrazycouponlady.com/tips/money/free-food-on-black-friday"
-   },
-   "official": "https://www.potbelly.com/",
-   "added": "2026-11-26"
-  },
-  {
-   "id": "jasonsdeli-5-entrees",
-   "chain": "Jason's Deli",
-   "title": "$5 entrees",
-   "details": "Eight entrees for $5 each.",
-   "price": "$5",
-   "price_value": 5,
-   "start": "2026-11-30",
-   "end": "2026-11-30",
-   "ongoing": false,
-   "how": [],
-   "app_only": false,
-   "rewards": false,
-   "code": null,
-   "fine_print": "Nov 30 only. One per guest; the salad bar option is dine-in only.",
-   "source": {
-    "name": "The Krazy Coupon Lady, Nov 25, 2026",
-    "url": "https://thekrazycouponlady.com/tips/money/free-food-on-black-friday"
-   },
-   "official": "https://www.jasonsdeli.com/",
-   "added": "2026-11-26"
-  },
-  {
-   "id": "pizzainn-5-pizzerts",
-   "chain": "Pizza Inn",
-   "title": "$5 carryout Pizzerts",
-   "details": "Dessert pizzas, including Chocolate Chip and Bavarian Cream, for $5 at carryout.",
-   "price": "$5",
-   "price_value": 5,
-   "start": null,
-   "end": "2026-11-30",
-   "ongoing": false,
-   "how": [
-    "in-store"
-   ],
-   "app_only": false,
-   "rewards": false,
-   "code": null,
-   "fine_print": "Carryout only, participating locations. Not valid in Goldsboro, NC or Richland Hills, TX. Start date not stated.",
-   "source": {
-    "name": "Food Network, Nov 24, 2026",
-    "url": "https://www.foodnetwork.com/fn-dish/news/black-friday-food-deals-roundup-2026"
-   },
-   "official": "https://www.pizzainn.com/",
-   "added": "2026-11-26"
-  },
-  {
-   "id": "dunnbros-2-for-12",
-   "chain": "Dunn Brothers Coffee",
-   "title": "2 medium drinks for $12",
-   "details": "Two medium prepared drinks for $12.",
-   "price": "$12",
-   "price_value": 12,
-   "start": "2026-11-27",
-   "end": "2026-11-30",
-   "ongoing": false,
-   "how": [],
-   "app_only": false,
-   "rewards": false,
-   "code": null,
-   "fine_print": "Valid on Black Friday, Small Business Saturday (Nov 28), and Cyber Monday (Nov 30).",
-   "source": {
-    "name": "Food Network, Nov 24, 2026",
-    "url": "https://www.foodnetwork.com/fn-dish/news/black-friday-food-deals-roundup-2026"
-   },
-   "official": "https://dunnbrothers.com/",
-   "added": "2026-11-26"
-  },
-  {
-   "id": "crispgreen-cyber-smoothie",
-   "chain": "Crisp & Green",
-   "title": "Free smoothie",
-   "details": "A free 16-oz smoothie, 10 to 11 AM local time.",
-   "price": "Free",
-   "price_value": 0,
-   "start": "2026-11-30",
-   "end": "2026-11-30",
-   "ongoing": false,
-   "how": [
-    "in-store"
-   ],
-   "app_only": false,
-   "rewards": true,
-   "code": null,
-   "fine_print": "Nov 30 only, 10 to 11 AM. CRISP Rewards, one per member, while supplies last.",
-   "source": {
-    "name": "Sporked, Nov 26, 2026",
-    "url": "https://sporked.com/article/every-black-friday-deal-for-food-groceries-arbys-target-more/"
-   },
-   "official": "https://crispandgreen.com/",
-   "added": "2026-11-26"
-  },
-  {
-   "id": "tocaya-cyber-chips",
-   "chain": "Tocaya",
-   "title": "Free chips and guac or quesadilla",
-   "details": "Free chips and guacamole on a $20 order, or a free quesadilla on a $40 order.",
-   "price": "Free",
-   "price_value": 0,
-   "start": "2026-11-30",
-   "end": "2026-11-30",
-   "ongoing": false,
-   "how": [
-    "online"
-   ],
-   "app_only": false,
-   "rewards": true,
-   "code": null,
-   "fine_print": "Cyber Monday only, online. Rewards members.",
-   "source": {
-    "name": "The Frugaler, Nov 26, 2026",
-    "url": "https://thefrugaler.com/black-friday-food-deals-2026/"
-   },
-   "official": "https://www.tocaya.com/",
-   "added": "2026-11-26"
-  },
-  {
-   "id": "scooters-bf-surprise",
-   "chain": "Scooter's Coffee",
-   "title": "Surprise app reward",
-   "details": "Scan the app or order in it on Black Friday to unlock a surprise reward.",
-   "price": "Surprise",
-   "price_value": null,
-   "start": "2026-11-27",
-   "end": "2026-11-30",
-   "ongoing": false,
-   "how": [
-    "app",
-    "drive-thru"
-   ],
-   "app_only": true,
-   "rewards": false,
-   "code": null,
-   "fine_print": "Unlock Nov 27; reward may be a free drink, bonus points, or a discount. Redeem by Nov 30.",
-   "source": {
-    "name": "The Frugaler, Nov 26, 2026",
-    "url": "https://thefrugaler.com/black-friday-food-deals-2026/"
-   },
-   "official": "https://www.scooterscoffee.com/",
-   "added": "2026-11-26"
-  },
-  {
-   "price_value": 22,
-   "start": "2026-11-27",
-   "end": "2026-12-06",
-   "ongoing": false,
-   "app_only": false,
-   "rewards": true,
-   "code": null,
-   "official": null,
-   "source": {
-    "name": "The Krazy Coupon Lady, Nov 26, 2026",
-    "url": "https://thekrazycouponlady.com/tips/money/free-food-on-black-friday"
-   },
-   "added": "2026-11-27",
-   "id": "subway-bf-bundle",
-   "chain": "Subway",
-   "title": "$22 Black Friday Bundle",
-   "details": "Two Footlongs, two 20 oz fountain drinks, and six cookies for $22.",
-   "price": "$22",
-   "how": [
-    "app",
-    "online"
-   ],
-   "fine_print": "Sub Club members only. Online or app. One per member."
-  },
-  {
-   "price_value": 29.99,
-   "start": "2026-11-27",
-   "end": "2026-12-03",
-   "ongoing": false,
-   "app_only": false,
-   "rewards": true,
-   "code": null,
-   "official": null,
-   "source": {
-    "name": "The Krazy Coupon Lady, Nov 26, 2026",
-    "url": "https://thekrazycouponlady.com/tips/money/free-food-on-black-friday"
-   },
-   "added": "2026-11-27",
-   "id": "schlotzskys-bogo-pass",
-   "chain": "Schlotzsky's",
-   "title": "BOGO Entree for a Year Pass, $29.99",
-   "details": "Buy the pass in store and get a free select entree with another entree once a week for 52 weeks.",
-   "price": "$29.99",
-   "how": [
-    "in-store"
-   ],
-   "fine_print": "Rewards members. While supplies last. Activate in the app by Jan 31, 2027."
-  },
-  {
-   "price_value": null,
-   "start": "2026-11-27",
-   "end": "2026-12-01",
-   "ongoing": false,
-   "app_only": false,
-   "rewards": false,
-   "code": "BLACKFRIDAY50",
-   "official": null,
-   "source": {
-    "name": "The Krazy Coupon Lady, Nov 26, 2026",
-    "url": "https://thekrazycouponlady.com/tips/money/free-food-on-black-friday"
-   },
-   "added": "2026-11-27",
-   "id": "moes-catering-bf",
-   "chain": "Moe's Southwest Grill",
-   "title": "Up to $100 off catering",
-   "details": "$50 off catering orders of $250 or more, or $100 off orders of $500 or more.",
-   "price": "$50-$100 off",
-   "how": [
-    "online"
-   ],
-   "fine_print": "Use BLACKFRIDAY100 for $100 off $500+. Order by Dec 1; pickup or delivery by Dec 31."
-  },
-  {
-   "price_value": null,
-   "start": null,
-   "end": "2026-11-30",
-   "ongoing": false,
-   "app_only": false,
-   "rewards": true,
-   "code": null,
-   "official": null,
-   "source": {
-    "name": "The Krazy Coupon Lady, Nov 26, 2026",
-    "url": "https://thekrazycouponlady.com/tips/money/free-food-on-black-friday"
-   },
-   "added": "2026-11-27",
-   "id": "roundtable-7-off",
-   "chain": "Round Table Pizza",
-   "title": "$7 off a large or XL pizza",
-   "details": "Save $7 on a large or extra-large pizza.",
-   "price": "$7 off",
-   "how": [
-    "in-store",
-    "delivery"
-   ],
-   "fine_print": "Rewards members. Dine-in, takeout, or delivery. Start date not given."
-  },
-  {
-   "price_value": 0,
-   "start": null,
-   "end": "2026-12-04",
-   "ongoing": false,
-   "app_only": false,
-   "rewards": false,
-   "code": "FREEDELIVERY",
-   "official": null,
-   "source": {
-    "name": "The Krazy Coupon Lady, Nov 26, 2026",
-    "url": "https://thekrazycouponlady.com/tips/money/free-food-on-black-friday"
-   },
-   "added": "2026-11-27",
-   "id": "rustytaco-free-delivery",
-   "chain": "Rusty Taco",
-   "title": "Free delivery",
-   "details": "Free delivery on online orders.",
-   "price": "Free delivery",
-   "how": [
-    "online",
-    "delivery"
-   ],
-   "fine_print": "Online orders. Start date not given. A Black Friday catering offer (free gallon of tea or lemonade on $200+, code FREEGALLON) also runs."
-  },
-  {
-   "price_value": null,
-   "start": "2026-11-27",
-   "end": "2026-11-30",
-   "ongoing": false,
-   "app_only": false,
-   "rewards": false,
-   "code": null,
-   "official": null,
-   "source": {
-    "name": "The Krazy Coupon Lady, Nov 26, 2026",
-    "url": "https://thekrazycouponlady.com/tips/money/free-food-on-black-friday"
-   },
-   "added": "2026-11-27",
-   "id": "cleanjuice-bf-juice",
-   "chain": "Clean Juice",
-   "title": "Juice bundle discounts",
-   "details": "Buy three cold-pressed juices and get one 50% off, or buy five and get one free.",
-   "price": "Up to 1 free",
-   "how": [
-    "in-store"
-   ],
-   "fine_print": "Organic cold-pressed juices. How to redeem not stated; assume in store."
-  },
-  {
-   "ongoing": false,
-   "app_only": false,
-   "rewards": false,
-   "code": null,
-   "source": {
-    "name": "SavorNation, Nov 25, 2026",
-    "url": "https://savornation.tv/news/black-friday-cyber-monday-food-deals-2026/"
-   },
-   "official": null,
-   "added": "2026-11-27",
-   "id": "deltaco-cyber-20",
-   "chain": "Del Taco",
-   "title": "20% off $10",
-   "details": "Take 20% off an order of $10 or more, up to $10 off.",
-   "price": "20% off",
-   "price_value": null,
-   "start": "2026-11-30",
-   "end": "2026-11-30",
-   "how": [],
-   "fine_print": "Cyber Monday only. The source does not say how to order."
-  },
-  {
-   "price_value": 0,
-   "start": null,
-   "end": "2026-12-31",
-   "ongoing": false,
-   "how": [
-    "app"
-   ],
-   "app_only": true,
-   "rewards": true,
-   "code": null,
-   "official": "https://www.mcdonalds.com/us/en-us/holiday-deals.html",
-   "added": "2026-11-28",
-   "id": "mcd-free-fries-1",
-   "chain": "McDonald's",
-   "title": "Free medium fries with $1 purchase",
-   "details": "Get a free medium fries when you spend $1 or more in the app.",
-   "price": "Free",
-   "fine_print": "Once a week through Dec 31. Must opt in to Rewards. Not valid on McDelivery. Participating restaurants.",
-   "source": {
-    "name": "McDonald's, Nov 28, 2026",
-    "url": "https://www.mcdonalds.com/us/en-us/holiday-deals.html"
-   }
-  },
-  {
-   "price_value": 2,
-   "start": null,
-   "end": "2026-12-31",
-   "ongoing": false,
-   "how": [
-    "app"
-   ],
-   "app_only": true,
-   "rewards": true,
-   "code": null,
-   "official": "https://www.mcdonalds.com/us/en-us/holiday-deals.html",
-   "added": "2026-11-28",
-   "id": "mcd-2-breakfast",
-   "chain": "McDonald's",
-   "title": "$2 breakfast sandwich",
-   "details": "Pick a breakfast sandwich such as an Egg McMuffin or McGriddles for $2 in the app.",
-   "price": "$2",
-   "fine_print": "Once a week through Dec 31. Must opt in to Rewards. Not valid on McDelivery. Participating restaurants.",
-   "source": {
-    "name": "McDonald's, Nov 28, 2026",
-    "url": "https://www.mcdonalds.com/us/en-us/holiday-deals.html"
-   }
-  },
-  {
-   "price_value": 8,
-   "start": null,
-   "end": null,
-   "ongoing": false,
-   "how": [
-    "app"
-   ],
-   "app_only": true,
-   "rewards": false,
-   "code": null,
-   "official": "https://www.mcdonalds.com/us/en-us/holiday-deals.html",
-   "added": "2026-11-28",
-   "id": "mcd-8-qpc-meal",
-   "chain": "McDonald's",
-   "title": "$8 Quarter Pounder with Cheese meal",
-   "details": "Quarter Pounder with Cheese, medium fries and a Coke for $8 in the app.",
-   "price": "$8",
-   "fine_print": "Limited time; no end date given. Not valid for delivery. Prices may vary.",
-   "source": {
-    "name": "McDonald's, Nov 28, 2026",
-    "url": "https://www.mcdonalds.com/us/en-us/holiday-deals.html"
-   }
-  },
-  {
-   "price_value": 5,
-   "start": "2026-12-01",
-   "end": "2026-12-31",
-   "ongoing": false,
-   "how": [
-    "in-store"
-   ],
-   "app_only": false,
-   "rewards": true,
-   "code": null,
-   "official": null,
-   "added": "2026-11-28",
-   "id": "whitecastle-5-crave-save",
-   "chain": "White Castle",
-   "title": "$5 Crave & Save Meal",
-   "details": "Two Cheese Sliders, small fries, three Chicken Rings and a small drink for $5.",
-   "price": "$5",
-   "fine_print": "Craver Nation Rewards members, redeemed in restaurant.",
-   "source": {
-    "name": "QSR Magazine, Nov 2026",
-    "url": "https://www.qsrmagazine.com/food/burgers/white-castle-announces-holiday-deals-for-november-and-december/"
-   }
-  },
-  {
-   "price_value": 5,
-   "start": "2026-12-01",
-   "end": "2026-12-31",
-   "ongoing": false,
-   "how": [
-    "app",
-    "online"
-   ],
-   "app_only": true,
-   "rewards": true,
-   "code": null,
-   "official": null,
-   "added": "2026-11-28",
-   "id": "whitecastle-20-rings",
-   "chain": "White Castle",
-   "title": "20 Chicken Rings for $5",
-   "details": "A 20-piece order of Chicken Rings for $5 on mobile orders.",
-   "price": "$5",
-   "fine_print": "Craver Nation Rewards members. Price is $5.50 in some markets.",
-   "source": {
-    "name": "QSR Magazine, Nov 2026",
-    "url": "https://www.qsrmagazine.com/food/burgers/white-castle-announces-holiday-deals-for-november-and-december/"
-   }
-  },
-  {
-   "price_value": null,
-   "start": "2026-12-01",
-   "end": null,
-   "ongoing": false,
-   "how": [
-    "app"
-   ],
-   "app_only": false,
-   "rewards": true,
-   "code": null,
-   "official": null,
-   "added": "2026-11-28",
-   "id": "elpolloloco-12-days",
-   "chain": "El Pollo Loco",
-   "title": "12 Days of Pollo",
-   "details": "A different daily deal for rewards members, such as BOGO burritos and $10 tostadas.",
-   "price": "Varies",
-   "fine_print": "Loco Rewards members. The source gives no end date or full daily schedule.",
-   "source": {
-    "name": "Nation's Restaurant News, Nov 18, 2026",
-    "url": "https://www.nrn.com/quick-service/el-pollo-loco-s-holiday-promotion-includes-coupon-wrapping-paper"
-   }
-  },
-  {
-   "ongoing": false,
-   "app_only": false,
-   "rewards": false,
-   "code": null,
-   "official": null,
-   "added": "2026-11-28",
-   "source": {
-    "name": "Brand Eating, Nov 26, 2026",
-    "url": "https://www.brandeating.com/2026/11/2026-black-friday-cyber-monday-deals.html"
-   },
-   "id": "hardees-cyber-double-half",
-   "chain": "Hardee's",
-   "title": "Half-price Double Cheeseburger",
-   "details": "Double Cheeseburgers are half price for one day.",
-   "price": "Half off",
-   "price_value": null,
-   "start": "2026-11-30",
-   "end": "2026-11-30",
-   "how": [
-    "in-store",
-    "drive-thru"
-   ],
-   "fine_print": "Cyber Monday only. The source does not say how to order or whether rewards membership is needed."
-  },
-  {
-   "ongoing": false,
-   "app_only": false,
-   "rewards": false,
-   "code": null,
-   "official": null,
-   "added": "2026-11-28",
-   "source": {
-    "name": "Brand Eating, Nov 26, 2026",
-    "url": "https://www.brandeating.com/2026/11/2026-black-friday-cyber-monday-deals.html"
-   },
-   "id": "carlsjr-cyber-double-half",
-   "chain": "Carl's Jr.",
-   "title": "Half-price Double Cheeseburger",
-   "details": "Double Cheeseburgers are half price for one day.",
-   "price": "Half off",
-   "price_value": null,
-   "start": "2026-11-30",
-   "end": "2026-11-30",
-   "how": [
-    "in-store",
-    "drive-thru"
-   ],
-   "fine_print": "Cyber Monday only. The source does not say how to order or whether rewards membership is needed."
-  },
-  {
-   "ongoing": false,
-   "app_only": false,
-   "rewards": false,
-   "code": "CYBERBLAZE",
-   "official": null,
-   "added": "2026-11-28",
-   "source": {
-    "name": "Brand Eating, Nov 26, 2026",
-    "url": "https://www.brandeating.com/2026/11/2026-black-friday-cyber-monday-deals.html"
-   },
-   "id": "blaze-cyberblaze",
-   "chain": "Blaze Pizza",
-   "title": "Free large pizza with $20",
-   "details": "Get a free large one-topping pizza when you spend $20 or more.",
-   "price": "Free with $20",
-   "price_value": 0,
-   "start": null,
-   "end": "2026-11-30",
-   "how": [
-    "online",
-    "app"
-   ],
-   "fine_print": "Use the code. The source does not give a start date or say where the code works."
-  },
-  {
-   "ongoing": false,
-   "app_only": false,
-   "rewards": true,
-   "code": null,
-   "official": null,
-   "added": "2026-11-29",
-   "source": {
-    "name": "The Krazy Coupon Lady, Nov 28, 2026",
-    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
-   },
-   "start": null,
-   "price_value": null,
-   "id": "bajafresh-catering-20-off",
-   "chain": "Baja Fresh",
-   "title": "$20 off catering of $100+",
-   "details": "Club Baja members get $20 off a catering order of $100 or more.",
-   "price": "$20 off",
-   "end": "2026-11-30",
-   "how": [
-    "online",
-    "in-store"
-   ],
-   "fine_print": "Order must be placed and picked up by Nov 30."
-  },
-  {
-   "ongoing": false,
-   "app_only": false,
-   "rewards": false,
-   "code": null,
-   "official": null,
-   "added": "2026-11-29",
-   "source": {
-    "name": "The Krazy Coupon Lady, Nov 28, 2026",
-    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
-   },
-   "start": null,
-   "price_value": 1,
-   "id": "bojangles-t2t-biscuit",
-   "chain": "Bojangles",
-   "title": "Biscuit coupon for a Tunnel to Towers donation",
-   "details": "Give $1 to Tunnel to Towers for a free Bo-Berry Biscuit coupon, or $5 for a Sausage Biscuit coupon.",
-   "price": "$1 donation",
-   "end": "2026-12-13",
-   "how": [
-    "online"
-   ],
-   "fine_print": "Donation is made on the Bojangles Foundation page."
-  },
-  {
-   "ongoing": false,
-   "app_only": false,
-   "rewards": true,
-   "code": null,
-   "official": null,
-   "added": "2026-11-29",
-   "source": {
-    "name": "The Krazy Coupon Lady, Nov 28, 2026",
-    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
-   },
-   "start": null,
-   "price_value": 0,
-   "id": "capriottis-free-gravy",
-   "chain": "Capriotti's",
-   "title": "Free gravy with a full-priced sub",
-   "details": "Rewards members get free gravy with any full-priced sub.",
-   "price": "Free",
-   "end": "2026-12-31",
-   "how": [
-    "online",
-    "app",
-    "in-store"
-   ],
-   "fine_print": "Rewards members only."
-  },
-  {
-   "ongoing": false,
-   "app_only": false,
-   "rewards": true,
-   "code": null,
-   "official": null,
-   "added": "2026-11-29",
-   "source": {
-    "name": "The Krazy Coupon Lady, Nov 28, 2026",
-    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
-   },
-   "start": null,
-   "price_value": 5,
-   "id": "chickensaladchick-giving-card",
-   "chain": "Chicken Salad Chick",
-   "title": "$75 Giving Card for a $5 donation",
-   "details": "Donate $5 in store and get a $75 Giving Card of monthly rewards for 2027 in the Chick Rewards app.",
-   "price": "$5",
-   "end": "2026-12-31",
-   "how": [
-    "in-store",
-    "app"
-   ],
-   "fine_print": "Enter the code in the app by Dec 31. Rewards are spread over Jan to Dec 2027."
-  },
-  {
-   "ongoing": false,
-   "app_only": false,
-   "rewards": true,
-   "code": null,
-   "official": null,
-   "added": "2026-11-29",
-   "source": {
-    "name": "The Krazy Coupon Lady, Nov 28, 2026",
-    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
-   },
-   "start": null,
-   "price_value": null,
-   "id": "cinnabon-apple-crumble-half",
-   "chain": "Cinnabon",
-   "title": "Half off an Apple Crumble Topped Bon",
-   "details": "Rewards members get 50% off one Apple Crumble Topped Bon.",
-   "price": "50% off",
-   "end": "2026-11-30",
-   "how": [
-    "in-store",
-    "app"
-   ],
-   "fine_print": "One per member, while supplies last."
-  },
-  {
-   "ongoing": true,
-   "app_only": false,
-   "rewards": false,
-   "code": "SUNDAY26",
-   "official": null,
-   "added": "2026-11-29",
-   "source": {
-    "name": "The Krazy Coupon Lady, Nov 28, 2026",
-    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
-   },
-   "start": null,
-   "price_value": 0,
-   "id": "cleanjuice-sunday-kids",
-   "chain": "Clean Juice",
-   "title": "Free kids' handheld on Sundays",
-   "details": "Get a free kids' handheld with an adult sandwich or wrap and a smoothie.",
-   "price": "Free",
-   "how": [
-    "online",
-    "in-store"
-   ],
-   "fine_print": "Sundays only. The source gives no end date.",
-   "end": null
-  },
-  {
-   "ongoing": false,
-   "app_only": false,
-   "rewards": false,
-   "code": "FELIZ15 / TISTHESEASON20",
-   "official": null,
-   "added": "2026-11-29",
-   "source": {
-    "name": "The Krazy Coupon Lady, Nov 28, 2026",
-    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
-   },
-   "start": null,
-   "price_value": null,
-   "id": "bubbakoos-catering-codes",
-   "chain": "Bubbakoo's Burritos",
-   "title": "Up to 20% off catering",
-   "details": "Get 15% off catering of $150+ or 20% off $250+.",
-   "price": "Up to 20% off",
-   "end": "2026-12-31",
-   "how": [
-    "online"
-   ],
-   "fine_print": "Use FELIZ15 for $150+ or TISTHESEASON20 for $250+. One code per order."
-  },
-  {
-   "ongoing": false,
-   "app_only": false,
-   "rewards": true,
-   "code": null,
-   "official": null,
-   "added": "2026-11-29",
-   "source": {
-    "name": "The Krazy Coupon Lady, Nov 28, 2026",
-    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
-   },
-   "start": null,
-   "price_value": 2,
-   "id": "carlsjr-2-chicken-sandwich",
-   "chain": "Carl's Jr.",
-   "title": "Second chicken sandwich for $2",
-   "details": "Buy a Hand-Breaded Chicken Sandwich and get a second one for $2.",
-   "price": "$2",
-   "end": null,
-   "how": [
-    "online",
-    "app"
-   ],
-   "fine_print": "My Rewards members, one per order. The source gives no end date."
-  },
-  {
-   "id": "chipotle-hot-streak-bogo",
-   "chain": "Chipotle",
-   "title": "BOGO entree from PGA TOUR keywords",
-   "details": "Text a keyword posted by @PGATOUR during select broadcasts to 888222 to get a buy-one-get-one entree code.",
-   "price": "BOGO",
-   "price_value": null,
-   "start": null,
-   "end": "2026-12-31",
-   "how": [
-    "app",
-    "online",
-    "in-store"
-   ],
-   "app_only": false,
-   "rewards": false,
-   "code": null,
-   "fine_print": "5,000 codes per keyword drop, up to 50 drops, while codes last. Needs a text message from your phone.",
-   "source": {
-    "name": "The Krazy Coupon Lady, Nov 29, 2026",
-    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
-   },
-   "ongoing": false,
-   "official": "https://www.chipotle.com/hotstreak",
-   "added": "2026-11-29"
-  },
-  {
-   "id": "dq-members-week",
-   "chain": "Dairy Queen",
-   "title": "DQ Rewards Members Week",
-   "details": "A new surprise offer each day in the DQ app.",
-   "price": "Varies",
-   "price_value": null,
-   "start": "2026-11-30",
-   "end": "2026-12-06",
-   "how": [
-    "app"
-   ],
-   "app_only": true,
-   "rewards": true,
-   "code": null,
-   "fine_print": "DQ Rewards members only. Offers change daily.",
-   "source": {
-    "name": "The Krazy Coupon Lady, Nov 29, 2026",
-    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
-   },
-   "ongoing": false,
-   "official": null,
-   "added": "2026-11-29"
-  },
-  {
-   "id": "cornerbakery-choose-2",
-   "chain": "Corner Bakery Cafe",
-   "title": "Choose 2 meal for $8.99",
-   "details": "Pick two items for one price.",
-   "price": "$8.99",
-   "price_value": 8.99,
-   "start": null,
-   "end": "2026-12-31",
-   "how": [
-    "in-store"
-   ],
-   "app_only": false,
-   "rewards": false,
-   "code": null,
-   "fine_print": "$9.99 in California. Participating company-owned cafes only.",
-   "source": {
-    "name": "The Krazy Coupon Lady, Nov 29, 2026",
-    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
-   },
-   "ongoing": false,
-   "official": null,
-   "added": "2026-11-29"
-  },
-  {
-   "id": "cowboychicken-turkey",
-   "chain": "Cowboy Chicken",
-   "title": "Holiday turkey plate and family meal",
-   "details": "Turkey Plate for $13, or a Turkey Family Meal for four for $47.50.",
-   "price": "$13 / $47.50",
-   "price_value": 13,
-   "start": null,
-   "end": "2026-12-31",
-   "how": [
-    "in-store",
-    "online",
-    "app"
-   ],
-   "app_only": false,
-   "rewards": false,
-   "code": null,
-   "fine_print": "Holiday menu items.",
-   "source": {
-    "name": "The Krazy Coupon Lady, Nov 29, 2026",
-    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
-   },
-   "ongoing": false,
-   "official": null,
-   "added": "2026-11-29"
-  },
-  {
-   "id": "doghaus-catering-20",
-   "chain": "Dog Haus",
-   "title": "20% off catering",
-   "details": "Take 20% off a catering order with a code.",
-   "price": "20% off",
-   "price_value": null,
-   "start": null,
-   "end": "2026-12-31",
-   "how": [
-    "online"
-   ],
-   "app_only": false,
-   "rewards": false,
-   "code": "FEASTMODE",
-   "fine_print": "Catering orders only.",
-   "source": {
-    "name": "The Krazy Coupon Lady, Nov 29, 2026",
-    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
-   },
-   "ongoing": false,
-   "official": null,
-   "added": "2026-11-29"
-  },
-  {
-   "id": "jasonsdeli-50th-cookie",
-   "chain": "Jason's Deli",
-   "title": "Free cookie for the 50th anniversary",
-   "details": "Get a free Deli-bration Cookie with any dine-in entree.",
-   "price": "Free",
-   "price_value": 0,
-   "start": "2026-11-30",
-   "end": "2026-11-30",
-   "how": [
-    "in-store"
-   ],
-   "app_only": false,
-   "rewards": false,
-   "code": null,
-   "fine_print": "Dine-in only. Deli Dollars members also earn double points that day.",
-   "source": {
-    "name": "The Krazy Coupon Lady, Nov 29, 2026",
-    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
-   },
-   "ongoing": false,
-   "official": null,
-   "added": "2026-11-29"
-  },
-  {
-   "id": "justsalad-impossible",
-   "chain": "Just Salad",
-   "title": "Free Impossible Chicken add-on",
-   "details": "Add Impossible Chicken to any order at no charge.",
-   "price": "Free",
-   "price_value": 0,
-   "start": null,
-   "end": "2026-11-30",
-   "how": [
-    "app",
-    "online",
-    "in-store"
-   ],
-   "app_only": false,
-   "rewards": true,
-   "code": null,
-   "fine_print": "JS Rewards members only.",
-   "source": {
-    "name": "The Krazy Coupon Lady, Nov 29, 2026",
-    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
-   },
-   "ongoing": false,
-   "official": null,
-   "added": "2026-11-29"
-  },
-  {
-   "id": "melt-free-shake",
-   "chain": "The Melt",
-   "title": "Free shake with a MeltBurger",
-   "details": "Use the code to get a free shake when you buy a MeltBurger.",
-   "price": "Free",
-   "price_value": 0,
-   "start": null,
-   "end": "2026-11-30",
-   "how": [
-    "app",
-    "online",
-    "in-store"
-   ],
-   "app_only": false,
-   "rewards": false,
-   "code": "HIGHESTRATED",
-   "fine_print": "Works in the app, online, at a kiosk, or at the counter.",
-   "source": {
-    "name": "The Krazy Coupon Lady, Nov 29, 2026",
-    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
-   },
-   "ongoing": false,
-   "official": null,
-   "added": "2026-11-29"
-  },
-  {
-   "id": "noodles-catering-15",
-   "chain": "Noodles & Company",
-   "title": "15% off catering of $150+",
-   "details": "Take 15% off a catering order of $150 or more.",
-   "price": "15% off",
-   "price_value": null,
-   "start": null,
-   "end": "2026-12-31",
-   "how": [
-    "online"
-   ],
-   "app_only": false,
-   "rewards": false,
-   "code": "JOY2026",
-   "fine_print": "Order at catering.noodles.com.",
-   "source": {
-    "name": "The Krazy Coupon Lady, Nov 29, 2026",
-    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
-   },
-   "ongoing": false,
-   "official": null,
-   "added": "2026-11-29"
-  },
-  {
-   "id": "pancheros-thank5",
-   "chain": "Pancheros",
-   "title": "$5 off $10",
-   "details": "Take $5 off an order of $10 or more.",
-   "price": "$5 off",
-   "price_value": null,
-   "start": null,
-   "end": "2026-11-30",
-   "how": [
-    "app",
-    "online",
-    "in-store"
-   ],
-   "app_only": false,
-   "rewards": false,
-   "code": "THANK5",
-   "fine_print": "Redeem the coupon in the app before ordering. One per guest per device.",
-   "source": {
-    "name": "The Krazy Coupon Lady, Nov 29, 2026",
-    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
-   },
-   "ongoing": false,
-   "official": null,
-   "added": "2026-11-29"
-  },
-  {
-   "id": "krystal-holiday-haul",
-   "chain": "Krystal",
-   "title": "Holiday Haul: 10 sliders for $9.94",
-   "details": "Ten Krystal sliders for one price on weekends.",
-   "price": "$9.94",
-   "price_value": 9.94,
-   "start": null,
-   "end": "2027-01-03",
-   "how": [
-    "in-store",
-    "online"
-   ],
-   "app_only": false,
-   "rewards": false,
-   "code": null,
-   "fine_print": "Saturdays and Sundays only.",
-   "source": {
-    "name": "The Krazy Coupon Lady, Nov 29, 2026",
-    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
-   },
-   "ongoing": true,
-   "official": null,
-   "added": "2026-11-29"
-  },
-  {
-   "id": "mountainmikes-calzone",
-   "chain": "Mountain Mike's Pizza",
-   "title": "$7.99 calzone add-on",
-   "details": "Add a 10-inch build-your-own calzone for $7.99 to any medium, large, or 20-inch pizza.",
-   "price": "$7.99",
-   "price_value": 7.99,
-   "start": null,
-   "end": "2026-12-31",
-   "how": [
-    "in-store",
-    "online"
-   ],
-   "app_only": false,
-   "rewards": false,
-   "code": null,
-   "fine_print": "Must be added to a pizza order.",
-   "source": {
-    "name": "The Krazy Coupon Lady, Nov 29, 2026",
-    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
-   },
-   "ongoing": false,
-   "official": null,
-   "added": "2026-11-29"
-  },
-  {
-   "id": "lees-prize-wheel",
-   "chain": "Lee's Famous Recipe Chicken",
-   "title": "60th anniversary prize wheel",
-   "details": "Spin once a day on the website or app for an instant prize.",
-   "price": "Free",
-   "price_value": 0,
-   "start": null,
-   "end": "2026-12-06",
-   "how": [
-    "online",
-    "app"
-   ],
-   "app_only": false,
-   "rewards": false,
-   "code": null,
-   "fine_print": "No purchase needed to spin. Redeem prizes within three days.",
-   "source": {
-    "name": "The Krazy Coupon Lady, Nov 29, 2026",
-    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
-   },
-   "ongoing": false,
-   "official": null,
-   "added": "2026-11-29"
-  },
-  {
-   "id": "goodtimes-2-cold-brew",
-   "chain": "Good Times",
-   "title": "$2 small cold brew at breakfast",
-   "details": "Small cold brew for $2 during breakfast hours.",
-   "price": "$2",
-   "price_value": 2,
-   "start": null,
-   "end": "2027-01-31",
-   "how": [
-    "in-store",
-    "online"
-   ],
-   "app_only": false,
-   "rewards": true,
-   "code": null,
-   "fine_print": "GT Rewards members with a linked card. Once per day.",
-   "source": {
-    "name": "The Krazy Coupon Lady, Nov 29, 2026",
-    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
-   },
-   "ongoing": false,
-   "official": null,
-   "added": "2026-11-29"
-  },
-  {
-   "id": "shakeshack-bogoshack",
-   "chain": "Shake Shack",
-   "title": "BOGO Single ShackBurger",
-   "details": "Buy one Single ShackBurger and get a second one free with a promo code.",
-   "price": "BOGO",
-   "price_value": null,
-   "start": null,
-   "end": "2026-11-30",
-   "ongoing": false,
-   "how": [
-    "app",
-    "online",
-    "in-store"
-   ],
-   "app_only": false,
-   "rewards": false,
-   "code": "BOGOSHACK",
-   "fine_print": "Add two Single ShackBurgers and enter the code in the app, online, or at an in-store kiosk. One free burger per order, savings up to $9.99. Not valid at the drive-thru or on delivery apps; most airport and stadium shacks are excluded. Start date not given.",
-   "source": {
-    "name": "Pirates & Princesses, Nov 28, 2026",
-    "url": "https://piratesandprincesses.net/cyber-monday-food-deals-4-99-chicken-bogo-burgers-and-more/"
-   },
-   "official": null,
-   "added": "2026-11-29"
-  }
- ]
+  "updated": "2026-11-30T19:51:11Z",
+  "chains": [
+    {
+      "name": "&pizza",
+      "osm": [
+        "&pizza"
+      ],
+      "web": "https://andpizza.com/",
+      "types": [
+        "Pizza & Italian"
+      ]
+    },
+    {
+      "name": "7 Brew",
+      "osm": [
+        "7 Brew"
+      ],
+      "ios": 6762023973,
+      "web": "https://7brew.com/",
+      "types": [
+        "Coffee & Breakfast"
+      ]
+    },
+    {
+      "name": "7-Eleven",
+      "osm": [
+        "7-Eleven"
+      ],
+      "ios": 589653414,
+      "web": "https://www.7-eleven.com/",
+      "types": [
+        "Convenience"
+      ]
+    },
+    {
+      "name": "Arby's",
+      "osm": [
+        "Arby's"
+      ],
+      "ios": 1348507359,
+      "web": "https://www.arbys.com/",
+      "types": [
+        "Sandwiches"
+      ]
+    },
+    {
+      "name": "Baja Fresh",
+      "osm": [
+        "Baja Fresh"
+      ],
+      "types": [
+        "Mexican"
+      ]
+    },
+    {
+      "name": "Biggby Coffee",
+      "osm": [
+        "Biggby Coffee"
+      ],
+      "ios": 907566791,
+      "web": "https://www.biggby.com/",
+      "types": [
+        "Coffee & Breakfast"
+      ]
+    },
+    {
+      "name": "Black Rock Coffee Bar",
+      "osm": [
+        "Black Rock Coffee Bar"
+      ],
+      "ios": 6483943441,
+      "web": "https://br.coffee/",
+      "types": [
+        "Coffee & Breakfast"
+      ]
+    },
+    {
+      "name": "Blaze Pizza",
+      "osm": [
+        "Blaze Pizza"
+      ],
+      "web": "https://www.blazepizza.com/",
+      "types": [
+        "Pizza & Italian"
+      ]
+    },
+    {
+      "name": "Blimpie",
+      "osm": [
+        "Blimpie"
+      ],
+      "ios": 1511175953,
+      "web": "https://www.blimpie.com/",
+      "types": [
+        "Sandwiches"
+      ]
+    },
+    {
+      "name": "Bojangles",
+      "osm": [
+        "Bojangles",
+        "Bojangles'"
+      ],
+      "ios": 1564685788,
+      "web": "https://www.bojangles.com/",
+      "types": [
+        "Chicken & Wings"
+      ]
+    },
+    {
+      "name": "Bubbakoo's Burritos",
+      "osm": [
+        "Bubbakoo's Burritos"
+      ],
+      "web": "https://www.bubbakoos.com/",
+      "types": [
+        "Mexican"
+      ]
+    },
+    {
+      "name": "Burger King",
+      "osm": [
+        "Burger King"
+      ],
+      "ios": 638323895,
+      "web": "https://www.bk.com/",
+      "types": [
+        "Burgers"
+      ]
+    },
+    {
+      "name": "Capriotti's",
+      "osm": [
+        "Capriotti's"
+      ],
+      "types": [
+        "Sandwiches"
+      ]
+    },
+    {
+      "name": "Carl's Jr.",
+      "osm": [
+        "Carl's Jr.",
+        "Carl's Jr"
+      ],
+      "ios": 1577790958,
+      "web": "https://carlsjr.com/",
+      "types": [
+        "Burgers"
+      ]
+    },
+    {
+      "name": "Casey's",
+      "osm": [
+        "Casey's"
+      ],
+      "ios": 1470522110,
+      "web": "https://www.caseys.com/",
+      "types": [
+        "Pizza & Italian",
+        "Convenience"
+      ]
+    },
+    {
+      "name": "CAVA",
+      "osm": [
+        "CAVA"
+      ],
+      "ios": 726270499,
+      "web": "https://cava.com/",
+      "types": [
+        "Mediterranean"
+      ]
+    },
+    {
+      "name": "Checkers",
+      "osm": [
+        "Checkers",
+        "Rally's"
+      ],
+      "ios": 1531948632,
+      "web": "https://www.checkersandrallys.com/",
+      "types": [
+        "Burgers"
+      ]
+    },
+    {
+      "name": "Chick-fil-A",
+      "osm": [
+        "Chick-fil-A"
+      ],
+      "ios": 488818252,
+      "web": "https://www.chick-fil-a.com/",
+      "types": [
+        "Chicken & Wings"
+      ]
+    },
+    {
+      "name": "Chicken Salad Chick",
+      "osm": [
+        "Chicken Salad Chick"
+      ],
+      "types": [
+        "Sandwiches"
+      ]
+    },
+    {
+      "name": "Chipotle",
+      "osm": [
+        "Chipotle",
+        "Chipotle Mexican Grill"
+      ],
+      "ios": 327228455,
+      "web": "https://www.chipotle.com/",
+      "types": [
+        "Mexican"
+      ]
+    },
+    {
+      "name": "Chronic Tacos",
+      "osm": [
+        "Chronic Tacos"
+      ],
+      "ios": 1610719960,
+      "web": "https://chronictacos.com/",
+      "types": [
+        "Mexican"
+      ]
+    },
+    {
+      "name": "Church's Texas Chicken",
+      "osm": [
+        "Church's Texas Chicken",
+        "Church's Chicken"
+      ],
+      "ios": 653653356,
+      "web": "https://www.churchs.com/",
+      "types": [
+        "Chicken & Wings"
+      ]
+    },
+    {
+      "name": "Cinnabon",
+      "osm": [
+        "Cinnabon"
+      ],
+      "ios": 1532016072,
+      "web": "https://www.cinnabon.com/",
+      "types": [
+        "Sweets"
+      ]
+    },
+    {
+      "name": "Clean Juice",
+      "osm": [
+        "Clean Juice"
+      ],
+      "types": [
+        "Salads & Smoothies"
+      ]
+    },
+    {
+      "name": "Corner Bakery Cafe",
+      "osm": [
+        "Corner Bakery Cafe",
+        "Corner Bakery"
+      ],
+      "web": "https://cornerbakerycafe.com/",
+      "types": [
+        "Sandwiches"
+      ]
+    },
+    {
+      "name": "Cowboy Chicken",
+      "osm": [
+        "Cowboy Chicken"
+      ],
+      "web": "https://www.cowboychicken.com/",
+      "types": [
+        "Chicken & Wings"
+      ]
+    },
+    {
+      "name": "Crisp & Green",
+      "osm": [
+        "Crisp & Green"
+      ],
+      "ios": 1180644340,
+      "web": "https://www.crispandgreen.com/",
+      "types": [
+        "Salads & Smoothies"
+      ]
+    },
+    {
+      "name": "Crumbl",
+      "osm": [
+        "Crumbl Cookies"
+      ],
+      "ios": 1438166219,
+      "web": "https://crumbl.com/",
+      "types": [
+        "Sweets"
+      ]
+    },
+    {
+      "name": "Culver's",
+      "osm": [
+        "Culver's"
+      ],
+      "ios": 6450863099,
+      "web": "https://www.culvers.com/",
+      "types": [
+        "Burgers"
+      ]
+    },
+    {
+      "name": "Dairy Queen",
+      "osm": [
+        "Dairy Queen",
+        "DQ"
+      ],
+      "ios": 1359480496,
+      "web": "https://www.dairyqueen.com/",
+      "types": [
+        "Sweets",
+        "Burgers",
+        "Chicken & Wings"
+      ]
+    },
+    {
+      "name": "Dave's Hot Chicken",
+      "osm": [
+        "Dave's Hot Chicken"
+      ],
+      "ios": 1668228991,
+      "web": "https://www.daveshotchicken.com/",
+      "types": [
+        "Chicken & Wings"
+      ]
+    },
+    {
+      "name": "Del Taco",
+      "osm": [
+        "Del Taco"
+      ],
+      "ios": 1114398020,
+      "web": "https://www.deltaco.com/",
+      "types": [
+        "Mexican"
+      ]
+    },
+    {
+      "name": "Dog Haus",
+      "osm": [
+        "Dog Haus"
+      ],
+      "web": "https://doghaus.com/",
+      "types": [
+        "Burgers"
+      ]
+    },
+    {
+      "name": "Domino's",
+      "osm": [
+        "Domino's",
+        "Domino's Pizza"
+      ],
+      "ios": 436491861,
+      "web": "https://www.dominos.com/",
+      "types": [
+        "Pizza & Italian"
+      ]
+    },
+    {
+      "name": "Dunkin'",
+      "osm": [
+        "Dunkin'",
+        "Dunkin",
+        "Dunkin' Donuts"
+      ],
+      "ios": 1056813463,
+      "web": "https://www.dunkindonuts.com/",
+      "types": [
+        "Coffee & Breakfast"
+      ]
+    },
+    {
+      "name": "Dunn Brothers Coffee",
+      "osm": [
+        "Dunn Brothers Coffee"
+      ],
+      "web": "https://dunnbrothers.com/",
+      "types": [
+        "Coffee & Breakfast"
+      ]
+    },
+    {
+      "name": "Dutch Bros",
+      "osm": [
+        "Dutch Bros. Coffee"
+      ],
+      "ios": 1529179884,
+      "web": "https://www.dutchbros.com/",
+      "types": [
+        "Coffee & Breakfast"
+      ]
+    },
+    {
+      "name": "El Pollo Loco",
+      "osm": [
+        "El Pollo Loco"
+      ],
+      "ios": 1138437085,
+      "web": "https://www.elpolloloco.com/",
+      "types": [
+        "Mexican",
+        "Chicken & Wings"
+      ]
+    },
+    {
+      "name": "Fazoli's",
+      "osm": [
+        "Fazoli's"
+      ],
+      "ios": 1258045562,
+      "web": "https://fazolis.com/",
+      "types": [
+        "Pizza & Italian"
+      ]
+    },
+    {
+      "name": "Feng Cha",
+      "osm": [
+        "Feng Cha"
+      ],
+      "types": [
+        "Sweets"
+      ]
+    },
+    {
+      "name": "Firehouse Subs",
+      "osm": [
+        "Firehouse Subs"
+      ],
+      "ios": 894658475,
+      "web": "https://www.firehousesubs.com/",
+      "types": [
+        "Sandwiches"
+      ]
+    },
+    {
+      "name": "Five Guys",
+      "osm": [
+        "Five Guys"
+      ],
+      "ios": 457494327,
+      "web": "https://www.fiveguys.com/",
+      "types": [
+        "Burgers"
+      ]
+    },
+    {
+      "name": "Freddy's",
+      "osm": [
+        "Freddy's"
+      ],
+      "ios": 1463076279,
+      "web": "https://freddys.com/",
+      "types": [
+        "Burgers",
+        "Sweets"
+      ]
+    },
+    {
+      "name": "Freebirds World Burrito",
+      "osm": [
+        "Freebirds World Burrito"
+      ],
+      "ios": 1079328303,
+      "web": "https://www.freebirds.com/",
+      "types": [
+        "Mexican"
+      ]
+    },
+    {
+      "name": "Frutta Bowls",
+      "osm": [
+        "Frutta Bowls"
+      ],
+      "types": [
+        "Salads & Smoothies"
+      ]
+    },
+    {
+      "name": "Good Times",
+      "osm": [
+        "Good Times Burgers & Frozen Custard",
+        "Good Times"
+      ],
+      "web": "https://goodtimesburgers.com/",
+      "types": [
+        "Burgers"
+      ]
+    },
+    {
+      "name": "Habit Burger & Grill",
+      "osm": [
+        "The Habit Burger Grill"
+      ],
+      "ios": 1398002552,
+      "web": "https://www.habitburger.com/",
+      "types": [
+        "Burgers"
+      ]
+    },
+    {
+      "name": "Hardee's",
+      "osm": [
+        "Hardee's"
+      ],
+      "ios": 1577790947,
+      "web": "https://hardees.com/",
+      "types": [
+        "Burgers"
+      ]
+    },
+    {
+      "name": "In-N-Out Burger",
+      "osm": [
+        "In-N-Out Burger"
+      ],
+      "web": "https://www.in-n-out.com/",
+      "types": [
+        "Burgers"
+      ]
+    },
+    {
+      "name": "Jack in the Box",
+      "osm": [
+        "Jack in the Box"
+      ],
+      "ios": 1283768751,
+      "web": "https://www.jackinthebox.com/",
+      "types": [
+        "Burgers"
+      ]
+    },
+    {
+      "name": "Jamba",
+      "osm": [
+        "Jamba",
+        "Jamba Juice"
+      ],
+      "ios": 932885438,
+      "web": "https://www.jamba.com/",
+      "types": [
+        "Salads & Smoothies"
+      ]
+    },
+    {
+      "name": "Jason's Deli",
+      "osm": [
+        "Jason's Deli"
+      ],
+      "ios": 1225753298,
+      "web": "https://www.jasonsdeli.com/",
+      "types": [
+        "Sandwiches"
+      ]
+    },
+    {
+      "name": "Jersey Mike's",
+      "osm": [
+        "Jersey Mike's",
+        "Jersey Mike's Subs"
+      ],
+      "ios": 718290805,
+      "web": "https://www.jerseymikes.com/",
+      "types": [
+        "Sandwiches"
+      ]
+    },
+    {
+      "name": "Jimmy John's",
+      "osm": [
+        "Jimmy John's"
+      ],
+      "ios": 409366411,
+      "web": "https://www.jimmyjohns.com/",
+      "types": [
+        "Sandwiches"
+      ]
+    },
+    {
+      "name": "Just Salad",
+      "osm": [
+        "Just Salad"
+      ],
+      "web": "https://www.justsalad.com/",
+      "types": [
+        "Salads & Smoothies"
+      ]
+    },
+    {
+      "name": "KFC",
+      "osm": [
+        "KFC"
+      ],
+      "ios": 1538999662,
+      "web": "https://www.kfc.com/",
+      "types": [
+        "Chicken & Wings"
+      ]
+    },
+    {
+      "name": "Krispy Kreme",
+      "osm": [
+        "Krispy Kreme"
+      ],
+      "ios": 482752836,
+      "web": "https://www.krispykreme.com/",
+      "types": [
+        "Coffee & Breakfast",
+        "Sweets"
+      ]
+    },
+    {
+      "name": "Krystal",
+      "osm": [
+        "Krystal"
+      ],
+      "ios": 1577457805,
+      "web": "https://www.krystal.com/",
+      "types": [
+        "Burgers"
+      ]
+    },
+    {
+      "name": "Las Palapas",
+      "osm": [
+        "Las Palapas"
+      ],
+      "web": "https://laspalapas.com/",
+      "types": [
+        "Mexican"
+      ]
+    },
+    {
+      "name": "Lee's Famous Recipe Chicken",
+      "osm": [
+        "Lee's Famous Recipe Chicken"
+      ],
+      "web": "https://www.leesfamousrecipe.com/",
+      "types": [
+        "Chicken & Wings"
+      ]
+    },
+    {
+      "name": "Little Caesars",
+      "osm": [
+        "Little Caesars"
+      ],
+      "ios": 992600579,
+      "web": "https://www.littlecaesars.com/",
+      "types": [
+        "Pizza & Italian"
+      ]
+    },
+    {
+      "name": "Long John Silver's",
+      "osm": [
+        "Long John Silver's"
+      ],
+      "ios": 6473635406,
+      "web": "https://www.ljsilvers.com/",
+      "types": [
+        "Seafood"
+      ]
+    },
+    {
+      "name": "Marco's Pizza",
+      "osm": [
+        "Marco's Pizza"
+      ],
+      "ios": 1437373132,
+      "web": "https://www.marcos.com/",
+      "types": [
+        "Pizza & Italian"
+      ]
+    },
+    {
+      "name": "McAlister's Deli",
+      "osm": [
+        "McAlister's Deli"
+      ],
+      "ios": 475738160,
+      "web": "https://www.mcalistersdeli.com/",
+      "types": [
+        "Sandwiches"
+      ]
+    },
+    {
+      "name": "McDonald's",
+      "osm": [
+        "McDonald's"
+      ],
+      "ios": 922103212,
+      "web": "https://www.mcdonalds.com/",
+      "types": [
+        "Burgers"
+      ]
+    },
+    {
+      "name": "Moe's Southwest Grill",
+      "osm": [
+        "Moe's Southwest Grill"
+      ],
+      "ios": 1008719375,
+      "web": "https://moes.com/",
+      "types": [
+        "Mexican"
+      ]
+    },
+    {
+      "name": "MOOYAH",
+      "osm": [
+        "MOOYAH"
+      ],
+      "types": [
+        "Burgers"
+      ]
+    },
+    {
+      "name": "Mountain Mike's Pizza",
+      "osm": [
+        "Mountain Mike's Pizza"
+      ],
+      "web": "https://www.mountainmikespizza.com/",
+      "types": [
+        "Pizza & Italian"
+      ]
+    },
+    {
+      "name": "Noodles & Company",
+      "osm": [
+        "Noodles & Company"
+      ],
+      "web": "https://www.noodles.com/",
+      "types": [
+        "Pizza & Italian"
+      ]
+    },
+    {
+      "name": "Nothing Bundt Cakes",
+      "osm": [
+        "Nothing Bundt Cakes"
+      ],
+      "ios": 6473964435,
+      "web": "https://www.nothingbundtcakes.com/",
+      "types": [
+        "Sweets"
+      ]
+    },
+    {
+      "name": "Pancheros",
+      "osm": [
+        "Pancheros Mexican Grill",
+        "Pancheros"
+      ],
+      "web": "https://pancheros.com/",
+      "types": [
+        "Mexican"
+      ]
+    },
+    {
+      "name": "Panda Express",
+      "osm": [
+        "Panda Express"
+      ],
+      "ios": 903990394,
+      "web": "https://www.pandaexpress.com/",
+      "types": [
+        "Asian"
+      ]
+    },
+    {
+      "name": "Panera Bread",
+      "osm": [
+        "Panera Bread",
+        "Panera"
+      ],
+      "ios": 692365393,
+      "web": "https://www.panerabread.com/",
+      "types": [
+        "Sandwiches",
+        "Coffee & Breakfast"
+      ]
+    },
+    {
+      "name": "Papa Johns",
+      "osm": [
+        "Papa John's"
+      ],
+      "ios": 407517450,
+      "web": "https://www.papajohns.com/",
+      "types": [
+        "Pizza & Italian"
+      ]
+    },
+    {
+      "name": "Paris Baguette",
+      "osm": [
+        "Paris Baguette"
+      ],
+      "ios": 1435128100,
+      "web": "https://parisbaguette.com/",
+      "types": [
+        "Coffee & Breakfast"
+      ]
+    },
+    {
+      "name": "Pizza Hut",
+      "osm": [
+        "Pizza Hut"
+      ],
+      "ios": 321560858,
+      "web": "https://www.pizzahut.com/",
+      "types": [
+        "Pizza & Italian"
+      ]
+    },
+    {
+      "name": "Pizza Inn",
+      "osm": [
+        "Pizza Inn"
+      ],
+      "web": "https://www.pizzainn.com/",
+      "types": [
+        "Pizza & Italian"
+      ]
+    },
+    {
+      "name": "Pokeworks",
+      "osm": [
+        "Pokeworks"
+      ],
+      "ios": 1591233747,
+      "web": "https://pokeworks.com/",
+      "types": [
+        "Asian"
+      ]
+    },
+    {
+      "name": "Popeyes",
+      "osm": [
+        "Popeyes",
+        "Popeyes Louisiana Kitchen"
+      ],
+      "ios": 1386566985,
+      "web": "https://www.popeyes.com/",
+      "types": [
+        "Chicken & Wings"
+      ]
+    },
+    {
+      "name": "Port of Subs",
+      "osm": [
+        "Port of Subs"
+      ],
+      "ios": 953131651,
+      "web": "https://portofsubs.com/",
+      "types": [
+        "Sandwiches"
+      ]
+    },
+    {
+      "name": "Potbelly",
+      "osm": [
+        "Potbelly"
+      ],
+      "ios": 835528979,
+      "web": "https://www.potbelly.com/",
+      "types": [
+        "Sandwiches"
+      ]
+    },
+    {
+      "name": "Qdoba",
+      "osm": [
+        "Qdoba"
+      ],
+      "ios": 1172435208,
+      "web": "https://www.qdoba.com/",
+      "types": [
+        "Mexican"
+      ]
+    },
+    {
+      "name": "Raising Cane's",
+      "osm": [
+        "Raising Cane's",
+        "Raising Cane's Chicken Fingers"
+      ],
+      "ios": 1530642656,
+      "web": "https://www.raisingcanes.com/",
+      "types": [
+        "Chicken & Wings"
+      ]
+    },
+    {
+      "name": "Round Table Pizza",
+      "osm": [
+        "Round Table Pizza",
+        "Round Table"
+      ],
+      "types": [
+        "Pizza & Italian"
+      ]
+    },
+    {
+      "name": "Rusty Taco",
+      "osm": [
+        "Rusty Taco"
+      ],
+      "types": [
+        "Mexican"
+      ]
+    },
+    {
+      "name": "Schlotzsky's",
+      "osm": [
+        "Schlotzsky's"
+      ],
+      "types": [
+        "Sandwiches"
+      ]
+    },
+    {
+      "name": "Scooter's Coffee",
+      "osm": [
+        "Scooter's Coffee"
+      ],
+      "ios": 1151532978,
+      "web": "https://scooterscoffee.com/",
+      "types": [
+        "Coffee & Breakfast"
+      ]
+    },
+    {
+      "name": "Shake Shack",
+      "osm": [
+        "Shake Shack"
+      ],
+      "ios": 317279545,
+      "web": "https://www.shakeshack.com/",
+      "types": [
+        "Burgers"
+      ]
+    },
+    {
+      "name": "Sonic",
+      "osm": [
+        "Sonic",
+        "Sonic Drive-In"
+      ],
+      "ios": 867827909,
+      "web": "https://www.sonicdrivein.com/",
+      "types": [
+        "Burgers"
+      ]
+    },
+    {
+      "name": "Starbucks",
+      "osm": [
+        "Starbucks"
+      ],
+      "ios": 331177714,
+      "web": "https://www.starbucks.com/",
+      "types": [
+        "Coffee & Breakfast"
+      ]
+    },
+    {
+      "name": "Subway",
+      "osm": [
+        "Subway"
+      ],
+      "ios": 901941015,
+      "web": "https://www.subway.com/",
+      "types": [
+        "Sandwiches"
+      ]
+    },
+    {
+      "name": "Taco Bell",
+      "osm": [
+        "Taco Bell"
+      ],
+      "ios": 497387361,
+      "web": "https://www.tacobell.com/",
+      "types": [
+        "Mexican"
+      ]
+    },
+    {
+      "name": "Taco Cabana",
+      "osm": [
+        "Taco Cabana"
+      ],
+      "ios": 1012035722,
+      "web": "https://www.tacocabana.com/",
+      "types": [
+        "Mexican"
+      ]
+    },
+    {
+      "name": "The Melt",
+      "osm": [
+        "The Melt"
+      ],
+      "web": "https://melt.com/",
+      "types": [
+        "Burgers"
+      ]
+    },
+    {
+      "name": "Tijuana Flats",
+      "osm": [
+        "Tijuana Flats"
+      ],
+      "ios": 1491125522,
+      "web": "https://www.tijuanaflats.com/",
+      "types": [
+        "Mexican"
+      ]
+    },
+    {
+      "name": "Tocaya",
+      "osm": [
+        "Tocaya"
+      ],
+      "ios": 1192424606,
+      "web": "https://tocayaorganica.com/",
+      "types": [
+        "Mexican"
+      ]
+    },
+    {
+      "name": "Tropical Smoothie Cafe",
+      "osm": [
+        "Tropical Smoothie Cafe"
+      ],
+      "ios": 1470030691,
+      "web": "https://www.tropicalsmoothiecafe.com/",
+      "types": [
+        "Salads & Smoothies"
+      ]
+    },
+    {
+      "name": "Wayback Burgers",
+      "osm": [
+        "Wayback Burgers"
+      ],
+      "ios": 966235042,
+      "web": "https://waybackburgers.com/",
+      "types": [
+        "Burgers"
+      ]
+    },
+    {
+      "name": "Wendy's",
+      "osm": [
+        "Wendy's"
+      ],
+      "ios": 540518599,
+      "web": "https://www.wendys.com/",
+      "types": [
+        "Burgers"
+      ]
+    },
+    {
+      "name": "Whataburger",
+      "osm": [
+        "Whataburger"
+      ],
+      "ios": 1141643627,
+      "web": "https://whataburger.com/",
+      "types": [
+        "Burgers"
+      ]
+    },
+    {
+      "name": "White Castle",
+      "osm": [
+        "White Castle"
+      ],
+      "web": "https://www.whitecastle.com/",
+      "types": [
+        "Burgers"
+      ]
+    },
+    {
+      "name": "Wienerschnitzel",
+      "osm": [
+        "Wienerschnitzel"
+      ],
+      "ios": 6448481896,
+      "web": "https://www.wienerschnitzel.com/",
+      "types": [
+        "Burgers"
+      ]
+    },
+    {
+      "name": "Wingstop",
+      "osm": [
+        "Wingstop"
+      ],
+      "ios": 454719277,
+      "web": "https://www.wingstop.com/",
+      "types": [
+        "Chicken & Wings"
+      ]
+    },
+    {
+      "name": "Yogurtland",
+      "osm": [
+        "Yogurtland"
+      ],
+      "ios": 604968321,
+      "web": "https://www.yogurtland.com/",
+      "types": [
+        "Sweets"
+      ]
+    },
+    {
+      "name": "Zaxby's",
+      "osm": [
+        "Zaxby's"
+      ],
+      "ios": 480603264,
+      "web": "https://www.zaxbys.com/",
+      "types": [
+        "Chicken & Wings"
+      ]
+    }
+  ],
+  "deals": [
+    {
+      "id": "bk-free-sandwich",
+      "chain": "Burger King",
+      "title": "Free sandwich every day",
+      "details": "Pick a free Cheeseburger, Original Chicken Sandwich, or Croissan'wich, once per day.",
+      "price": "Free",
+      "price_value": 0,
+      "start": "2026-11-27",
+      "end": "2026-11-30",
+      "how": [
+        "app",
+        "online"
+      ],
+      "app_only": false,
+      "rewards": true,
+      "code": null,
+      "fine_print": "Rewards members only. $5 minimum purchase. Order online or in the app. Limit one free sandwich per day.",
+      "source": {
+        "name": "Spoon University, Nov 24, 2026",
+        "url": "https://spoonuniversity.com/news/black-friday-fast-food-deals-2026/"
+      },
+      "ongoing": false,
+      "official": null,
+      "added": "2026-11-26"
+    },
+    {
+      "id": "chipotle-cyber26",
+      "chain": "Chipotle",
+      "title": "$0 delivery fee",
+      "details": "No delivery fee on orders of $10 or more.",
+      "price": "$0 fee",
+      "price_value": null,
+      "start": "2026-11-27",
+      "end": "2026-11-30",
+      "how": [
+        "app",
+        "online",
+        "delivery"
+      ],
+      "app_only": false,
+      "rewards": false,
+      "code": "CYBER26",
+      "fine_print": "Order online or in the Chipotle app with code CYBER26. $10 minimum.",
+      "source": {
+        "name": "Spoon University, Nov 24, 2026",
+        "url": "https://spoonuniversity.com/news/black-friday-fast-food-deals-2026/"
+      },
+      "ongoing": false,
+      "official": null,
+      "added": "2026-11-26"
+    },
+    {
+      "id": "dunkin-donut-fridays",
+      "chain": "Dunkin'",
+      "title": "Free Donut Fridays",
+      "details": "A free classic donut with any drink, every Friday.",
+      "price": "Free",
+      "price_value": 0,
+      "start": "2026-11-27",
+      "end": "2026-12-11",
+      "ongoing": true,
+      "how": [],
+      "app_only": false,
+      "rewards": true,
+      "code": null,
+      "fine_print": "Dunkin' Rewards members only, one per member each Friday, with any drink. Runs Fridays from Nov 27 through Dec 11.",
+      "source": {
+        "name": "The Krazy Coupon Lady, Nov 25, 2026",
+        "url": "https://thekrazycouponlady.com/tips/money/free-food-on-black-friday"
+      },
+      "official": "https://www.dunkindonuts.com/",
+      "added": "2026-11-26"
+    },
+    {
+      "id": "jamba-focker",
+      "chain": "Jamba",
+      "title": "$5 small Bananas Focker smoothie",
+      "details": "The Banana Cream Pie Smoothie, renamed for a movie tie-in, in a small size for $5.",
+      "price": "$5",
+      "price_value": 5,
+      "start": "2026-11-25",
+      "end": "2026-12-01",
+      "how": [],
+      "app_only": false,
+      "rewards": false,
+      "code": "FOCKER",
+      "fine_print": "Use promo code FOCKER. Small size only.",
+      "source": {
+        "name": "Spoon University, Nov 24, 2026",
+        "url": "https://spoonuniversity.com/news/black-friday-fast-food-deals-2026/"
+      },
+      "ongoing": false,
+      "official": null,
+      "added": "2026-11-26"
+    },
+    {
+      "id": "whataburger-hbcb",
+      "chain": "Whataburger",
+      "title": "BOGO Honey Butter Chicken Biscuit",
+      "details": "Buy a Honey Butter Chicken Biscuit and get a second one free.",
+      "price": "BOGO",
+      "price_value": null,
+      "start": "2026-11-25",
+      "end": "2026-11-30",
+      "how": [],
+      "app_only": false,
+      "rewards": false,
+      "code": null,
+      "fine_print": "Breakfast hours only.",
+      "source": {
+        "name": "Spoon University, Nov 24, 2026",
+        "url": "https://spoonuniversity.com/news/black-friday-fast-food-deals-2026/"
+      },
+      "ongoing": false,
+      "official": null,
+      "added": "2026-11-26"
+    },
+    {
+      "id": "churchs-3pc-feast",
+      "chain": "Church's Texas Chicken",
+      "title": "Texas 3-piece Feast",
+      "details": "A three-piece chicken meal at a value price.",
+      "price": "$4.49",
+      "price_value": 4.49,
+      "end": "2026-12-27",
+      "how": [
+        "in-store"
+      ],
+      "fine_print": "Valid through December 27 at your local restaurant.",
+      "source": {
+        "name": "Sporked, Nov 7, 2026",
+        "url": "https://sporked.com/article/every-fast-food-deal-this-week-9/"
+      },
+      "start": null,
+      "ongoing": false,
+      "app_only": false,
+      "rewards": false,
+      "code": null,
+      "official": null,
+      "added": "2026-11-26"
+    },
+    {
+      "id": "churchs-6wings",
+      "chain": "Church's Texas Chicken",
+      "title": "6-piece wings with a dipping sauce",
+      "details": "Six wings and one dipping sauce. A 9-piece with two sauces is $8.99.",
+      "price": "$5.99",
+      "price_value": 5.99,
+      "end": "2026-12-27",
+      "how": [
+        "in-store"
+      ],
+      "fine_print": "Valid through December 27. Combos run $9.99 (6-piece) and $12.99 (9-piece).",
+      "source": {
+        "name": "Sporked, Nov 7, 2026",
+        "url": "https://sporked.com/article/every-fast-food-deal-this-week-9/"
+      },
+      "start": null,
+      "ongoing": false,
+      "app_only": false,
+      "rewards": false,
+      "code": null,
+      "official": null,
+      "added": "2026-11-26"
+    },
+    {
+      "id": "churchs-family",
+      "chain": "Church's Texas Chicken",
+      "title": "10-piece Family Meal",
+      "details": "Ten pieces of chicken for the table. A 24-piece wing pack with four sauces is the same price.",
+      "price": "$19.99",
+      "price_value": 19.99,
+      "end": "2026-12-27",
+      "how": [
+        "in-store"
+      ],
+      "fine_print": "Valid through December 27.",
+      "source": {
+        "name": "Sporked, Nov 7, 2026",
+        "url": "https://sporked.com/article/every-fast-food-deal-this-week-9/"
+      },
+      "start": null,
+      "ongoing": false,
+      "app_only": false,
+      "rewards": false,
+      "code": null,
+      "official": null,
+      "added": "2026-11-26"
+    },
+    {
+      "id": "cinnabon-5-reward",
+      "chain": "Cinnabon",
+      "title": "$5 reward with any CinnaPack",
+      "details": "Buy a CinnaPack of any size and get $5 toward a future visit.",
+      "price": "$5 back",
+      "price_value": null,
+      "end": "2026-12-31",
+      "how": [
+        "in-store"
+      ],
+      "rewards": true,
+      "fine_print": "Cinnabon Rewards members. Reward is for a future purchase, through December 31.",
+      "source": {
+        "name": "Sporked, Nov 7, 2026",
+        "url": "https://sporked.com/article/every-fast-food-deal-this-week-9/"
+      },
+      "start": null,
+      "ongoing": false,
+      "app_only": false,
+      "code": null,
+      "official": null,
+      "added": "2026-11-26"
+    },
+    {
+      "id": "cinnabon-tue-20",
+      "chain": "Cinnabon",
+      "title": "20% off CinnaPacks on Tuesdays",
+      "details": "Every Tuesday, 20% off any CinnaPack.",
+      "price": "20% off",
+      "price_value": null,
+      "ongoing": true,
+      "how": [
+        "app",
+        "online"
+      ],
+      "rewards": true,
+      "fine_print": "Cinnabon Rewards members, online or app orders, Tuesdays. The source gives no end date and was published Nov 7, so confirm it is still running.",
+      "source": {
+        "name": "Sporked, Nov 7, 2026",
+        "url": "https://sporked.com/article/every-fast-food-deal-this-week-9/"
+      },
+      "start": null,
+      "end": null,
+      "app_only": false,
+      "code": null,
+      "official": null,
+      "added": "2026-11-26"
+    },
+    {
+      "id": "jitb-tacos",
+      "chain": "Jack in the Box",
+      "title": "Two tacos for 75 cents on Tuesdays",
+      "details": "Every Tuesday, two tacos for $0.75 with any app purchase.",
+      "price": "$0.75",
+      "price_value": 0.75,
+      "ongoing": true,
+      "end": "2026-12-27",
+      "how": [
+        "app"
+      ],
+      "app_only": true,
+      "rewards": true,
+      "fine_print": "Jack Pack members, with any in-app purchase. Tuesdays through December 27.",
+      "source": {
+        "name": "Sporked, Nov 7, 2026",
+        "url": "https://sporked.com/article/every-fast-food-deal-this-week-9/"
+      },
+      "start": null,
+      "code": null,
+      "official": null,
+      "added": "2026-11-26"
+    },
+    {
+      "id": "popeyes-mon-wings",
+      "chain": "Popeyes",
+      "title": "Free 6-piece wings on Mondays",
+      "details": "Every Monday, free 6-piece wings with a $10 order. Pick your sauce.",
+      "price": "Free",
+      "price_value": 0,
+      "ongoing": true,
+      "end": "2027-01-04",
+      "how": [
+        "app",
+        "online"
+      ],
+      "fine_print": "$10 minimum. Online or app orders only. Mondays through January 4, 2027.",
+      "source": {
+        "name": "Sporked, Nov 7, 2026",
+        "url": "https://sporked.com/article/every-fast-food-deal-this-week-9/"
+      },
+      "start": null,
+      "app_only": false,
+      "rewards": false,
+      "code": null,
+      "official": null,
+      "added": "2026-11-26"
+    },
+    {
+      "id": "popeyes-20-box",
+      "chain": "Popeyes",
+      "title": "3 proteins and 2 sides for $20",
+      "details": "Mix chicken sandwiches, 3-piece tenders, 6-piece wings, or 2-piece chicken, plus two regular sides.",
+      "price": "$20",
+      "price_value": 20,
+      "how": [
+        "app",
+        "online"
+      ],
+      "fine_print": "Online and app orders. The source gives no end date and was published Nov 7, so confirm it is still running.",
+      "source": {
+        "name": "Sporked, Nov 7, 2026",
+        "url": "https://sporked.com/article/every-fast-food-deal-this-week-9/"
+      },
+      "start": null,
+      "end": null,
+      "ongoing": false,
+      "app_only": false,
+      "rewards": false,
+      "code": null,
+      "official": null,
+      "added": "2026-11-26"
+    },
+    {
+      "id": "shakeshack-sundays",
+      "chain": "Shake Shack",
+      "title": "Free sandwich on Sundays",
+      "details": "Every Sunday, a free Chicken Shack, ShackBurger, or 6-piece chicken bites with a $10 order.",
+      "price": "Free",
+      "price_value": 0,
+      "ongoing": true,
+      "end": "2026-12-27",
+      "how": [
+        "app",
+        "online",
+        "in-store"
+      ],
+      "code": "SHACKSUNDAY",
+      "fine_print": "$10 minimum. Use code SHACKSUNDAY online, in the app, or at a kiosk. Sundays through December 27.",
+      "source": {
+        "name": "Sporked, Nov 7, 2026",
+        "url": "https://sporked.com/article/every-fast-food-deal-this-week-9/"
+      },
+      "start": null,
+      "app_only": false,
+      "rewards": false,
+      "official": null,
+      "added": "2026-11-26"
+    },
+    {
+      "id": "wendys-daves-half",
+      "chain": "Wendy's",
+      "title": "Half off a Dave's Single",
+      "details": "50% off a Dave's Single with any purchase, once a week.",
+      "price": "50% off",
+      "price_value": null,
+      "end": "2026-12-04",
+      "how": [
+        "app",
+        "online"
+      ],
+      "rewards": true,
+      "code": "FOXBIGNOON",
+      "fine_print": "Wendy's Rewards members, once per week, online or app orders with code FOXBIGNOON. Through December 4.",
+      "source": {
+        "name": "Sporked, Nov 7, 2026",
+        "url": "https://sporked.com/article/every-fast-food-deal-this-week-9/"
+      },
+      "start": null,
+      "ongoing": false,
+      "app_only": false,
+      "official": null,
+      "added": "2026-11-26"
+    },
+    {
+      "id": "subway-happy-hour",
+      "chain": "Subway",
+      "title": "Happy Hour: second Footlong half off",
+      "details": "Buy a Footlong, get the second half off, from 4 PM to close or all day on weekends.",
+      "price": "50% off",
+      "price_value": null,
+      "ongoing": true,
+      "how": [
+        "in-store",
+        "app",
+        "online"
+      ],
+      "code": "BOGO50",
+      "fine_print": "4 PM to close local time, or all day Saturday and Sunday. Use BOGO50 online or in the app. The source gives no end date and was published Nov 7, so confirm it is still running.",
+      "source": {
+        "name": "Sporked, Nov 7, 2026",
+        "url": "https://sporked.com/article/every-fast-food-deal-this-week-9/"
+      },
+      "start": null,
+      "end": null,
+      "app_only": false,
+      "rewards": false,
+      "official": null,
+      "added": "2026-11-26"
+    },
+    {
+      "id": "bojangles-iced-coffee",
+      "chain": "Bojangles",
+      "title": "Free iced coffee, 2 to 4 PM",
+      "details": "A free iced coffee with any purchase of $1 or more in the afternoon window.",
+      "price": "Free",
+      "price_value": 0,
+      "ongoing": true,
+      "how": [
+        "in-store",
+        "app",
+        "online"
+      ],
+      "code": "ICEICEBABY",
+      "fine_print": "2 to 4 PM with a $1 purchase. Online or app orders need code ICEICEBABY. The source gives no end date and was published Nov 7, so confirm it is still running.",
+      "source": {
+        "name": "Sporked, Nov 7, 2026",
+        "url": "https://sporked.com/article/every-fast-food-deal-this-week-9/"
+      },
+      "start": null,
+      "end": null,
+      "app_only": false,
+      "rewards": false,
+      "official": null,
+      "added": "2026-11-26"
+    },
+    {
+      "id": "ljs-thursday",
+      "chain": "Long John Silver's",
+      "title": "2-piece Chicken Basket on Thursdays",
+      "details": "Weekly Thursday price on a 2-piece chicken basket. Other days have their own codes.",
+      "price": "$3.99",
+      "price_value": 3.99,
+      "ongoing": true,
+      "how": [
+        "app",
+        "online"
+      ],
+      "code": "THURSCKN",
+      "fine_print": "Online or app orders. Other weekly codes: MONDAY (2 meals $11.99), 10TUES ($10 Variety Platter, limit six), WED25 (25% off), DTFISH ($30 Date Night), WKNDFAM ($25 family meal on weekends). The source gives no end date and was published Nov 7, so confirm it is still running.",
+      "source": {
+        "name": "Sporked, Nov 7, 2026",
+        "url": "https://sporked.com/article/every-fast-food-deal-this-week-9/"
+      },
+      "start": null,
+      "end": null,
+      "app_only": false,
+      "rewards": false,
+      "official": null,
+      "added": "2026-11-26"
+    },
+    {
+      "id": "blimpie-best-meal",
+      "chain": "Blimpie",
+      "title": "Best Meal Deal",
+      "details": "A regular sub, chips, and a drink, with a different sub featured each day.",
+      "price": "$7.99",
+      "price_value": 7.99,
+      "ongoing": true,
+      "how": [
+        "in-store"
+      ],
+      "fine_print": "$11.99 with a large sub. Featured sub rotates daily. The source gives no end date and was published Nov 7, so confirm it is still running.",
+      "source": {
+        "name": "Sporked, Nov 7, 2026",
+        "url": "https://sporked.com/article/every-fast-food-deal-this-week-9/"
+      },
+      "start": null,
+      "end": null,
+      "app_only": false,
+      "rewards": false,
+      "code": null,
+      "official": null,
+      "added": "2026-11-26"
+    },
+    {
+      "id": "7eleven-loadup",
+      "chain": "7-Eleven",
+      "title": "$25 off a $50 delivery order",
+      "details": "Take $25 off a 7NOW delivery order of $50 or more.",
+      "price": "$25 off",
+      "price_value": null,
+      "start": "2026-11-30",
+      "end": "2026-11-30",
+      "ongoing": false,
+      "how": [
+        "app",
+        "delivery"
+      ],
+      "app_only": true,
+      "rewards": false,
+      "code": "LOADUP",
+      "fine_print": "Nov 30 only. 7NOW delivery orders of $50 or more at participating 7-Eleven, Speedway, and Stripes stores.",
+      "source": {
+        "name": "The Krazy Coupon Lady, Nov 25, 2026",
+        "url": "https://thekrazycouponlady.com/tips/money/free-food-on-black-friday"
+      },
+      "official": "https://www.7now.com/",
+      "added": "2026-11-26",
+      "app_ios": 1316244211
+    },
+    {
+      "id": "dunkin-6-meal",
+      "chain": "Dunkin'",
+      "title": "$6 breakfast meal",
+      "details": "A medium coffee, bacon, egg and cheese sandwich, and hash browns for $6.",
+      "price": "$6",
+      "price_value": 6,
+      "start": null,
+      "end": "2026-12-29",
+      "ongoing": false,
+      "how": [],
+      "app_only": false,
+      "rewards": false,
+      "code": null,
+      "fine_print": "Runs through Dec 29. The source gives no start date.",
+      "source": {
+        "name": "The Krazy Coupon Lady, Nov 25, 2026",
+        "url": "https://thekrazycouponlady.com/tips/money/free-food-on-black-friday"
+      },
+      "official": "https://www.dunkindonuts.com/",
+      "added": "2026-11-26"
+    },
+    {
+      "id": "churchs-8pc-499",
+      "chain": "Church's Texas Chicken",
+      "title": "8 pieces for $4.99",
+      "details": "Eight pieces of chicken for $4.99.",
+      "price": "$4.99",
+      "price_value": 4.99,
+      "start": "2026-11-30",
+      "end": "2026-11-30",
+      "ongoing": false,
+      "how": [
+        "online",
+        "app"
+      ],
+      "app_only": false,
+      "rewards": true,
+      "code": null,
+      "fine_print": "Nov 30 only. Real Rewards members, online or in the app.",
+      "source": {
+        "name": "The Krazy Coupon Lady, Nov 25, 2026",
+        "url": "https://thekrazycouponlady.com/tips/money/free-food-on-black-friday"
+      },
+      "official": "https://www.churchs.com/",
+      "added": "2026-11-26"
+    },
+    {
+      "id": "hardees-5-off-15",
+      "chain": "Hardee's",
+      "title": "$5 off $15",
+      "details": "Take $5 off an order of $15 or more.",
+      "price": "$5 off",
+      "price_value": null,
+      "start": null,
+      "end": "2026-11-30",
+      "ongoing": false,
+      "how": [
+        "online",
+        "app",
+        "in-store"
+      ],
+      "app_only": false,
+      "rewards": true,
+      "code": null,
+      "fine_print": "My Rewards members; scan at checkout in store. One per day. Runs through Nov 30.",
+      "source": {
+        "name": "The Krazy Coupon Lady, Nov 25, 2026",
+        "url": "https://thekrazycouponlady.com/tips/money/free-food-on-black-friday"
+      },
+      "official": "https://www.hardees.com/",
+      "added": "2026-11-26"
+    },
+    {
+      "id": "chronic-bogo-burrito",
+      "chain": "Chronic Tacos",
+      "title": "Second burrito half off",
+      "details": "Buy a burrito, get the second one 50% off.",
+      "price": "50% off",
+      "price_value": null,
+      "start": "2026-11-27",
+      "end": "2026-11-30",
+      "ongoing": false,
+      "how": [
+        "app"
+      ],
+      "app_only": true,
+      "rewards": true,
+      "code": null,
+      "fine_print": "Rewards members, in the app.",
+      "source": {
+        "name": "The Krazy Coupon Lady, Nov 25, 2026",
+        "url": "https://thekrazycouponlady.com/tips/money/free-food-on-black-friday"
+      },
+      "official": "https://www.chronictacos.com/",
+      "added": "2026-11-26"
+    },
+    {
+      "id": "fazolis-free-pizza",
+      "chain": "Fazoli's",
+      "title": "Free pizza with a family meal",
+      "details": "A free whole pizza with a Fresh Tossed Family Meal.",
+      "price": "Free",
+      "price_value": 0,
+      "start": "2026-11-25",
+      "end": "2026-12-01",
+      "ongoing": false,
+      "how": [],
+      "app_only": false,
+      "rewards": false,
+      "code": "THANKS26",
+      "fine_print": "Use code THANKS26.",
+      "source": {
+        "name": "The Krazy Coupon Lady, Nov 25, 2026",
+        "url": "https://thekrazycouponlady.com/tips/money/free-food-on-black-friday"
+      },
+      "official": "https://fazolis.com",
+      "added": "2026-11-26"
+    },
+    {
+      "id": "fazolis-bogo-alfredo",
+      "chain": "Fazoli's",
+      "title": "BOGO fettuccine Alfredo",
+      "details": "Buy one fettuccine Alfredo, get one free.",
+      "price": "BOGO",
+      "price_value": null,
+      "start": "2026-11-27",
+      "end": "2026-12-01",
+      "ongoing": false,
+      "how": [],
+      "app_only": false,
+      "rewards": false,
+      "code": "SHOP26",
+      "fine_print": "Use code SHOP26.",
+      "source": {
+        "name": "The Krazy Coupon Lady, Nov 25, 2026",
+        "url": "https://thekrazycouponlady.com/tips/money/free-food-on-black-friday"
+      },
+      "official": "https://fazolis.com",
+      "added": "2026-11-26"
+    },
+    {
+      "id": "freddys-8-off-30",
+      "chain": "Freddy's",
+      "title": "$8 off $30 online",
+      "details": "Take $8 off an online order of $30 or more.",
+      "price": "$8 off",
+      "price_value": null,
+      "start": "2026-11-30",
+      "end": "2026-11-30",
+      "ongoing": false,
+      "how": [
+        "online"
+      ],
+      "app_only": false,
+      "rewards": false,
+      "code": null,
+      "fine_print": "Nov 30 only. One per guest.",
+      "source": {
+        "name": "The Krazy Coupon Lady, Nov 25, 2026",
+        "url": "https://thekrazycouponlady.com/tips/money/free-food-on-black-friday"
+      },
+      "official": "https://www.freddys.com/",
+      "added": "2026-11-26"
+    },
+    {
+      "id": "habit-30-off",
+      "chain": "Habit Burger & Grill",
+      "title": "30% off $10",
+      "details": "Take 30% off an order of $10 or more.",
+      "price": "30% off",
+      "price_value": null,
+      "start": "2026-11-25",
+      "end": "2026-12-01",
+      "ongoing": false,
+      "how": [],
+      "app_only": false,
+      "rewards": true,
+      "code": null,
+      "fine_print": "MyHabit Rewards members only.",
+      "source": {
+        "name": "The Krazy Coupon Lady, Nov 25, 2026",
+        "url": "https://thekrazycouponlady.com/tips/money/free-food-on-black-friday"
+      },
+      "official": "https://www.habitburger.com",
+      "added": "2026-11-26"
+    },
+    {
+      "id": "parisbaguette-cyber",
+      "chain": "Paris Baguette",
+      "title": "Free coffee or pastry",
+      "details": "A free medium coffee or pastry with any purchase.",
+      "price": "Free",
+      "price_value": 0,
+      "start": "2026-11-30",
+      "end": "2026-11-30",
+      "ongoing": false,
+      "how": [
+        "app"
+      ],
+      "app_only": false,
+      "rewards": true,
+      "code": null,
+      "fine_print": "Cyber Monday only. PB Rewards members; joining in the app is free.",
+      "source": {
+        "name": "The Krazy Coupon Lady, Nov 25, 2026",
+        "url": "https://thekrazycouponlady.com/tips/money/free-food-on-black-friday"
+      },
+      "official": "https://parisbaguette.com/",
+      "added": "2026-11-26"
+    },
+    {
+      "id": "pokeworks-half-points",
+      "chain": "Pokeworks",
+      "title": "Rewards at half the points",
+      "details": "Rewards in the marketplace cost half the usual points.",
+      "price": "Half points",
+      "price_value": null,
+      "start": "2026-11-27",
+      "end": "2026-12-06",
+      "ongoing": false,
+      "how": [
+        "in-store",
+        "online"
+      ],
+      "app_only": false,
+      "rewards": true,
+      "code": null,
+      "fine_print": "Rewards members only.",
+      "source": {
+        "name": "The Krazy Coupon Lady, Nov 25, 2026",
+        "url": "https://thekrazycouponlady.com/tips/money/free-food-on-black-friday"
+      },
+      "official": "https://pokeworks.com/",
+      "added": "2026-11-26"
+    },
+    {
+      "id": "portofsubs-25-off",
+      "chain": "Port of Subs",
+      "title": "25% off your order",
+      "details": "Take 25% off an order.",
+      "price": "25% off",
+      "price_value": null,
+      "start": "2026-11-27",
+      "end": "2026-11-30",
+      "ongoing": false,
+      "how": [],
+      "app_only": false,
+      "rewards": false,
+      "code": null,
+      "fine_print": "The source does not say how to redeem.",
+      "source": {
+        "name": "The Krazy Coupon Lady, Nov 25, 2026",
+        "url": "https://thekrazycouponlady.com/tips/money/free-food-on-black-friday"
+      },
+      "official": "https://portofsubs.com/",
+      "added": "2026-11-26"
+    },
+    {
+      "id": "potbelly-cyber-20",
+      "chain": "Potbelly",
+      "title": "20% off $15",
+      "details": "Take 20% off an online or app order of $15 or more.",
+      "price": "20% off",
+      "price_value": null,
+      "start": "2026-11-30",
+      "end": "2026-11-30",
+      "ongoing": false,
+      "how": [
+        "online",
+        "app"
+      ],
+      "app_only": false,
+      "rewards": true,
+      "code": null,
+      "fine_print": "Cyber Monday only. Perks members.",
+      "source": {
+        "name": "The Krazy Coupon Lady, Nov 25, 2026",
+        "url": "https://thekrazycouponlady.com/tips/money/free-food-on-black-friday"
+      },
+      "official": "https://www.potbelly.com/",
+      "added": "2026-11-26"
+    },
+    {
+      "id": "jasonsdeli-5-entrees",
+      "chain": "Jason's Deli",
+      "title": "$5 entrees",
+      "details": "Eight entrees for $5 each.",
+      "price": "$5",
+      "price_value": 5,
+      "start": "2026-11-30",
+      "end": "2026-11-30",
+      "ongoing": false,
+      "how": [],
+      "app_only": false,
+      "rewards": false,
+      "code": null,
+      "fine_print": "Nov 30 only. One per guest; the salad bar option is dine-in only.",
+      "source": {
+        "name": "The Krazy Coupon Lady, Nov 25, 2026",
+        "url": "https://thekrazycouponlady.com/tips/money/free-food-on-black-friday"
+      },
+      "official": "https://www.jasonsdeli.com/",
+      "added": "2026-11-26"
+    },
+    {
+      "id": "pizzainn-5-pizzerts",
+      "chain": "Pizza Inn",
+      "title": "$5 carryout Pizzerts",
+      "details": "Dessert pizzas, including Chocolate Chip and Bavarian Cream, for $5 at carryout.",
+      "price": "$5",
+      "price_value": 5,
+      "start": null,
+      "end": "2026-11-30",
+      "ongoing": false,
+      "how": [
+        "in-store"
+      ],
+      "app_only": false,
+      "rewards": false,
+      "code": null,
+      "fine_print": "Carryout only, participating locations. Not valid in Goldsboro, NC or Richland Hills, TX. Start date not stated.",
+      "source": {
+        "name": "Food Network, Nov 24, 2026",
+        "url": "https://www.foodnetwork.com/fn-dish/news/black-friday-food-deals-roundup-2026"
+      },
+      "official": "https://www.pizzainn.com/",
+      "added": "2026-11-26"
+    },
+    {
+      "id": "dunnbros-2-for-12",
+      "chain": "Dunn Brothers Coffee",
+      "title": "2 medium drinks for $12",
+      "details": "Two medium prepared drinks for $12.",
+      "price": "$12",
+      "price_value": 12,
+      "start": "2026-11-27",
+      "end": "2026-11-30",
+      "ongoing": false,
+      "how": [],
+      "app_only": false,
+      "rewards": false,
+      "code": null,
+      "fine_print": "Valid on Black Friday, Small Business Saturday (Nov 28), and Cyber Monday (Nov 30).",
+      "source": {
+        "name": "Food Network, Nov 24, 2026",
+        "url": "https://www.foodnetwork.com/fn-dish/news/black-friday-food-deals-roundup-2026"
+      },
+      "official": "https://dunnbrothers.com/",
+      "added": "2026-11-26"
+    },
+    {
+      "id": "crispgreen-cyber-smoothie",
+      "chain": "Crisp & Green",
+      "title": "Free smoothie",
+      "details": "A free 16-oz smoothie, 10 to 11 AM local time.",
+      "price": "Free",
+      "price_value": 0,
+      "start": "2026-11-30",
+      "end": "2026-11-30",
+      "ongoing": false,
+      "how": [
+        "in-store"
+      ],
+      "app_only": false,
+      "rewards": true,
+      "code": null,
+      "fine_print": "Nov 30 only, 10 to 11 AM. CRISP Rewards, one per member, while supplies last.",
+      "source": {
+        "name": "Sporked, Nov 26, 2026",
+        "url": "https://sporked.com/article/every-black-friday-deal-for-food-groceries-arbys-target-more/"
+      },
+      "official": "https://crispandgreen.com/",
+      "added": "2026-11-26"
+    },
+    {
+      "id": "tocaya-cyber-chips",
+      "chain": "Tocaya",
+      "title": "Free chips and guac or quesadilla",
+      "details": "Free chips and guacamole on a $20 order, or a free quesadilla on a $40 order.",
+      "price": "Free",
+      "price_value": 0,
+      "start": "2026-11-30",
+      "end": "2026-11-30",
+      "ongoing": false,
+      "how": [
+        "online"
+      ],
+      "app_only": false,
+      "rewards": true,
+      "code": null,
+      "fine_print": "Cyber Monday only, online. Rewards members.",
+      "source": {
+        "name": "The Frugaler, Nov 26, 2026",
+        "url": "https://thefrugaler.com/black-friday-food-deals-2026/"
+      },
+      "official": "https://www.tocaya.com/",
+      "added": "2026-11-26"
+    },
+    {
+      "id": "scooters-bf-surprise",
+      "chain": "Scooter's Coffee",
+      "title": "Surprise app reward",
+      "details": "Scan the app or order in it on Black Friday to unlock a surprise reward.",
+      "price": "Surprise",
+      "price_value": null,
+      "start": "2026-11-27",
+      "end": "2026-11-30",
+      "ongoing": false,
+      "how": [
+        "app",
+        "drive-thru"
+      ],
+      "app_only": true,
+      "rewards": false,
+      "code": null,
+      "fine_print": "Unlock Nov 27; reward may be a free drink, bonus points, or a discount. Redeem by Nov 30.",
+      "source": {
+        "name": "The Frugaler, Nov 26, 2026",
+        "url": "https://thefrugaler.com/black-friday-food-deals-2026/"
+      },
+      "official": "https://www.scooterscoffee.com/",
+      "added": "2026-11-26"
+    },
+    {
+      "price_value": 22,
+      "start": "2026-11-27",
+      "end": "2026-12-06",
+      "ongoing": false,
+      "app_only": false,
+      "rewards": true,
+      "code": null,
+      "official": null,
+      "source": {
+        "name": "The Krazy Coupon Lady, Nov 26, 2026",
+        "url": "https://thekrazycouponlady.com/tips/money/free-food-on-black-friday"
+      },
+      "added": "2026-11-27",
+      "id": "subway-bf-bundle",
+      "chain": "Subway",
+      "title": "$22 Black Friday Bundle",
+      "details": "Two Footlongs, two 20 oz fountain drinks, and six cookies for $22.",
+      "price": "$22",
+      "how": [
+        "app",
+        "online"
+      ],
+      "fine_print": "Sub Club members only. Online or app. One per member."
+    },
+    {
+      "price_value": 29.99,
+      "start": "2026-11-27",
+      "end": "2026-12-03",
+      "ongoing": false,
+      "app_only": false,
+      "rewards": true,
+      "code": null,
+      "official": null,
+      "source": {
+        "name": "The Krazy Coupon Lady, Nov 26, 2026",
+        "url": "https://thekrazycouponlady.com/tips/money/free-food-on-black-friday"
+      },
+      "added": "2026-11-27",
+      "id": "schlotzskys-bogo-pass",
+      "chain": "Schlotzsky's",
+      "title": "BOGO Entree for a Year Pass, $29.99",
+      "details": "Buy the pass in store and get a free select entree with another entree once a week for 52 weeks.",
+      "price": "$29.99",
+      "how": [
+        "in-store"
+      ],
+      "fine_print": "Rewards members. While supplies last. Activate in the app by Jan 31, 2027."
+    },
+    {
+      "price_value": null,
+      "start": "2026-11-27",
+      "end": "2026-12-01",
+      "ongoing": false,
+      "app_only": false,
+      "rewards": false,
+      "code": "BLACKFRIDAY50",
+      "official": null,
+      "source": {
+        "name": "The Krazy Coupon Lady, Nov 26, 2026",
+        "url": "https://thekrazycouponlady.com/tips/money/free-food-on-black-friday"
+      },
+      "added": "2026-11-27",
+      "id": "moes-catering-bf",
+      "chain": "Moe's Southwest Grill",
+      "title": "Up to $100 off catering",
+      "details": "$50 off catering orders of $250 or more, or $100 off orders of $500 or more.",
+      "price": "$50-$100 off",
+      "how": [
+        "online"
+      ],
+      "fine_print": "Use BLACKFRIDAY100 for $100 off $500+. Order by Dec 1; pickup or delivery by Dec 31."
+    },
+    {
+      "price_value": null,
+      "start": null,
+      "end": "2026-11-30",
+      "ongoing": false,
+      "app_only": false,
+      "rewards": true,
+      "code": null,
+      "official": null,
+      "source": {
+        "name": "The Krazy Coupon Lady, Nov 26, 2026",
+        "url": "https://thekrazycouponlady.com/tips/money/free-food-on-black-friday"
+      },
+      "added": "2026-11-27",
+      "id": "roundtable-7-off",
+      "chain": "Round Table Pizza",
+      "title": "$7 off a large or XL pizza",
+      "details": "Save $7 on a large or extra-large pizza.",
+      "price": "$7 off",
+      "how": [
+        "in-store",
+        "delivery"
+      ],
+      "fine_print": "Rewards members. Dine-in, takeout, or delivery. Start date not given."
+    },
+    {
+      "price_value": 0,
+      "start": null,
+      "end": "2026-12-04",
+      "ongoing": false,
+      "app_only": false,
+      "rewards": false,
+      "code": "FREEDELIVERY",
+      "official": null,
+      "source": {
+        "name": "The Krazy Coupon Lady, Nov 26, 2026",
+        "url": "https://thekrazycouponlady.com/tips/money/free-food-on-black-friday"
+      },
+      "added": "2026-11-27",
+      "id": "rustytaco-free-delivery",
+      "chain": "Rusty Taco",
+      "title": "Free delivery",
+      "details": "Free delivery on online orders.",
+      "price": "Free delivery",
+      "how": [
+        "online",
+        "delivery"
+      ],
+      "fine_print": "Online orders. Start date not given. A Black Friday catering offer (free gallon of tea or lemonade on $200+, code FREEGALLON) also runs."
+    },
+    {
+      "price_value": null,
+      "start": "2026-11-27",
+      "end": "2026-11-30",
+      "ongoing": false,
+      "app_only": false,
+      "rewards": false,
+      "code": null,
+      "official": null,
+      "source": {
+        "name": "The Krazy Coupon Lady, Nov 26, 2026",
+        "url": "https://thekrazycouponlady.com/tips/money/free-food-on-black-friday"
+      },
+      "added": "2026-11-27",
+      "id": "cleanjuice-bf-juice",
+      "chain": "Clean Juice",
+      "title": "Juice bundle discounts",
+      "details": "Buy three cold-pressed juices and get one 50% off, or buy five and get one free.",
+      "price": "Up to 1 free",
+      "how": [
+        "in-store"
+      ],
+      "fine_print": "Organic cold-pressed juices. How to redeem not stated; assume in store."
+    },
+    {
+      "ongoing": false,
+      "app_only": false,
+      "rewards": false,
+      "code": null,
+      "source": {
+        "name": "SavorNation, Nov 25, 2026",
+        "url": "https://savornation.tv/news/black-friday-cyber-monday-food-deals-2026/"
+      },
+      "official": null,
+      "added": "2026-11-27",
+      "id": "deltaco-cyber-20",
+      "chain": "Del Taco",
+      "title": "20% off $10",
+      "details": "Take 20% off an order of $10 or more, up to $10 off.",
+      "price": "20% off",
+      "price_value": null,
+      "start": "2026-11-30",
+      "end": "2026-11-30",
+      "how": [],
+      "fine_print": "Cyber Monday only. The source does not say how to order."
+    },
+    {
+      "price_value": 0,
+      "start": null,
+      "end": "2026-12-31",
+      "ongoing": false,
+      "how": [
+        "app"
+      ],
+      "app_only": true,
+      "rewards": true,
+      "code": null,
+      "official": "https://www.mcdonalds.com/us/en-us/holiday-deals.html",
+      "added": "2026-11-28",
+      "id": "mcd-free-fries-1",
+      "chain": "McDonald's",
+      "title": "Free medium fries with $1 purchase",
+      "details": "Get a free medium fries when you spend $1 or more in the app.",
+      "price": "Free",
+      "fine_print": "Once a week through Dec 31. Must opt in to Rewards. Not valid on McDelivery. Participating restaurants.",
+      "source": {
+        "name": "McDonald's, Nov 28, 2026",
+        "url": "https://www.mcdonalds.com/us/en-us/holiday-deals.html"
+      }
+    },
+    {
+      "price_value": 2,
+      "start": null,
+      "end": "2026-12-31",
+      "ongoing": false,
+      "how": [
+        "app"
+      ],
+      "app_only": true,
+      "rewards": true,
+      "code": null,
+      "official": "https://www.mcdonalds.com/us/en-us/holiday-deals.html",
+      "added": "2026-11-28",
+      "id": "mcd-2-breakfast",
+      "chain": "McDonald's",
+      "title": "$2 breakfast sandwich",
+      "details": "Pick a breakfast sandwich such as an Egg McMuffin or McGriddles for $2 in the app.",
+      "price": "$2",
+      "fine_print": "Once a week through Dec 31. Must opt in to Rewards. Not valid on McDelivery. Participating restaurants.",
+      "source": {
+        "name": "McDonald's, Nov 28, 2026",
+        "url": "https://www.mcdonalds.com/us/en-us/holiday-deals.html"
+      }
+    },
+    {
+      "price_value": 8,
+      "start": null,
+      "end": null,
+      "ongoing": false,
+      "how": [
+        "app"
+      ],
+      "app_only": true,
+      "rewards": false,
+      "code": null,
+      "official": "https://www.mcdonalds.com/us/en-us/holiday-deals.html",
+      "added": "2026-11-28",
+      "id": "mcd-8-qpc-meal",
+      "chain": "McDonald's",
+      "title": "$8 Quarter Pounder with Cheese meal",
+      "details": "Quarter Pounder with Cheese, medium fries and a Coke for $8 in the app.",
+      "price": "$8",
+      "fine_print": "Limited time; no end date given. Not valid for delivery. Prices may vary.",
+      "source": {
+        "name": "McDonald's, Nov 28, 2026",
+        "url": "https://www.mcdonalds.com/us/en-us/holiday-deals.html"
+      }
+    },
+    {
+      "price_value": 5,
+      "start": "2026-12-01",
+      "end": "2026-12-31",
+      "ongoing": false,
+      "how": [
+        "in-store"
+      ],
+      "app_only": false,
+      "rewards": true,
+      "code": null,
+      "official": null,
+      "added": "2026-11-28",
+      "id": "whitecastle-5-crave-save",
+      "chain": "White Castle",
+      "title": "$5 Crave & Save Meal",
+      "details": "Two Cheese Sliders, small fries, three Chicken Rings and a small drink for $5.",
+      "price": "$5",
+      "fine_print": "Craver Nation Rewards members, redeemed in restaurant.",
+      "source": {
+        "name": "QSR Magazine, Nov 2026",
+        "url": "https://www.qsrmagazine.com/food/burgers/white-castle-announces-holiday-deals-for-november-and-december/"
+      }
+    },
+    {
+      "price_value": 5,
+      "start": "2026-12-01",
+      "end": "2026-12-31",
+      "ongoing": false,
+      "how": [
+        "app",
+        "online"
+      ],
+      "app_only": true,
+      "rewards": true,
+      "code": null,
+      "official": null,
+      "added": "2026-11-28",
+      "id": "whitecastle-20-rings",
+      "chain": "White Castle",
+      "title": "20 Chicken Rings for $5",
+      "details": "A 20-piece order of Chicken Rings for $5 on mobile orders.",
+      "price": "$5",
+      "fine_print": "Craver Nation Rewards members. Price is $5.50 in some markets.",
+      "source": {
+        "name": "QSR Magazine, Nov 2026",
+        "url": "https://www.qsrmagazine.com/food/burgers/white-castle-announces-holiday-deals-for-november-and-december/"
+      }
+    },
+    {
+      "price_value": null,
+      "start": "2026-12-01",
+      "end": null,
+      "ongoing": false,
+      "how": [
+        "app"
+      ],
+      "app_only": false,
+      "rewards": true,
+      "code": null,
+      "official": null,
+      "added": "2026-11-28",
+      "id": "elpolloloco-12-days",
+      "chain": "El Pollo Loco",
+      "title": "12 Days of Pollo",
+      "details": "A different daily deal for rewards members, such as BOGO burritos and $10 tostadas.",
+      "price": "Varies",
+      "fine_print": "Loco Rewards members. The source gives no end date or full daily schedule.",
+      "source": {
+        "name": "Nation's Restaurant News, Nov 18, 2026",
+        "url": "https://www.nrn.com/quick-service/el-pollo-loco-s-holiday-promotion-includes-coupon-wrapping-paper"
+      }
+    },
+    {
+      "ongoing": false,
+      "app_only": false,
+      "rewards": false,
+      "code": null,
+      "official": null,
+      "added": "2026-11-28",
+      "source": {
+        "name": "Brand Eating, Nov 26, 2026",
+        "url": "https://www.brandeating.com/2026/11/2026-black-friday-cyber-monday-deals.html"
+      },
+      "id": "hardees-cyber-double-half",
+      "chain": "Hardee's",
+      "title": "Half-price Double Cheeseburger",
+      "details": "Double Cheeseburgers are half price for one day.",
+      "price": "Half off",
+      "price_value": null,
+      "start": "2026-11-30",
+      "end": "2026-11-30",
+      "how": [
+        "in-store",
+        "drive-thru"
+      ],
+      "fine_print": "Cyber Monday only. The source does not say how to order or whether rewards membership is needed."
+    },
+    {
+      "ongoing": false,
+      "app_only": false,
+      "rewards": false,
+      "code": null,
+      "official": null,
+      "added": "2026-11-28",
+      "source": {
+        "name": "Brand Eating, Nov 26, 2026",
+        "url": "https://www.brandeating.com/2026/11/2026-black-friday-cyber-monday-deals.html"
+      },
+      "id": "carlsjr-cyber-double-half",
+      "chain": "Carl's Jr.",
+      "title": "Half-price Double Cheeseburger",
+      "details": "Double Cheeseburgers are half price for one day.",
+      "price": "Half off",
+      "price_value": null,
+      "start": "2026-11-30",
+      "end": "2026-11-30",
+      "how": [
+        "in-store",
+        "drive-thru"
+      ],
+      "fine_print": "Cyber Monday only. The source does not say how to order or whether rewards membership is needed."
+    },
+    {
+      "ongoing": false,
+      "app_only": false,
+      "rewards": false,
+      "code": "CYBERBLAZE",
+      "official": null,
+      "added": "2026-11-28",
+      "source": {
+        "name": "Brand Eating, Nov 26, 2026",
+        "url": "https://www.brandeating.com/2026/11/2026-black-friday-cyber-monday-deals.html"
+      },
+      "id": "blaze-cyberblaze",
+      "chain": "Blaze Pizza",
+      "title": "Free large pizza with $20",
+      "details": "Get a free large one-topping pizza when you spend $20 or more.",
+      "price": "Free with $20",
+      "price_value": 0,
+      "start": null,
+      "end": "2026-11-30",
+      "how": [
+        "online",
+        "app"
+      ],
+      "fine_print": "Use the code. The source does not give a start date or say where the code works."
+    },
+    {
+      "ongoing": false,
+      "app_only": false,
+      "rewards": true,
+      "code": null,
+      "official": null,
+      "added": "2026-11-29",
+      "source": {
+        "name": "The Krazy Coupon Lady, Nov 28, 2026",
+        "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+      },
+      "start": null,
+      "price_value": null,
+      "id": "bajafresh-catering-20-off",
+      "chain": "Baja Fresh",
+      "title": "$20 off catering of $100+",
+      "details": "Club Baja members get $20 off a catering order of $100 or more.",
+      "price": "$20 off",
+      "end": "2026-11-30",
+      "how": [
+        "online",
+        "in-store"
+      ],
+      "fine_print": "Order must be placed and picked up by Nov 30."
+    },
+    {
+      "ongoing": false,
+      "app_only": false,
+      "rewards": false,
+      "code": null,
+      "official": null,
+      "added": "2026-11-29",
+      "source": {
+        "name": "The Krazy Coupon Lady, Nov 28, 2026",
+        "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+      },
+      "start": null,
+      "price_value": 1,
+      "id": "bojangles-t2t-biscuit",
+      "chain": "Bojangles",
+      "title": "Biscuit coupon for a Tunnel to Towers donation",
+      "details": "Give $1 to Tunnel to Towers for a free Bo-Berry Biscuit coupon, or $5 for a Sausage Biscuit coupon.",
+      "price": "$1 donation",
+      "end": "2026-12-13",
+      "how": [
+        "online"
+      ],
+      "fine_print": "Donation is made on the Bojangles Foundation page."
+    },
+    {
+      "ongoing": false,
+      "app_only": false,
+      "rewards": true,
+      "code": null,
+      "official": null,
+      "added": "2026-11-29",
+      "source": {
+        "name": "The Krazy Coupon Lady, Nov 28, 2026",
+        "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+      },
+      "start": null,
+      "price_value": 0,
+      "id": "capriottis-free-gravy",
+      "chain": "Capriotti's",
+      "title": "Free gravy with a full-priced sub",
+      "details": "Rewards members get free gravy with any full-priced sub.",
+      "price": "Free",
+      "end": "2026-12-31",
+      "how": [
+        "online",
+        "app",
+        "in-store"
+      ],
+      "fine_print": "Rewards members only."
+    },
+    {
+      "ongoing": false,
+      "app_only": false,
+      "rewards": true,
+      "code": null,
+      "official": null,
+      "added": "2026-11-29",
+      "source": {
+        "name": "The Krazy Coupon Lady, Nov 28, 2026",
+        "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+      },
+      "start": null,
+      "price_value": 5,
+      "id": "chickensaladchick-giving-card",
+      "chain": "Chicken Salad Chick",
+      "title": "$75 Giving Card for a $5 donation",
+      "details": "Donate $5 in store and get a $75 Giving Card of monthly rewards for 2027 in the Chick Rewards app.",
+      "price": "$5",
+      "end": "2026-12-31",
+      "how": [
+        "in-store",
+        "app"
+      ],
+      "fine_print": "Enter the code in the app by Dec 31. Rewards are spread over Jan to Dec 2027."
+    },
+    {
+      "ongoing": false,
+      "app_only": false,
+      "rewards": true,
+      "code": null,
+      "official": null,
+      "added": "2026-11-29",
+      "source": {
+        "name": "The Krazy Coupon Lady, Nov 28, 2026",
+        "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+      },
+      "start": null,
+      "price_value": null,
+      "id": "cinnabon-apple-crumble-half",
+      "chain": "Cinnabon",
+      "title": "Half off an Apple Crumble Topped Bon",
+      "details": "Rewards members get 50% off one Apple Crumble Topped Bon.",
+      "price": "50% off",
+      "end": "2026-11-30",
+      "how": [
+        "in-store",
+        "app"
+      ],
+      "fine_print": "One per member, while supplies last."
+    },
+    {
+      "ongoing": true,
+      "app_only": false,
+      "rewards": false,
+      "code": "SUNDAY26",
+      "official": null,
+      "added": "2026-11-29",
+      "source": {
+        "name": "The Krazy Coupon Lady, Nov 28, 2026",
+        "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+      },
+      "start": null,
+      "price_value": 0,
+      "id": "cleanjuice-sunday-kids",
+      "chain": "Clean Juice",
+      "title": "Free kids' handheld on Sundays",
+      "details": "Get a free kids' handheld with an adult sandwich or wrap and a smoothie.",
+      "price": "Free",
+      "how": [
+        "online",
+        "in-store"
+      ],
+      "fine_print": "Sundays only. The source gives no end date.",
+      "end": null
+    },
+    {
+      "ongoing": false,
+      "app_only": false,
+      "rewards": false,
+      "code": "FELIZ15 / TISTHESEASON20",
+      "official": null,
+      "added": "2026-11-29",
+      "source": {
+        "name": "The Krazy Coupon Lady, Nov 28, 2026",
+        "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+      },
+      "start": null,
+      "price_value": null,
+      "id": "bubbakoos-catering-codes",
+      "chain": "Bubbakoo's Burritos",
+      "title": "Up to 20% off catering",
+      "details": "Get 15% off catering of $150+ or 20% off $250+.",
+      "price": "Up to 20% off",
+      "end": "2026-12-31",
+      "how": [
+        "online"
+      ],
+      "fine_print": "Use FELIZ15 for $150+ or TISTHESEASON20 for $250+. One code per order."
+    },
+    {
+      "ongoing": false,
+      "app_only": false,
+      "rewards": true,
+      "code": null,
+      "official": null,
+      "added": "2026-11-29",
+      "source": {
+        "name": "The Krazy Coupon Lady, Nov 28, 2026",
+        "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+      },
+      "start": null,
+      "price_value": 2,
+      "id": "carlsjr-2-chicken-sandwich",
+      "chain": "Carl's Jr.",
+      "title": "Second chicken sandwich for $2",
+      "details": "Buy a Hand-Breaded Chicken Sandwich and get a second one for $2.",
+      "price": "$2",
+      "end": null,
+      "how": [
+        "online",
+        "app"
+      ],
+      "fine_print": "My Rewards members, one per order. The source gives no end date."
+    },
+    {
+      "id": "chipotle-hot-streak-bogo",
+      "chain": "Chipotle",
+      "title": "BOGO entree from PGA TOUR keywords",
+      "details": "Text a keyword posted by @PGATOUR during select broadcasts to 888222 to get a buy-one-get-one entree code.",
+      "price": "BOGO",
+      "price_value": null,
+      "start": null,
+      "end": "2026-12-31",
+      "how": [
+        "app",
+        "online",
+        "in-store"
+      ],
+      "app_only": false,
+      "rewards": false,
+      "code": null,
+      "fine_print": "5,000 codes per keyword drop, up to 50 drops, while codes last. Needs a text message from your phone.",
+      "source": {
+        "name": "The Krazy Coupon Lady, Nov 29, 2026",
+        "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+      },
+      "ongoing": false,
+      "official": "https://www.chipotle.com/hotstreak",
+      "added": "2026-11-29"
+    },
+    {
+      "id": "dq-members-week",
+      "chain": "Dairy Queen",
+      "title": "DQ Rewards Members Week",
+      "details": "A new surprise offer each day in the DQ app.",
+      "price": "Varies",
+      "price_value": null,
+      "start": "2026-11-30",
+      "end": "2026-12-06",
+      "how": [
+        "app"
+      ],
+      "app_only": true,
+      "rewards": true,
+      "code": null,
+      "fine_print": "DQ Rewards members only. Offers change daily.",
+      "source": {
+        "name": "The Krazy Coupon Lady, Nov 29, 2026",
+        "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+      },
+      "ongoing": false,
+      "official": null,
+      "added": "2026-11-29"
+    },
+    {
+      "id": "cornerbakery-choose-2",
+      "chain": "Corner Bakery Cafe",
+      "title": "Choose 2 meal for $8.99",
+      "details": "Pick two items for one price.",
+      "price": "$8.99",
+      "price_value": 8.99,
+      "start": null,
+      "end": "2026-12-31",
+      "how": [
+        "in-store"
+      ],
+      "app_only": false,
+      "rewards": false,
+      "code": null,
+      "fine_print": "$9.99 in California. Participating company-owned cafes only.",
+      "source": {
+        "name": "The Krazy Coupon Lady, Nov 29, 2026",
+        "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+      },
+      "ongoing": false,
+      "official": null,
+      "added": "2026-11-29"
+    },
+    {
+      "id": "cowboychicken-turkey",
+      "chain": "Cowboy Chicken",
+      "title": "Holiday turkey plate and family meal",
+      "details": "Turkey Plate for $13, or a Turkey Family Meal for four for $47.50.",
+      "price": "$13 / $47.50",
+      "price_value": 13,
+      "start": null,
+      "end": "2026-12-31",
+      "how": [
+        "in-store",
+        "online",
+        "app"
+      ],
+      "app_only": false,
+      "rewards": false,
+      "code": null,
+      "fine_print": "Holiday menu items.",
+      "source": {
+        "name": "The Krazy Coupon Lady, Nov 29, 2026",
+        "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+      },
+      "ongoing": false,
+      "official": null,
+      "added": "2026-11-29"
+    },
+    {
+      "id": "doghaus-catering-20",
+      "chain": "Dog Haus",
+      "title": "20% off catering",
+      "details": "Take 20% off a catering order with a code.",
+      "price": "20% off",
+      "price_value": null,
+      "start": null,
+      "end": "2026-12-31",
+      "how": [
+        "online"
+      ],
+      "app_only": false,
+      "rewards": false,
+      "code": "FEASTMODE",
+      "fine_print": "Catering orders only.",
+      "source": {
+        "name": "The Krazy Coupon Lady, Nov 29, 2026",
+        "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+      },
+      "ongoing": false,
+      "official": null,
+      "added": "2026-11-29"
+    },
+    {
+      "id": "jasonsdeli-50th-cookie",
+      "chain": "Jason's Deli",
+      "title": "Free cookie for the 50th anniversary",
+      "details": "Get a free Deli-bration Cookie with any dine-in entree.",
+      "price": "Free",
+      "price_value": 0,
+      "start": "2026-11-30",
+      "end": "2026-11-30",
+      "how": [
+        "in-store"
+      ],
+      "app_only": false,
+      "rewards": false,
+      "code": null,
+      "fine_print": "Dine-in only. Deli Dollars members also earn double points that day.",
+      "source": {
+        "name": "The Krazy Coupon Lady, Nov 29, 2026",
+        "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+      },
+      "ongoing": false,
+      "official": null,
+      "added": "2026-11-29"
+    },
+    {
+      "id": "justsalad-impossible",
+      "chain": "Just Salad",
+      "title": "Free Impossible Chicken add-on",
+      "details": "Add Impossible Chicken to any order at no charge.",
+      "price": "Free",
+      "price_value": 0,
+      "start": null,
+      "end": "2026-11-30",
+      "how": [
+        "app",
+        "online",
+        "in-store"
+      ],
+      "app_only": false,
+      "rewards": true,
+      "code": null,
+      "fine_print": "JS Rewards members only.",
+      "source": {
+        "name": "The Krazy Coupon Lady, Nov 29, 2026",
+        "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+      },
+      "ongoing": false,
+      "official": null,
+      "added": "2026-11-29"
+    },
+    {
+      "id": "melt-free-shake",
+      "chain": "The Melt",
+      "title": "Free shake with a MeltBurger",
+      "details": "Use the code to get a free shake when you buy a MeltBurger.",
+      "price": "Free",
+      "price_value": 0,
+      "start": null,
+      "end": "2026-11-30",
+      "how": [
+        "app",
+        "online",
+        "in-store"
+      ],
+      "app_only": false,
+      "rewards": false,
+      "code": "HIGHESTRATED",
+      "fine_print": "Works in the app, online, at a kiosk, or at the counter.",
+      "source": {
+        "name": "The Krazy Coupon Lady, Nov 29, 2026",
+        "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+      },
+      "ongoing": false,
+      "official": null,
+      "added": "2026-11-29"
+    },
+    {
+      "id": "noodles-catering-15",
+      "chain": "Noodles & Company",
+      "title": "15% off catering of $150+",
+      "details": "Take 15% off a catering order of $150 or more.",
+      "price": "15% off",
+      "price_value": null,
+      "start": null,
+      "end": "2026-12-31",
+      "how": [
+        "online"
+      ],
+      "app_only": false,
+      "rewards": false,
+      "code": "JOY2026",
+      "fine_print": "Order at catering.noodles.com.",
+      "source": {
+        "name": "The Krazy Coupon Lady, Nov 29, 2026",
+        "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+      },
+      "ongoing": false,
+      "official": null,
+      "added": "2026-11-29"
+    },
+    {
+      "id": "pancheros-thank5",
+      "chain": "Pancheros",
+      "title": "$5 off $10",
+      "details": "Take $5 off an order of $10 or more.",
+      "price": "$5 off",
+      "price_value": null,
+      "start": null,
+      "end": "2026-11-30",
+      "how": [
+        "app",
+        "online",
+        "in-store"
+      ],
+      "app_only": false,
+      "rewards": false,
+      "code": "THANK5",
+      "fine_print": "Redeem the coupon in the app before ordering. One per guest per device.",
+      "source": {
+        "name": "The Krazy Coupon Lady, Nov 29, 2026",
+        "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+      },
+      "ongoing": false,
+      "official": null,
+      "added": "2026-11-29"
+    },
+    {
+      "id": "krystal-holiday-haul",
+      "chain": "Krystal",
+      "title": "Holiday Haul: 10 sliders for $9.94",
+      "details": "Ten Krystal sliders for one price on weekends.",
+      "price": "$9.94",
+      "price_value": 9.94,
+      "start": null,
+      "end": "2027-01-03",
+      "how": [
+        "in-store",
+        "online"
+      ],
+      "app_only": false,
+      "rewards": false,
+      "code": null,
+      "fine_print": "Saturdays and Sundays only.",
+      "source": {
+        "name": "The Krazy Coupon Lady, Nov 29, 2026",
+        "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+      },
+      "ongoing": true,
+      "official": null,
+      "added": "2026-11-29"
+    },
+    {
+      "id": "mountainmikes-calzone",
+      "chain": "Mountain Mike's Pizza",
+      "title": "$7.99 calzone add-on",
+      "details": "Add a 10-inch build-your-own calzone for $7.99 to any medium, large, or 20-inch pizza.",
+      "price": "$7.99",
+      "price_value": 7.99,
+      "start": null,
+      "end": "2026-12-31",
+      "how": [
+        "in-store",
+        "online"
+      ],
+      "app_only": false,
+      "rewards": false,
+      "code": null,
+      "fine_print": "Must be added to a pizza order.",
+      "source": {
+        "name": "The Krazy Coupon Lady, Nov 29, 2026",
+        "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+      },
+      "ongoing": false,
+      "official": null,
+      "added": "2026-11-29"
+    },
+    {
+      "id": "lees-prize-wheel",
+      "chain": "Lee's Famous Recipe Chicken",
+      "title": "60th anniversary prize wheel",
+      "details": "Spin once a day on the website or app for an instant prize.",
+      "price": "Free",
+      "price_value": 0,
+      "start": null,
+      "end": "2026-12-06",
+      "how": [
+        "online",
+        "app"
+      ],
+      "app_only": false,
+      "rewards": false,
+      "code": null,
+      "fine_print": "No purchase needed to spin. Redeem prizes within three days.",
+      "source": {
+        "name": "The Krazy Coupon Lady, Nov 29, 2026",
+        "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+      },
+      "ongoing": false,
+      "official": null,
+      "added": "2026-11-29"
+    },
+    {
+      "id": "goodtimes-2-cold-brew",
+      "chain": "Good Times",
+      "title": "$2 small cold brew at breakfast",
+      "details": "Small cold brew for $2 during breakfast hours.",
+      "price": "$2",
+      "price_value": 2,
+      "start": null,
+      "end": "2027-01-31",
+      "how": [
+        "in-store",
+        "online"
+      ],
+      "app_only": false,
+      "rewards": true,
+      "code": null,
+      "fine_print": "GT Rewards members with a linked card. Once per day.",
+      "source": {
+        "name": "The Krazy Coupon Lady, Nov 29, 2026",
+        "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+      },
+      "ongoing": false,
+      "official": null,
+      "added": "2026-11-29"
+    },
+    {
+      "id": "shakeshack-bogoshack",
+      "chain": "Shake Shack",
+      "title": "BOGO Single ShackBurger",
+      "details": "Buy one Single ShackBurger and get a second one free with a promo code.",
+      "price": "BOGO",
+      "price_value": null,
+      "start": null,
+      "end": "2026-11-30",
+      "ongoing": false,
+      "how": [
+        "app",
+        "online",
+        "in-store"
+      ],
+      "app_only": false,
+      "rewards": false,
+      "code": "BOGOSHACK",
+      "fine_print": "Add two Single ShackBurgers and enter the code in the app, online, or at an in-store kiosk. One free burger per order, savings up to $9.99. Not valid at the drive-thru or on delivery apps; most airport and stadium shacks are excluded. Start date not given.",
+      "source": {
+        "name": "Pirates & Princesses, Nov 28, 2026",
+        "url": "https://piratesandprincesses.net/cyber-monday-food-deals-4-99-chicken-bogo-burgers-and-more/"
+      },
+      "official": null,
+      "added": "2026-11-29"
+    },
+    {
+      "id": "dominos-cyber-half-off",
+      "chain": "Domino's",
+      "title": "Half off menu-priced pizzas online",
+      "details": "Get 50% off any menu-priced pizza, including specialty pizzas, when you order online or in the app.",
+      "price": "50% off",
+      "price_value": null,
+      "start": "2026-11-30",
+      "end": "2026-12-09",
+      "ongoing": false,
+      "how": [
+        "online",
+        "app"
+      ],
+      "app_only": false,
+      "rewards": false,
+      "code": null,
+      "fine_print": "Order on dominos.com or the Domino's app. Custom crusts and toppings count. The release does not say whether both carryout and delivery qualify.",
+      "source": {
+        "name": "Domino's press release, Nov 30, 2026",
+        "url": "https://ir.dominos.com/news-releases/news-release-details/dominosr-serves-50-pizzas-cyber-monday"
+      },
+      "official": "https://ir.dominos.com/news-releases/news-release-details/dominosr-serves-50-pizzas-cyber-monday",
+      "added": "2026-11-30"
+    },
+    {
+      "id": "jimmyjohns-toasted-bogo",
+      "chain": "Jimmy John's",
+      "title": "BOGO Toasted or Favorite sandwich",
+      "details": "Buy one Toasted or Favorite sandwich in the app and get a second one free.",
+      "price": "BOGO",
+      "price_value": null,
+      "start": "2026-11-27",
+      "end": null,
+      "ongoing": false,
+      "how": [
+        "app"
+      ],
+      "app_only": true,
+      "rewards": false,
+      "code": "TOASTED",
+      "fine_print": "Enter the code in the Jimmy John's app. Participating locations only. The source gives no end date.",
+      "source": {
+        "name": "Brand Eating, Nov 29, 2026",
+        "url": "https://www.brandeating.com/2026/11/2026-black-friday-cyber-monday-deals.html"
+      },
+      "official": null,
+      "added": "2026-11-30"
+    }
+  ]
 }
