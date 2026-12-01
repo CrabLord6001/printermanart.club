@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T11:52:34Z",
+ "updated": "2026-12-01T19:54:03Z",
  "chains": [
   {
    "name": "&pizza",
@@ -360,6 +360,16 @@
    ]
   },
   {
+   "name": "Dickey's Barbecue Pit",
+   "osm": [
+    "Dickey's Barbecue Pit"
+   ],
+   "web": "https://www.dickeys.com/",
+   "types": [
+    "Chicken & Wings"
+   ]
+  },
+  {
    "name": "Dog Haus",
    "osm": [
     "Dog Haus"
@@ -545,6 +555,16 @@
    ]
   },
   {
+   "name": "Insomnia Cookies",
+   "osm": [
+    "Insomnia Cookies"
+   ],
+   "web": "https://insomniacookies.com/",
+   "types": [
+    "Sweets"
+   ]
+  },
+  {
    "name": "Jack in the Box",
    "osm": [
     "Jack in the Box"
@@ -718,6 +738,16 @@
    "web": "https://www.mcdonalds.com/",
    "types": [
     "Burgers"
+   ]
+  },
+  {
+   "name": "MOD Pizza",
+   "osm": [
+    "MOD Pizza"
+   ],
+   "web": "https://modpizza.com/",
+   "types": [
+    "Pizza & Italian"
    ]
   },
   {
@@ -2618,6 +2648,449 @@
     "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
    },
    "official": null,
+   "added": "2026-12-01"
+  },
+  {
+   "id": "cava-12-days-delight",
+   "chain": "CAVA",
+   "title": "12 Days of Delight",
+   "details": "Rewards members unlock a daily surprise in the app, such as bonus points, free food, or merch.",
+   "price": "Varies",
+   "price_value": null,
+   "start": "2026-12-01",
+   "end": "2026-12-12",
+   "ongoing": false,
+   "how": [
+    "app"
+   ],
+   "app_only": true,
+   "rewards": true,
+   "code": null,
+   "fine_print": "CAVA Rewards members. Each daily reveal is also an entry to win free CAVA for a year. No purchase needed.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 1, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+   },
+   "official": "https://cava.com/",
+   "added": "2026-12-01"
+  },
+  {
+   "id": "crumbl-12-days-rewards",
+   "chain": "Crumbl",
+   "title": "12 Days of Crumbl Rewards",
+   "details": "A new reward in the app each day, plus a chance to win a year of Crumbl.",
+   "price": "Varies",
+   "price_value": null,
+   "start": "2026-12-04",
+   "end": "2026-12-15",
+   "ongoing": false,
+   "how": [
+    "app"
+   ],
+   "app_only": true,
+   "rewards": true,
+   "code": null,
+   "fine_print": "App only.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 1, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+   },
+   "official": "https://crumbl.com/",
+   "added": "2026-12-01"
+  },
+  {
+   "id": "checkers-monday-big-buford",
+   "chain": "Checkers",
+   "title": "$3 Big Buford on Mondays",
+   "details": "A Big Buford burger for $3 every Monday through the rewards app.",
+   "price": "$3",
+   "price_value": 3,
+   "start": null,
+   "end": null,
+   "ongoing": true,
+   "how": [
+    "app"
+   ],
+   "app_only": true,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Rewards app only. The source gives no end date.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 1, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+   },
+   "official": "https://www.checkersandrallys.com/",
+   "added": "2026-12-01"
+  },
+  {
+   "id": "dickeys-wednesday-wings",
+   "chain": "Dickey's Barbecue Pit",
+   "title": "10 wings for $10 on Wednesdays",
+   "details": "Ten bone-in classic wings for $10 every Wednesday.",
+   "price": "$10",
+   "price_value": 10,
+   "start": null,
+   "end": null,
+   "ongoing": true,
+   "how": [
+    "online",
+    "app"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Online or app orders, while supplies last. The source gives no end date.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 1, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+   },
+   "official": "https://www.dickeys.com/",
+   "added": "2026-12-01"
+  },
+  {
+   "id": "daves-app-offers",
+   "chain": "Dave's Hot Chicken",
+   "title": "App offers: $1 drink, $3 fries, $5 Bites",
+   "details": "In the app, pick one: a $1 small fountain drink, $3 fries, or $5 six-piece Dave's Bites.",
+   "price": "From $1",
+   "price_value": 1,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "app"
+   ],
+   "app_only": true,
+   "rewards": false,
+   "code": null,
+   "fine_print": "One offer per order. The source gives no end date.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 1, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+   },
+   "official": "https://www.daveshotchicken.com/",
+   "added": "2026-12-01"
+  },
+  {
+   "id": "freebirds-weekend-kids-free",
+   "chain": "Freebirds World Burrito",
+   "title": "Kids eat free on weekends",
+   "details": "A free kids' meal with an adult entree on Saturdays and Sundays.",
+   "price": "Free",
+   "price_value": 0,
+   "start": null,
+   "end": null,
+   "ongoing": true,
+   "how": [
+    "in-store",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": "KIDSEATFREE",
+   "fine_print": "Weekdays from 3 PM to close use code KIDSTIME instead. The source gives no end date.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 1, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+   },
+   "official": "https://www.freebirds.com/",
+   "added": "2026-12-01"
+  },
+  {
+   "id": "insomnia-afternoon-bogo",
+   "chain": "Insomnia Cookies",
+   "title": "BOGO cookie, Mon to Thu afternoons",
+   "details": "Buy one cookie and get one free from 2 to 5 PM, Monday through Thursday.",
+   "price": "BOGO",
+   "price_value": null,
+   "start": null,
+   "end": null,
+   "ongoing": true,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "2 to 5 PM local time. The source gives no end date.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 1, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+   },
+   "official": "https://insomniacookies.com/",
+   "added": "2026-12-01"
+  },
+  {
+   "id": "mod-sunday-kids-meal",
+   "chain": "MOD Pizza",
+   "title": "Free kids' meal on Sundays",
+   "details": "A free kids' meal, age 12 and under, with a MOD-size pizza or salad on Sundays.",
+   "price": "Free",
+   "price_value": 0,
+   "start": null,
+   "end": null,
+   "ongoing": true,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Kids 12 and under. The source gives no end date.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 1, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+   },
+   "official": "https://modpizza.com/",
+   "added": "2026-12-01"
+  },
+  {
+   "id": "dunkin-monday-bonus-points",
+   "chain": "Dunkin'",
+   "title": "100 bonus points on Mondays",
+   "details": "Rewards members get 100 bonus points on a drink ordered ahead every Monday in December.",
+   "price": "Bonus points",
+   "price_value": null,
+   "start": "2026-12-01",
+   "end": "2026-12-31",
+   "ongoing": true,
+   "how": [
+    "app"
+   ],
+   "app_only": true,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Dunkin' Rewards members, order-ahead drinks only. The source gives no end date beyond December.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 1, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+   },
+   "official": null,
+   "added": "2026-12-01"
+  },
+  {
+   "id": "caseys-thursday-pan",
+   "chain": "Casey's",
+   "title": "$12 pan pizza on Thursdays",
+   "details": "Any pan pizza for $12 on Thursdays.",
+   "price": "$12",
+   "price_value": 12,
+   "start": null,
+   "end": "2026-12-31",
+   "ongoing": true,
+   "how": [
+    "app"
+   ],
+   "app_only": true,
+   "rewards": false,
+   "code": "PAN",
+   "fine_print": "Thursdays through Dec. 31.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 1, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+   },
+   "official": null,
+   "added": "2026-12-01"
+  },
+  {
+   "id": "caseys-99c-hashbrown-coffee",
+   "chain": "Casey's",
+   "title": "99-cent hash brown and coffee",
+   "details": "A hash brown for 99 cents with a breakfast sandwich or burrito, and any-size coffee for 99 cents.",
+   "price": "$0.99",
+   "price_value": 0.99,
+   "start": null,
+   "end": "2027-01-05",
+   "ongoing": false,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Hash brown price needs a breakfast sandwich or burrito purchase.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 1, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+   },
+   "official": null,
+   "added": "2026-12-01"
+  },
+  {
+   "id": "habit-december-weekly",
+   "chain": "Habit Burger & Grill",
+   "title": "Weekly December rewards offers",
+   "details": "A new MyHabit offer each week, such as a free Teriyaki Char or Double Char with an $8 purchase.",
+   "price": "Varies",
+   "price_value": null,
+   "start": "2026-12-02",
+   "end": "2026-12-29",
+   "ongoing": false,
+   "how": [
+    "app",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "MyHabit Rewards. Dec. 2 to 8: free Teriyaki Char with $8+. Dec. 9 to 15: free Double Char with $8+. Dec. 16 to 22: 2-for-1 Charburgers. Dec. 23 to 29: Grilled Chicken Sandwich offer with $8+.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 1, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+   },
+   "official": null,
+   "added": "2026-12-01"
+  },
+  {
+   "id": "noodles-bogo-freestyle",
+   "chain": "Noodles & Company",
+   "title": "BOGO Freestyle drink with $15",
+   "details": "Rewards members get a free Coca-Cola Freestyle drink with a second drink on a $15+ order.",
+   "price": "BOGO",
+   "price_value": null,
+   "start": null,
+   "end": "2026-12-31",
+   "ongoing": false,
+   "how": [
+    "in-store",
+    "app"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Noodles Rewards members, $15 minimum purchase.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 1, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+   },
+   "official": "https://www.noodles.com/",
+   "added": "2026-12-01"
+  },
+  {
+   "id": "panera-sip-club-5",
+   "chain": "Panera Bread",
+   "title": "Sip Club for $5 a month",
+   "details": "New subscribers, or members inactive 30+ days, pay $5 a month for five months.",
+   "price": "$5/mo",
+   "price_value": 5,
+   "start": null,
+   "end": "2026-12-31",
+   "ongoing": false,
+   "how": [
+    "app",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Sign up by Dec. 31. Renews at $14.99 a month unless canceled.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 1, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+   },
+   "official": "https://www.panerabread.com/",
+   "added": "2026-12-01"
+  },
+  {
+   "id": "marcos-3-off-specialty",
+   "chain": "Marco's Pizza",
+   "title": "$3 off any specialty pizza",
+   "details": "Three dollars off any specialty pizza ordered online or in the app.",
+   "price": "$3 off",
+   "price_value": null,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "online",
+    "app"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": "ESP3OFF",
+   "fine_print": "Limited time. The source gives no end date. Also listed: medium one-topping $8.99 each with EM1T899.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 1, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+   },
+   "official": "https://www.marcos.com/",
+   "added": "2026-12-01"
+  },
+  {
+   "id": "ljs-tuesday-platter",
+   "chain": "Long John Silver's",
+   "title": "$10 Variety Platter on Tuesdays",
+   "details": "Any Variety Platter for $10 on Tuesdays.",
+   "price": "$10",
+   "price_value": 10,
+   "start": null,
+   "end": null,
+   "ongoing": true,
+   "how": [
+    "app",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": "10TUES",
+   "fine_print": "Online or app orders. Excludes cod. The source gives no end date.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 1, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+   },
+   "official": "https://www.ljsilvers.com/",
+   "added": "2026-12-01"
+  },
+  {
+   "id": "kfc-wed-steak-meal",
+   "chain": "KFC",
+   "title": "$4.99 Country Fried Steak Meal on Wednesdays",
+   "details": "A Country Fried Steak meal for $4.99 on Wednesdays.",
+   "price": "$4.99",
+   "price_value": 4.99,
+   "start": null,
+   "end": null,
+   "ongoing": true,
+   "how": [
+    "in-store",
+    "app",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Limited time. The source gives no end date.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 1, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+   },
+   "official": "https://www.kfc.com/",
+   "added": "2026-12-01"
+  },
+  {
+   "id": "jimmyjohns-8in-599",
+   "chain": "Jimmy John's",
+   "title": "$5.99 8-inch subs",
+   "details": "An 8-inch Turkey Tom, Pepe, Vito, or Veggie for $5.99, or $8.99 as a meal.",
+   "price": "$5.99",
+   "price_value": 5.99,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "in-store",
+    "online",
+    "app"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "The source gives no end date.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 1, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+   },
+   "official": "https://www.jimmyjohns.com/",
    "added": "2026-12-01"
   }
  ]
