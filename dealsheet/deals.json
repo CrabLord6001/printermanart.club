@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T19:54:03Z",
+ "updated": "2026-12-02T11:53:47Z",
  "chains": [
   {
    "name": "&pizza",
@@ -118,6 +118,17 @@
    ]
   },
   {
+   "name": "Bruegger's Bagels",
+   "osm": [
+    "Bruegger's Bagels",
+    "Bruegger's"
+   ],
+   "web": "https://www.brueggers.com/",
+   "types": [
+    "Coffee & Breakfast"
+   ]
+  },
+  {
    "name": "Bubbakoo's Burritos",
    "osm": [
     "Bubbakoo's Burritos"
@@ -125,6 +136,16 @@
    "web": "https://www.bubbakoos.com/",
    "types": [
     "Mexican"
+   ]
+  },
+  {
+   "name": "Burger 21",
+   "osm": [
+    "Burger 21"
+   ],
+   "web": "https://burger21.com/",
+   "types": [
+    "Burgers"
    ]
   },
   {
@@ -145,6 +166,16 @@
    ],
    "types": [
     "Sandwiches"
+   ]
+  },
+  {
+   "name": "Caribou Coffee",
+   "osm": [
+    "Caribou Coffee"
+   ],
+   "web": "https://www.cariboucoffee.com/",
+   "types": [
+    "Coffee & Breakfast"
    ]
   },
   {
@@ -426,6 +457,17 @@
    ]
   },
   {
+   "name": "Einstein Bros. Bagels",
+   "osm": [
+    "Einstein Bros. Bagels",
+    "Einstein Bros Bagels"
+   ],
+   "web": "https://www.einsteinbros.com/",
+   "types": [
+    "Coffee & Breakfast"
+   ]
+  },
+  {
    "name": "El Pollo Loco",
    "osm": [
     "El Pollo Loco"
@@ -520,6 +562,16 @@
    "web": "https://goodtimesburgers.com/",
    "types": [
     "Burgers"
+   ]
+  },
+  {
+   "name": "Great American Cookies",
+   "osm": [
+    "Great American Cookies"
+   ],
+   "web": "https://www.greatamericancookies.com/",
+   "types": [
+    "Sweets"
    ]
   },
   {
@@ -1208,28 +1260,6 @@
    "added": "2026-11-26"
   },
   {
-   "id": "jamba-focker",
-   "chain": "Jamba",
-   "title": "$5 small Bananas Focker smoothie",
-   "details": "The Banana Cream Pie Smoothie, renamed for a movie tie-in, in a small size for $5.",
-   "price": "$5",
-   "price_value": 5,
-   "start": "2026-11-25",
-   "end": "2026-12-01",
-   "how": [],
-   "app_only": false,
-   "rewards": false,
-   "code": "FOCKER",
-   "fine_print": "Use promo code FOCKER. Small size only.",
-   "source": {
-    "name": "Spoon University, Nov 24, 2026",
-    "url": "https://spoonuniversity.com/news/black-friday-fast-food-deals-2026/"
-   },
-   "ongoing": false,
-   "official": null,
-   "added": "2026-11-26"
-  },
-  {
    "id": "churchs-3pc-feast",
    "chain": "Church's Texas Chicken",
    "title": "Texas 3-piece Feast",
@@ -1599,72 +1629,6 @@
    "added": "2026-11-26"
   },
   {
-   "id": "fazolis-free-pizza",
-   "chain": "Fazoli's",
-   "title": "Free pizza with a family meal",
-   "details": "A free whole pizza with a Fresh Tossed Family Meal.",
-   "price": "Free",
-   "price_value": 0,
-   "start": "2026-11-25",
-   "end": "2026-12-01",
-   "ongoing": false,
-   "how": [],
-   "app_only": false,
-   "rewards": false,
-   "code": "THANKS26",
-   "fine_print": "Use code THANKS26.",
-   "source": {
-    "name": "The Krazy Coupon Lady, Nov 25, 2026",
-    "url": "https://thekrazycouponlady.com/tips/money/free-food-on-black-friday"
-   },
-   "official": "https://fazolis.com",
-   "added": "2026-11-26"
-  },
-  {
-   "id": "fazolis-bogo-alfredo",
-   "chain": "Fazoli's",
-   "title": "BOGO fettuccine Alfredo",
-   "details": "Buy one fettuccine Alfredo, get one free.",
-   "price": "BOGO",
-   "price_value": null,
-   "start": "2026-11-27",
-   "end": "2026-12-01",
-   "ongoing": false,
-   "how": [],
-   "app_only": false,
-   "rewards": false,
-   "code": "SHOP26",
-   "fine_print": "Use code SHOP26.",
-   "source": {
-    "name": "The Krazy Coupon Lady, Nov 25, 2026",
-    "url": "https://thekrazycouponlady.com/tips/money/free-food-on-black-friday"
-   },
-   "official": "https://fazolis.com",
-   "added": "2026-11-26"
-  },
-  {
-   "id": "habit-30-off",
-   "chain": "Habit Burger & Grill",
-   "title": "30% off $10",
-   "details": "Take 30% off an order of $10 or more.",
-   "price": "30% off",
-   "price_value": null,
-   "start": "2026-11-25",
-   "end": "2026-12-01",
-   "ongoing": false,
-   "how": [],
-   "app_only": false,
-   "rewards": true,
-   "code": null,
-   "fine_print": "MyHabit Rewards members only.",
-   "source": {
-    "name": "The Krazy Coupon Lady, Nov 25, 2026",
-    "url": "https://thekrazycouponlady.com/tips/money/free-food-on-black-friday"
-   },
-   "official": "https://www.habitburger.com",
-   "added": "2026-11-26"
-  },
-  {
    "id": "pokeworks-half-points",
    "chain": "Pokeworks",
    "title": "Rewards at half the points",
@@ -1737,30 +1701,6 @@
     "in-store"
    ],
    "fine_print": "Rewards members. While supplies last. Activate in the app by Jan 31, 2027."
-  },
-  {
-   "price_value": null,
-   "start": "2026-11-27",
-   "end": "2026-12-01",
-   "ongoing": false,
-   "app_only": false,
-   "rewards": false,
-   "code": "BLACKFRIDAY50",
-   "official": null,
-   "source": {
-    "name": "The Krazy Coupon Lady, Nov 26, 2026",
-    "url": "https://thekrazycouponlady.com/tips/money/free-food-on-black-friday"
-   },
-   "added": "2026-11-27",
-   "id": "moes-catering-bf",
-   "chain": "Moe's Southwest Grill",
-   "title": "Up to $100 off catering",
-   "details": "$50 off catering orders of $250 or more, or $100 off orders of $500 or more.",
-   "price": "$50-$100 off",
-   "how": [
-    "online"
-   ],
-   "fine_print": "Use BLACKFRIDAY100 for $100 off $500+. Order by Dec 1; pickup or delivery by Dec 31."
   },
   {
    "price_value": 0,
@@ -2403,30 +2343,6 @@
    "added": "2026-12-01"
   },
   {
-   "id": "dunkin-free-coffee-dec1",
-   "chain": "Dunkin'",
-   "title": "1 million free coffees",
-   "details": "Rewards members can claim a free coffee with a promo code in the app on Dec. 1.",
-   "price": "Free",
-   "price_value": 0,
-   "start": "2026-12-01",
-   "end": "2026-12-01",
-   "ongoing": false,
-   "how": [
-    "app"
-   ],
-   "app_only": true,
-   "rewards": true,
-   "code": null,
-   "fine_print": "One per member while supplies last. Dunkin' was to post the code on social media the night before; it is not listed here.",
-   "source": {
-    "name": "EatDrinkDeals, Nov 27, 2026",
-    "url": "https://www.eatdrinkdeals.com/dunkin-donuts-coupon-dunkin-menu/"
-   },
-   "official": null,
-   "added": "2026-12-01"
-  },
-  {
    "id": "krystal-krystalmas",
    "chain": "Krystal",
    "title": "Krystalmas daily member deals",
@@ -2624,30 +2540,6 @@
     "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
    },
    "official": "https://www.caseys.com/",
-   "added": "2026-12-01"
-  },
-  {
-   "id": "bahamabucks-free-sno-dec1",
-   "chain": "Bahama Buck's",
-   "title": "Free Sno for the 20th anniversary",
-   "details": "A free shaved ice, up to 12 oz, on Dec. 1.",
-   "price": "Free",
-   "price_value": 0,
-   "start": "2026-12-01",
-   "end": "2026-12-01",
-   "ongoing": false,
-   "how": [
-    "in-store"
-   ],
-   "app_only": false,
-   "rewards": false,
-   "code": null,
-   "fine_print": "No purchase or coupon needed. Up to a 12 oz size.",
-   "source": {
-    "name": "The Krazy Coupon Lady, Dec 1, 2026",
-    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
-   },
-   "official": null,
    "added": "2026-12-01"
   },
   {
@@ -3092,6 +2984,248 @@
    },
    "official": "https://www.jimmyjohns.com/",
    "added": "2026-12-01"
+  },
+  {
+   "start": "2026-12-03",
+   "end": "2026-12-03",
+   "ongoing": false,
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "official": "https://www.cinnabon.com/",
+   "added": "2026-12-02",
+   "id": "cinnabon-125-classic-roll",
+   "chain": "Cinnabon",
+   "title": "$1.25 Classic Roll on Dec 3",
+   "details": "A Classic Roll for $1.25, from noon to 4 PM.",
+   "price": "$1.25",
+   "price_value": 1.25,
+   "how": [
+    "in-store"
+   ],
+   "fine_print": "Cinnabon Rewards members, in store at participating bakeries, noon to 4 PM local time. The source does not print the year next to the date.",
+   "source": {
+    "name": "Sporked, Nov 5, 2026",
+    "url": "https://sporked.com/article/cinnabon-is-bringing-back-a-fan-favorite-holiday-menu-monthly-deals/"
+   }
+  },
+  {
+   "start": "2026-12-04",
+   "end": "2026-12-18",
+   "ongoing": false,
+   "app_only": false,
+   "rewards": false,
+   "code": "41YEARSOFWOW",
+   "official": "https://www.cinnabon.com/",
+   "added": "2026-12-02",
+   "id": "cinnabon-topped-roll-30",
+   "chain": "Cinnabon",
+   "title": "30% off a Topped Roll",
+   "details": "Take 30% off your next Topped Roll with a promo code.",
+   "price": "30% off",
+   "price_value": null,
+   "how": [
+    "in-store"
+   ],
+   "fine_print": "Follow-up offer to the Dec 3 roll deal. The source does not say whether the code works online. The source does not print the year next to the dates.",
+   "source": {
+    "name": "Sporked, Nov 5, 2026",
+    "url": "https://sporked.com/article/cinnabon-is-bringing-back-a-fan-favorite-holiday-menu-monthly-deals/"
+   }
+  },
+  {
+   "start": "2026-12-01",
+   "end": null,
+   "ongoing": false,
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "official": "https://www.cinnabon.com/",
+   "added": "2026-12-02",
+   "id": "cinnabon-1-caramel-cold-brew",
+   "chain": "Cinnabon",
+   "title": "$1 Caramel Cold Brew",
+   "details": "Any size Caramel Cold Brew for $1 with any purchase.",
+   "price": "$1",
+   "price_value": 1,
+   "how": [
+    "in-store"
+   ],
+   "fine_print": "Listed as the December Rewards deal. The source gives no exact end date.",
+   "source": {
+    "name": "Sporked, Nov 5, 2026",
+    "url": "https://sporked.com/article/cinnabon-is-bringing-back-a-fan-favorite-holiday-menu-monthly-deals/"
+   }
+  },
+  {
+   "start": "2026-12-01",
+   "end": "2026-12-12",
+   "ongoing": false,
+   "app_only": true,
+   "rewards": true,
+   "code": null,
+   "official": "https://www.einsteinbros.com/",
+   "added": "2026-12-02",
+   "id": "einstein-12-days-everything",
+   "chain": "Einstein Bros. Bagels",
+   "title": "12 Days of Everything",
+   "details": "A different app deal each day, such as a $7 half dozen, $1 Coke, or $5 egg sandwich.",
+   "price": "Varies",
+   "price_value": null,
+   "how": [
+    "app"
+   ],
+   "fine_print": "Einstein Bros. Rewards members. Dec 2 $10 Brunch Box for Two; Dec 3 and 9 $7 half dozen; Dec 4 and 8 $1 Coke with purchase; Dec 5 free cold foam; Dec 6 free sweet treat; Dec 7 and 12 $5 Classic Egg Sandwich; Dec 10 $11 Baker's Dozen and shmear; Dec 11 $10 Brunch for Two. Redeeming enters a sweepstakes.",
+   "source": {
+    "name": "Hunt4Freebies, Nov 30, 2026",
+    "url": "https://www.hunt4freebies.com/einstein-bros-bagels-12-days-of-everything/"
+   }
+  },
+  {
+   "start": "2026-12-04",
+   "end": "2026-12-04",
+   "ongoing": false,
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "official": "https://insomniacookies.com/",
+   "added": "2026-12-02",
+   "id": "insomnia-cookie-day-meltdown",
+   "chain": "Insomnia Cookies",
+   "title": "Free Classic cookie with a Chocolate Meltdown",
+   "details": "On National Cookie Day, buy the new Chocolate Meltdown cookie and get a Classic cookie free.",
+   "price": "Free",
+   "price_value": 0,
+   "how": [
+    "in-store"
+   ],
+   "fine_print": "Dec 4 only. The source does not say whether online orders count.",
+   "source": {
+    "name": "Hip2Save, Dec 1, 2026",
+    "url": "https://hip2save.com/deals/national-cookie-day/"
+   }
+  },
+  {
+   "start": "2026-12-04",
+   "end": "2026-12-04",
+   "ongoing": false,
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "official": "https://www.greatamericancookies.com/",
+   "added": "2026-12-02",
+   "id": "greatamerican-cookie-day",
+   "chain": "Great American Cookies",
+   "title": "Free cookie on National Cookie Day",
+   "details": "A free Original Chocolate Chip or Sugar Cookie.",
+   "price": "Free",
+   "price_value": 0,
+   "how": [
+    "in-store"
+   ],
+   "fine_print": "Rewards members, Dec 4 only. The source does not say how to redeem it.",
+   "source": {
+    "name": "Hip2Save, Dec 1, 2026",
+    "url": "https://hip2save.com/deals/national-cookie-day/"
+   }
+  },
+  {
+   "start": null,
+   "end": null,
+   "ongoing": true,
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "official": "https://www.cariboucoffee.com/",
+   "added": "2026-12-02",
+   "id": "caribou-afternoon-duo-9",
+   "chain": "Caribou Coffee",
+   "title": "Two drinks or drink and food for $9",
+   "details": "Weekday afternoons, two medium drinks or a drink and a food item for $9.",
+   "price": "$9",
+   "price_value": 9,
+   "how": [
+    "in-store",
+    "drive-thru"
+   ],
+   "fine_print": "Monday to Friday, 1 PM to close. The source gives no end date.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 1, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+   }
+  },
+  {
+   "start": null,
+   "end": null,
+   "ongoing": true,
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "official": "https://burger21.com/",
+   "added": "2026-12-02",
+   "id": "burger21-wednesday-999",
+   "chain": "Burger 21",
+   "title": "$9.99 burger and fries on Wednesdays",
+   "details": "A cheese burger with fries for $9.99 every Wednesday.",
+   "price": "$9.99",
+   "price_value": 9.99,
+   "how": [
+    "in-store"
+   ],
+   "fine_print": "Wednesdays only. The source gives no end date.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 1, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+   }
+  },
+  {
+   "start": null,
+   "end": null,
+   "ongoing": true,
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "official": "https://br.coffee/",
+   "added": "2026-12-02",
+   "id": "blackrock-evening-half-drink",
+   "chain": "Black Rock Coffee Bar",
+   "title": "50% off a drink with food after 6 PM",
+   "details": "Half off a drink when you buy any food item, from 6 PM to close.",
+   "price": "50% off",
+   "price_value": null,
+   "how": [
+    "in-store",
+    "online"
+   ],
+   "fine_print": "6 PM to close. The source gives no end date.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 1, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+   }
+  },
+  {
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "official": "https://www.brueggers.com/",
+   "added": "2026-12-02",
+   "id": "brueggers-bagel-brew-6",
+   "chain": "Bruegger's Bagels",
+   "title": "$6 Bagel & Brew",
+   "details": "A bagel combo with coffee for $6.",
+   "price": "$6",
+   "price_value": 6,
+   "how": [
+    "in-store"
+   ],
+   "fine_print": "Limited time. The source gives no end date or details on which bagels count.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 1, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+   }
   }
  ]
 }
