@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T11:53:47Z",
+ "updated": "2026-12-02T15:50:22Z",
  "chains": [
   {
    "name": "&pizza",
@@ -565,6 +565,17 @@
    ]
   },
   {
+   "name": "Goodcents",
+   "osm": [
+    "Goodcents",
+    "Goodcents Deli Fresh Subs"
+   ],
+   "web": "https://www.goodcentssubs.com/",
+   "types": [
+    "Sandwiches"
+   ]
+  },
+  {
    "name": "Great American Cookies",
    "osm": [
     "Great American Cookies"
@@ -594,6 +605,17 @@
    "web": "https://hardees.com/",
    "types": [
     "Burgers"
+   ]
+  },
+  {
+   "name": "Hungry Howie's",
+   "osm": [
+    "Hungry Howie's",
+    "Hungry Howie's Pizza"
+   ],
+   "web": "https://www.hungryhowies.com/",
+   "types": [
+    "Pizza & Italian"
    ]
   },
   {
@@ -911,6 +933,17 @@
    ]
   },
   {
+   "name": "Pie Five",
+   "osm": [
+    "Pie Five",
+    "Pie Five Pizza"
+   ],
+   "web": "https://www.piefive.com/",
+   "types": [
+    "Pizza & Italian"
+   ]
+  },
+  {
    "name": "Pizza Hut",
    "osm": [
     "Pizza Hut"
@@ -940,6 +973,16 @@
    "web": "https://pokeworks.com/",
    "types": [
     "Asian"
+   ]
+  },
+  {
+   "name": "Pollo Campero",
+   "osm": [
+    "Pollo Campero"
+   ],
+   "web": "https://campero.com/",
+   "types": [
+    "Chicken & Wings"
    ]
   },
   {
@@ -988,6 +1031,16 @@
    ]
   },
   {
+   "name": "Quiznos",
+   "osm": [
+    "Quiznos"
+   ],
+   "web": "https://www.quiznos.com/",
+   "types": [
+    "Sandwiches"
+   ]
+  },
+  {
    "name": "Raising Cane's",
    "osm": [
     "Raising Cane's",
@@ -1010,12 +1063,33 @@
    ]
   },
   {
+   "name": "Rubio's",
+   "osm": [
+    "Rubio's",
+    "Rubio's Coastal Grill"
+   ],
+   "web": "https://www.rubios.com/",
+   "types": [
+    "Mexican"
+   ]
+  },
+  {
    "name": "Rusty Taco",
    "osm": [
     "Rusty Taco"
    ],
    "types": [
     "Mexican"
+   ]
+  },
+  {
+   "name": "Sbarro",
+   "osm": [
+    "Sbarro"
+   ],
+   "web": "https://sbarro.com/",
+   "types": [
+    "Pizza & Italian"
    ]
   },
   {
@@ -3226,6 +3300,426 @@
     "name": "The Krazy Coupon Lady, Dec 1, 2026",
     "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
    }
+  },
+  {
+   "id": "tacobell-3-chalupa-drink",
+   "chain": "Taco Bell",
+   "title": "$3 Naked Chicken Chalupa and drink",
+   "details": "A Naked Chicken Chalupa and a medium fountain drink for $3.",
+   "price": "$3",
+   "price_value": 3,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "app",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Limited time at participating locations. Up to four combos per app or web order; unclear whether it works in person. The source gives no end date.",
+   "source": {
+    "name": "Brand Eating, Dec 1, 2026",
+    "url": "https://www.brandeating.com/2026/12/taco-bell-3-dollar-naked-chicken-chalupa-and-drink-combo.html"
+   },
+   "official": "https://www.tacobell.com/",
+   "added": "2026-12-02"
+  },
+  {
+   "id": "dq-3-off-10-app",
+   "chain": "Dairy Queen",
+   "title": "$3 off a $10 app order",
+   "details": "Three dollars off an order of $10 or more in the DQ app.",
+   "price": "$3 off",
+   "price_value": null,
+   "start": "2026-12-02",
+   "end": "2026-12-04",
+   "ongoing": false,
+   "how": [
+    "app"
+   ],
+   "app_only": true,
+   "rewards": true,
+   "code": null,
+   "fine_print": "DQ Rewards members only (free to join). Members also get free DQ delivery through Dec 6.",
+   "source": {
+    "name": "Hip2Save, Dec 1, 2026",
+    "url": "https://hip2save.com/deals/national-cookie-day/"
+   },
+   "official": null,
+   "added": "2026-12-02"
+  },
+  {
+   "id": "wayback-sunday-20-off-100",
+   "chain": "Wayback Burgers",
+   "title": "$20 off $100 on Sundays",
+   "details": "Twenty dollars off an order of $100 or more on Sundays.",
+   "price": "$20 off",
+   "price_value": null,
+   "start": null,
+   "end": "2026-12-27",
+   "ongoing": true,
+   "how": [
+    "online",
+    "app"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": "FOOTBALL20",
+   "fine_print": "Online or app orders.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 2, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/food-promo-codes"
+   },
+   "official": "https://waybackburgers.com/",
+   "added": "2026-12-02"
+  },
+  {
+   "id": "tropical-2-smoothie-sun-mon",
+   "chain": "Tropical Smoothie Cafe",
+   "title": "$2 smoothie on Sundays and Mondays",
+   "details": "A 24 oz smoothie for $2 with a regular-price food item or Tropic Bowl.",
+   "price": "$2",
+   "price_value": 2,
+   "start": null,
+   "end": "2027-01-11",
+   "ongoing": true,
+   "how": [
+    "online",
+    "app"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": "SCORE",
+   "fine_print": "Sundays and Mondays only, online or app. The source says through Jan. 11 without a year.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 2, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/food-promo-codes"
+   },
+   "official": "https://www.tropicalsmoothiecafe.com/",
+   "added": "2026-12-02"
+  },
+  {
+   "id": "ljs-monday-2-meals",
+   "chain": "Long John Silver's",
+   "title": "Two meals for $12.99 on Mondays",
+   "details": "Two meals for $12.99 with the Monday code.",
+   "price": "$12.99",
+   "price_value": 12.99,
+   "start": null,
+   "end": null,
+   "ongoing": true,
+   "how": [
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": "MONDAY",
+   "fine_print": "Limited time. The source gives no end date.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 2, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/food-promo-codes"
+   },
+   "official": "https://www.ljsilvers.com/",
+   "added": "2026-12-02"
+  },
+  {
+   "id": "sbarro-14-xl",
+   "chain": "Sbarro",
+   "title": "$14 XL New York pizza",
+   "details": "A 17-inch pepperoni or cheese New York pizza for $14.",
+   "price": "$14",
+   "price_value": 14,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "online",
+    "app"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": "FRIDAY",
+   "fine_print": "Online or app orders. The source gives no end date.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 2, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/food-promo-codes"
+   },
+   "official": "https://sbarro.com/",
+   "added": "2026-12-02"
+  },
+  {
+   "id": "piefive-monday-bogo",
+   "chain": "Pie Five",
+   "title": "BOGO personal pizza on Mondays",
+   "details": "Buy one personal pizza, get one free on Mondays.",
+   "price": "BOGO",
+   "price_value": null,
+   "start": null,
+   "end": null,
+   "ongoing": true,
+   "how": [
+    "online",
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": "MM2026",
+   "fine_print": "Rewards members only. Build-your-own and Signature pizzas only. The source gives no end date.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 2, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/food-promo-codes"
+   },
+   "official": "https://www.piefive.com/",
+   "added": "2026-12-02"
+  },
+  {
+   "id": "hungryhowies-late-999",
+   "chain": "Hungry Howie's",
+   "title": "$9.99 late-night pizza and Howie Bread",
+   "details": "A medium one-topping pizza and Howie Bread for $9.99 after 9 PM.",
+   "price": "$9.99",
+   "price_value": 9.99,
+   "start": null,
+   "end": null,
+   "ongoing": true,
+   "how": [
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": "LATE9",
+   "fine_print": "After 9 PM only. The source gives no end date.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 2, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/food-promo-codes"
+   },
+   "official": "https://www.hungryhowies.com/",
+   "added": "2026-12-02"
+  },
+  {
+   "id": "goodcents-tuesday-5-off",
+   "chain": "Goodcents",
+   "title": "$5 off $25 on Tuesdays",
+   "details": "Five dollars off an order of $25 or more on Tuesdays.",
+   "price": "$5 off",
+   "price_value": null,
+   "start": null,
+   "end": null,
+   "ongoing": true,
+   "how": [
+    "online"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": "TASTY",
+   "fine_print": "Rewards members only. The source gives no end date.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 2, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/food-promo-codes"
+   },
+   "official": "https://www.goodcentssubs.com/",
+   "added": "2026-12-02"
+  },
+  {
+   "id": "quiznos-afternoon-bogo",
+   "chain": "Quiznos",
+   "title": "BOGO cookies, tots, and chips, 2 to 5 PM",
+   "details": "Buy one, get one cookies, regular tots, or chips from 2 to 5 PM daily.",
+   "price": "BOGO",
+   "price_value": null,
+   "start": null,
+   "end": null,
+   "ongoing": true,
+   "how": [
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": "SHBOGO",
+   "fine_print": "Daily, 2 to 5 PM. The source gives no end date.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 2, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/food-promo-codes"
+   },
+   "official": "https://www.quiznos.com/",
+   "added": "2026-12-02"
+  },
+  {
+   "id": "freebirds-sunday-free-delivery",
+   "chain": "Freebirds World Burrito",
+   "title": "Free delivery on Sundays",
+   "details": "No delivery fee on Sunday orders.",
+   "price": "Free delivery",
+   "price_value": 0,
+   "start": null,
+   "end": null,
+   "ongoing": true,
+   "how": [
+    "delivery",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": "FREEDELIVERY",
+   "fine_print": "The source gives no end date.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 2, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/food-promo-codes"
+   },
+   "official": "https://www.freebirds.com/",
+   "added": "2026-12-02"
+  },
+  {
+   "id": "dickeys-friday-bogo-potato",
+   "chain": "Dickey's Barbecue Pit",
+   "title": "BOGO loaded baked potato on Fridays",
+   "details": "Buy one Pit Smoked Loaded Baked Potato, get one free on Fridays.",
+   "price": "BOGO",
+   "price_value": null,
+   "start": null,
+   "end": null,
+   "ongoing": true,
+   "how": [
+    "online",
+    "app",
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": "FRIDAY",
+   "fine_print": "The source gives no end date.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 2, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/food-promo-codes"
+   },
+   "official": "https://www.dickeys.com/",
+   "added": "2026-12-02"
+  },
+  {
+   "id": "dickeys-sunday-kids-free",
+   "chain": "Dickey's Barbecue Pit",
+   "title": "Kids eat free on Sundays",
+   "details": "A free kids' meal with a purchase of $15 or more on Sundays.",
+   "price": "Free",
+   "price_value": 0,
+   "start": null,
+   "end": null,
+   "ongoing": true,
+   "how": [
+    "online",
+    "app"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": "KIDS85",
+   "fine_print": "Online or app orders. The source gives no end date.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 2, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/food-promo-codes"
+   },
+   "official": "https://www.dickeys.com/",
+   "added": "2026-12-02"
+  },
+  {
+   "id": "mountainmikes-49ers-win",
+   "chain": "Mountain Mike's Pizza",
+   "title": "49% off a large pizza after a 49ers win",
+   "details": "Forty-nine percent off a large pizza the day after a 49ers win.",
+   "price": "49% off",
+   "price_value": null,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "app"
+   ],
+   "app_only": true,
+   "rewards": false,
+   "code": "NINERSWIN1",
+   "fine_print": "Bay Area and Northern California only. App only, one-time use, 2026-27 season.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 2, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/food-promo-codes"
+   },
+   "official": "https://www.mountainmikespizza.com/",
+   "added": "2026-12-02",
+   "areas": [
+    "CA"
+   ]
+  },
+  {
+   "id": "moes-catering-20-first",
+   "chain": "Moe's Southwest Grill",
+   "title": "20% off first catering order",
+   "details": "Twenty percent off a first catering order of $200 or more.",
+   "price": "20% off",
+   "price_value": null,
+   "start": null,
+   "end": "2026-12-31",
+   "ongoing": false,
+   "how": [
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": "WELCOME2MOES",
+   "fine_print": "Catering only, single use.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 2, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/food-promo-codes"
+   },
+   "official": "https://www.moes.com/",
+   "added": "2026-12-02"
+  },
+  {
+   "id": "campero-catering-15",
+   "chain": "Pollo Campero",
+   "title": "15% off catering",
+   "details": "Fifteen percent off a catering order.",
+   "price": "15% off",
+   "price_value": null,
+   "start": null,
+   "end": "2026-12-31",
+   "ongoing": false,
+   "how": [
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": "FEEDTHEFAM",
+   "fine_print": "Catering only.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 2, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/food-promo-codes"
+   },
+   "official": "https://campero.com/",
+   "added": "2026-12-02"
+  },
+  {
+   "id": "rubios-catering-50",
+   "chain": "Rubio's",
+   "title": "$50 off holiday catering",
+   "details": "Fifty dollars off a catering order of $250 or more.",
+   "price": "$50 off",
+   "price_value": null,
+   "start": null,
+   "end": "2027-01-01",
+   "ongoing": false,
+   "how": [
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": "CATER50",
+   "fine_print": "Catering only. Pickup by Jan. 1, 2027.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 2, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/food-promo-codes"
+   },
+   "official": "https://www.rubios.com/",
+   "added": "2026-12-02"
   }
  ]
 }
