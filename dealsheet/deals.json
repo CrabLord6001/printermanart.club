@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T15:50:22Z",
+ "updated": "2026-12-03T11:52:08Z",
  "chains": [
   {
    "name": "&pizza",
@@ -160,12 +160,32 @@
    ]
   },
   {
+   "name": "California Tortilla",
+   "osm": [
+    "California Tortilla"
+   ],
+   "web": "https://californiatortilla.com/",
+   "types": [
+    "Mexican"
+   ]
+  },
+  {
    "name": "Capriotti's",
    "osm": [
     "Capriotti's"
    ],
    "types": [
     "Sandwiches"
+   ]
+  },
+  {
+   "name": "Captain D's",
+   "osm": [
+    "Captain D's"
+   ],
+   "web": "https://www.captainds.com/",
+   "types": [
+    "Seafood"
    ]
   },
   {
@@ -278,6 +298,18 @@
    "web": "https://www.churchs.com/",
    "types": [
     "Chicken & Wings"
+   ]
+  },
+  {
+   "name": "Cicis Pizza",
+   "osm": [
+    "Cicis",
+    "Cicis Pizza",
+    "CiCi's Pizza"
+   ],
+   "web": "https://www.cicis.com/",
+   "types": [
+    "Pizza & Italian"
    ]
   },
   {
@@ -1119,6 +1151,16 @@
    ],
    "ios": 317279545,
    "web": "https://www.shakeshack.com/",
+   "types": [
+    "Burgers"
+   ]
+  },
+  {
+   "name": "Smashburger",
+   "osm": [
+    "Smashburger"
+   ],
+   "web": "https://smashburger.com/",
    "types": [
     "Burgers"
    ]
@@ -3720,6 +3762,284 @@
    },
    "official": "https://www.rubios.com/",
    "added": "2026-12-02"
+  },
+  {
+   "id": "subway-cookie-day-free-cookie",
+   "chain": "Subway",
+   "title": "Free cookie on National Cookie Day",
+   "details": "Sub Club members get a free cookie with a purchase on Dec. 4.",
+   "price": "Free",
+   "price_value": 0,
+   "start": "2026-12-04",
+   "end": "2026-12-04",
+   "ongoing": false,
+   "how": [
+    "in-store",
+    "app"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Participating restaurants only. Sub Club is free to join.",
+   "source": {
+    "name": "Hip2Save, Dec 2, 2026",
+    "url": "https://hip2save.com/deals/national-cookie-day/"
+   },
+   "official": "https://www.subway.com/en-us/rewards",
+   "added": "2026-12-03"
+  },
+  {
+   "id": "caseys-24-days-rewards",
+   "chain": "Casey's",
+   "title": "24 Days of Casey's Rewards",
+   "details": "A different reward each day for Casey's Rewards members through Christmas Eve.",
+   "price": "Varies",
+   "price_value": null,
+   "start": "2026-12-01",
+   "end": "2026-12-24",
+   "ongoing": false,
+   "how": [
+    "in-store",
+    "app"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Daily offer changes; check the app. Excludes fuel.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 2, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+   },
+   "official": "https://www.caseys.com/",
+   "added": "2026-12-03"
+  },
+  {
+   "id": "checkers-wings-dollar",
+   "chain": "Checkers",
+   "title": "Classic wings for $1 each",
+   "details": "Classic wings at $1 apiece: 5 for $5, 10 for $10, or 20 for $20.",
+   "price": "$1 each",
+   "price_value": 1,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "in-store",
+    "drive-thru",
+    "app"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Limited time; no end date given.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 2, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+   },
+   "official": "https://www.checkersandrallys.com/",
+   "added": "2026-12-03"
+  },
+  {
+   "id": "biggby-bragel-1-off",
+   "chain": "Biggby Coffee",
+   "title": "$1 off a Bragel or Maple Waffle Sandwich",
+   "details": "Rewards members save $1 on a Bragel or Maple Waffle Sandwich bought with a Peppermint Stick or Snow Mint Mocha latte.",
+   "price": "$1 off",
+   "price_value": null,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "in-store",
+    "app"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "No end date given. Dec. 24 has a separate drink offer.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 2, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+   },
+   "official": "https://www.biggby.com/",
+   "added": "2026-12-03"
+  },
+  {
+   "id": "caltortilla-wednesday-rewards",
+   "chain": "California Tortilla",
+   "title": "Burrito Elito Wednesday rewards",
+   "details": "Members get a different Wednesday perk in December: free taco Dec. 9, free chips and queso Dec. 16, $5 Burrito Bucks Dec. 23, double points Dec. 30.",
+   "price": "Varies",
+   "price_value": null,
+   "start": "2026-12-09",
+   "end": "2026-12-30",
+   "ongoing": true,
+   "how": [
+    "in-store",
+    "online",
+    "app"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Wednesdays only; Burrito Elito membership required.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 2, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+   },
+   "official": "https://californiatortilla.com/",
+   "added": "2026-12-03"
+  },
+  {
+   "id": "captainds-599-full-meal",
+   "chain": "Captain D's",
+   "title": "$5.99 Full Meal Deals",
+   "details": "Full meals for $5.99; two slices of cake are also $5.",
+   "price": "$5.99",
+   "price_value": 5.99,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "in-store",
+    "drive-thru"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Limited time; no end date given.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 2, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+   },
+   "official": "https://www.captainds.com/",
+   "added": "2026-12-03"
+  },
+  {
+   "id": "cicis-999-mix-match",
+   "chain": "Cicis Pizza",
+   "title": "$9.99 Mix & Match meal",
+   "details": "A 7-inch pizza, 5 boneless wings, baked pasta, and a side salad or cheesy garlic bread.",
+   "price": "$9.99",
+   "price_value": 9.99,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "online",
+    "delivery"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Pickup or delivery. No end date given.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 2, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+   },
+   "official": "https://www.cicis.com/",
+   "added": "2026-12-03"
+  },
+  {
+   "id": "smashburger-afternoon-bogo-half",
+   "chain": "Smashburger",
+   "title": "Afternoon buy one, get one half off",
+   "details": "SmashRewards members get a second item half off from 2 to 5 p.m. local time.",
+   "price": "BOGO 50%",
+   "price_value": null,
+   "start": null,
+   "end": "2026-12-31",
+   "ongoing": true,
+   "how": [
+    "in-store",
+    "app"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Daily 2-5 p.m. local; rewards members only.",
+   "source": {
+    "name": "Sporked, Nov 21, 2026",
+    "url": "https://sporked.com/article/every-fast-food-deal-this-week-10/"
+   },
+   "official": "https://smashburger.com/",
+   "added": "2026-12-03"
+  },
+  {
+   "id": "tacobell-1-chalupa-supreme",
+   "chain": "Taco Bell",
+   "title": "$1 Chalupa Supreme",
+   "details": "Rewards members can add a Chalupa Supreme for $1 to an app order of $15 or more.",
+   "price": "$1",
+   "price_value": 1,
+   "start": null,
+   "end": "2026-12-04",
+   "ongoing": false,
+   "how": [
+    "app"
+   ],
+   "app_only": true,
+   "rewards": true,
+   "code": null,
+   "fine_print": "One per member.",
+   "source": {
+    "name": "Sporked, Nov 21, 2026",
+    "url": "https://sporked.com/article/every-fast-food-deal-this-week-10/"
+   },
+   "official": "https://www.tacobell.com/",
+   "added": "2026-12-03"
+  },
+  {
+   "id": "popeyes-12-for-12",
+   "chain": "Popeyes",
+   "title": "12 wings or tenders for $12",
+   "details": "Rewards members get 12 bone-in wings, boneless wings, or tenders for $12.",
+   "price": "$12",
+   "price_value": 12,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "online",
+    "app"
+   ],
+   "app_only": true,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Online or app orders. No end date given.",
+   "source": {
+    "name": "Sporked, Nov 21, 2026",
+    "url": "https://sporked.com/article/every-fast-food-deal-this-week-10/"
+   },
+   "official": "https://www.popeyes.com/",
+   "added": "2026-12-03"
+  },
+  {
+   "id": "pizzahut-big-hut-10",
+   "chain": "Pizza Hut",
+   "title": "$10 Big Hut Deal",
+   "details": "A large three-topping pizza on Hut Crust for $10.",
+   "price": "$10",
+   "price_value": 10,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "online",
+    "app",
+    "in-store",
+    "delivery"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "No end date given; prices may vary by location.",
+   "source": {
+    "name": "Sporked, Nov 21, 2026",
+    "url": "https://sporked.com/article/every-fast-food-deal-this-week-10/"
+   },
+   "official": "https://www.pizzahut.com/",
+   "added": "2026-12-03"
   }
  ]
 }
