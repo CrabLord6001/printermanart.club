@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T15:50:16Z",
+ "updated": "2026-12-03T19:50:13Z",
  "chains": [
   {
    "name": "&pizza",
@@ -4150,6 +4150,32 @@
     "url": "https://www.eatdrinkdeals.com/carvel-ice-cream-coupons/"
    },
    "official": "https://www.carvel.com/join-fudgie-fanatics/",
+   "added": "2026-12-03"
+  },
+  {
+   "id": "greatamerican-new-member-bonus",
+   "chain": "Great American Cookies",
+   "title": "Free treat and $5 off $20 for new rewards members",
+   "details": "New rewards members get a free Cookie Cake slice or small ice cream in store, plus $5 off an online order of $20 or more.",
+   "price": "Free",
+   "price_value": 0,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "in-store",
+    "online",
+    "app"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "For new members of the free rewards program. No end date given.",
+   "source": {
+    "name": "Hip2Save, Dec 2, 2026",
+    "url": "https://hip2save.com/deals/national-cookie-day/"
+   },
+   "official": "https://www.greatamericancookies.com/rewards/",
    "added": "2026-12-03"
   }
  ]
