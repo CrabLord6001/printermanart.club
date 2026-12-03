@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T11:52:08Z",
+ "updated": "2026-12-03T15:50:16Z",
  "chains": [
   {
    "name": "&pizza",
@@ -208,6 +208,16 @@
    "web": "https://carlsjr.com/",
    "types": [
     "Burgers"
+   ]
+  },
+  {
+   "name": "Carvel",
+   "osm": [
+    "Carvel"
+   ],
+   "web": "https://www.carvel.com/",
+   "types": [
+    "Sweets"
    ]
   },
   {
@@ -4039,6 +4049,107 @@
     "url": "https://sporked.com/article/every-fast-food-deal-this-week-10/"
    },
    "official": "https://www.pizzahut.com/",
+   "added": "2026-12-03"
+  },
+  {
+   "id": "schlotzskys-299-small-original",
+   "chain": "Schlotzsky's",
+   "title": "$2.99 Small Original on Dec 3",
+   "details": "A small Original, Cheese, Ham and Cheese, or Turkey Original sandwich costs $2.99 for one day.",
+   "price": "$2.99",
+   "price_value": 2.99,
+   "start": "2026-12-03",
+   "end": "2026-12-03",
+   "ongoing": false,
+   "how": [
+    "in-store",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Not valid on the Deluxe Original, add-ons, catering, or delivery apps. Limit 10 per order.",
+   "source": {
+    "name": "EatDrinkDeals, Nov 22, 2026",
+    "url": "https://www.eatdrinkdeals.com/schlotzskys-deals-and-specials/"
+   },
+   "official": "https://www.schlotzskys.com/offers",
+   "added": "2026-12-03"
+  },
+  {
+   "id": "kfc-go-buckets-349",
+   "chain": "KFC",
+   "title": "Go Buckets from $3.49",
+   "details": "Four nuggets, two wings, or one tender with fries or wedges, in a cup-holder bucket.",
+   "price": "From $3.49",
+   "price_value": 3.49,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "in-store",
+    "drive-thru",
+    "app",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Price and participation vary by location. No end date given.",
+   "source": {
+    "name": "EatDrinkDeals, Dec 1, 2026",
+    "url": "https://www.eatdrinkdeals.com/kfc-coupons-deals-specials/"
+   },
+   "official": "https://www.kfc.com/menu/fried-chicken/nuggets-go-bucket",
+   "added": "2026-12-03"
+  },
+  {
+   "id": "kfc-10-bucket-of-the-day",
+   "chain": "KFC",
+   "title": "$10 Bucket of the Day, Monday to Friday",
+   "details": "A different $10 bucket each weekday, such as 10 wings on Monday or 24 nuggets on Friday.",
+   "price": "$10",
+   "price_value": 10,
+   "start": null,
+   "end": null,
+   "ongoing": true,
+   "how": [
+    "app",
+    "online"
+   ],
+   "app_only": true,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Order on the KFC app or website. Offers vary by location. No end date given.",
+   "source": {
+    "name": "EatDrinkDeals, Dec 1, 2026",
+    "url": "https://www.eatdrinkdeals.com/kfc-coupons-deals-specials/"
+   },
+   "official": "https://www.kfc.com/menu#special-offers",
+   "added": "2026-12-03"
+  },
+  {
+   "id": "carvel-wednesday-bogo-sundae",
+   "chain": "Carvel",
+   "title": "BOGO sundae on Wednesdays",
+   "details": "Carvel Rewards members buy one sundae and get a second one free on Wednesdays.",
+   "price": "BOGO",
+   "price_value": null,
+   "start": null,
+   "end": null,
+   "ongoing": true,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "In-store only, for Carvel Rewards (Fudgie Fanatics) members. No end date given.",
+   "source": {
+    "name": "EatDrinkDeals, Dec 2, 2026",
+    "url": "https://www.eatdrinkdeals.com/carvel-ice-cream-coupons/"
+   },
+   "official": "https://www.carvel.com/join-fudgie-fanatics/",
    "added": "2026-12-03"
   }
  ]
