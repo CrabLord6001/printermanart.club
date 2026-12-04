@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T15:50:16Z",
+ "updated": "2026-12-04T19:49:36Z",
  "chains": [
   {
    "name": "&pizza",
@@ -4313,6 +4313,33 @@
     "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
    },
    "official": "https://www.dunkindonuts.com/",
+   "added": "2026-12-04"
+  },
+  {
+   "id": "arbys-weekend-bogo-sandwich",
+   "chain": "Arby's",
+   "title": "BOGO sandwich for rewards members",
+   "details": "Buy one sandwich, such as a Classic Roast Beef, and get a second one free.",
+   "price": "BOGO",
+   "price_value": null,
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "ongoing": false,
+   "how": [
+    "in-store",
+    "drive-thru",
+    "app",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Arby's Loaded Rewards members only, at participating locations. Excludes the Cheesesteak and limited-time sandwiches. The source gives no per-account limit and does not say which order methods count.",
+   "source": {
+    "name": "Living On The Cheap, Dec 4, 2026",
+    "url": "https://livingonthecheap.com/bogo-buy-one-get-one-free-sandwich-arbys-weekend/"
+   },
+   "official": "https://www.arbys.com/",
    "added": "2026-12-04"
   }
  ]
