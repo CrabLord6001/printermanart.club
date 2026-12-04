@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T19:50:13Z",
+ "updated": "2026-12-04T11:50:47Z",
  "chains": [
   {
    "name": "&pizza",
@@ -1805,30 +1805,6 @@
    "fine_print": "Sub Club members only. Online or app. One per member."
   },
   {
-   "price_value": 29.99,
-   "start": "2026-11-27",
-   "end": "2026-12-03",
-   "ongoing": false,
-   "app_only": false,
-   "rewards": true,
-   "code": null,
-   "official": null,
-   "source": {
-    "name": "The Krazy Coupon Lady, Nov 26, 2026",
-    "url": "https://thekrazycouponlady.com/tips/money/free-food-on-black-friday"
-   },
-   "added": "2026-11-27",
-   "id": "schlotzskys-bogo-pass",
-   "chain": "Schlotzsky's",
-   "title": "BOGO Entree for a Year Pass, $29.99",
-   "details": "Buy the pass in store and get a free select entree with another entree once a week for 52 weeks.",
-   "price": "$29.99",
-   "how": [
-    "in-store"
-   ],
-   "fine_print": "Rewards members. While supplies last. Activate in the app by Jan 31, 2027."
-  },
-  {
    "price_value": 0,
    "start": null,
    "end": "2026-12-04",
@@ -3112,30 +3088,6 @@
    "added": "2026-12-01"
   },
   {
-   "start": "2026-12-03",
-   "end": "2026-12-03",
-   "ongoing": false,
-   "app_only": false,
-   "rewards": true,
-   "code": null,
-   "official": "https://www.cinnabon.com/",
-   "added": "2026-12-02",
-   "id": "cinnabon-125-classic-roll",
-   "chain": "Cinnabon",
-   "title": "$1.25 Classic Roll on Dec 3",
-   "details": "A Classic Roll for $1.25, from noon to 4 PM.",
-   "price": "$1.25",
-   "price_value": 1.25,
-   "how": [
-    "in-store"
-   ],
-   "fine_print": "Cinnabon Rewards members, in store at participating bakeries, noon to 4 PM local time. The source does not print the year next to the date.",
-   "source": {
-    "name": "Sporked, Nov 5, 2026",
-    "url": "https://sporked.com/article/cinnabon-is-bringing-back-a-fan-favorite-holiday-menu-monthly-deals/"
-   }
-  },
-  {
    "start": "2026-12-04",
    "end": "2026-12-18",
    "ongoing": false,
@@ -4052,31 +4004,6 @@
    "added": "2026-12-03"
   },
   {
-   "id": "schlotzskys-299-small-original",
-   "chain": "Schlotzsky's",
-   "title": "$2.99 Small Original on Dec 3",
-   "details": "A small Original, Cheese, Ham and Cheese, or Turkey Original sandwich costs $2.99 for one day.",
-   "price": "$2.99",
-   "price_value": 2.99,
-   "start": "2026-12-03",
-   "end": "2026-12-03",
-   "ongoing": false,
-   "how": [
-    "in-store",
-    "online"
-   ],
-   "app_only": false,
-   "rewards": false,
-   "code": null,
-   "fine_print": "Not valid on the Deluxe Original, add-ons, catering, or delivery apps. Limit 10 per order.",
-   "source": {
-    "name": "EatDrinkDeals, Nov 22, 2026",
-    "url": "https://www.eatdrinkdeals.com/schlotzskys-deals-and-specials/"
-   },
-   "official": "https://www.schlotzskys.com/offers",
-   "added": "2026-12-03"
-  },
-  {
    "id": "kfc-go-buckets-349",
    "chain": "KFC",
    "title": "Go Buckets from $3.49",
@@ -4177,6 +4104,140 @@
    },
    "official": "https://www.greatamericancookies.com/rewards/",
    "added": "2026-12-03"
+  },
+  {
+   "start": "2026-12-04",
+   "end": "2026-12-10",
+   "ongoing": false,
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "added": "2026-12-04",
+   "id": "freddys-bogo-custard-cookies",
+   "chain": "Freddy's",
+   "title": "BOGO Chocolate Chip Custard Cookies",
+   "details": "Rewards members who buy Chocolate Chip Custard Cookies, single or a 4-pack, get the same item free.",
+   "price": "BOGO",
+   "price_value": null,
+   "how": [
+    "in-store",
+    "drive-thru",
+    "app",
+    "online"
+   ],
+   "fine_print": "Freddy's Rewards members only. Good once.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 3, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
+   },
+   "official": "https://www.freddys.com/"
+  },
+  {
+   "start": null,
+   "end": "2026-12-06",
+   "ongoing": false,
+   "app_only": false,
+   "rewards": false,
+   "code": "2MEALS6",
+   "added": "2026-12-04",
+   "id": "ljs-2-classic-meals-6",
+   "chain": "Long John Silver's",
+   "title": "Two Classic Meals for $6 each",
+   "details": "Get two Classic Meals at $6 each with a promo code when you order online or in the app.",
+   "price": "$6 each",
+   "price_value": 6,
+   "how": [
+    "app",
+    "online"
+   ],
+   "fine_print": "Salmon, cod, and drinks are left out.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 3, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
+   },
+   "official": "https://www.ljsilvers.com/"
+  },
+  {
+   "start": null,
+   "end": "2026-12-06",
+   "ongoing": false,
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "added": "2026-12-04",
+   "id": "mod-20-off-daily",
+   "chain": "MOD Pizza",
+   "title": "20% off a regular pizza or salad",
+   "details": "Rewards members get 20% off one regular-size pizza or salad each day.",
+   "price": "20% off",
+   "price_value": null,
+   "how": [
+    "in-store",
+    "app",
+    "online"
+   ],
+   "fine_print": "MOD Rewards members only. One per day.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 3, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
+   },
+   "official": "https://modpizza.com/"
+  },
+  {
+   "start": null,
+   "end": "2026-12-06",
+   "ongoing": false,
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "added": "2026-12-04",
+   "id": "goodtimes-free-large-fries",
+   "chain": "Good Times",
+   "title": "Free large fries with any purchase",
+   "details": "Rewards members get a free large Wild Fries or Crinkle Fries with any purchase.",
+   "price": "Free",
+   "price_value": 0,
+   "how": [
+    "in-store",
+    "drive-thru",
+    "app",
+    "online"
+   ],
+   "areas": [
+    "CO"
+   ],
+   "fine_print": "GT Rewards members only. Once a day. Colorado locations.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 3, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
+   },
+   "official": "https://goodtimesburgers.com/"
+  },
+  {
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "added": "2026-12-04",
+   "id": "insomnia-new-member-2-cookies",
+   "chain": "Insomnia Cookies",
+   "title": "Two free Classic cookies for new rewards members",
+   "details": "New Insomnia Rewards members get two free Classic cookies when they sign up.",
+   "price": "Free",
+   "price_value": 0,
+   "how": [
+    "in-store",
+    "online",
+    "app"
+   ],
+   "fine_print": "For new members of the free rewards program. No end date given.",
+   "source": {
+    "name": "Hip2Save, Dec 2, 2026",
+    "url": "https://hip2save.com/deals/national-cookie-day/"
+   },
+   "official": "https://insomniacookies.com/"
   }
  ]
 }
