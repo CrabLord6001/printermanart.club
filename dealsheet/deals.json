@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T19:49:36Z",
+ "updated": "2026-12-05T11:50:57Z",
  "chains": [
   {
    "name": "&pizza",
@@ -650,6 +650,18 @@
    ]
   },
   {
+   "name": "Honeygrow",
+   "osm": [
+    "Honeygrow",
+    "honeygrow"
+   ],
+   "web": "https://www.honeygrow.com/",
+   "types": [
+    "Asian",
+    "Salads & Smoothies"
+   ]
+  },
+  {
    "name": "Hungry Howie's",
    "osm": [
     "Hungry Howie's",
@@ -1051,6 +1063,16 @@
    ]
   },
   {
+   "name": "Portillo's",
+   "osm": [
+    "Portillo's"
+   ],
+   "web": "https://www.portillos.com/",
+   "types": [
+    "Sandwiches"
+   ]
+  },
+  {
    "name": "Potbelly",
    "osm": [
     "Potbelly"
@@ -1070,6 +1092,16 @@
    "web": "https://www.qdoba.com/",
    "types": [
     "Mexican"
+   ]
+  },
+  {
+   "name": "QuickChek",
+   "osm": [
+    "QuickChek"
+   ],
+   "web": "https://www.quickchek.com/",
+   "types": [
+    "Convenience"
    ]
   },
   {
@@ -1210,6 +1242,16 @@
    ]
   },
   {
+   "name": "Surcheros",
+   "osm": [
+    "Surcheros"
+   ],
+   "web": "https://www.surcheros.com/",
+   "types": [
+    "Mexican"
+   ]
+  },
+  {
    "name": "Taco Bell",
    "osm": [
     "Taco Bell"
@@ -1229,6 +1271,16 @@
    "web": "https://www.tacocabana.com/",
    "types": [
     "Mexican"
+   ]
+  },
+  {
+   "name": "The Coffee Bean & Tea Leaf",
+   "osm": [
+    "The Coffee Bean & Tea Leaf"
+   ],
+   "web": "https://www.coffeebean.com/",
+   "types": [
+    "Coffee & Breakfast"
    ]
   },
   {
@@ -1607,31 +1659,6 @@
    "added": "2026-11-26"
   },
   {
-   "id": "wendys-daves-half",
-   "chain": "Wendy's",
-   "title": "Half off a Dave's Single",
-   "details": "50% off a Dave's Single with any purchase, once a week.",
-   "price": "50% off",
-   "price_value": null,
-   "end": "2026-12-04",
-   "how": [
-    "app",
-    "online"
-   ],
-   "rewards": true,
-   "code": "FOXBIGNOON",
-   "fine_print": "Wendy's Rewards members, once per week, online or app orders with code FOXBIGNOON. Through December 4.",
-   "source": {
-    "name": "Sporked, Nov 7, 2026",
-    "url": "https://sporked.com/article/every-fast-food-deal-this-week-9/"
-   },
-   "start": null,
-   "ongoing": false,
-   "app_only": false,
-   "official": null,
-   "added": "2026-11-26"
-  },
-  {
    "id": "subway-happy-hour",
    "chain": "Subway",
    "title": "Happy Hour: second Footlong half off",
@@ -1803,31 +1830,6 @@
     "online"
    ],
    "fine_print": "Sub Club members only. Online or app. One per member."
-  },
-  {
-   "price_value": 0,
-   "start": null,
-   "end": "2026-12-04",
-   "ongoing": false,
-   "app_only": false,
-   "rewards": false,
-   "code": "FREEDELIVERY",
-   "official": null,
-   "source": {
-    "name": "The Krazy Coupon Lady, Nov 26, 2026",
-    "url": "https://thekrazycouponlady.com/tips/money/free-food-on-black-friday"
-   },
-   "added": "2026-11-27",
-   "id": "rustytaco-free-delivery",
-   "chain": "Rusty Taco",
-   "title": "Free delivery",
-   "details": "Free delivery on online orders.",
-   "price": "Free delivery",
-   "how": [
-    "online",
-    "delivery"
-   ],
-   "fine_print": "Online orders. Start date not given. A Black Friday catering offer (free gallon of tea or lemonade on $200+, code FREEGALLON) also runs."
   },
   {
    "price_value": 0,
@@ -3160,54 +3162,6 @@
    }
   },
   {
-   "start": "2026-12-04",
-   "end": "2026-12-04",
-   "ongoing": false,
-   "app_only": false,
-   "rewards": false,
-   "code": null,
-   "official": "https://insomniacookies.com/",
-   "added": "2026-12-02",
-   "id": "insomnia-cookie-day-meltdown",
-   "chain": "Insomnia Cookies",
-   "title": "Free Classic cookie with a Chocolate Meltdown",
-   "details": "On National Cookie Day, buy the new Chocolate Meltdown cookie and get a Classic cookie free.",
-   "price": "Free",
-   "price_value": 0,
-   "how": [
-    "in-store"
-   ],
-   "fine_print": "Dec 4 only. The source does not say whether online orders count.",
-   "source": {
-    "name": "Hip2Save, Dec 1, 2026",
-    "url": "https://hip2save.com/deals/national-cookie-day/"
-   }
-  },
-  {
-   "start": "2026-12-04",
-   "end": "2026-12-04",
-   "ongoing": false,
-   "app_only": false,
-   "rewards": true,
-   "code": null,
-   "official": "https://www.greatamericancookies.com/",
-   "added": "2026-12-02",
-   "id": "greatamerican-cookie-day",
-   "chain": "Great American Cookies",
-   "title": "Free cookie on National Cookie Day",
-   "details": "A free Original Chocolate Chip or Sugar Cookie.",
-   "price": "Free",
-   "price_value": 0,
-   "how": [
-    "in-store"
-   ],
-   "fine_print": "Rewards members, Dec 4 only. The source does not say how to redeem it.",
-   "source": {
-    "name": "Hip2Save, Dec 1, 2026",
-    "url": "https://hip2save.com/deals/national-cookie-day/"
-   }
-  },
-  {
    "start": null,
    "end": null,
    "ongoing": true,
@@ -3328,30 +3282,6 @@
     "url": "https://www.brandeating.com/2026/12/taco-bell-3-dollar-naked-chicken-chalupa-and-drink-combo.html"
    },
    "official": "https://www.tacobell.com/",
-   "added": "2026-12-02"
-  },
-  {
-   "id": "dq-3-off-10-app",
-   "chain": "Dairy Queen",
-   "title": "$3 off a $10 app order",
-   "details": "Three dollars off an order of $10 or more in the DQ app.",
-   "price": "$3 off",
-   "price_value": null,
-   "start": "2026-12-02",
-   "end": "2026-12-04",
-   "ongoing": false,
-   "how": [
-    "app"
-   ],
-   "app_only": true,
-   "rewards": true,
-   "code": null,
-   "fine_print": "DQ Rewards members only (free to join). Members also get free DQ delivery through Dec 6.",
-   "source": {
-    "name": "Hip2Save, Dec 1, 2026",
-    "url": "https://hip2save.com/deals/national-cookie-day/"
-   },
-   "official": null,
    "added": "2026-12-02"
   },
   {
@@ -3726,31 +3656,6 @@
    "added": "2026-12-02"
   },
   {
-   "id": "subway-cookie-day-free-cookie",
-   "chain": "Subway",
-   "title": "Free cookie on National Cookie Day",
-   "details": "Sub Club members get a free cookie with a purchase on Dec. 4.",
-   "price": "Free",
-   "price_value": 0,
-   "start": "2026-12-04",
-   "end": "2026-12-04",
-   "ongoing": false,
-   "how": [
-    "in-store",
-    "app"
-   ],
-   "app_only": false,
-   "rewards": true,
-   "code": null,
-   "fine_print": "Participating restaurants only. Sub Club is free to join.",
-   "source": {
-    "name": "Hip2Save, Dec 2, 2026",
-    "url": "https://hip2save.com/deals/national-cookie-day/"
-   },
-   "official": "https://www.subway.com/en-us/rewards",
-   "added": "2026-12-03"
-  },
-  {
    "id": "caseys-24-days-rewards",
    "chain": "Casey's",
    "title": "24 Days of Casey's Rewards",
@@ -3925,30 +3830,6 @@
     "url": "https://sporked.com/article/every-fast-food-deal-this-week-10/"
    },
    "official": "https://smashburger.com/",
-   "added": "2026-12-03"
-  },
-  {
-   "id": "tacobell-1-chalupa-supreme",
-   "chain": "Taco Bell",
-   "title": "$1 Chalupa Supreme",
-   "details": "Rewards members can add a Chalupa Supreme for $1 to an app order of $15 or more.",
-   "price": "$1",
-   "price_value": 1,
-   "start": null,
-   "end": "2026-12-04",
-   "ongoing": false,
-   "how": [
-    "app"
-   ],
-   "app_only": true,
-   "rewards": true,
-   "code": null,
-   "fine_print": "One per member.",
-   "source": {
-    "name": "Sporked, Nov 21, 2026",
-    "url": "https://sporked.com/article/every-fast-food-deal-this-week-10/"
-   },
-   "official": "https://www.tacobell.com/",
    "added": "2026-12-03"
   },
   {
@@ -4265,31 +4146,6 @@
    "added": "2026-12-04"
   },
   {
-   "id": "blackrock-first-friday-fuel",
-   "chain": "Black Rock Coffee Bar",
-   "title": "$2 off a large First Friday Fuel",
-   "details": "Get $2 off a large of this month's First Friday Fuel drink on Dec. 4.",
-   "price": "$2 off",
-   "price_value": null,
-   "start": "2026-12-04",
-   "end": "2026-12-04",
-   "ongoing": false,
-   "how": [
-    "in-store",
-    "drive-thru"
-   ],
-   "app_only": false,
-   "rewards": false,
-   "code": null,
-   "fine_print": "One day only, while supplies last.",
-   "source": {
-    "name": "The Krazy Coupon Lady, Dec 4, 2026",
-    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
-   },
-   "official": "https://br.coffee/",
-   "added": "2026-12-04"
-  },
-  {
    "id": "dunkin-playdoh-munchkin-bucket",
    "chain": "Dunkin'",
    "title": "$10.99 Play-Doh Munchkin Bucket",
@@ -4341,6 +4197,708 @@
    },
    "official": "https://www.arbys.com/",
    "added": "2026-12-04"
+  },
+  {
+   "id": "shakeshack-ourtreat-burger",
+   "chain": "Shake Shack",
+   "title": "Free ShackBurger with $10 order",
+   "details": "A free single ShackBurger when you spend $10 or more.",
+   "price": "Free",
+   "price_value": 0,
+   "start": null,
+   "end": "2026-12-07",
+   "ongoing": false,
+   "how": [
+    "app",
+    "online",
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": "OURTREAT",
+   "fine_print": "$10 minimum, one per order. Use code OURTREAT. Through December 7.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 4, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
+   },
+   "official": null,
+   "added": "2026-12-05"
+  },
+  {
+   "id": "potbelly-half-off-shakes",
+   "chain": "Potbelly",
+   "title": "Half off shakes",
+   "details": "Perks members get 50% off a shake, including the Eggnog Shake, with a $5 purchase.",
+   "price": "50% off",
+   "price_value": null,
+   "start": null,
+   "end": "2026-12-31",
+   "ongoing": true,
+   "how": [
+    "app",
+    "online",
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Weekdays after 3 PM and all day weekends. One shake per order. Perks members only.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 4, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
+   },
+   "official": null,
+   "added": "2026-12-05"
+  },
+  {
+   "id": "themelt-free-meltburger",
+   "chain": "The Melt",
+   "title": "Free MeltBurger reward",
+   "details": "Rewards members who buy a MeltBurger get a reward for a free one.",
+   "price": "Free",
+   "price_value": 0,
+   "start": null,
+   "end": "2026-12-14",
+   "ongoing": false,
+   "how": [
+    "app",
+    "online",
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Earn by December 14; the reward is good through January 31, 2027. Worth up to $10.79, one per member.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 4, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
+   },
+   "official": null,
+   "added": "2026-12-05"
+  },
+  {
+   "id": "rubios-daily-surprise",
+   "chain": "Rubio's",
+   "title": "Daily surprise gift",
+   "details": "Rewards members get a surprise reward, such as an entree, tacos, or churros, after a $2 visit.",
+   "price": "Free",
+   "price_value": 0,
+   "start": null,
+   "end": "2026-12-31",
+   "ongoing": true,
+   "how": [
+    "app",
+    "online",
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "One gift per day. Rewards post within 24 hours and expire after 21 days.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 4, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
+   },
+   "official": null,
+   "added": "2026-12-05"
+  },
+  {
+   "id": "rustytaco-free-queso",
+   "chain": "Rusty Taco",
+   "title": "Free queso with $15 online order",
+   "details": "Free queso on online orders of $15 or more.",
+   "price": "Free",
+   "price_value": 0,
+   "start": null,
+   "end": "2026-12-07",
+   "ongoing": false,
+   "how": [
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": "FREEQUESO",
+   "fine_print": "Use code FREEQUESO. Through December 7.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 4, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
+   },
+   "official": null,
+   "added": "2026-12-05"
+  },
+  {
+   "id": "portillos-season-surprises",
+   "chain": "Portillo's",
+   "title": "Perks holiday surprises",
+   "details": "Dated Perks offers: $1 shake with $5 (Dec 10-11), free delivery on $10 online orders (Dec 17-20), and $1 onion rings with $10 (Dec 31-Jan 3).",
+   "price": "$1+",
+   "price_value": null,
+   "start": "2026-12-07",
+   "end": "2027-01-03",
+   "ongoing": false,
+   "how": [
+    "app",
+    "online",
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Perks members only. Each offer runs only on its listed dates. Free delivery is once a day.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 4, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
+   },
+   "official": null,
+   "added": "2026-12-05"
+  },
+  {
+   "id": "portofsubs-12-days",
+   "chain": "Port of Subs",
+   "title": "12 Days of Christmas offers",
+   "details": "A new surprise offer each day, from $1 off up to a free small sub.",
+   "price": "Varies",
+   "price_value": null,
+   "start": "2026-12-13",
+   "end": "2026-12-24",
+   "ongoing": false,
+   "how": [
+    "app",
+    "online",
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Offer changes daily from December 13 to 24. Source does not say if membership is needed.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 4, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
+   },
+   "official": null,
+   "added": "2026-12-05"
+  },
+  {
+   "id": "qdoba-tuesday-double-points",
+   "chain": "Qdoba",
+   "title": "Double points on Tuesdays",
+   "details": "Rewards members earn 2 points per dollar on Tuesdays.",
+   "price": "2x points",
+   "price_value": null,
+   "start": null,
+   "end": "2026-12-29",
+   "ongoing": true,
+   "how": [
+    "app",
+    "online",
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Excludes catering, third-party delivery, gift cards, and alcohol.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 4, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
+   },
+   "official": null,
+   "added": "2026-12-05"
+  },
+  {
+   "id": "qdoba-full-moon-queso",
+   "chain": "Qdoba",
+   "title": "Free queso and chips on Dec 23",
+   "details": "Rewards members get a free medium queso and chips with an entree on the full moon.",
+   "price": "Free",
+   "price_value": 0,
+   "start": "2026-12-23",
+   "end": "2026-12-23",
+   "ongoing": false,
+   "how": [
+    "app",
+    "online",
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "December 23 only, with an entree purchase.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 4, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
+   },
+   "official": null,
+   "added": "2026-12-05"
+  },
+  {
+   "id": "schlotzskys-monday-double-points",
+   "chain": "Schlotzsky's",
+   "title": "Double points on Mondays",
+   "details": "Rewards members earn double points on Mondays with an in-app reward.",
+   "price": "2x points",
+   "price_value": null,
+   "start": null,
+   "end": "2026-12-28",
+   "ongoing": true,
+   "how": [
+    "app",
+    "online",
+    "in-store",
+    "drive-thru"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Once per day. Mondays through December 28.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 4, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
+   },
+   "official": null,
+   "added": "2026-12-05"
+  },
+  {
+   "id": "surcheros-12-days",
+   "chain": "Surcheros",
+   "title": "12 days of app deals",
+   "details": "A different app deal each day, such as a free drink with an entree on Dec 5 and a $7 bowl on Dec 6.",
+   "price": "Varies",
+   "price_value": null,
+   "start": "2026-12-04",
+   "end": "2026-12-12",
+   "ongoing": false,
+   "how": [
+    "app"
+   ],
+   "app_only": true,
+   "rewards": false,
+   "code": null,
+   "fine_print": "One use per member per day. Dec 12 is BOGO half off entrees.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 4, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
+   },
+   "official": null,
+   "added": "2026-12-05"
+  },
+  {
+   "id": "sonic-199-menu",
+   "chain": "Sonic",
+   "title": "$1.99 menu items",
+   "details": "Crispy Tender Wraps, Jr. Bacon Cheeseburger, a soft serve cup, or a small root beer float for $1.99 each.",
+   "price": "$1.99",
+   "price_value": 1.99,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "drive-thru",
+    "app",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "No end date given. Prices may vary by location.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 4, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
+   },
+   "official": null,
+   "added": "2026-12-05"
+  },
+  {
+   "id": "popeyes-2-sandwiches-9",
+   "chain": "Popeyes",
+   "title": "2 chicken sandwiches for $9",
+   "details": "Rewards members can get two chicken sandwiches for $9 in the app.",
+   "price": "$9",
+   "price_value": 9,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "app"
+   ],
+   "app_only": true,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Rewards members, in-app only. No end date given.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 4, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
+   },
+   "official": null,
+   "added": "2026-12-05"
+  },
+  {
+   "id": "justsalad-market-plate",
+   "chain": "Just Salad",
+   "title": "$9.99 Market Plate",
+   "details": "JS Rewards members can get a Market Plate for $9.99.",
+   "price": "$9.99",
+   "price_value": 9.99,
+   "start": null,
+   "end": "2026-12-31",
+   "ongoing": false,
+   "how": [
+    "app",
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "One per person. Rewards members only.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 4, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
+   },
+   "official": null,
+   "added": "2026-12-05"
+  },
+  {
+   "id": "honeygrow-half-honeybar",
+   "chain": "Honeygrow",
+   "title": "Half off a Honeybar",
+   "details": "Rewards members get 50% off a Honeybar with a stir-fry or salad.",
+   "price": "50% off",
+   "price_value": null,
+   "start": null,
+   "end": "2026-12-31",
+   "ongoing": true,
+   "how": [
+    "app",
+    "online",
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Once per day. Rewards members only.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 4, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
+   },
+   "official": null,
+   "added": "2026-12-05"
+  },
+  {
+   "id": "parisbaguette-daily-deals",
+   "chain": "Paris Baguette",
+   "title": "Daily PB Rewards deals",
+   "details": "Daily rewards offers, like a free pastry on Dec 9 and $5 coffee and pastry on Dec 10.",
+   "price": "Varies",
+   "price_value": null,
+   "start": "2026-12-09",
+   "end": "2026-12-20",
+   "ongoing": false,
+   "how": [
+    "app",
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "PB Rewards members only. Offer changes daily.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 4, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
+   },
+   "official": null,
+   "added": "2026-12-05"
+  },
+  {
+   "id": "moes-6-burrito-dec9",
+   "chain": "Moe's Southwest Grill",
+   "title": "$6 burritos and bowls on Dec 9",
+   "details": "Burritos or bowls for $6 for one day.",
+   "price": "$6",
+   "price_value": 6,
+   "start": "2026-12-09",
+   "end": "2026-12-09",
+   "ongoing": false,
+   "how": [
+    "app",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Rewards account needed when ordering online or in the app.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 4, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
+   },
+   "official": null,
+   "added": "2026-12-05"
+  },
+  {
+   "id": "ljs-wednesday-25-off",
+   "chain": "Long John Silver's",
+   "title": "25% off $20 on Wednesdays",
+   "details": "Take 25% off online orders of $20 or more on Wednesdays.",
+   "price": "25% off",
+   "price_value": null,
+   "start": null,
+   "end": null,
+   "ongoing": true,
+   "how": [
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": "WED25",
+   "fine_print": "Use code WED25. No end date given.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 4, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
+   },
+   "official": null,
+   "added": "2026-12-05"
+  },
+  {
+   "id": "freddys-bogo-custard-pints",
+   "chain": "Freddy's",
+   "title": "BOGO custard pints and quarts",
+   "details": "Freddy's Rewards members can buy one pint or quart of frozen custard and get one free.",
+   "price": "BOGO",
+   "price_value": null,
+   "start": "2026-12-18",
+   "end": "2026-12-24",
+   "ongoing": false,
+   "how": [
+    "app",
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Rewards members only. December 18 to 24.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 4, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
+   },
+   "official": null,
+   "added": "2026-12-05"
+  },
+  {
+   "id": "starbucks-for-life-game",
+   "chain": "Starbucks",
+   "title": "Starbucks for Life game",
+   "details": "Rewards members can play up to twice a day for prizes with $2 purchases or free entries.",
+   "price": "Game",
+   "price_value": null,
+   "start": "2026-12-08",
+   "end": "2026-12-21",
+   "ongoing": false,
+   "how": [
+    "app"
+   ],
+   "app_only": true,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Official rules apply. No purchase needed with a free entry.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 4, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
+   },
+   "official": null,
+   "added": "2026-12-05"
+  },
+  {
+   "id": "pizzainn-bogo-doordash",
+   "chain": "Pizza Inn",
+   "title": "BOGO medium pizza on DoorDash",
+   "details": "Buy a medium pizza on DoorDash and get a second free.",
+   "price": "BOGO",
+   "price_value": null,
+   "start": null,
+   "end": "2026-12-06",
+   "ongoing": false,
+   "how": [
+    "delivery"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "DoorDash orders only. Through December 6.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 4, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
+   },
+   "official": null,
+   "added": "2026-12-05"
+  },
+  {
+   "id": "cicis-599-buffet",
+   "chain": "Cicis Pizza",
+   "title": "$5.99 buffet Mondays and Tuesdays",
+   "details": "Rewards members get the unlimited buffet for $5.99 with an in-app coupon.",
+   "price": "$5.99",
+   "price_value": 5.99,
+   "start": null,
+   "end": null,
+   "ongoing": true,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Mondays and Tuesdays. In-app coupon for rewards members. No end date given.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 4, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
+   },
+   "official": null,
+   "added": "2026-12-05"
+  },
+  {
+   "id": "mountainmikes-touchdown-trio",
+   "chain": "Mountain Mike's Pizza",
+   "title": "$29 Touchdown Trio",
+   "details": "A large one-topping pizza and two premium sides for $29.",
+   "price": "$29",
+   "price_value": 29,
+   "start": null,
+   "end": null,
+   "ongoing": true,
+   "how": [
+    "online",
+    "app"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Mondays through Thursdays. Pick it under Hot Deals at checkout. No end date given.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 4, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
+   },
+   "official": null,
+   "added": "2026-12-05"
+  },
+  {
+   "id": "dickeys-catering-10",
+   "chain": "Dickey's Barbecue Pit",
+   "title": "10% off catering",
+   "details": "Ten percent off catering orders of $100 or more.",
+   "price": "10% off",
+   "price_value": null,
+   "start": null,
+   "end": "2026-12-15",
+   "ongoing": false,
+   "how": [
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": "CATER85",
+   "fine_print": "Use code CATER85. Through December 15.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 4, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
+   },
+   "official": null,
+   "added": "2026-12-05"
+  },
+  {
+   "id": "coffeebean-holiday-rewards",
+   "chain": "The Coffee Bean & Tea Leaf",
+   "title": "Daily holiday rewards deals",
+   "details": "Daily rewards offers such as BOGO drinks (Dec 18), two drinks for $10 (Dec 20), and a free drink (Dec 24).",
+   "price": "Varies",
+   "price_value": null,
+   "start": "2026-12-13",
+   "end": "2026-12-25",
+   "ongoing": false,
+   "how": [
+    "app",
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Rewards members only. Offer changes daily.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 4, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
+   },
+   "official": null,
+   "added": "2026-12-05"
+  },
+  {
+   "id": "panda-wok-wednesday",
+   "chain": "Panda Express",
+   "title": "Wok Wednesday prize",
+   "details": "Panda Rewards members play once a week on Wednesdays for a free item or discount.",
+   "price": "Varies",
+   "price_value": null,
+   "start": null,
+   "end": null,
+   "ongoing": true,
+   "how": [
+    "app"
+   ],
+   "app_only": true,
+   "rewards": true,
+   "code": null,
+   "fine_print": "One play per week; redeem the same day. No end date given.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 4, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
+   },
+   "official": null,
+   "added": "2026-12-05"
+  },
+  {
+   "id": "quickchek-31-freebies",
+   "chain": "QuickChek",
+   "title": "31 Days, 31 Freebies",
+   "details": "A different free or $1 item each day in the app, such as a free fountain drink on Dec 17.",
+   "price": "Free",
+   "price_value": 0,
+   "start": null,
+   "end": "2026-12-31",
+   "ongoing": false,
+   "how": [
+    "app",
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "QC Rewards members, one per day.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 4, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
+   },
+   "official": null,
+   "added": "2026-12-05"
+  },
+  {
+   "id": "7eleven-breakfast-deals",
+   "chain": "7-Eleven",
+   "title": "Breakfast deals from $3",
+   "details": "Small coffee with a potato-egg taco for $3, or a breakfast sandwich, hash rounds, and small coffee for $4.",
+   "price": "$3+",
+   "price_value": 3,
+   "start": null,
+   "end": "2027-01-06",
+   "ongoing": false,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Participating stores. Items vary by store (Laredo Taco, Raise the Roost, Speedy Cafe).",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 4, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
+   },
+   "official": null,
+   "added": "2026-12-05"
   }
  ]
 }
