@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T11:50:57Z",
+ "updated": "2026-12-05T15:49:56Z",
  "chains": [
   {
    "name": "&pizza",
@@ -1208,6 +1208,16 @@
    ]
   },
   {
+   "name": "Smoothie King",
+   "osm": [
+    "Smoothie King"
+   ],
+   "web": "https://www.smoothieking.com/",
+   "types": [
+    "Salads & Smoothies"
+   ]
+  },
+  {
    "name": "Sonic",
    "osm": [
     "Sonic",
@@ -1357,6 +1367,17 @@
    "web": "https://whataburger.com/",
    "types": [
     "Burgers"
+   ]
+  },
+  {
+   "name": "Which Wich",
+   "osm": [
+    "Which Wich",
+    "Which Wich?"
+   ],
+   "web": "https://www.whichwich.com/",
+   "types": [
+    "Sandwiches"
    ]
   },
   {
@@ -4899,6 +4920,231 @@
    },
    "official": null,
    "added": "2026-12-05"
+  },
+  {
+   "start": null,
+   "end": "2026-12-06",
+   "ongoing": false,
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "official": "https://www.tijuanaflats.com/",
+   "added": "2026-12-05",
+   "id": "tijuanaflats-bogo-entree",
+   "chain": "Tijuana Flats",
+   "title": "BOGO adult entree for rewards members",
+   "details": "Buy one adult entree and get a second one free.",
+   "price": "BOGO",
+   "price_value": null,
+   "how": [
+    "in-store",
+    "app",
+    "online"
+   ],
+   "fine_print": "Flathead Rewards members only. Start date not given in the source.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 4, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/friday-food-deals"
+   }
+  },
+  {
+   "start": null,
+   "end": "2026-12-06",
+   "ongoing": false,
+   "app_only": false,
+   "rewards": false,
+   "code": "CHEER26",
+   "official": "https://www.tropicalsmoothiecafe.com/",
+   "added": "2026-12-05",
+   "id": "tropical-cheer26-15-off",
+   "chain": "Tropical Smoothie Cafe",
+   "title": "15% off with code CHEER26",
+   "details": "15 percent off an online or app order, up to $15 off.",
+   "price": "15% off",
+   "price_value": null,
+   "how": [
+    "online",
+    "app"
+   ],
+   "fine_print": "Discount capped at $15. Start date not given in the source.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 4, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/friday-food-deals"
+   }
+  },
+  {
+   "start": null,
+   "end": null,
+   "ongoing": true,
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "official": null,
+   "added": "2026-12-05",
+   "id": "smoothieking-friday-upsize",
+   "chain": "Smoothie King",
+   "title": "Free smoothie upsize on Fridays",
+   "details": "Upsize a 20 oz smoothie to 32 oz at no charge on Fridays.",
+   "price": "Free upsize",
+   "price_value": 0,
+   "how": [
+    "in-store",
+    "app"
+   ],
+   "fine_print": "Healthy Rewards members. Scan the app barcode in store. No end date given.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 4, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/friday-food-deals"
+   }
+  },
+  {
+   "start": null,
+   "end": null,
+   "ongoing": true,
+   "app_only": true,
+   "rewards": false,
+   "code": null,
+   "official": null,
+   "added": "2026-12-05",
+   "id": "wendys-free-fry-friday",
+   "chain": "Wendy's",
+   "title": "Free fries on Fridays",
+   "details": "Any size fries free with a purchase of $5 or more on Fridays.",
+   "price": "Free",
+   "price_value": 0,
+   "how": [
+    "app"
+   ],
+   "fine_print": "Fridays only. Check the Offers tab in the Wendy's app; no end date given.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 4, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/friday-food-deals"
+   }
+  },
+  {
+   "start": null,
+   "end": null,
+   "ongoing": true,
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "official": null,
+   "added": "2026-12-05",
+   "id": "whichwich-friday-seafood",
+   "chain": "Which Wich",
+   "title": "Seafood Wich deal on Fridays",
+   "details": "A 7-inch Seafood Wich at a lower price on Fridays.",
+   "price": "From $7",
+   "price_value": 7,
+   "how": [
+    "in-store"
+   ],
+   "fine_print": "Fridays only. Prices vary by location; no end date given.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 4, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/friday-food-deals"
+   }
+  },
+  {
+   "start": "2026-12-05",
+   "end": "2026-12-06",
+   "ongoing": false,
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "official": null,
+   "added": "2026-12-05",
+   "id": "habit-manassas-opening",
+   "chain": "Habit Burger & Grill",
+   "title": "Free food at Manassas, VA grand opening",
+   "details": "Free Charburger, a side or second item, and a drink for early guests at the new Manassas store.",
+   "price": "Free",
+   "price_value": 0,
+   "how": [
+    "in-store"
+   ],
+   "areas": [
+    "VA"
+   ],
+   "fine_print": "8443 Sudley Road, Suite B1. First 200 guests at 11:30 AM and 5 PM each day; reserve through MyHabit. The source also mentions a Dec 7 opening date, so confirm before going.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 4, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/friday-food-deals"
+   }
+  },
+  {
+   "start": null,
+   "end": "2027-01-04",
+   "ongoing": true,
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "official": "https://www.sonicdrivein.com/",
+   "added": "2026-12-05",
+   "id": "sonic-half-price-drinks",
+   "chain": "Sonic",
+   "title": "Half-price drinks and slushes",
+   "details": "Drinks and slushes at half price every day.",
+   "price": "Half off",
+   "price_value": null,
+   "how": [
+    "drive-thru",
+    "app"
+   ],
+   "fine_print": "Daily. The source gives no time-of-day limit or redemption steps; check the app.",
+   "source": {
+    "name": "Slickdeals, Dec 1, 2026",
+    "url": "https://daily.slickdeals.net/food/best-fast-food-deals-this-week/"
+   }
+  },
+  {
+   "start": null,
+   "end": "2027-01-03",
+   "ongoing": false,
+   "app_only": true,
+   "rewards": true,
+   "code": null,
+   "official": null,
+   "added": "2026-12-05",
+   "id": "sonic-rewards-bogo-entree",
+   "chain": "Sonic",
+   "title": "BOGO entree for rewards members",
+   "details": "Buy one select a la carte entree and get one free, once a week.",
+   "price": "BOGO",
+   "price_value": null,
+   "how": [
+    "app"
+   ],
+   "fine_print": "Excludes Sonic Smashers, local favorites, limited-time items, and combos. Some users said the offer did not appear in their app.",
+   "source": {
+    "name": "Slickdeals, Dec 1, 2026",
+    "url": "https://daily.slickdeals.net/food/best-fast-food-deals-this-week/"
+   }
+  },
+  {
+   "start": null,
+   "end": null,
+   "ongoing": true,
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "official": null,
+   "added": "2026-12-05",
+   "id": "sonic-tuesday-half-cheeseburger",
+   "chain": "Sonic",
+   "title": "Half-price cheeseburgers on Tuesday nights",
+   "details": "Cheeseburgers at half price after 5 PM on Tuesdays.",
+   "price": "Half off",
+   "price_value": null,
+   "how": [
+    "drive-thru",
+    "app"
+   ],
+   "fine_print": "Tuesdays after 5 PM. No end date given.",
+   "source": {
+    "name": "Slickdeals, Dec 1, 2026",
+    "url": "https://daily.slickdeals.net/food/best-fast-food-deals-this-week/"
+   }
   }
  ]
 }
