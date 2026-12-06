@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T15:49:56Z",
+ "updated": "2026-12-06T11:51:41Z",
  "chains": [
   {
    "name": "&pizza",
@@ -596,6 +596,15 @@
    ]
   },
   {
+   "name": "Golden Chick",
+   "osm": [
+    "Golden Chick"
+   ],
+   "types": [
+    "Chicken & Wings"
+   ]
+  },
+  {
    "name": "Good Times",
    "osm": [
     "Good Times Burgers & Frozen Custard",
@@ -659,6 +668,15 @@
    "types": [
     "Asian",
     "Salads & Smoothies"
+   ]
+  },
+  {
+   "name": "HTeaO",
+   "osm": [
+    "HTeaO"
+   ],
+   "types": [
+    "Coffee & Breakfast"
    ]
   },
   {
@@ -750,6 +768,15 @@
    ]
   },
   {
+   "name": "Jollibee",
+   "osm": [
+    "Jollibee"
+   ],
+   "types": [
+    "Chicken & Wings"
+   ]
+  },
+  {
    "name": "Just Salad",
    "osm": [
     "Just Salad"
@@ -791,6 +818,15 @@
    "web": "https://www.krystal.com/",
    "types": [
     "Burgers"
+   ]
+  },
+  {
+   "name": "Kwik Trip",
+   "osm": [
+    "Kwik Trip"
+   ],
+   "types": [
+    "Convenience"
    ]
   },
   {
@@ -866,6 +902,15 @@
    "web": "https://www.mcdonalds.com/",
    "types": [
     "Burgers"
+   ]
+  },
+  {
+   "name": "Mo' Bettahs",
+   "osm": [
+    "Mo' Bettahs"
+   ],
+   "types": [
+    "Asian"
    ]
   },
   {
@@ -1281,6 +1326,24 @@
    "web": "https://www.tacocabana.com/",
    "types": [
     "Mexican"
+   ]
+  },
+  {
+   "name": "Taco John's",
+   "osm": [
+    "Taco John's"
+   ],
+   "types": [
+    "Mexican"
+   ]
+  },
+  {
+   "name": "Teriyaki Madness",
+   "osm": [
+    "Teriyaki Madness"
+   ],
+   "types": [
+    "Asian"
    ]
   },
   {
@@ -1976,7 +2039,7 @@
   {
    "price_value": null,
    "start": "2026-12-01",
-   "end": null,
+   "end": "2026-12-12",
    "ongoing": false,
    "how": [
     "app"
@@ -1991,7 +2054,7 @@
    "title": "12 Days of Pollo",
    "details": "A different daily deal for rewards members, such as BOGO burritos and $10 tostadas.",
    "price": "Varies",
-   "fine_print": "Loco Rewards members. The source gives no end date or full daily schedule.",
+   "fine_print": "Loco Rewards members. A Dec 6 roundup lists daily deals through Dec 12, such as $5 off $20 and three tacos for $6.",
    "source": {
     "name": "Nation's Restaurant News, Nov 18, 2026",
     "url": "https://www.nrn.com/quick-service/el-pollo-loco-s-holiday-promotion-includes-coupon-wrapping-paper"
@@ -5145,6 +5208,453 @@
     "name": "Slickdeals, Dec 1, 2026",
     "url": "https://daily.slickdeals.net/food/best-fast-food-deals-this-week/"
    }
+  },
+  {
+   "id": "teriyakimadness-teriyaki-day-bogo",
+   "chain": "Teriyaki Madness",
+   "title": "Free Chicken Teriyaki Bowl on Dec 11",
+   "details": "Buy a regular or large bowl and get a junior or regular Chicken Teriyaki Bowl free.",
+   "price": "Free",
+   "price_value": 0,
+   "start": "2026-12-11",
+   "end": "2026-12-11",
+   "ongoing": false,
+   "how": [
+    "app"
+   ],
+   "app_only": true,
+   "rewards": true,
+   "code": null,
+   "fine_print": "MAD Rewards in-app reward, National Chicken Teriyaki Day only. App orders that day also enter a free-bowls-for-a-year drawing (18+).",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 6, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+   },
+   "official": null,
+   "added": "2026-12-06"
+  },
+  {
+   "id": "teriyakimadness-free-delivery-week",
+   "chain": "Teriyaki Madness",
+   "title": "Free Delivery Week",
+   "details": "No delivery fee for one week.",
+   "price": "Free delivery",
+   "price_value": 0,
+   "start": "2026-12-14",
+   "end": "2026-12-20",
+   "ongoing": false,
+   "how": [
+    "delivery"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "The source does not say how to redeem; check the app or website.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 6, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+   },
+   "official": null,
+   "added": "2026-12-06"
+  },
+  {
+   "id": "teriyakimadness-new-year-20-off",
+   "chain": "Teriyaki Madness",
+   "title": "20% off and double points over New Year's",
+   "details": "Rewards members get 20% off orders plus double points.",
+   "price": "20% off",
+   "price_value": null,
+   "start": "2026-12-30",
+   "end": "2027-01-01",
+   "ongoing": false,
+   "how": [
+    "app",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "MAD Rewards members.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 6, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+   },
+   "official": null,
+   "added": "2026-12-06"
+  },
+  {
+   "id": "tacojohns-big-bold-deals",
+   "chain": "Taco John's",
+   "title": "Big Bold Deals at $3, $5, $7, and $9",
+   "details": "Bundles of tacos, burritos, chips and nacho cheese, and a small drink at four price points.",
+   "price": "$3-$9",
+   "price_value": 3,
+   "start": null,
+   "end": null,
+   "ongoing": true,
+   "how": [
+    "app",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Online or app orders. The source gives no end date.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 6, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+   },
+   "official": null,
+   "added": "2026-12-06"
+  },
+  {
+   "id": "tacobell-2-double-dipping-burritos",
+   "chain": "Taco Bell",
+   "title": "2 Double Dipping Burritos for $5.99",
+   "details": "Two steak or chicken burritos with avocado ranch and cheese.",
+   "price": "$5.99",
+   "price_value": 5.99,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "in-store",
+    "drive-thru",
+    "app"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "The source gives no end date or redemption details.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 6, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+   },
+   "official": null,
+   "added": "2026-12-06"
+  },
+  {
+   "id": "goldenchick-6-golden-deals",
+   "chain": "Golden Chick",
+   "title": "$6 Golden Deals",
+   "details": "Three tenders or two pieces of chicken with sides and a roll for $6.",
+   "price": "$6",
+   "price_value": 6,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "in-store",
+    "drive-thru"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "The source gives no end date.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 6, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+   },
+   "official": null,
+   "added": "2026-12-06"
+  },
+  {
+   "id": "marcos-1299-margherita",
+   "chain": "Marco's Pizza",
+   "title": "Large Margherita Magnifico for $12.99",
+   "details": "A large Margherita Magnifico pizza at a set price with a code.",
+   "price": "$12.99",
+   "price_value": 12.99,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "online",
+    "app"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": "ETRYMARG",
+   "fine_print": "Use code ETRYMARG. The source gives no end date.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 6, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+   },
+   "official": null,
+   "added": "2026-12-06"
+  },
+  {
+   "id": "marcos-899-medium-1-topping",
+   "chain": "Marco's Pizza",
+   "title": "Medium 1-topping pizza for $8.99",
+   "details": "A medium one-topping pizza for $8.99 online.",
+   "price": "$8.99",
+   "price_value": 8.99,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": "EM1T899",
+   "fine_print": "Use code EM1T899 online. The source gives no end date.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 6, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+   },
+   "official": null,
+   "added": "2026-12-06"
+  },
+  {
+   "id": "moes-free-delivery-after-8",
+   "chain": "Moe's Southwest Grill",
+   "title": "Free delivery after 8 PM",
+   "details": "No delivery fee on online or app orders after 8 PM, with no minimum.",
+   "price": "Free delivery",
+   "price_value": 0,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "online",
+    "app",
+    "delivery"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "After 8 PM local time. The source gives no end date.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 6, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+   },
+   "official": null,
+   "added": "2026-12-06"
+  },
+  {
+   "id": "freebirds-holiday-hit-list",
+   "chain": "Freebirds World Burrito",
+   "title": "Holiday Hit List one-day deals",
+   "details": "One-day offers on Dec 9, 15, 17, 22, and 27.",
+   "price": "Varies",
+   "price_value": null,
+   "start": "2026-12-09",
+   "end": "2026-12-27",
+   "ongoing": false,
+   "how": [
+    "in-store",
+    "app",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Each deal is revealed on its day; the source does not list them ahead of time.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 6, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+   },
+   "official": null,
+   "added": "2026-12-06"
+  },
+  {
+   "id": "freddys-bogo-fry-sauce",
+   "chain": "Freddy's",
+   "title": "BOGO fry sauce bottles",
+   "details": "Rewards members buy one Take Home fry sauce and get one free.",
+   "price": "BOGO",
+   "price_value": null,
+   "start": "2026-12-11",
+   "end": "2026-12-17",
+   "ongoing": false,
+   "how": [
+    "in-store",
+    "app"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Freddy's rewards Take Home Deal, Dec 11-17.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 6, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+   },
+   "official": null,
+   "added": "2026-12-06"
+  },
+  {
+   "id": "mobettahs-12-days",
+   "chain": "Mo' Bettahs",
+   "title": "12 Days of Christmas giveaways",
+   "details": "Daily giveaways for rewards members from Dec 12 to Dec 23.",
+   "price": "Varies",
+   "price_value": null,
+   "start": "2026-12-12",
+   "end": "2026-12-23",
+   "ongoing": false,
+   "how": [
+    "app"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Makana Rewards members. The source does not list the daily offers.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 6, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+   },
+   "official": null,
+   "added": "2026-12-06"
+  },
+  {
+   "id": "hteao-2-gallons-12",
+   "chain": "HTeaO",
+   "title": "Two gallons of tea for $12",
+   "details": "Preorder two gallons of tea for $12 and pick them up Dec 23 or 24.",
+   "price": "$12",
+   "price_value": 12,
+   "start": "2026-12-17",
+   "end": "2026-12-22",
+   "ongoing": false,
+   "how": [
+    "in-store",
+    "app"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Preorder Dec 17-22 in store or in the app; pickup Dec 23-24.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 6, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+   },
+   "official": null,
+   "added": "2026-12-06"
+  },
+  {
+   "id": "jollibee-5-off-10-signup",
+   "chain": "Jollibee",
+   "title": "$5 off $10 for new rewards members",
+   "details": "Join Jollibee rewards and get $5 off a $10 purchase.",
+   "price": "$5 off",
+   "price_value": null,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "app"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "New rewards sign-ups. The source gives no end date.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 6, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+   },
+   "official": null,
+   "added": "2026-12-06"
+  },
+  {
+   "id": "carlsjr-family-meal-deals",
+   "chain": "Carl's Jr.",
+   "title": "$19.99 and $24.99 Meal Deals",
+   "details": "Two Double Cheeseburgers, two Spicy Chicken sandwiches, and four small fries for $19.99, or four Famous Stars and two large fries for $24.99.",
+   "price": "$19.99",
+   "price_value": 19.99,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "online",
+    "app"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Online or app orders. The source gives no end date.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 6, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+   },
+   "official": null,
+   "added": "2026-12-06"
+  },
+  {
+   "id": "capriottis-999-duos",
+   "chain": "Capriotti's",
+   "title": "$9.99 Duo deals",
+   "details": "Three Duo combos at $9.99 each.",
+   "price": "$9.99",
+   "price_value": 9.99,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "in-store",
+    "online",
+    "app"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Limited time; the source gives no end date or menu details.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 6, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+   },
+   "official": null,
+   "added": "2026-12-06"
+  },
+  {
+   "id": "kwiktrip-20-pizza-wings",
+   "chain": "Kwik Trip",
+   "title": "$20 pizza and family-size wings",
+   "details": "A Cheese Mountain or Pothole pizza plus family-size wings for $20 when ordered ahead in the app.",
+   "price": "$20",
+   "price_value": 20,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "app"
+   ],
+   "app_only": true,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Kwik Rewards members ordering ahead in the app. The source gives no end date.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 6, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+   },
+   "official": null,
+   "added": "2026-12-06"
+  },
+  {
+   "id": "rubios-taco-tuesday",
+   "chain": "Rubio's",
+   "title": "Taco Tuesday from $2.50",
+   "details": "Original Fish or Classic Chicken Tacos for $2.50 and Fish Taco Especial or Steak Tacos for $3 on Tuesdays.",
+   "price": "$2.50",
+   "price_value": 2.5,
+   "start": null,
+   "end": null,
+   "ongoing": true,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Tuesdays. The source gives no end date or redemption details.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 6, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+   },
+   "official": null,
+   "added": "2026-12-06"
   }
  ]
 }
