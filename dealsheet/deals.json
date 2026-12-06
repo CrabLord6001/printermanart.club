@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T11:51:41Z",
+ "updated": "2026-12-06T19:51:09Z",
  "chains": [
   {
    "name": "&pizza",
@@ -31,6 +31,16 @@
    "web": "https://www.7-eleven.com/",
    "types": [
     "Convenience"
+   ]
+  },
+  {
+   "name": "Andy's Frozen Custard",
+   "osm": [
+    "Andy's Frozen Custard"
+   ],
+   "web": "https://eatandys.com/",
+   "types": [
+    "Sweets"
    ]
   },
   {
@@ -1029,6 +1039,17 @@
    "web": "https://parisbaguette.com/",
    "types": [
     "Coffee & Breakfast"
+   ]
+  },
+  {
+   "name": "Penn Station",
+   "osm": [
+    "Penn Station",
+    "Penn Station East Coast Subs"
+   ],
+   "web": "https://www.penn-station.com/",
+   "types": [
+    "Sandwiches"
    ]
   },
   {
@@ -5652,6 +5673,300 @@
    "source": {
     "name": "The Krazy Coupon Lady, Dec 6, 2026",
     "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+   },
+   "official": null,
+   "added": "2026-12-06"
+  },
+  {
+   "id": "daves-rickmas-meal",
+   "chain": "Dave's Hot Chicken",
+   "title": "Rickmas Meal for $14.99",
+   "details": "A holiday meal bundle priced at $14.99, starting Dec 8.",
+   "price": "$14.99",
+   "price_value": 14.99,
+   "start": "2026-12-08",
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "The source gives no end date or meal contents.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 6, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
+   },
+   "official": null,
+   "added": "2026-12-06"
+  },
+  {
+   "id": "scooters-free-squish-latte-dec8",
+   "chain": "Scooter's Coffee",
+   "title": "Free Last Straw Squish Latte on Dec 8",
+   "details": "A free limited-edition latte with any purchase, starting at 11 AM on Dec 8.",
+   "price": "Free",
+   "price_value": 0,
+   "start": "2026-12-08",
+   "end": "2026-12-08",
+   "ongoing": false,
+   "how": [
+    "in-store",
+    "drive-thru"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "One per order, while supplies last.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 6, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
+   },
+   "official": null,
+   "added": "2026-12-06"
+  },
+  {
+   "id": "qdoba-family-meal-44",
+   "chain": "Qdoba",
+   "title": "Family Meal from $44",
+   "details": "A family meal that feeds 4 to 6, ordered online or in the app.",
+   "price": "From $44",
+   "price_value": 44,
+   "start": null,
+   "end": "2027-02-28",
+   "ongoing": false,
+   "how": [
+    "online",
+    "app"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Online or app orders only.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 6, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
+   },
+   "official": null,
+   "added": "2026-12-06"
+  },
+  {
+   "id": "rustytaco-twogether-25",
+   "chain": "Rusty Taco",
+   "title": "$25 Twogether Combo",
+   "details": "A new combo meant for two people, for $25.",
+   "price": "$25",
+   "price_value": 25,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Limited time. The source gives no end date or combo contents.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 6, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
+   },
+   "official": null,
+   "added": "2026-12-06"
+  },
+  {
+   "id": "tacojohns-feed-your-fiesta",
+   "chain": "Taco John's",
+   "title": "Feed Your Fiesta rewards deals",
+   "details": "TJ Rewards members get Feed Your Fiesta deals from Dec 17 to 19.",
+   "price": "Varies",
+   "price_value": null,
+   "start": "2026-12-17",
+   "end": "2026-12-19",
+   "ongoing": false,
+   "how": [
+    "app"
+   ],
+   "app_only": true,
+   "rewards": true,
+   "code": null,
+   "fine_print": "TJ Rewards members. The source does not list the individual offers.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 6, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
+   },
+   "official": null,
+   "added": "2026-12-06"
+  },
+  {
+   "id": "dunkin-free-tote-dec18",
+   "chain": "Dunkin'",
+   "title": "Free tote with six donuts on Dec 18",
+   "details": "Buy six or more donuts on Dec 18 and get a free tote bag.",
+   "price": "Free",
+   "price_value": 0,
+   "start": "2026-12-18",
+   "end": "2026-12-18",
+   "ongoing": false,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Likely while supplies last; the source gives few details.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 6, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
+   },
+   "official": null,
+   "added": "2026-12-06"
+  },
+  {
+   "id": "nothingbundt-holiday-bonus-points",
+   "chain": "Nothing Bundt Cakes",
+   "title": "Holiday bonus points",
+   "details": "Bundtastic Rewards members earn bonus points in December, up to 1,300 on a third purchase.",
+   "price": "Bonus points",
+   "price_value": null,
+   "start": null,
+   "end": "2026-12-31",
+   "ongoing": false,
+   "how": [
+    "in-store",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Bundtastic Rewards members. Extra point offers run on set dates through Dec 31.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 6, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
+   },
+   "official": null,
+   "added": "2026-12-06"
+  },
+  {
+   "id": "andys-collectible-cup",
+   "chain": "Andy's Frozen Custard",
+   "title": "Free collectible cup with a medium Concrete",
+   "details": "Get a free 20 oz. collectible cup with a medium Concrete or Jackhammer from the holiday menu.",
+   "price": "Free cup",
+   "price_value": 0,
+   "start": null,
+   "end": "2026-12-31",
+   "ongoing": false,
+   "how": [
+    "in-store",
+    "drive-thru"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Holiday menu runs through Dec 31.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 6, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
+   },
+   "official": null,
+   "added": "2026-12-06"
+  },
+  {
+   "id": "portofsubs-5-off-2ft-dessert",
+   "chain": "Port of Subs",
+   "title": "$5 off 2-Foot Desserts",
+   "details": "Save $5 on a 2-Foot Dessert through Dec 31.",
+   "price": "$5 off",
+   "price_value": null,
+   "start": null,
+   "end": "2026-12-31",
+   "ongoing": false,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "The source gives few redemption details.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 6, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
+   },
+   "official": null,
+   "added": "2026-12-06"
+  },
+  {
+   "id": "cowboychicken-tender-tuesday-30",
+   "chain": "Cowboy Chicken",
+   "title": "$30 Tender Tuesdays meal",
+   "details": "A $30 tender meal on Tuesdays after 4 PM in December.",
+   "price": "$30",
+   "price_value": 30,
+   "start": null,
+   "end": "2026-12-29",
+   "ongoing": true,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Tuesdays after 4 PM during December.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 6, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
+   },
+   "official": null,
+   "added": "2026-12-06"
+  },
+  {
+   "id": "pennstation-bengals-free-sub",
+   "chain": "Penn Station",
+   "title": "Free small sub after Bengals games",
+   "details": "Code BENGALS26 gets a free small sub or half sandwich on Tuesdays after Bengals games.",
+   "price": "Free",
+   "price_value": 0,
+   "start": null,
+   "end": null,
+   "ongoing": true,
+   "how": [
+    "online",
+    "app"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": "BENGALS26",
+   "fine_print": "Runs through the 2026-27 NFL season. The source gives no exact end date.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 6, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
+   },
+   "official": null,
+   "added": "2026-12-06"
+  },
+  {
+   "id": "freddys-gift-card-bonus",
+   "chain": "Freddy's",
+   "title": "$5 bonus card with a $25 gift card",
+   "details": "Buy a $25 gift card and get a $5 bonus card.",
+   "price": "$5 bonus",
+   "price_value": null,
+   "start": null,
+   "end": "2026-12-31",
+   "ongoing": false,
+   "how": [
+    "in-store",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "While supplies last. The bonus card expires Feb 23, 2027.",
+   "source": {
+    "name": "Sporked, Dec 3, 2026",
+    "url": "https://sporked.com/?p=86482"
    },
    "official": null,
    "added": "2026-12-06"
