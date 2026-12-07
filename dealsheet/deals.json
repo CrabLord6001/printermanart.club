@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T19:51:09Z",
+ "updated": "2026-12-07T11:51:41Z",
  "chains": [
   {
    "name": "&pizza",
@@ -687,6 +687,15 @@
    ],
    "types": [
     "Coffee & Breakfast"
+   ]
+  },
+  {
+   "name": "Huey Magoo's",
+   "osm": [
+    "Huey Magoo's"
+   ],
+   "types": [
+    "Chicken & Wings"
    ]
   },
   {
@@ -1887,56 +1896,6 @@
    "added": "2026-11-26"
   },
   {
-   "id": "pokeworks-half-points",
-   "chain": "Pokeworks",
-   "title": "Rewards at half the points",
-   "details": "Rewards in the marketplace cost half the usual points.",
-   "price": "Half points",
-   "price_value": null,
-   "start": "2026-11-27",
-   "end": "2026-12-06",
-   "ongoing": false,
-   "how": [
-    "in-store",
-    "online"
-   ],
-   "app_only": false,
-   "rewards": true,
-   "code": null,
-   "fine_print": "Rewards members only.",
-   "source": {
-    "name": "The Krazy Coupon Lady, Nov 25, 2026",
-    "url": "https://thekrazycouponlady.com/tips/money/free-food-on-black-friday"
-   },
-   "official": "https://pokeworks.com/",
-   "added": "2026-11-26"
-  },
-  {
-   "price_value": 22,
-   "start": "2026-11-27",
-   "end": "2026-12-06",
-   "ongoing": false,
-   "app_only": false,
-   "rewards": true,
-   "code": null,
-   "official": null,
-   "source": {
-    "name": "The Krazy Coupon Lady, Nov 26, 2026",
-    "url": "https://thekrazycouponlady.com/tips/money/free-food-on-black-friday"
-   },
-   "added": "2026-11-27",
-   "id": "subway-bf-bundle",
-   "chain": "Subway",
-   "title": "$22 Black Friday Bundle",
-   "details": "Two Footlongs, two 20 oz fountain drinks, and six cookies for $22.",
-   "price": "$22",
-   "how": [
-    "app",
-    "online"
-   ],
-   "fine_print": "Sub Club members only. Online or app. One per member."
-  },
-  {
    "price_value": 0,
    "start": null,
    "end": "2026-12-31",
@@ -2257,30 +2216,6 @@
    "added": "2026-11-29"
   },
   {
-   "id": "dq-members-week",
-   "chain": "Dairy Queen",
-   "title": "DQ Rewards Members Week",
-   "details": "A new surprise offer each day in the DQ app.",
-   "price": "Varies",
-   "price_value": null,
-   "start": "2026-11-30",
-   "end": "2026-12-06",
-   "how": [
-    "app"
-   ],
-   "app_only": true,
-   "rewards": true,
-   "code": null,
-   "fine_print": "DQ Rewards members only. Offers change daily.",
-   "source": {
-    "name": "The Krazy Coupon Lady, Nov 29, 2026",
-    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
-   },
-   "ongoing": false,
-   "official": null,
-   "added": "2026-11-29"
-  },
-  {
    "id": "cornerbakery-choose-2",
    "chain": "Corner Bakery Cafe",
    "title": "Choose 2 meal for $8.99",
@@ -2420,31 +2355,6 @@
    "rewards": false,
    "code": null,
    "fine_print": "Must be added to a pizza order.",
-   "source": {
-    "name": "The Krazy Coupon Lady, Nov 29, 2026",
-    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
-   },
-   "ongoing": false,
-   "official": null,
-   "added": "2026-11-29"
-  },
-  {
-   "id": "lees-prize-wheel",
-   "chain": "Lee's Famous Recipe Chicken",
-   "title": "60th anniversary prize wheel",
-   "details": "Spin once a day on the website or app for an instant prize.",
-   "price": "Free",
-   "price_value": 0,
-   "start": null,
-   "end": "2026-12-06",
-   "how": [
-    "online",
-    "app"
-   ],
-   "app_only": false,
-   "rewards": false,
-   "code": null,
-   "fine_print": "No purchase needed to spin. Redeem prizes within three days.",
    "source": {
     "name": "The Krazy Coupon Lady, Nov 29, 2026",
     "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
@@ -4120,87 +4030,6 @@
   },
   {
    "start": null,
-   "end": "2026-12-06",
-   "ongoing": false,
-   "app_only": false,
-   "rewards": false,
-   "code": "2MEALS6",
-   "added": "2026-12-04",
-   "id": "ljs-2-classic-meals-6",
-   "chain": "Long John Silver's",
-   "title": "Two Classic Meals for $6 each",
-   "details": "Get two Classic Meals at $6 each with a promo code when you order online or in the app.",
-   "price": "$6 each",
-   "price_value": 6,
-   "how": [
-    "app",
-    "online"
-   ],
-   "fine_print": "Salmon, cod, and drinks are left out.",
-   "source": {
-    "name": "The Krazy Coupon Lady, Dec 3, 2026",
-    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
-   },
-   "official": "https://www.ljsilvers.com/"
-  },
-  {
-   "start": null,
-   "end": "2026-12-06",
-   "ongoing": false,
-   "app_only": false,
-   "rewards": true,
-   "code": null,
-   "added": "2026-12-04",
-   "id": "mod-20-off-daily",
-   "chain": "MOD Pizza",
-   "title": "20% off a regular pizza or salad",
-   "details": "Rewards members get 20% off one regular-size pizza or salad each day.",
-   "price": "20% off",
-   "price_value": null,
-   "how": [
-    "in-store",
-    "app",
-    "online"
-   ],
-   "fine_print": "MOD Rewards members only. One per day.",
-   "source": {
-    "name": "The Krazy Coupon Lady, Dec 3, 2026",
-    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
-   },
-   "official": "https://modpizza.com/"
-  },
-  {
-   "start": null,
-   "end": "2026-12-06",
-   "ongoing": false,
-   "app_only": false,
-   "rewards": true,
-   "code": null,
-   "added": "2026-12-04",
-   "id": "goodtimes-free-large-fries",
-   "chain": "Good Times",
-   "title": "Free large fries with any purchase",
-   "details": "Rewards members get a free large Wild Fries or Crinkle Fries with any purchase.",
-   "price": "Free",
-   "price_value": 0,
-   "how": [
-    "in-store",
-    "drive-thru",
-    "app",
-    "online"
-   ],
-   "areas": [
-    "CO"
-   ],
-   "fine_print": "GT Rewards members only. Once a day. Colorado locations.",
-   "source": {
-    "name": "The Krazy Coupon Lady, Dec 3, 2026",
-    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
-   },
-   "official": "https://goodtimesburgers.com/"
-  },
-  {
-   "start": null,
    "end": null,
    "ongoing": false,
    "app_only": false,
@@ -4274,33 +4103,6 @@
     "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
    },
    "official": "https://www.dunkindonuts.com/",
-   "added": "2026-12-04"
-  },
-  {
-   "id": "arbys-weekend-bogo-sandwich",
-   "chain": "Arby's",
-   "title": "BOGO sandwich for rewards members",
-   "details": "Buy one sandwich, such as a Classic Roast Beef, and get a second one free.",
-   "price": "BOGO",
-   "price_value": null,
-   "start": "2026-12-03",
-   "end": "2026-12-06",
-   "ongoing": false,
-   "how": [
-    "in-store",
-    "drive-thru",
-    "app",
-    "online"
-   ],
-   "app_only": false,
-   "rewards": true,
-   "code": null,
-   "fine_print": "Arby's Loaded Rewards members only, at participating locations. Excludes the Cheesesteak and limited-time sandwiches. The source gives no per-account limit and does not say which order methods count.",
-   "source": {
-    "name": "Living On The Cheap, Dec 4, 2026",
-    "url": "https://livingonthecheap.com/bogo-buy-one-get-one-free-sandwich-arbys-weekend/"
-   },
-   "official": "https://www.arbys.com/",
    "added": "2026-12-04"
   },
   {
@@ -4811,30 +4613,6 @@
    "added": "2026-12-05"
   },
   {
-   "id": "pizzainn-bogo-doordash",
-   "chain": "Pizza Inn",
-   "title": "BOGO medium pizza on DoorDash",
-   "details": "Buy a medium pizza on DoorDash and get a second free.",
-   "price": "BOGO",
-   "price_value": null,
-   "start": null,
-   "end": "2026-12-06",
-   "ongoing": false,
-   "how": [
-    "delivery"
-   ],
-   "app_only": false,
-   "rewards": false,
-   "code": null,
-   "fine_print": "DoorDash orders only. Through December 6.",
-   "source": {
-    "name": "The Krazy Coupon Lady, Dec 4, 2026",
-    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
-   },
-   "official": null,
-   "added": "2026-12-05"
-  },
-  {
    "id": "cicis-599-buffet",
    "chain": "Cicis Pizza",
    "title": "$5.99 buffet Mondays and Tuesdays",
@@ -5007,57 +4785,6 @@
   },
   {
    "start": null,
-   "end": "2026-12-06",
-   "ongoing": false,
-   "app_only": false,
-   "rewards": true,
-   "code": null,
-   "official": "https://www.tijuanaflats.com/",
-   "added": "2026-12-05",
-   "id": "tijuanaflats-bogo-entree",
-   "chain": "Tijuana Flats",
-   "title": "BOGO adult entree for rewards members",
-   "details": "Buy one adult entree and get a second one free.",
-   "price": "BOGO",
-   "price_value": null,
-   "how": [
-    "in-store",
-    "app",
-    "online"
-   ],
-   "fine_print": "Flathead Rewards members only. Start date not given in the source.",
-   "source": {
-    "name": "The Krazy Coupon Lady, Dec 4, 2026",
-    "url": "https://thekrazycouponlady.com/tips/money/friday-food-deals"
-   }
-  },
-  {
-   "start": null,
-   "end": "2026-12-06",
-   "ongoing": false,
-   "app_only": false,
-   "rewards": false,
-   "code": "CHEER26",
-   "official": "https://www.tropicalsmoothiecafe.com/",
-   "added": "2026-12-05",
-   "id": "tropical-cheer26-15-off",
-   "chain": "Tropical Smoothie Cafe",
-   "title": "15% off with code CHEER26",
-   "details": "15 percent off an online or app order, up to $15 off.",
-   "price": "15% off",
-   "price_value": null,
-   "how": [
-    "online",
-    "app"
-   ],
-   "fine_print": "Discount capped at $15. Start date not given in the source.",
-   "source": {
-    "name": "The Krazy Coupon Lady, Dec 4, 2026",
-    "url": "https://thekrazycouponlady.com/tips/money/friday-food-deals"
-   }
-  },
-  {
-   "start": null,
    "end": null,
    "ongoing": true,
    "app_only": false,
@@ -5124,33 +4851,6 @@
     "in-store"
    ],
    "fine_print": "Fridays only. Prices vary by location; no end date given.",
-   "source": {
-    "name": "The Krazy Coupon Lady, Dec 4, 2026",
-    "url": "https://thekrazycouponlady.com/tips/money/friday-food-deals"
-   }
-  },
-  {
-   "start": "2026-12-05",
-   "end": "2026-12-06",
-   "ongoing": false,
-   "app_only": false,
-   "rewards": true,
-   "code": null,
-   "official": null,
-   "added": "2026-12-05",
-   "id": "habit-manassas-opening",
-   "chain": "Habit Burger & Grill",
-   "title": "Free food at Manassas, VA grand opening",
-   "details": "Free Charburger, a side or second item, and a drink for early guests at the new Manassas store.",
-   "price": "Free",
-   "price_value": 0,
-   "how": [
-    "in-store"
-   ],
-   "areas": [
-    "VA"
-   ],
-   "fine_print": "8443 Sudley Road, Suite B1. First 200 guests at 11:30 AM and 5 PM each day; reserve through MyHabit. The source also mentions a Dec 7 opening date, so confirm before going.",
    "source": {
     "name": "The Krazy Coupon Lady, Dec 4, 2026",
     "url": "https://thekrazycouponlady.com/tips/money/friday-food-deals"
@@ -5970,6 +5670,749 @@
    },
    "official": null,
    "added": "2026-12-06"
+  },
+  {
+   "id": "chickensaladchick-cozy-free-small",
+   "chain": "Chicken Salad Chick",
+   "title": "Free Small Quick Chick on Dec 12 and 19",
+   "details": "Buy a Large Quick Chick and get a Small Quick Chick free on Dec 12 or Dec 19.",
+   "price": "Free",
+   "price_value": 0,
+   "start": "2026-12-12",
+   "end": "2026-12-19",
+   "ongoing": false,
+   "how": [
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": "COZY",
+   "fine_print": "Use code COZY. One per order.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 7, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
+   },
+   "official": null,
+   "added": "2026-12-07"
+  },
+  {
+   "id": "captainds-2-cake-slices-5",
+   "chain": "Captain D's",
+   "title": "Two cake slices for $5",
+   "details": "Two slices of chocolate cake or New York cheesecake for $5.",
+   "price": "$5",
+   "price_value": 5,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "The source gives no end date.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 7, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
+   },
+   "official": null,
+   "added": "2026-12-07"
+  },
+  {
+   "id": "dq-699-chicken-strip-basket",
+   "chain": "Dairy Queen",
+   "title": "$6.99 Chicken Strip Basket",
+   "details": "Four chicken strips with fries, a drink, and a dipping sauce for $6.99.",
+   "price": "$6.99",
+   "price_value": 6.99,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "in-store",
+    "drive-thru"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Prices may vary by location. The source gives no end date.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 7, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
+   },
+   "official": null,
+   "added": "2026-12-07"
+  },
+  {
+   "id": "dickeys-10-off-55",
+   "chain": "Dickey's Barbecue Pit",
+   "title": "$10 off a $55 order",
+   "details": "Take $10 off an order of $55 or more with a promo code.",
+   "price": "$10 off",
+   "price_value": null,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": "SMOKIN85",
+   "fine_print": "Use code SMOKIN85. The source gives no end date.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 7, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
+   },
+   "official": null,
+   "added": "2026-12-07"
+  },
+  {
+   "id": "elpolloloco-monday-chatacoffee",
+   "chain": "El Pollo Loco",
+   "title": "$2 ChataCoffee on Mondays",
+   "details": "Rewards members get a ChataCoffee for $2 with an $11.99 purchase on Mondays.",
+   "price": "$2",
+   "price_value": 2,
+   "start": null,
+   "end": null,
+   "ongoing": true,
+   "how": [
+    "in-store",
+    "app",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Scan your Loco Rewards QR code. The source gives no end date.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 7, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
+   },
+   "official": null,
+   "added": "2026-12-07"
+  },
+  {
+   "id": "freebirds-10-monster-after-5",
+   "chain": "Freebirds World Burrito",
+   "title": "$10 Monster burrito or bowl after 5 PM",
+   "details": "A Monster burrito or bowl for $10 every day from 5 PM to close.",
+   "price": "$10",
+   "price_value": 10,
+   "start": null,
+   "end": null,
+   "ongoing": true,
+   "how": [
+    "in-store",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "The source gives no end date.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 7, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
+   },
+   "official": null,
+   "added": "2026-12-07"
+  },
+  {
+   "id": "freebirds-tuesday-combo",
+   "chain": "Freebirds World Burrito",
+   "title": "Tuesday Combo Meal for $8",
+   "details": "A combo meal on Tuesdays for $8 for rewards members, or $9.99 for everyone else.",
+   "price": "$8",
+   "price_value": 8,
+   "start": null,
+   "end": null,
+   "ongoing": true,
+   "how": [
+    "in-store",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "$8 price is for rewards members. The source gives no end date.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 7, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
+   },
+   "official": null,
+   "added": "2026-12-07"
+  },
+  {
+   "id": "freebirds-afternoon-1-drinks",
+   "chain": "Freebirds World Burrito",
+   "title": "$1 large drinks, 2 to 5 PM",
+   "details": "Large drinks for $1 and half off chips and dip on weekday afternoons.",
+   "price": "$1",
+   "price_value": 1,
+   "start": null,
+   "end": null,
+   "ongoing": true,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Monday to Friday, 2 to 5 PM, in store. The source gives no end date.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 7, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
+   },
+   "official": null,
+   "added": "2026-12-07"
+  },
+  {
+   "id": "fruttabowls-monday-699",
+   "chain": "Frutta Bowls",
+   "title": "$6.99 build-your-own bowl on Mondays",
+   "details": "Build your own bowl for $6.99 on Mondays.",
+   "price": "$6.99",
+   "price_value": 6.99,
+   "start": null,
+   "end": null,
+   "ongoing": true,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "The source gives no end date.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 7, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
+   },
+   "official": null,
+   "added": "2026-12-07"
+  },
+  {
+   "id": "goldenchick-1499-bundles",
+   "chain": "Golden Chick",
+   "title": "$14.99 chicken bundles",
+   "details": "10 tenders or 15 Wicked Wings with rolls and sauces for $14.99.",
+   "price": "$14.99",
+   "price_value": 14.99,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "The source gives no end date.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 7, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
+   },
+   "official": null,
+   "added": "2026-12-07"
+  },
+  {
+   "id": "habit-5-wraps",
+   "chain": "Habit Burger & Grill",
+   "title": "$5 Gotta Habit Wraps",
+   "details": "BBQ Chicken, Chicken Caesar, or Avocado Ranch wraps for $5.",
+   "price": "$5",
+   "price_value": 5,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "in-store",
+    "app",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Limited time. The source gives no end date.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 7, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
+   },
+   "official": null,
+   "added": "2026-12-07"
+  },
+  {
+   "id": "hueymagoos-feast-for-six",
+   "chain": "Huey Magoo's",
+   "title": "Feast for Six for $39.99",
+   "details": "Tenders, Tender Bites, dips, sides, and Texas toast for six people for $39.99.",
+   "price": "$39.99",
+   "price_value": 39.99,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "The source gives no end date. A Family Four Pack is $29.99.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 7, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
+   },
+   "official": null,
+   "added": "2026-12-07"
+  },
+  {
+   "id": "jitb-avengers-dipping-box",
+   "chain": "Jack in the Box",
+   "title": "$14 Avengers Dipping Box",
+   "details": "Popcorn chicken, tacos, mozzarella sticks, fries, and a drink for $14, with a collectible magnet.",
+   "price": "$14",
+   "price_value": 14,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "in-store",
+    "drive-thru"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Limited time, while supplies last. The source gives no end date.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 7, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
+   },
+   "official": null,
+   "added": "2026-12-07"
+  },
+  {
+   "id": "jimmyjohns-christmas-vacation-feast",
+   "chain": "Jimmy John's",
+   "title": "$16.99 Christmas Vacation Feast",
+   "details": "A sandwich, chips, a cookie, and a collectible dickie for $16.99.",
+   "price": "$16.99",
+   "price_value": 16.99,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "in-store",
+    "app",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Limited time, while supplies last. The source gives no end date.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 7, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
+   },
+   "official": null,
+   "added": "2026-12-07"
+  },
+  {
+   "id": "kfc-12th-spice-meal",
+   "chain": "KFC",
+   "title": "12th Spice Meal from $10.39",
+   "details": "Tenders, fries, pastry bites, and a drink with a collectible cup, from $10.39.",
+   "price": "From $10.39",
+   "price_value": 10.39,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "in-store",
+    "drive-thru"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Limited time. Prices vary by location. The source gives no end date.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 7, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
+   },
+   "official": null,
+   "added": "2026-12-07"
+  },
+  {
+   "id": "krystal-sunday-99c-kids",
+   "chain": "Krystal",
+   "title": "99-cent kids' meal on Sundays",
+   "details": "A kids' meal for 99 cents with a regular combo on Sundays.",
+   "price": "$0.99",
+   "price_value": 0.99,
+   "start": null,
+   "end": null,
+   "ongoing": true,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "In store only. The source gives no end date.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 7, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
+   },
+   "official": null,
+   "added": "2026-12-07"
+  },
+  {
+   "id": "krystal-4-breakfast-bundle",
+   "chain": "Krystal",
+   "title": "$4 breakfast bundle",
+   "details": "A biscuit, small tots, and a small coffee for $4 through December.",
+   "price": "$4",
+   "price_value": 4,
+   "start": null,
+   "end": "2026-12-31",
+   "ongoing": false,
+   "how": [
+    "in-store",
+    "drive-thru"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Runs all of December.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 7, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
+   },
+   "official": null,
+   "added": "2026-12-07"
+  },
+  {
+   "id": "krystal-599-country-fried-meal",
+   "chain": "Krystal",
+   "title": "$5.99 Country Fried Krystal meal",
+   "details": "A Country Fried Krystal with fries and a drink for $5.99.",
+   "price": "$5.99",
+   "price_value": 5.99,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "in-store",
+    "drive-thru"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "The source gives no end date.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 7, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
+   },
+   "official": null,
+   "added": "2026-12-07"
+  },
+  {
+   "id": "lees-the-box-1966",
+   "chain": "Lee's Famous Recipe Chicken",
+   "title": "The Box: 10 pieces for $19.66",
+   "details": "Ten pieces of chicken for $19.66.",
+   "price": "$19.66",
+   "price_value": 19.66,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "in-store",
+    "app",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "The source gives no end date.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 7, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
+   },
+   "official": null,
+   "added": "2026-12-07"
+  },
+  {
+   "id": "mcd-5-mcmuffin-8-bigmac",
+   "chain": "McDonald's",
+   "title": "$5 Sausage McMuffin meal and $8 Big Mac meal",
+   "details": "A Sausage McMuffin with Egg meal for $5 or a Big Mac meal for $8.",
+   "price": "$5",
+   "price_value": 5,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "in-store",
+    "drive-thru"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Select locations only. The source gives no end date.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 7, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
+   },
+   "official": null,
+   "added": "2026-12-07"
+  },
+  {
+   "id": "moes-995-value-meal",
+   "chain": "Moe's Southwest Grill",
+   "title": "$9.95 Value Meal",
+   "details": "A junior burrito, two tacos, or two dippers with queso, chips, salsa, and a drink for $9.95.",
+   "price": "$9.95",
+   "price_value": 9.95,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "in-store",
+    "app",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "The source gives no end date.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 7, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
+   },
+   "official": null,
+   "added": "2026-12-07"
+  },
+  {
+   "id": "noodles-new-member-entree",
+   "chain": "Noodles & Company",
+   "title": "Free entree for new rewards members",
+   "details": "Join Noodles Rewards and get a free regular entree after your first $10 purchase.",
+   "price": "Free",
+   "price_value": 0,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "app",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "New Noodles Rewards members only. The source gives no end date.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 7, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
+   },
+   "official": null,
+   "added": "2026-12-07"
+  },
+  {
+   "id": "panera-499-mix-match",
+   "chain": "Panera Bread",
+   "title": "$4.99 Mix & Match items",
+   "details": "Half-portion menu items for $4.99 each.",
+   "price": "$4.99",
+   "price_value": 4.99,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "in-store",
+    "app",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Up to 10 items, one side per order. The source gives no end date.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 7, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
+   },
+   "official": null,
+   "added": "2026-12-07"
+  },
+  {
+   "id": "papajohns-works-1099",
+   "chain": "Papa Johns",
+   "title": "The Works from $10.99",
+   "details": "A medium The Works pizza for $10.99 or a large for $13.99.",
+   "price": "$10.99",
+   "price_value": 10.99,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "online",
+    "delivery"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Limited time. The source gives no end date.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 7, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
+   },
+   "official": null,
+   "added": "2026-12-07"
+  },
+  {
+   "id": "papajohns-999-sandwich-meal",
+   "chain": "Papa Johns",
+   "title": "$9.99 sandwich meal",
+   "details": "An oven-toasted sandwich and a 20 oz. Pepsi for $9.99.",
+   "price": "$9.99",
+   "price_value": 9.99,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "online",
+    "delivery"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "The source gives no end date.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 7, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
+   },
+   "official": null,
+   "added": "2026-12-07"
+  },
+  {
+   "id": "campero-999-meal",
+   "chain": "Pollo Campero",
+   "title": "$9.99 meal deal",
+   "details": "Three pieces of dark meat or a sandwich with fries and a drink for $9.99.",
+   "price": "$9.99",
+   "price_value": 9.99,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "In store only; mention the deal at checkout. An 8-piece version is $19.99. The source gives no end date.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 7, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
+   },
+   "official": null,
+   "added": "2026-12-07"
+  },
+  {
+   "id": "campero-12-box",
+   "chain": "Pollo Campero",
+   "title": "$12 Campero Box",
+   "details": "Three pieces of dark meat, four nuggets, fries, and a drink for $12.",
+   "price": "$12",
+   "price_value": 12,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Limited time. The source gives no end date.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 7, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
+   },
+   "official": null,
+   "added": "2026-12-07"
+  },
+  {
+   "id": "kwiktrip-holiday-haul",
+   "chain": "Kwik Trip",
+   "title": "Holiday Haul daily freebies",
+   "details": "A different free item each day from Dec 7 to 12, such as a Celsius or Gatorade.",
+   "price": "Free",
+   "price_value": 0,
+   "start": "2026-12-07",
+   "end": "2026-12-12",
+   "ongoing": false,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Kwik Rewards members, in-store purchase.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 7, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
+   },
+   "official": null,
+   "added": "2026-12-07"
+  },
+  {
+   "id": "quickchek-99c-add-on",
+   "chain": "QuickChek",
+   "title": "99-cent drink, side, or sweet add-on",
+   "details": "Add a coffee or fountain drink, fries, or a two-pack of cookies for 99 cents with a sub, wrap, or breakfast sandwich.",
+   "price": "$0.99",
+   "price_value": 0.99,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "QC Rewards members. The source gives no end date.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 7, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
+   },
+   "official": null,
+   "added": "2026-12-07"
+  },
+  {
+   "id": "quickchek-free-coffee-1",
+   "chain": "QuickChek",
+   "title": "Free coffee with a $1 purchase",
+   "details": "Any size hot or iced self-serve coffee free with a $1 purchase.",
+   "price": "Free",
+   "price_value": 0,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "QC Rewards members; the discount applies at the register. The source gives no end date.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 7, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
+   },
+   "official": null,
+   "added": "2026-12-07"
   }
  ]
 }
