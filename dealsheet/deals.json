@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T15:51:11Z",
+ "updated": "2026-12-07T19:49:07Z",
  "chains": [
   {
    "name": "&pizza",
@@ -6585,6 +6585,28 @@
     "name": "Sporked, Dec 6, 2026",
     "url": "https://sporked.com/article/every-fast-food-deal-this-week-11/"
    }
+  },
+  {
+   "id": "roundtable-12-days-giving",
+   "chain": "Round Table Pizza",
+   "title": "12 Days of Giving rewards deals",
+   "details": "Royal Rewards members get holiday deals such as $5 off a Large or XL pizza, three free Garlic Parmesan Twists with any purchase, and a free Personal Pizza with a $40 order.",
+   "price": "$5 off / free items",
+   "price_value": null,
+   "start": "2026-12-01",
+   "end": "2026-12-31",
+   "ongoing": false,
+   "how": [],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Royal Rewards members only. The release lists these as examples and does not say how to redeem; check the Round Table app or site.",
+   "source": {
+    "name": "Franchising.com, Nov 25, 2026",
+    "url": "https://www.franchising.com/news/20261125_round_table_pizza_tops_off_the_season_with_12_days_of_giving.html"
+   },
+   "official": null,
+   "added": "2026-12-07"
   }
  ]
 }
