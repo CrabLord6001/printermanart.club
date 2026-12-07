@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T11:51:41Z",
+ "updated": "2026-12-07T15:51:11Z",
  "chains": [
   {
    "name": "&pizza",
@@ -6413,6 +6413,178 @@
    },
    "official": null,
    "added": "2026-12-07"
+  },
+  {
+   "price_value": 1,
+   "start": "2026-12-01",
+   "end": "2026-12-31",
+   "ongoing": false,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "official": null,
+   "added": "2026-12-07",
+   "id": "whitecastle-dec-rewards-extras",
+   "chain": "White Castle",
+   "title": "$1 mozzarella sticks, $2 slider pair, free drink",
+   "details": "Three Mozzarella Sticks for $1, a Chicken Slider plus a Cheese Slider for $2, or a free coffee or small soft drink.",
+   "price": "$1 to $2",
+   "fine_print": "Craver Nation Rewards members, redeemed in restaurant through the app.",
+   "source": {
+    "name": "QSR Magazine, Nov 2026",
+    "url": "https://www.qsrmagazine.com/food/burgers/white-castle-announces-holiday-deals-for-november-and-december/"
+   }
+  },
+  {
+   "price_value": null,
+   "start": "2026-12-09",
+   "end": "2026-12-09",
+   "ongoing": false,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "official": null,
+   "added": "2026-12-07",
+   "id": "whitecastle-bogo-slider-dec9",
+   "chain": "White Castle",
+   "title": "Buy one slider, get one free (Dec. 9)",
+   "details": "Buy any slider and get a second one free, one day only.",
+   "price": "BOGO",
+   "fine_print": "Craver Nation Rewards members, in restaurant.",
+   "source": {
+    "name": "QSR Magazine, Nov 2026",
+    "url": "https://www.qsrmagazine.com/food/burgers/white-castle-announces-holiday-deals-for-november-and-december/"
+   }
+  },
+  {
+   "price_value": 0,
+   "start": "2026-12-16",
+   "end": "2026-12-16",
+   "ongoing": false,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "official": null,
+   "added": "2026-12-07",
+   "id": "whitecastle-free-side-dec16",
+   "chain": "White Castle",
+   "title": "Free small side (Dec. 16)",
+   "details": "Get a free small side, one day only.",
+   "price": "Free",
+   "fine_print": "Craver Nation Rewards members, in restaurant.",
+   "source": {
+    "name": "QSR Magazine, Nov 2026",
+    "url": "https://www.qsrmagazine.com/food/burgers/white-castle-announces-holiday-deals-for-november-and-december/"
+   }
+  },
+  {
+   "price_value": null,
+   "start": "2026-12-23",
+   "end": "2026-12-23",
+   "ongoing": false,
+   "how": [
+    "app"
+   ],
+   "app_only": true,
+   "rewards": true,
+   "code": null,
+   "official": null,
+   "added": "2026-12-07",
+   "id": "whitecastle-20-off-mobile-dec23",
+   "chain": "White Castle",
+   "title": "20% off a mobile order (Dec. 23)",
+   "details": "Take 20% off a mobile order, one day only.",
+   "price": "20% off",
+   "fine_print": "Craver Nation Rewards members, mobile orders only.",
+   "source": {
+    "name": "QSR Magazine, Nov 2026",
+    "url": "https://www.qsrmagazine.com/food/burgers/white-castle-announces-holiday-deals-for-november-and-december/"
+   }
+  },
+  {
+   "price_value": 4,
+   "start": null,
+   "end": "2027-01-03",
+   "ongoing": false,
+   "how": [
+    "in-store",
+    "drive-thru"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "official": null,
+   "added": "2026-12-07",
+   "id": "whitecastle-2-double-cheese-4",
+   "chain": "White Castle",
+   "title": "Two Double Cheese Sliders for $4",
+   "details": "Get two Double Cheese Sliders for $4.",
+   "price": "$4",
+   "fine_print": "Runs through Jan. 3, 2027. The source does not say if rewards membership is needed.",
+   "source": {
+    "name": "Sporked, Dec 6, 2026",
+    "url": "https://sporked.com/article/every-fast-food-deal-this-week-11/"
+   }
+  },
+  {
+   "price_value": 2,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "online",
+    "app",
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "official": null,
+   "added": "2026-12-07",
+   "id": "habit-rewards-snack-deals",
+   "chain": "Habit Burger & Grill",
+   "title": "$2 limeades, $4 loaded fries, $6 tossed bites",
+   "details": "Crafted limeades for $2, loaded fries for $4, and tossed bites for $6.",
+   "price": "$2 to $6",
+   "fine_print": "MyHabit Rewards members, ordered through your account online, in the app, or at a kiosk. The source gives no end date.",
+   "source": {
+    "name": "Sporked, Dec 6, 2026",
+    "url": "https://sporked.com/article/every-fast-food-deal-this-week-11/"
+   }
+  },
+  {
+   "price_value": null,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "in-store",
+    "app"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "official": null,
+   "added": "2026-12-07",
+   "id": "carlsjr-rewards-breakfast-drink",
+   "chain": "Carl's Jr.",
+   "title": "25% off breakfast and $1 drinks",
+   "details": "Take 25% off a breakfast order of $1 or more, or get any size soft drink, coffee, or tea for $1 with a $1 purchase.",
+   "price": "25% off / $1",
+   "fine_print": "My Rewards members; add the offer in the app and scan your member code. The source gives no end date.",
+   "source": {
+    "name": "Sporked, Dec 6, 2026",
+    "url": "https://sporked.com/article/every-fast-food-deal-this-week-11/"
+   }
   }
  ]
 }
