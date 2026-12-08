@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T15:49:12Z",
+ "updated": "2026-12-08T19:50:02Z",
  "chains": [
   {
    "name": "&pizza",
@@ -6751,6 +6751,156 @@
     "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
    },
    "official": null,
+   "added": "2026-12-08"
+  },
+  {
+   "id": "tropical-cheer26-bogo",
+   "chain": "Tropical Smoothie Cafe",
+   "title": "BOGO Tropic Bowl or food item",
+   "details": "Buy a regular-price Tropic Bowl or food item and get a second one free, online or in the app.",
+   "price": "BOGO",
+   "price_value": null,
+   "start": "2026-12-07",
+   "end": "2026-12-13",
+   "ongoing": false,
+   "how": [
+    "online",
+    "app"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": "CHEER26",
+   "fine_print": "One free item per order; the cheaper item is free. Sides, sweets, snacks, and kids' items excluded. Not valid in the cafe or on third-party delivery.",
+   "source": {
+    "name": "EatDrinkDeals, Dec 7, 2026",
+    "url": "https://www.eatdrinkdeals.com/tropical-smoothie-coupons/"
+   },
+   "official": "https://www.tropicalsmoothiecafe.com/",
+   "added": "2026-12-08"
+  },
+  {
+   "id": "tropical-6-acai-bowl",
+   "chain": "Tropical Smoothie Cafe",
+   "title": "$6 Acai Bowls for rewards members",
+   "details": "Any Acai Bowl for $6 with a reward already loaded in Tropic Rewards accounts.",
+   "price": "$6",
+   "price_value": 6,
+   "start": null,
+   "end": "2026-12-13",
+   "ongoing": false,
+   "how": [
+    "online",
+    "app"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Reusable, but orders must be at least 60 minutes apart. Toppings and add-ins cost extra. Not valid on third-party delivery.",
+   "source": {
+    "name": "EatDrinkDeals, Dec 7, 2026",
+    "url": "https://www.eatdrinkdeals.com/tropical-smoothie-coupons/"
+   },
+   "official": "https://www.tropicalsmoothiecafe.com/",
+   "added": "2026-12-08"
+  },
+  {
+   "id": "subway-599-breakfast-meal",
+   "chain": "Subway",
+   "title": "$5.99 breakfast meal",
+   "details": "A 6-inch breakfast sub or flatbread, chips or two cookies, and a 20 oz drink for Sub Club members.",
+   "price": "$5.99",
+   "price_value": 5.99,
+   "start": null,
+   "end": "2026-12-13",
+   "ongoing": false,
+   "how": [
+    "app",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "One-time offer in the app or online at participating stores. Excludes Deli Faves, the 5 Meat Italian, and the Big Hot Pastrami.",
+   "source": {
+    "name": "EatDrinkDeals, Dec 7, 2026",
+    "url": "https://www.eatdrinkdeals.com/subway-coupons-promo-codes/"
+   },
+   "official": "https://www.subway.com/en-us",
+   "added": "2026-12-08"
+  },
+  {
+   "id": "krispykreme-1-dozen-new-member",
+   "chain": "Krispy Kreme",
+   "title": "$1 Original Glazed dozen for new rewards members",
+   "details": "New rewards members get an Original Glazed dozen for $1 when they buy a regular-price dozen or 16-count Minis.",
+   "price": "$1",
+   "price_value": 1,
+   "start": null,
+   "end": "2026-12-13",
+   "ongoing": false,
+   "how": [
+    "in-store",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Sign up by Dec. 13, then redeem within two weeks. One per customer.",
+   "source": {
+    "name": "EatDrinkDeals, Dec 7, 2026",
+    "url": "https://www.eatdrinkdeals.com/krispy-kreme-donuts-special/"
+   },
+   "official": null,
+   "added": "2026-12-08"
+  },
+  {
+   "id": "marcos-bogo-tuesday",
+   "chain": "Marco's Pizza",
+   "title": "BOGO pizza on Tuesdays",
+   "details": "On Tuesdays, buy a menu-price pizza and get a second of equal or lesser value free.",
+   "price": "BOGO",
+   "price_value": null,
+   "start": null,
+   "end": null,
+   "ongoing": true,
+   "how": [
+    "online",
+    "app"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": "MBOGO",
+   "fine_print": "Not valid on catering, with other offers, or on third-party delivery. The source gives no end date.",
+   "source": {
+    "name": "EatDrinkDeals, Dec 4, 2026",
+    "url": "https://www.eatdrinkdeals.com/marcos-pizza-coupons-specials/"
+   },
+   "official": "https://www.marcos.com/",
+   "added": "2026-12-08"
+  },
+  {
+   "id": "marcos-1299-pepperoni-magnifico",
+   "chain": "Marco's Pizza",
+   "title": "Large Pepperoni Magnifico for $12.99",
+   "details": "A large Pepperoni Magnifico pizza for $12.99 with a promo code.",
+   "price": "$12.99",
+   "price_value": 12.99,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "online",
+    "app"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": "EPEPMAG12",
+   "fine_print": "No substitutions; extras cost more. Not valid on catering or third-party delivery. The source gives no end date.",
+   "source": {
+    "name": "EatDrinkDeals, Dec 4, 2026",
+    "url": "https://www.eatdrinkdeals.com/marcos-pizza-coupons-specials/"
+   },
+   "official": "https://www.marcos.com/",
    "added": "2026-12-08"
   }
  ]
