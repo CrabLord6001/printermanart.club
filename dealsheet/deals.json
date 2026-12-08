@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T19:49:07Z",
+ "updated": "2026-12-08T11:50:46Z",
  "chains": [
   {
    "name": "&pizza",
@@ -421,6 +421,16 @@
    ]
   },
   {
+   "name": "Dat Dog",
+   "osm": [
+    "Dat Dog"
+   ],
+   "web": "https://www.datdog.com/",
+   "types": [
+    "Burgers"
+   ]
+  },
+  {
    "name": "Dave's Hot Chicken",
    "osm": [
     "Dave's Hot Chicken"
@@ -666,6 +676,17 @@
    "web": "https://hardees.com/",
    "types": [
     "Burgers"
+   ]
+  },
+  {
+   "name": "Honey Dew Donuts",
+   "osm": [
+    "Honey Dew Donuts"
+   ],
+   "web": "https://www.honeydewdonuts.com/",
+   "types": [
+    "Coffee & Breakfast",
+    "Sweets"
    ]
   },
   {
@@ -1051,6 +1072,17 @@
    ]
   },
   {
+   "name": "Parlor Doughnuts",
+   "osm": [
+    "Parlor Doughnuts"
+   ],
+   "web": "https://www.parlordoughnuts.com/",
+   "types": [
+    "Sweets",
+    "Coffee & Breakfast"
+   ]
+  },
+  {
    "name": "Penn Station",
    "osm": [
     "Penn Station",
@@ -1270,6 +1302,15 @@
    "web": "https://www.shakeshack.com/",
    "types": [
     "Burgers"
+   ]
+  },
+  {
+   "name": "SmackBird",
+   "osm": [
+    "SmackBird"
+   ],
+   "types": [
+    "Chicken & Wings"
    ]
   },
   {
@@ -4080,58 +4121,6 @@
    "added": "2026-12-04"
   },
   {
-   "id": "dunkin-playdoh-munchkin-bucket",
-   "chain": "Dunkin'",
-   "title": "$10.99 Play-Doh Munchkin Bucket",
-   "details": "A Play-Doh themed bucket with 10 assorted Munchkins for $10.99 on Dec. 7.",
-   "price": "$10.99",
-   "price_value": 10.99,
-   "start": "2026-12-07",
-   "end": "2026-12-07",
-   "ongoing": false,
-   "how": [
-    "in-store",
-    "drive-thru",
-    "app"
-   ],
-   "app_only": false,
-   "rewards": false,
-   "code": null,
-   "fine_print": "One day only. The source does not say whether supplies are limited or which stores take part.",
-   "source": {
-    "name": "The Krazy Coupon Lady, Dec 4, 2026",
-    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
-   },
-   "official": "https://www.dunkindonuts.com/",
-   "added": "2026-12-04"
-  },
-  {
-   "id": "shakeshack-ourtreat-burger",
-   "chain": "Shake Shack",
-   "title": "Free ShackBurger with $10 order",
-   "details": "A free single ShackBurger when you spend $10 or more.",
-   "price": "Free",
-   "price_value": 0,
-   "start": null,
-   "end": "2026-12-07",
-   "ongoing": false,
-   "how": [
-    "app",
-    "online",
-    "in-store"
-   ],
-   "app_only": false,
-   "rewards": false,
-   "code": "OURTREAT",
-   "fine_print": "$10 minimum, one per order. Use code OURTREAT. Through December 7.",
-   "source": {
-    "name": "The Krazy Coupon Lady, Dec 4, 2026",
-    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
-   },
-   "official": null,
-   "added": "2026-12-05"
-  },
-  {
    "id": "potbelly-half-off-shakes",
    "chain": "Potbelly",
    "title": "Half off shakes",
@@ -4202,30 +4191,6 @@
    "rewards": true,
    "code": null,
    "fine_print": "One gift per day. Rewards post within 24 hours and expire after 21 days.",
-   "source": {
-    "name": "The Krazy Coupon Lady, Dec 4, 2026",
-    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
-   },
-   "official": null,
-   "added": "2026-12-05"
-  },
-  {
-   "id": "rustytaco-free-queso",
-   "chain": "Rusty Taco",
-   "title": "Free queso with $15 online order",
-   "details": "Free queso on online orders of $15 or more.",
-   "price": "Free",
-   "price_value": 0,
-   "start": null,
-   "end": "2026-12-07",
-   "ongoing": false,
-   "how": [
-    "online"
-   ],
-   "app_only": false,
-   "rewards": false,
-   "code": "FREEQUESO",
-   "fine_print": "Use code FREEQUESO. Through December 7.",
    "source": {
     "name": "The Krazy Coupon Lady, Dec 4, 2026",
     "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
@@ -6607,6 +6572,151 @@
    },
    "official": null,
    "added": "2026-12-07"
+  },
+  {
+   "start": null,
+   "end": "2026-12-13",
+   "ongoing": false,
+   "app_only": false,
+   "rewards": false,
+   "code": "VARIETY9",
+   "official": "https://www.ljsilvers.com/",
+   "added": "2026-12-08",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 8, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
+   },
+   "id": "ljs-variety9",
+   "chain": "Long John Silver's",
+   "title": "$9 Variety Platter online",
+   "details": "Get a Variety Platter with two fish and three chicken pieces for $9 online.",
+   "price": "$9",
+   "price_value": 9,
+   "how": [
+    "online"
+   ],
+   "fine_print": "One per order. Use code VARIETY9 at online checkout."
+  },
+  {
+   "start": null,
+   "end": "2027-01-10",
+   "ongoing": false,
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "official": "https://goldenchick.com/",
+   "added": "2026-12-08",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 8, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
+   },
+   "id": "goldenchick-rewards-weekly",
+   "chain": "Golden Chick",
+   "title": "Weekly rewards deals",
+   "details": "A new rewards offer each week, such as a free Golden Roll, free wings, or $5 off $25.",
+   "price": "Varies",
+   "price_value": null,
+   "how": [
+    "online",
+    "app"
+   ],
+   "fine_print": "Through Dec 13: free Golden Roll with $1+. Dec 14-20: three Wicked Wings with $5+. Dec 21-27: $5 off $25+. Then double points, then free Corn Nuggets with a combo."
+  },
+  {
+   "start": null,
+   "end": "2026-12-12",
+   "ongoing": false,
+   "app_only": true,
+   "rewards": false,
+   "code": null,
+   "official": "https://www.honeydewdonuts.com/",
+   "added": "2026-12-08",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 8, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
+   },
+   "id": "honeydew-10-off-10",
+   "chain": "Honey Dew Donuts",
+   "title": "10% off $10 in the app",
+   "details": "Take 10% off an app order of $10 or more.",
+   "price": "10% off",
+   "price_value": null,
+   "how": [
+    "app"
+   ],
+   "fine_print": "One per customer. The app also has $1 off a medium latte after noon."
+  },
+  {
+   "start": null,
+   "end": "2026-12-31",
+   "ongoing": false,
+   "app_only": false,
+   "rewards": false,
+   "code": "HOLIDAY20",
+   "official": "https://www.parlordoughnuts.com/",
+   "added": "2026-12-08",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 8, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
+   },
+   "id": "parlor-holiday20-catering",
+   "chain": "Parlor Doughnuts",
+   "title": "$20 off $200 catering",
+   "details": "Take $20 off catering orders of $200 or more.",
+   "price": "$20 off",
+   "price_value": null,
+   "how": [
+    "online"
+   ],
+   "fine_print": "One use per guest."
+  },
+  {
+   "start": null,
+   "end": null,
+   "ongoing": true,
+   "app_only": false,
+   "rewards": false,
+   "code": "RENTWEEKWEENIES",
+   "official": "https://www.datdog.com/",
+   "added": "2026-12-08",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 8, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
+   },
+   "id": "datdog-first-week-10",
+   "chain": "Dat Dog",
+   "title": "10% off the first week of each month",
+   "details": "Take 10% off online orders over $10 during the first week of each month.",
+   "price": "10% off",
+   "price_value": null,
+   "how": [
+    "online"
+   ],
+   "fine_print": "Pickup or delivery orders placed online. No end date given."
+  },
+  {
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "app_only": false,
+   "rewards": false,
+   "code": "DVPKT",
+   "official": null,
+   "added": "2026-12-08",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 8, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
+   },
+   "id": "smackbird-free-lil-bird",
+   "chain": "SmackBird",
+   "title": "Free sandwich and side with $20",
+   "details": "Get a free Lil Bird Chicken Sandwich and a side on online orders of $20 or more.",
+   "price": "Free",
+   "price_value": 0,
+   "how": [
+    "online"
+   ],
+   "fine_print": "One per guest, pickup or delivery. The source gives no end date."
   }
  ]
 }
