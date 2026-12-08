@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T11:50:46Z",
+ "updated": "2026-12-08T15:49:12Z",
  "chains": [
   {
    "name": "&pizza",
@@ -1415,6 +1415,16 @@
    ],
    "types": [
     "Asian"
+   ]
+  },
+  {
+   "name": "Tex's Chicken & Burgers",
+   "osm": [
+    "Tex's Chicken & Burgers",
+    "Tex's Chicken and Burgers"
+   ],
+   "types": [
+    "Chicken & Wings"
    ]
   },
   {
@@ -6717,6 +6727,31 @@
     "online"
    ],
    "fine_print": "One per guest, pickup or delivery. The source gives no end date."
+  },
+  {
+   "id": "texs-value-lineup",
+   "chain": "Tex's Chicken & Burgers",
+   "title": "Value deals from $3",
+   "details": "Limited-time lineup: 2-piece chicken or tenders with a biscuit for $3, a $3.99 chicken wrap, and two sandwiches or burgers for $10.",
+   "price": "From $3",
+   "price_value": 3,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "in-store",
+    "drive-thru"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Also lists 3 Fiery Tenders for $6.99 (digital only) and 10 pieces with three biscuits for $15. The source gives no end date.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 8, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
+   },
+   "official": null,
+   "added": "2026-12-08"
   }
  ]
 }
