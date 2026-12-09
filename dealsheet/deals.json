@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T19:50:02Z",
+ "updated": "2026-12-09T11:50:34Z",
  "chains": [
   {
    "name": "&pizza",
@@ -5377,31 +5377,6 @@
    "added": "2026-12-06"
   },
   {
-   "id": "scooters-free-squish-latte-dec8",
-   "chain": "Scooter's Coffee",
-   "title": "Free Last Straw Squish Latte on Dec 8",
-   "details": "A free limited-edition latte with any purchase, starting at 11 AM on Dec 8.",
-   "price": "Free",
-   "price_value": 0,
-   "start": "2026-12-08",
-   "end": "2026-12-08",
-   "ongoing": false,
-   "how": [
-    "in-store",
-    "drive-thru"
-   ],
-   "app_only": false,
-   "rewards": false,
-   "code": null,
-   "fine_print": "One per order, while supplies last.",
-   "source": {
-    "name": "The Krazy Coupon Lady, Dec 6, 2026",
-    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
-   },
-   "official": null,
-   "added": "2026-12-06"
-  },
-  {
    "id": "qdoba-family-meal-44",
    "chain": "Qdoba",
    "title": "Family Meal from $44",
@@ -6902,6 +6877,80 @@
    },
    "official": "https://www.marcos.com/",
    "added": "2026-12-08"
+  },
+  {
+   "id": "shakeshack-ourtreat-weekly",
+   "chain": "Shake Shack",
+   "title": "Free weekly item with $10 (Compliments of the Shack)",
+   "details": "Spend $10 or more and get a free item that changes each week; through Dec. 14 it is a Chicken Shack.",
+   "price": "Free",
+   "price_value": 0,
+   "start": "2026-12-06",
+   "end": null,
+   "ongoing": true,
+   "how": [
+    "app",
+    "online",
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": "OURTREAT",
+   "fine_print": "New items start Tuesdays (Dec. 8, 15, and 22); no deal the week between Christmas and New Year's. Works on the website, app, kiosks, or with a team member. The source gives no exact end date.",
+   "source": {
+    "name": "Sporked, Dec 2, 2026",
+    "url": "https://sporked.com/article/the-shake-shack-deal-you-wont-want-to-miss-this-week-use-this-code/"
+   },
+   "official": "https://shakeshack.com/",
+   "added": "2026-12-09"
+  },
+  {
+   "id": "tacobell-nacho-fries-welcome",
+   "chain": "Taco Bell",
+   "title": "Free Nacho Fries for new rewards members",
+   "details": "New Taco Bell Rewards members get Nacho Fries as their welcome reward.",
+   "price": "Free",
+   "price_value": 0,
+   "start": "2026-12-10",
+   "end": "2026-12-21",
+   "ongoing": false,
+   "how": [
+    "app"
+   ],
+   "app_only": true,
+   "rewards": true,
+   "code": null,
+   "fine_print": "For new members only. Nacho Fries return Dec. 10.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 9, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
+   },
+   "official": "https://www.tacobell.com/",
+   "added": "2026-12-09"
+  },
+  {
+   "id": "tacobell-1-nacho-fries-dec22",
+   "chain": "Taco Bell",
+   "title": "$1 Nacho Fries Tuesday Drop on Dec 22",
+   "details": "Regular Nacho Fries for $1 in the app for the first 20,000 people who claim the drop.",
+   "price": "$1",
+   "price_value": 1,
+   "start": "2026-12-22",
+   "end": "2026-12-22",
+   "ongoing": false,
+   "how": [
+    "app"
+   ],
+   "app_only": true,
+   "rewards": true,
+   "code": null,
+   "fine_print": "The drop opens at 2:59 PM ET; limited to the first 20,000 claims.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 9, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
+   },
+   "official": "https://www.tacobell.com/",
+   "added": "2026-12-09"
   }
  ]
 }
