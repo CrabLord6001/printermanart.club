@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T15:54:19Z",
+ "updated": "2026-12-10T19:54:39Z",
  "chains": [
   {
    "name": "7 Brew",
@@ -340,6 +340,16 @@
    ],
    "types": [
     "Salads & Smoothies"
+   ]
+  },
+  {
+   "name": "Cold Stone Creamery",
+   "osm": [
+    "Cold Stone Creamery"
+   ],
+   "web": "https://www.coldstonecreamery.com/",
+   "types": [
+    "Sweets"
    ]
   },
   {
@@ -7593,6 +7603,82 @@
    "source": {
     "name": "TrySpree, Dec 8, 2026",
     "url": "https://www.tryspree.com/food-deals-today"
+   },
+   "official": null,
+   "added": "2026-12-10"
+  },
+  {
+   "id": "krispykreme-day-of-dozens-dec12",
+   "chain": "Krispy Kreme",
+   "title": "$1 Original Glazed dozen with any dozen on Dec. 12",
+   "details": "Buy any dozen at regular price on Dec. 12 and get an Original Glazed dozen for $1.",
+   "price": "$1",
+   "price_value": 1,
+   "start": "2026-12-12",
+   "end": "2026-12-12",
+   "ongoing": false,
+   "how": [
+    "in-store",
+    "drive-thru",
+    "online",
+    "delivery"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": "12",
+   "fine_print": "Limit two $1 dozens per guest in shop or drive-thru, one online. Use the code only for online pickup or delivery.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 10, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
+   },
+   "official": null,
+   "added": "2026-12-10"
+  },
+  {
+   "id": "krispykreme-sweater-dec18",
+   "chain": "Krispy Kreme",
+   "title": "Free doughnut for wearing a holiday sweater on Dec. 18",
+   "details": "Wear a holiday sweater to a shop on Dec. 18 for a free Original Glazed or Classic Assorted Ring doughnut.",
+   "price": "Free",
+   "price_value": 0,
+   "start": "2026-12-18",
+   "end": "2026-12-18",
+   "ongoing": false,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "No purchase needed. One per guest while supplies last.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 10, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
+   },
+   "official": null,
+   "added": "2026-12-10"
+  },
+  {
+   "id": "coldstone-welcome-bogo",
+   "chain": "Cold Stone Creamery",
+   "title": "Free Creation when you join rewards",
+   "details": "New Club Rewards members get a buy one, get one free Creation as a welcome reward.",
+   "price": "BOGO",
+   "price_value": null,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "in-store",
+    "app"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "New members only. The source gives no end date.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 10, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
    },
    "official": null,
    "added": "2026-12-10"
