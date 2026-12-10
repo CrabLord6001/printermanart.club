@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T11:55:17Z",
+ "updated": "2026-12-10T15:54:19Z",
  "chains": [
   {
    "name": "7 Brew",
@@ -6996,31 +6996,6 @@
   },
   {
    "start": null,
-   "end": "2026-12-13",
-   "ongoing": false,
-   "app_only": false,
-   "rewards": false,
-   "code": null,
-   "official": null,
-   "source": {
-    "name": "The Krazy Coupon Lady, Dec 10, 2026",
-    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
-   },
-   "added": "2026-12-10",
-   "id": "bojangles-tunnel-to-towers-biscuit",
-   "chain": "Bojangles",
-   "title": "Donate $1, get a free Bo-Berry Biscuit coupon",
-   "details": "Donate $1 at Bojangles and get a coupon for a free Bo-Berry Biscuit on your next visit.",
-   "price": "$1 donation",
-   "price_value": 1,
-   "how": [
-    "in-store",
-    "drive-thru"
-   ],
-   "fine_print": "Donations go to the Tunnel to Towers Foundation. Coupon is good on a later visit."
-  },
-  {
-   "start": null,
    "end": null,
    "ongoing": false,
    "app_only": false,
@@ -7192,6 +7167,435 @@
     "app"
    ],
    "fine_print": "Order online or in the app. Limited time; the source gives no end date."
+  },
+  {
+   "id": "arbys-1-fries-weekly",
+   "chain": "Arby's",
+   "title": "$1 fries for rewards members",
+   "details": "Loaded Rewards members can get any size fries for $1 once a week.",
+   "price": "$1",
+   "price_value": 1,
+   "start": null,
+   "end": "2026-12-31",
+   "ongoing": false,
+   "how": [
+    "online",
+    "app"
+   ],
+   "app_only": true,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Online or app orders only. The source lists it both as weekly and as a monthly offer.",
+   "source": {
+    "name": "TrySpree, Dec 8, 2026",
+    "url": "https://www.tryspree.com/food-deals-today"
+   },
+   "official": null,
+   "added": "2026-12-10"
+  },
+  {
+   "id": "arbys-meat-3-box",
+   "chain": "Arby's",
+   "title": "$7.99 Meat & 3 Box",
+   "details": "A Meat & 3 Box for $7.99 when you order in the restaurant.",
+   "price": "$7.99",
+   "price_value": 7.99,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "in-store",
+    "drive-thru"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Prices vary by location. The source gives no end date.",
+   "source": {
+    "name": "TrySpree, Dec 8, 2026",
+    "url": "https://www.tryspree.com/food-deals-today"
+   },
+   "official": null,
+   "added": "2026-12-10"
+  },
+  {
+   "id": "bk-whopper-wednesday",
+   "chain": "Burger King",
+   "title": "Whopper Wednesday",
+   "details": "Royal Perks members get a Whopper or Impossible Whopper for about $3.99 on Wednesdays.",
+   "price": "About $3.99",
+   "price_value": 3.99,
+   "start": null,
+   "end": null,
+   "ongoing": true,
+   "how": [
+    "app",
+    "online"
+   ],
+   "app_only": true,
+   "rewards": true,
+   "code": null,
+   "fine_print": "One per person. Not in AK, HI, or U.S. territories. Price varies. No end date given.",
+   "source": {
+    "name": "TrySpree, Dec 8, 2026",
+    "url": "https://www.tryspree.com/food-deals-today"
+   },
+   "official": null,
+   "added": "2026-12-10"
+  },
+  {
+   "id": "kfc-2-pot-pie",
+   "chain": "KFC",
+   "title": "$2 Pot Pie with a $10 digital order",
+   "details": "Add a classic Pot Pie for $2 to an online or app order of $10 or more.",
+   "price": "$2",
+   "price_value": 2,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "online",
+    "app"
+   ],
+   "app_only": true,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Limited time; the source gives no end date.",
+   "source": {
+    "name": "TrySpree, Dec 8, 2026",
+    "url": "https://www.tryspree.com/food-deals-today"
+   },
+   "official": null,
+   "added": "2026-12-10"
+  },
+  {
+   "id": "tacobell-happier-hour",
+   "chain": "Taco Bell",
+   "title": "Happier Hour drinks, 2 to 5 PM",
+   "details": "Medium fountain drinks and regular Freezes for $1, and medium Refrescas for $2, from 2 to 5 PM.",
+   "price": "$1 drinks",
+   "price_value": 1,
+   "start": null,
+   "end": null,
+   "ongoing": true,
+   "how": [
+    "in-store",
+    "drive-thru",
+    "app",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Price, hours, and participation vary. No end date given.",
+   "source": {
+    "name": "TrySpree, Dec 8, 2026",
+    "url": "https://www.tryspree.com/food-deals-today"
+   },
+   "official": null,
+   "added": "2026-12-10"
+  },
+  {
+   "id": "wendys-wednesday-nuggets",
+   "chain": "Wendy's",
+   "title": "Free 6-piece nuggets on Wednesdays",
+   "details": "Get a free 6-piece nuggets with a $5 purchase on Wednesdays through the Wendy's app.",
+   "price": "Free with $5",
+   "price_value": 0,
+   "start": null,
+   "end": null,
+   "ongoing": true,
+   "how": [
+    "app"
+   ],
+   "app_only": true,
+   "rewards": false,
+   "code": null,
+   "fine_print": "App offers rotate and may change. Can't be combined. No end date given.",
+   "source": {
+    "name": "TrySpree, Dec 8, 2026",
+    "url": "https://www.tryspree.com/food-deals-today"
+   },
+   "official": null,
+   "added": "2026-12-10"
+  },
+  {
+   "id": "littlecaesars-799-cheesy-garlic",
+   "chain": "Little Caesars",
+   "title": "$7.99 Cheesy Garlic Pepperoni, 4 to 8 PM",
+   "details": "A large Cheesy Garlic Pepperoni Hot-N-Ready pizza for $7.99 from 4 to 8 PM.",
+   "price": "$7.99",
+   "price_value": 7.99,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Limited time, no end date given. Higher prices in AK, HI, CA, and parts of NY, OR, and WA.",
+   "source": {
+    "name": "TrySpree, Dec 8, 2026",
+    "url": "https://www.tryspree.com/food-deals-today"
+   },
+   "official": null,
+   "added": "2026-12-10"
+  },
+  {
+   "id": "dominos-699-mix-match",
+   "chain": "Domino's",
+   "title": "$6.99 Mix & Match",
+   "details": "Pick two or more listed menu items for $6.99 each.",
+   "price": "$6.99 each",
+   "price_value": 6.99,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "online",
+    "app",
+    "delivery"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Two-item minimum. Some items cost extra, delivery charges apply, and some stores charge more. No end date given.",
+   "source": {
+    "name": "TrySpree, Dec 8, 2026",
+    "url": "https://www.tryspree.com/food-deals-today"
+   },
+   "official": null,
+   "added": "2026-12-10"
+  },
+  {
+   "id": "dq-8-meal-deal",
+   "chain": "Dairy Queen",
+   "title": "$8 Meal Deal",
+   "details": "Three chicken strips, fries, a drink, and a sundae for $8.",
+   "price": "$8",
+   "price_value": 8,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "in-store",
+    "drive-thru",
+    "app"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "A small Blizzard in place of the sundae costs $2 more. Prices vary. No end date given.",
+   "source": {
+    "name": "TrySpree, Dec 8, 2026",
+    "url": "https://www.tryspree.com/food-deals-today"
+   },
+   "official": null,
+   "added": "2026-12-10"
+  },
+  {
+   "id": "sonic-7-big-deal-meal",
+   "chain": "Sonic",
+   "title": "$7 Big Deal Meal",
+   "details": "A cheeseburger, small chicken bites, medium drink, and medium fries or tots for $7.",
+   "price": "$7",
+   "price_value": 7,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "drive-thru",
+    "app"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Limited-time holiday offer; no end date given. Prices vary.",
+   "source": {
+    "name": "TrySpree, Dec 8, 2026",
+    "url": "https://www.tryspree.com/food-deals-today"
+   },
+   "official": null,
+   "added": "2026-12-10"
+  },
+  {
+   "id": "mcd-5-6-meal-deal",
+   "chain": "McDonald's",
+   "title": "$5 and $6 Meal Deal",
+   "details": "A McChicken meal for $5 or a McDouble meal for $6, each with 4-piece McNuggets, small fries, and a small drink.",
+   "price": "From $5",
+   "price_value": 5,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "in-store",
+    "drive-thru",
+    "app"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Limited time; no end date given. Prices vary and are higher on McDelivery.",
+   "source": {
+    "name": "TrySpree, Dec 8, 2026",
+    "url": "https://www.tryspree.com/food-deals-today"
+   },
+   "official": null,
+   "added": "2026-12-10"
+  },
+  {
+   "id": "tijuanaflats-throwback-thursdaze",
+   "chain": "Tijuana Flats",
+   "title": "Throwback Thursdaze for $8.99",
+   "details": "A burrito or bowl with chips and a drink for $8.99 on Thursdays.",
+   "price": "$8.99",
+   "price_value": 8.99,
+   "start": null,
+   "end": null,
+   "ongoing": true,
+   "how": [
+    "in-store",
+    "online",
+    "app"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Regional chain, mostly in Florida. Not on delivery apps. Price may vary.",
+   "source": {
+    "name": "TrySpree, Dec 8, 2026",
+    "url": "https://www.tryspree.com/food-deals-today"
+   },
+   "official": null,
+   "added": "2026-12-10"
+  },
+  {
+   "id": "einstein-monday-bakers-dozen",
+   "chain": "Einstein Bros. Bagels",
+   "title": "$9 Baker's Dozen on Mondays",
+   "details": "Rewards members get 13 bagels for $9 on Mondays.",
+   "price": "$9",
+   "price_value": 9,
+   "start": null,
+   "end": null,
+   "ongoing": true,
+   "how": [
+    "in-store",
+    "online",
+    "app"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Participating locations. No end date given.",
+   "source": {
+    "name": "TrySpree, Dec 8, 2026",
+    "url": "https://www.tryspree.com/food-deals-today"
+   },
+   "official": null,
+   "added": "2026-12-10"
+  },
+  {
+   "id": "brueggers-monday-bakers-dozen",
+   "chain": "Bruegger's Bagels",
+   "title": "$9 Baker's Dozen on Mondays",
+   "details": "Bruegger's Rewards members get a Baker's Dozen bagels for $9 on Mondays.",
+   "price": "$9",
+   "price_value": 9,
+   "start": null,
+   "end": null,
+   "ongoing": true,
+   "how": [
+    "in-store",
+    "app"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Participating locations. No end date given.",
+   "source": {
+    "name": "TrySpree, Dec 8, 2026",
+    "url": "https://www.tryspree.com/food-deals-today"
+   },
+   "official": null,
+   "added": "2026-12-10"
+  },
+  {
+   "id": "wingstop-new-member-5-boneless",
+   "chain": "Wingstop",
+   "title": "5 free boneless wings for new members",
+   "details": "Join Club Wingstop in the app or online and get five free boneless wings.",
+   "price": "Free",
+   "price_value": 0,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "app",
+    "online"
+   ],
+   "app_only": true,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Participating stores. No end date given.",
+   "source": {
+    "name": "TrySpree, Dec 8, 2026",
+    "url": "https://www.tryspree.com/food-deals-today"
+   },
+   "official": null,
+   "added": "2026-12-10"
+  },
+  {
+   "id": "dutchbros-new-member-drink",
+   "chain": "Dutch Bros",
+   "title": "Free medium drink for new members",
+   "details": "New Dutch Rewards accounts get a free medium drink.",
+   "price": "Free",
+   "price_value": 0,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "app"
+   ],
+   "app_only": true,
+   "rewards": true,
+   "code": null,
+   "fine_print": "New accounts only. Expires 14 days after you sign up.",
+   "source": {
+    "name": "TrySpree, Dec 8, 2026",
+    "url": "https://www.tryspree.com/food-deals-today"
+   },
+   "official": null,
+   "added": "2026-12-10"
+  },
+  {
+   "id": "whataburger-new-member-burger",
+   "chain": "Whataburger",
+   "title": "Free Whataburger for new members",
+   "details": "Sign up for Whataburger Rewards and get a free Whataburger.",
+   "price": "Free",
+   "price_value": 0,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "app",
+    "online"
+   ],
+   "app_only": true,
+   "rewards": true,
+   "code": null,
+   "fine_print": "The source lists no purchase rule or expiry; check the reward in the app.",
+   "source": {
+    "name": "TrySpree, Dec 8, 2026",
+    "url": "https://www.tryspree.com/food-deals-today"
+   },
+   "official": null,
+   "added": "2026-12-10"
   }
  ]
 }
