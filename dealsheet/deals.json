@@ -1,16 +1,6 @@
 {
- "updated": "2026-12-09T15:50:17Z",
+ "updated": "2026-12-10T11:55:17Z",
  "chains": [
-  {
-   "name": "&pizza",
-   "osm": [
-    "&pizza"
-   ],
-   "web": "https://andpizza.com/",
-   "types": [
-    "Pizza & Italian"
-   ]
-  },
   {
    "name": "7 Brew",
    "osm": [
@@ -1105,6 +1095,16 @@
    ]
   },
   {
+   "name": "&pizza",
+   "osm": [
+    "&pizza"
+   ],
+   "web": "https://andpizza.com/",
+   "types": [
+    "Pizza & Italian"
+   ]
+  },
+  {
    "name": "Pizza Hut",
    "osm": [
     "Pizza Hut"
@@ -1261,6 +1261,17 @@
    ],
    "types": [
     "Mexican"
+   ]
+  },
+  {
+   "name": "Sarku Japan",
+   "osm": [
+    "Sarku Japan",
+    "Sarku"
+   ],
+   "web": "https://www.sarkujapan.com/",
+   "types": [
+    "Asian"
    ]
   },
   {
@@ -2438,31 +2449,6 @@
    "ongoing": false,
    "official": null,
    "added": "2026-11-29"
-  },
-  {
-   "id": "dominos-cyber-half-off",
-   "chain": "Domino's",
-   "title": "Half off menu-priced pizzas online",
-   "details": "Get 50% off any menu-priced pizza, including specialty pizzas, when you order online or in the app.",
-   "price": "50% off",
-   "price_value": null,
-   "start": "2026-11-30",
-   "end": "2026-12-09",
-   "ongoing": false,
-   "how": [
-    "online",
-    "app"
-   ],
-   "app_only": false,
-   "rewards": false,
-   "code": null,
-   "fine_print": "Order on dominos.com or the Domino's app. Custom crusts and toppings count. The release does not say whether both carryout and delivery qualify.",
-   "source": {
-    "name": "Domino's press release, Nov 30, 2026",
-    "url": "https://ir.dominos.com/news-releases/news-release-details/dominosr-serves-50-pizzas-cyber-monday"
-   },
-   "official": "https://ir.dominos.com/news-releases/news-release-details/dominosr-serves-50-pizzas-cyber-monday",
-   "added": "2026-11-30"
   },
   {
    "id": "jimmyjohns-toasted-bogo",
@@ -4490,31 +4476,6 @@
    "added": "2026-12-05"
   },
   {
-   "id": "moes-6-burrito-dec9",
-   "chain": "Moe's Southwest Grill",
-   "title": "$6 burritos and bowls on Dec 9",
-   "details": "Burritos or bowls for $6 for one day.",
-   "price": "$6",
-   "price_value": 6,
-   "start": "2026-12-09",
-   "end": "2026-12-09",
-   "ongoing": false,
-   "how": [
-    "app",
-    "online"
-   ],
-   "app_only": false,
-   "rewards": true,
-   "code": null,
-   "fine_print": "Rewards account needed when ordering online or in the app.",
-   "source": {
-    "name": "The Krazy Coupon Lady, Dec 4, 2026",
-    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
-   },
-   "official": null,
-   "added": "2026-12-05"
-  },
-  {
    "id": "ljs-wednesday-25-off",
    "chain": "Long John Silver's",
    "title": "25% off $20 on Wednesdays",
@@ -6389,30 +6350,6 @@
    }
   },
   {
-   "price_value": null,
-   "start": "2026-12-09",
-   "end": "2026-12-09",
-   "ongoing": false,
-   "how": [
-    "in-store"
-   ],
-   "app_only": false,
-   "rewards": true,
-   "code": null,
-   "official": null,
-   "added": "2026-12-07",
-   "id": "whitecastle-bogo-slider-dec9",
-   "chain": "White Castle",
-   "title": "Buy one slider, get one free (Dec. 9)",
-   "details": "Buy any slider and get a second one free, one day only.",
-   "price": "BOGO",
-   "fine_print": "Craver Nation Rewards members, in restaurant.",
-   "source": {
-    "name": "QSR Magazine, Nov 2026",
-    "url": "https://www.qsrmagazine.com/food/burgers/white-castle-announces-holiday-deals-for-november-and-december/"
-   }
-  },
-  {
    "price_value": 0,
    "start": "2026-12-16",
    "end": "2026-12-16",
@@ -7003,6 +6940,258 @@
    },
    "official": "https://www.churchs.com/",
    "added": "2026-12-09"
+  },
+  {
+   "start": "2026-12-21",
+   "end": "2026-12-21",
+   "ongoing": false,
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "official": null,
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 10, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
+   },
+   "added": "2026-12-10",
+   "id": "jamba-5-smoothie-dec21",
+   "chain": "Jamba",
+   "title": "$5 smoothie or bowl on Dec 21",
+   "details": "Get a regular smoothie, Fusion, or Waffle Bowl for $5 when you order in the store.",
+   "price": "$5",
+   "price_value": 5,
+   "how": [
+    "in-store"
+   ],
+   "fine_print": "One day only, in-store orders. The source gives no hours or per-person limit."
+  },
+  {
+   "start": "2026-12-12",
+   "end": "2026-12-24",
+   "ongoing": false,
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "official": null,
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 10, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
+   },
+   "added": "2026-12-10",
+   "id": "goodtimes-colorado-holiday-deals",
+   "chain": "Good Times",
+   "title": "Holiday deals for GT Rewards members",
+   "details": "GT Rewards members with a linked card get holiday offers in Colorado, Dec 12 to 24.",
+   "price": "Varies",
+   "price_value": null,
+   "how": [
+    "in-store",
+    "drive-thru",
+    "app"
+   ],
+   "areas": [
+    "CO"
+   ],
+   "fine_print": "Colorado stores only. Offers include items like BOGO sides, custard, or burritos; check the app for each day's deal."
+  },
+  {
+   "start": null,
+   "end": "2026-12-13",
+   "ongoing": false,
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "official": null,
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 10, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
+   },
+   "added": "2026-12-10",
+   "id": "bojangles-tunnel-to-towers-biscuit",
+   "chain": "Bojangles",
+   "title": "Donate $1, get a free Bo-Berry Biscuit coupon",
+   "details": "Donate $1 at Bojangles and get a coupon for a free Bo-Berry Biscuit on your next visit.",
+   "price": "$1 donation",
+   "price_value": 1,
+   "how": [
+    "in-store",
+    "drive-thru"
+   ],
+   "fine_print": "Donations go to the Tunnel to Towers Foundation. Coupon is good on a later visit."
+  },
+  {
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "official": null,
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 10, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
+   },
+   "added": "2026-12-10",
+   "id": "checkers-cha-ching-menu",
+   "chain": "Checkers",
+   "title": "Cha-Ching Menu, items under $2",
+   "details": "Seven menu items under $2 each, such as a cheeseburger, hot dog, chicken bites, and fries.",
+   "price": "Under $2",
+   "price_value": 2,
+   "how": [
+    "in-store",
+    "drive-thru",
+    "app"
+   ],
+   "fine_print": "Prices vary by location. The source gives no end date."
+  },
+  {
+   "start": null,
+   "end": null,
+   "ongoing": true,
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "official": null,
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 10, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
+   },
+   "added": "2026-12-10",
+   "id": "doghaus-happy-hour",
+   "chain": "Dog Haus",
+   "title": "Happy Hour, Mon-Thu 3-7 p.m.",
+   "details": "$1 off slider 3-packs, $2 off shareables and drafts, and $3 off wings and cocktails on weekday afternoons.",
+   "price": "$1-$3 off",
+   "price_value": null,
+   "how": [
+    "in-store"
+   ],
+   "fine_print": "Monday to Thursday, 3 to 7 p.m. local time. Menus vary by location; no end date given."
+  },
+  {
+   "start": null,
+   "end": "2027-01-03",
+   "ongoing": false,
+   "app_only": false,
+   "rewards": false,
+   "code": "HOLIDAYS",
+   "official": null,
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 10, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
+   },
+   "added": "2026-12-10",
+   "id": "panera-catering-holidays-15",
+   "chain": "Panera Bread",
+   "title": "15% off catering of $200+",
+   "details": "Take 15% off a catering order of $200 or more with a promo code.",
+   "price": "15% off",
+   "price_value": null,
+   "how": [
+    "online"
+   ],
+   "fine_print": "Use the code at online checkout or mention it to a catering lead."
+  },
+  {
+   "start": null,
+   "end": "2026-12-25",
+   "ongoing": false,
+   "app_only": true,
+   "rewards": true,
+   "code": null,
+   "official": null,
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 10, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
+   },
+   "added": "2026-12-10",
+   "id": "7eleven-gold-pass-daily-free",
+   "chain": "7-Eleven",
+   "title": "Daily free item with 7NOW Gold Pass",
+   "details": "Gold Pass members get a different free item each day on a 7NOW delivery order of $20 or more.",
+   "price": "Free",
+   "price_value": 0,
+   "how": [
+    "delivery",
+    "app"
+   ],
+   "fine_print": "Needs a 7-Eleven Gold Pass membership and a $20+ 7NOW order."
+  },
+  {
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "official": null,
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 10, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
+   },
+   "added": "2026-12-10",
+   "id": "qdoba-10-mini-bowl-meal",
+   "chain": "Qdoba",
+   "title": "$10 Mini Bowl Meal",
+   "details": "A mini bowl with chips and dip and a regular fountain drink for $10.",
+   "price": "$10",
+   "price_value": 10,
+   "how": [
+    "online",
+    "app"
+   ],
+   "fine_print": "Order online or in the app. Limited time; the source gives no end date."
+  },
+  {
+   "start": "2026-12-12",
+   "end": "2026-12-23",
+   "ongoing": false,
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "official": "https://www.sarkujapan.com/",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 10, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
+   },
+   "added": "2026-12-10",
+   "id": "sarku-12-days-giving",
+   "chain": "Sarku Japan",
+   "title": "12 Days of Giving",
+   "details": "A different rewards deal each day, such as $4 off $20 on Dec 13 or two Chicken Teriyaki entrees for $16 on Dec 22.",
+   "price": "Varies",
+   "price_value": null,
+   "how": [
+    "in-store",
+    "app"
+   ],
+   "fine_print": "Sarku Rewards members. Dec 12 double points; Dec 13 $4 off $20; Dec 15 free drink with $5; Dec 16 150 bonus points; Dec 18 $3 off $15; Dec 19 second teriyaki entree $5.99; Dec 20 20% off $10 (max $4); Dec 21 free side with $5; Dec 22 two teriyaki entrees $16. Dec 14, 17, and 23 are prize drawings."
+  },
+  {
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "app_only": true,
+   "rewards": true,
+   "code": null,
+   "official": null,
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 10, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
+   },
+   "added": "2026-12-10",
+   "id": "subway-fritos-enchilada-40-off",
+   "chain": "Subway",
+   "title": "40% off Footlong Fritos Chicken Enchilada",
+   "details": "Sub Club members get 40% off a Footlong Fritos Chicken Enchilada sub.",
+   "price": "40% off",
+   "price_value": null,
+   "how": [
+    "online",
+    "app"
+   ],
+   "fine_print": "Order online or in the app. Limited time; the source gives no end date."
   }
  ]
 }
