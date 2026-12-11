@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; manifest-src 'self'; worker-src 'self'; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex, nofollow">
+<title>Vigenère Converter</title>
+<meta name="description" content="Turn text into Vigenère cipher text and back again, and watch each letter on the grid. Everything runs on your device; nothing is sent or saved.">
+<meta name="theme-color" content="#1E2A3A">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png" sizes="192x192">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Vigenère">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<link rel="stylesheet" href="cipher.css?v=7">
+</head>
+<body>
+<nav class="site-strip" aria-label="PrinterMan's Art Club"><a href="/">PrinterMan&rsquo;s Art Club</a></nav>
+<main class="page">
+  <header class="masthead">
+    <p class="stamp">Top secret</p>
+    <h1>Vigenère Converter</h1>
+  </header>
+
+  <div class="layout">
+    <section class="sheet grid-sheet" aria-label="The Vigenère grid">
+      <div class="grid-wrap"><table id="grid" aria-label="Vigenère table. Rows are keyword letters, columns are plaintext letters."></table></div>
+      <p id="readout" class="readout" aria-live="polite">Rows are keyword letters. Columns are plaintext letters. The ciphertext letter is where they cross.</p>
+      <details class="alpha" id="alpha-box">
+        <summary>Grid alphabet: <span id="alpha-name">A&ndash;Z</span></summary>
+        <div class="alpha-body">
+          <label class="field-label" for="alpha-preset">Alphabet</label>
+          <select id="alpha-preset">
+            <option value="az">Standard A&ndash;Z</option>
+            <option value="az09">A&ndash;Z and 0&ndash;9</option>
+            <option value="mixed">Keyword-mixed A&ndash;Z</option>
+            <option value="custom">My own</option>
+          </select>
+          <div id="mixed-row" hidden>
+            <label class="field-label" for="alpha-word">Mixing word</label>
+            <input id="alpha-word" type="text" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="e.g. KRYPTOS">
+          </div>
+          <div id="custom-row" hidden>
+            <label class="field-label" for="alpha-custom">Characters, in order</label>
+            <input id="alpha-custom" type="text" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="e.g. ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789.,?!">
+          </div>
+          <p class="alpha-now">Grid uses <b id="alpha-count">26</b> characters: <code id="alpha-show"></code></p>
+          <p class="hint">Use the same alphabet to decode. Characters not in the alphabet are left out.</p>
+        </div>
+      </details>
+    </section>
+
+    <section class="sheet work" aria-label="Encode or decode">
+      <div class="mode" role="group" aria-label="What to do">
+        <button type="button" data-mode="encode" aria-pressed="true">Encode</button>
+        <button type="button" data-mode="decode" aria-pressed="false">Decode</button>
+      </div>
+
+      <div class="key-head">
+        <label class="field-label" for="key">Keyword or keyphrase</label>
+        <label class="check"><input id="hide-key" type="checkbox"> Hide</label>
+      </div>
+      <textarea id="key" rows="4" maxlength="2000" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="A secret word, or a whole passage you know by heart"></textarea>
+
+      <label class="field-label" id="input-label" for="input">Plaintext</label>
+      <textarea id="input" rows="3" autocomplete="off" spellcheck="false"></textarea>
+
+      <div class="tiles-head">
+        <span class="field-label" id="tiles-label">Letter by letter</span>
+        <button type="button" id="play" class="play" disabled aria-label="Play the message across the grid">&#9654; Play</button>
+        <span class="legend" id="legend"><b class="lg-in">plaintext</b><b class="lg-key">key</b><b class="lg-out">ciphertext</b></span>
+      </div>
+      <div id="tiles" class="tiles" role="group" aria-labelledby="tiles-label"></div>
+
+      <label class="field-label" id="output-label" for="output">Ciphertext</label>
+      <textarea id="output" rows="3" readonly></textarea>
+
+      <div class="actions">
+        <button type="button" id="copy" class="primary" disabled>Copy</button>
+        <button type="button" id="use" disabled>Flip it back</button>
+        <button type="button" id="clear">Clear all</button>
+      </div>
+      <p id="status" class="status" role="status" aria-live="polite"></p>
+    </section>
+  </div>
+
+  <p class="fine" id="install-note">Works offline. On a phone, use your browser&rsquo;s Share or menu button and choose &ldquo;Add to Home Screen&rdquo; to keep it like an app.</p>
+  <p class="fine">A note on strength: this is a fun code, not a lock. A patient person, or a free code-breaking website, can crack Vigenère text, especially long entries with a short keyword that repeats. A long keyphrase that never repeats is much harder.</p>
+</main>
+
+<script src="cipher.js?v=7"></script>
+</body>
+</html>
