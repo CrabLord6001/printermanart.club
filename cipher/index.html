@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self'; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex, nofollow">
+<title>Vigenère Converter: secret code in, secret code out</title>
+<meta name="description" content="Turn text into Vigenère cipher text and back again. Everything runs on your device; nothing is sent or saved.">
+<meta name="theme-color" content="#F3EBD3">
+<link rel="icon" href="/img/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="/img/favicon-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Special+Elite&family=Courier+Prime:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="cipher.css?v=1">
+</head>
+<body>
+
+<nav class="site-strip" aria-label="PrinterMan's Art Club">
+  <div class="site-strip-inner">
+    <a class="site-home" href="/">PrinterMan&rsquo;s Art Club</a>
+  </div>
+</nav>
+
+<main class="page">
+  <header class="masthead">
+    <p class="stamp">Top secret</p>
+    <h1>Vigenère Converter</h1>
+    <p class="lede">Turn text into Vigenère code and back. It all happens on this device. Nothing is sent anywhere or saved.</p>
+  </header>
+
+  <section class="sheet" aria-label="Encode or decode">
+    <div class="mode" role="group" aria-label="What to do">
+      <button type="button" data-mode="encode" aria-pressed="true">Encode</button>
+      <button type="button" data-mode="decode" aria-pressed="false">Decode</button>
+    </div>
+
+    <label class="field-label" for="key">Keyword</label>
+    <div class="key-row">
+      <input id="key" type="password" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="Your secret word" enterkeyhint="next">
+      <label class="check"><input id="show-key" type="checkbox"> Show</label>
+    </div>
+    <p class="hint">Only letters in the keyword count. Use the same keyword to decode.</p>
+
+    <label class="field-label" id="input-label" for="input">Your words</label>
+    <textarea id="input" rows="7" autocomplete="off" spellcheck="false"></textarea>
+
+    <label class="check classic" id="classic-row"><input id="classic" type="checkbox"> Classic paper style: capitals only, in blocks of five (hides word lengths)</label>
+
+    <label class="field-label" id="output-label" for="output">Coded text</label>
+    <textarea id="output" rows="7" readonly></textarea>
+
+    <div class="actions">
+      <button type="button" id="copy" class="primary" disabled>Copy</button>
+      <button type="button" id="use" disabled>Flip it back</button>
+      <button type="button" id="clear">Clear all</button>
+    </div>
+    <p id="status" class="status" role="status" aria-live="polite"></p>
+  </section>
+
+  <details class="sheet grid-box">
+    <summary>The paper grid</summary>
+    <p class="hint">The same table you may have used on paper. Find the keyword letter on the left, then the message letter across the top; the coded letter is where they meet.</p>
+    <p id="grid-key" class="hint"></p>
+    <div class="grid-scroll"><table id="grid" aria-label="Vigenère table"></table></div>
+  </details>
+
+  <p class="fine">A note on strength: this is a fun code, not a lock. A patient person, or a free code-breaking website, can crack Vigenère text, especially long entries with a short keyword. A longer keyword makes it harder.</p>
+</main>
+
+<script src="cipher.js?v=1"></script>
+</body>
+</html>
