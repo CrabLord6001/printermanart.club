@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T11:54:51Z",
+ "updated": "2026-12-11T19:54:06Z",
  "chains": [
   {
    "name": "7 Brew",
@@ -1607,6 +1607,26 @@
    ],
    "types": [
     "Sandwiches"
+   ]
+  },
+  {
+   "name": "Teas'n You",
+   "osm": [
+    "Teas'n You",
+    "Teas'n You Tea Bar"
+   ],
+   "types": [
+    "Sweets"
+   ]
+  },
+  {
+   "name": "Urban Bird Hot Chicken",
+   "osm": [
+    "Urban Bird Hot Chicken",
+    "Urban Bird"
+   ],
+   "types": [
+    "Chicken & Wings"
    ]
   }
  ],
@@ -7786,6 +7806,154 @@
    "source": {
     "name": "The Krazy Coupon Lady, Dec 11, 2026",
     "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
+   }
+  },
+  {
+   "start": "2026-12-18",
+   "end": "2026-12-24",
+   "ongoing": false,
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "official": "https://www.churchs.com/",
+   "added": "2026-12-11",
+   "id": "churchs-20-off-family-meals-dec18",
+   "chain": "Church's Texas Chicken",
+   "title": "20% off Family Meals",
+   "details": "Real Rewards members get 20% off a full-priced Family Meal, up to $5 off.",
+   "price": "20% off",
+   "price_value": null,
+   "how": [
+    "in-store",
+    "app",
+    "online"
+   ],
+   "fine_print": "Shows up in the app's Bonus Offers that week; no code needed. Not for third-party delivery; one per order.",
+   "source": {
+    "name": "QSR Magazine, Dec 8, 2026",
+    "url": "https://www.qsrmagazine.com/growth/marketing-promotions/churchs-texas-chicken-unveils-holiday-deals-for-real-rewards-members/"
+   }
+  },
+  {
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "app_only": false,
+   "rewards": false,
+   "code": "EGETNY",
+   "official": null,
+   "added": "2026-12-11",
+   "id": "marcos-1399-xl-ny",
+   "chain": "Marco's Pizza",
+   "title": "XL New York Style pizza",
+   "details": "An extra-large New York Style pizza for $13.99 with a promo code.",
+   "price": "$13.99",
+   "price_value": 13.99,
+   "how": [
+    "online"
+   ],
+   "fine_print": "Online orders. Limited time; the source gives no end date.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 11, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/food-promo-codes"
+   }
+  },
+  {
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "app_only": false,
+   "rewards": false,
+   "code": "AVOLOBSTER",
+   "official": null,
+   "added": "2026-12-11",
+   "id": "pokeworks-free-avocado-lobster",
+   "chain": "Pokeworks",
+   "title": "Free avocado with a Dynamite Lobster Bowl",
+   "details": "Add a free scoop of avocado when you order a Dynamite Lobster Bowl.",
+   "price": "Free",
+   "price_value": 0,
+   "how": [
+    "online",
+    "in-store"
+   ],
+   "fine_print": "The source gives no end date.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 11, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/food-promo-codes"
+   }
+  },
+  {
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "app_only": false,
+   "rewards": false,
+   "code": "FREEGALLON",
+   "official": null,
+   "added": "2026-12-11",
+   "id": "rustytaco-catering-free-gallon",
+   "chain": "Rusty Taco",
+   "title": "Free gallon of tea or lemonade with catering",
+   "details": "Get a free gallon of tea or lemonade with a catering order of $200 or more.",
+   "price": "Free",
+   "price_value": 0,
+   "how": [
+    "online"
+   ],
+   "fine_print": "Catering orders of $200+. The source gives no end date.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 11, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/food-promo-codes"
+   }
+  },
+  {
+   "start": null,
+   "end": "2027-02-28",
+   "ongoing": false,
+   "app_only": false,
+   "rewards": false,
+   "code": "WINTERBOGO",
+   "official": null,
+   "added": "2026-12-11",
+   "id": "teasnyou-winter-bogo",
+   "chain": "Teas'n You",
+   "title": "Second winter menu drink free",
+   "details": "Buy one item from the winter menu and get a second one free.",
+   "price": "BOGO",
+   "price_value": null,
+   "how": [
+    "online",
+    "in-store"
+   ],
+   "fine_print": "Use the code online or mention it in store. Through Feb. 28, 2027.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 11, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/food-promo-codes"
+   }
+  },
+  {
+   "start": null,
+   "end": "2026-12-31",
+   "ongoing": false,
+   "app_only": false,
+   "rewards": false,
+   "code": "BUFFALO15",
+   "official": null,
+   "added": "2026-12-11",
+   "id": "urbanbird-buffalo-mac-15",
+   "chain": "Urban Bird Hot Chicken",
+   "title": "15% off Buffalo Mac Fries",
+   "details": "Take 15% off Buffalo Mac Fries with a promo code.",
+   "price": "15% off",
+   "price_value": null,
+   "how": [
+    "online"
+   ],
+   "fine_print": "Online pickup orders only. Through Dec. 31.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 11, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/food-promo-codes"
    }
   }
  ]
