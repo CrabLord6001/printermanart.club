@@ -2,74 +2,80 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self'; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; manifest-src 'self'; worker-src 'self'; connect-src 'none'; form-action 'none'; base-uri 'none'">
 <meta name="referrer" content="no-referrer">
 <meta name="robots" content="noindex, nofollow">
-<title>Vigenère Converter: secret code in, secret code out</title>
-<meta name="description" content="Turn text into Vigenère cipher text and back again. Everything runs on your device; nothing is sent or saved.">
-<meta name="theme-color" content="#F3EBD3">
-<link rel="icon" href="/img/favicon-32.png" sizes="32x32">
-<link rel="apple-touch-icon" href="/img/favicon-180.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Special+Elite&family=Courier+Prime:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="cipher.css?v=1">
+<title>Vigenère Converter</title>
+<meta name="description" content="Turn text into Vigenère cipher text and back again, and watch each letter on the grid. Everything runs on your device; nothing is sent or saved.">
+<meta name="theme-color" content="#1E2A3A">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png" sizes="192x192">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Vigenère">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<link rel="stylesheet" href="cipher.css?v=3">
 </head>
 <body>
-
-<nav class="site-strip" aria-label="PrinterMan's Art Club">
-  <div class="site-strip-inner">
-    <a class="site-home" href="/">PrinterMan&rsquo;s Art Club</a>
-  </div>
-</nav>
-
+<nav class="site-strip" aria-label="PrinterMan's Art Club"><a href="/">PrinterMan&rsquo;s Art Club</a></nav>
 <main class="page">
   <header class="masthead">
     <p class="stamp">Top secret</p>
     <h1>Vigenère Converter</h1>
-    <p class="lede">Turn text into Vigenère code and back. It all happens on this device. Nothing is sent anywhere or saved.</p>
+    <p class="lede">Type below and watch each letter cross the grid. Everything happens on this device. Nothing is sent anywhere or saved.</p>
   </header>
 
-  <section class="sheet" aria-label="Encode or decode">
-    <div class="mode" role="group" aria-label="What to do">
-      <button type="button" data-mode="encode" aria-pressed="true">Encode</button>
-      <button type="button" data-mode="decode" aria-pressed="false">Decode</button>
-    </div>
+  <div class="layout">
+    <section class="sheet grid-sheet" aria-label="The Vigenère grid">
+      <table id="grid" aria-label="Vigenère table. Rows are keyword letters, columns are your letters."></table>
+      <p id="readout" class="readout" aria-live="polite">Rows are keyword letters. Columns are your letters. The code letter is where they cross.</p>
+    </section>
 
-    <label class="field-label" for="key">Keyword</label>
-    <div class="key-row">
-      <input id="key" type="password" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="Your secret word" enterkeyhint="next">
-      <label class="check"><input id="show-key" type="checkbox"> Show</label>
-    </div>
-    <p class="hint">Only letters in the keyword count. Use the same keyword to decode.</p>
+    <section class="sheet work" aria-label="Encode or decode">
+      <div class="mode" role="group" aria-label="What to do">
+        <button type="button" data-mode="encode" aria-pressed="true">Encode</button>
+        <button type="button" data-mode="decode" aria-pressed="false">Decode</button>
+      </div>
 
-    <label class="field-label" id="input-label" for="input">Your words</label>
-    <textarea id="input" rows="7" autocomplete="off" spellcheck="false"></textarea>
+      <div class="key-head">
+        <label class="field-label" for="key">Keyword or keyphrase</label>
+        <label class="check"><input id="hide-key" type="checkbox"> Hide</label>
+      </div>
+      <textarea id="key" rows="4" maxlength="2000" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="A secret word, or a whole passage you know by heart"></textarea>
+      <p class="hint"><span id="key-count">0 / 2,000 characters</span>. Only letters count. Use the exact same keyphrase to decode.</p>
+      <p id="key-strength" class="hint strength" aria-live="polite"></p>
 
-    <label class="check classic" id="classic-row"><input id="classic" type="checkbox"> Classic paper style: capitals only, in blocks of five (hides word lengths)</label>
+      <label class="field-label" id="input-label" for="input">Your words</label>
+      <textarea id="input" rows="3" autocomplete="off" spellcheck="false"></textarea>
 
-    <label class="field-label" id="output-label" for="output">Coded text</label>
-    <textarea id="output" rows="7" readonly></textarea>
+      <div class="tiles-head">
+        <span class="field-label" id="tiles-label">Letter by letter</span>
+        <button type="button" id="play" class="play" disabled aria-label="Play the message across the grid">&#9654; Play</button>
+        <span class="legend" id="legend"><b class="lg-in">yours</b><b class="lg-key">key</b><b class="lg-out">code</b></span>
+      </div>
+      <p class="hint">Hover over or tap a letter to see it on the grid, or press Play to watch the whole message.</p>
+      <div id="tiles" class="tiles" role="group" aria-labelledby="tiles-label"></div>
 
-    <div class="actions">
-      <button type="button" id="copy" class="primary" disabled>Copy</button>
-      <button type="button" id="use" disabled>Flip it back</button>
-      <button type="button" id="clear">Clear all</button>
-    </div>
-    <p id="status" class="status" role="status" aria-live="polite"></p>
-  </section>
+      <label class="check classic" id="classic-row"><input id="classic" type="checkbox"> Classic paper style: capitals only, in blocks of five (hides word lengths)</label>
 
-  <details class="sheet grid-box">
-    <summary>The paper grid</summary>
-    <p class="hint">The same table you may have used on paper. Find the keyword letter on the left, then the message letter across the top; the coded letter is where they meet.</p>
-    <p id="grid-key" class="hint"></p>
-    <div class="grid-scroll"><table id="grid" aria-label="Vigenère table"></table></div>
-  </details>
+      <label class="field-label" id="output-label" for="output">Coded text</label>
+      <textarea id="output" rows="3" readonly></textarea>
 
-  <p class="fine">A note on strength: this is a fun code, not a lock. A patient person, or a free code-breaking website, can crack Vigenère text, especially long entries with a short keyword. A longer keyword makes it harder.</p>
+      <div class="actions">
+        <button type="button" id="copy" class="primary" disabled>Copy</button>
+        <button type="button" id="use" disabled>Flip it back</button>
+        <button type="button" id="clear">Clear all</button>
+      </div>
+      <p id="status" class="status" role="status" aria-live="polite"></p>
+    </section>
+  </div>
+
+  <p class="fine" id="install-note">Works offline. On a phone, use your browser&rsquo;s Share or menu button and choose &ldquo;Add to Home Screen&rdquo; to keep it like an app.</p>
+  <p class="fine">A note on strength: this is a fun code, not a lock. A patient person, or a free code-breaking website, can crack Vigenère text, especially long entries with a short keyword that repeats. A long keyphrase that never repeats is much harder.</p>
 </main>
 
-<script src="cipher.js?v=1"></script>
+<script src="cipher.js?v=3"></script>
 </body>
 </html>
