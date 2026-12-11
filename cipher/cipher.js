@@ -41,23 +41,10 @@
   var $ = function (id) { return document.getElementById(id); };
   var key = $('key'), input = $('input'), output = $('output'), tiles = $('tiles'),
       grid = $('grid'), readout = $('readout'), classicBox = $('classic'), status = $('status'),
-      copyBtn = $('copy'), useBtn = $('use'), playBtn = $('play'),
-      keyCount = $('key-count'), keyStrength = $('key-strength');
+      copyBtn = $('copy'), useBtn = $('use'), playBtn = $('play');
   var modeBtns = document.querySelectorAll('[data-mode]');
   var mode = 'encode', steps = [], cells = [], rowHeads = [], colHeads = [], lit = [], litTile = null;
   var defaultReadout = readout.innerHTML, playing = null;
-  var fmt = function (n) { return n.toLocaleString('en-US'); };
-
-  /* Plain-language note on how far the keyphrase goes before it repeats. */
-  function describeKey(shifts, textLetters) {
-    keyCount.textContent = fmt(key.value.length) + ' / 2,000 characters, ' + fmt(shifts.length) + ' letters';
-    if (!shifts.length || !textLetters) { keyStrength.textContent = ''; keyStrength.className = 'hint strength'; return; }
-    var repeats = Math.ceil(textLetters / shifts.length) - 1, msg, cls;
-    if (repeats <= 0) { msg = 'Your keyphrase is longer than your message, so it never repeats. That is much harder to crack.'; cls = 'good'; }
-    else if (shifts.length < 8) { msg = 'Your ' + shifts.length + '-letter keyword repeats ' + fmt(repeats) + ' times over this message. Short repeating keywords are the easiest to crack.'; cls = 'weak'; }
-    else { msg = 'Your keyphrase repeats ' + fmt(repeats) + (repeats === 1 ? ' time' : ' times') + ' over this message. Fewer repeats are harder to crack.'; cls = 'ok'; }
-    keyStrength.textContent = msg; keyStrength.className = 'hint strength ' + cls;
-  }
 
   /* Play: step through each letter tile and light it on the grid. */
   function startPlay() {
@@ -158,7 +145,6 @@
     copyBtn.disabled = useBtn.disabled = !out;
     var letters = 0; for (var n = 0; n < steps.length; n++) if (steps[n].out !== undefined) letters++;
     playBtn.disabled = !letters;
-    describeKey(shifts, shifts.length ? letters : (input.value.match(/[A-Za-z]/g) || []).length);
     status.textContent = (input.value && !shifts.length) ? 'Enter a keyword to see the code.' : '';
     drawTiles();
     clearLit();

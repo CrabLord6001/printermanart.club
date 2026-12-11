@@ -16,7 +16,7 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Vigenère">
 <meta name="apple-mobile-web-app-status-bar-style" content="black">
-<link rel="stylesheet" href="cipher.css?v=3">
+<link rel="stylesheet" href="cipher.css?v=4">
 </head>
 <body>
 <nav class="site-strip" aria-label="PrinterMan's Art Club"><a href="/">PrinterMan&rsquo;s Art Club</a></nav>
@@ -24,7 +24,6 @@
   <header class="masthead">
     <p class="stamp">Top secret</p>
     <h1>Vigenère Converter</h1>
-    <p class="lede">Type below and watch each letter cross the grid. Everything happens on this device. Nothing is sent anywhere or saved.</p>
   </header>
 
   <div class="layout">
@@ -44,8 +43,6 @@
         <label class="check"><input id="hide-key" type="checkbox"> Hide</label>
       </div>
       <textarea id="key" rows="4" maxlength="2000" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="A secret word, or a whole passage you know by heart"></textarea>
-      <p class="hint"><span id="key-count">0 / 2,000 characters</span>. Only letters count. Use the exact same keyphrase to decode.</p>
-      <p id="key-strength" class="hint strength" aria-live="polite"></p>
 
       <label class="field-label" id="input-label" for="input">Your words</label>
       <textarea id="input" rows="3" autocomplete="off" spellcheck="false"></textarea>
@@ -76,6 +73,6 @@
   <p class="fine">A note on strength: this is a fun code, not a lock. A patient person, or a free code-breaking website, can crack Vigenère text, especially long entries with a short keyword that repeats. A long keyphrase that never repeats is much harder.</p>
 </main>
 
-<script src="cipher.js?v=3"></script>
+<script src="cipher.js?v=4"></script>
 </body>
 </html>
