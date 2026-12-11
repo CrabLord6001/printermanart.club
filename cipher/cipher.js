@@ -100,8 +100,8 @@
     mark(cells[r][c], 'hit'); mark(rowHeads[r], 'on'); mark(colHeads[c], 'on');
     var p = L[c], k = L[r], x = L[(r + c) % 26];
     readout.innerHTML = mode === 'encode'
-      ? 'Message letter <b>' + p + '</b> (column) + key <b>' + k + '</b> (row) = code <b>' + x + '</b>'
-      : 'Code <b>' + x + '</b> sits in key row <b>' + k + '</b> under column <b>' + p + '</b>, so it decodes to <b>' + p + '</b>';
+      ? 'Plaintext <b>' + p + '</b> (column) + key <b>' + k + '</b> (row) = ciphertext <b>' + x + '</b>'
+      : 'Ciphertext <b>' + x + '</b> sits in key row <b>' + k + '</b> under column <b>' + p + '</b>, so it decodes to <b>' + p + '</b>';
   }
   function showStep(idx, tileEl) {
     var s = steps[idx]; if (!s || s.out === undefined) return;
@@ -145,7 +145,7 @@
     copyBtn.disabled = useBtn.disabled = !out;
     var letters = 0; for (var n = 0; n < steps.length; n++) if (steps[n].out !== undefined) letters++;
     playBtn.disabled = !letters;
-    status.textContent = (input.value && !shifts.length) ? 'Enter a keyword to see the code.' : '';
+    status.textContent = (input.value && !shifts.length) ? 'Enter a keyword to see the result.' : '';
     drawTiles();
     clearLit();
     // Follow the letter just typed so the grid moves as you write.
@@ -161,12 +161,12 @@
     mode = m;
     for (var i = 0; i < modeBtns.length; i++) modeBtns[i].setAttribute('aria-pressed', modeBtns[i].dataset.mode === m ? 'true' : 'false');
     var enc = m === 'encode';
-    $('input-label').textContent = enc ? 'Message' : 'Coded message';
-    $('output-label').textContent = enc ? 'Coded message' : 'Message';
+    $('input-label').textContent = enc ? 'Plaintext' : 'Ciphertext';
+    $('output-label').textContent = enc ? 'Ciphertext' : 'Plaintext';
     $('legend').innerHTML = enc
-      ? '<b class="lg-in">message</b><b class="lg-key">key</b><b class="lg-out">code</b>'
-      : '<b class="lg-in">code</b><b class="lg-key">key</b><b class="lg-out">message</b>';
-    input.placeholder = enc ? 'Type or paste your message here.' : 'Paste the coded message here.';
+      ? '<b class="lg-in">plaintext</b><b class="lg-key">key</b><b class="lg-out">ciphertext</b>'
+      : '<b class="lg-in">ciphertext</b><b class="lg-key">key</b><b class="lg-out">plaintext</b>';
+    input.placeholder = enc ? 'Type or paste your message here.' : 'Paste the ciphertext here.';
     $('classic-row').hidden = !enc;
     update(false);
   }

@@ -16,7 +16,7 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Vigenère">
 <meta name="apple-mobile-web-app-status-bar-style" content="black">
-<link rel="stylesheet" href="cipher.css?v=5">
+<link rel="stylesheet" href="cipher.css?v=6">
 </head>
 <body>
 <nav class="site-strip" aria-label="PrinterMan's Art Club"><a href="/">PrinterMan&rsquo;s Art Club</a></nav>
@@ -28,8 +28,8 @@
 
   <div class="layout">
     <section class="sheet grid-sheet" aria-label="The Vigenère grid">
-      <table id="grid" aria-label="Vigenère table. Rows are keyword letters, columns are message letters."></table>
-      <p id="readout" class="readout" aria-live="polite">Rows are keyword letters. Columns are message letters. The code letter is where they cross.</p>
+      <table id="grid" aria-label="Vigenère table. Rows are keyword letters, columns are plaintext letters."></table>
+      <p id="readout" class="readout" aria-live="polite">Rows are keyword letters. Columns are plaintext letters. The ciphertext letter is where they cross.</p>
     </section>
 
     <section class="sheet work" aria-label="Encode or decode">
@@ -44,20 +44,20 @@
       </div>
       <textarea id="key" rows="4" maxlength="2000" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="A secret word, or a whole passage you know by heart"></textarea>
 
-      <label class="field-label" id="input-label" for="input">Message</label>
+      <label class="field-label" id="input-label" for="input">Plaintext</label>
       <textarea id="input" rows="3" autocomplete="off" spellcheck="false"></textarea>
 
       <div class="tiles-head">
         <span class="field-label" id="tiles-label">Letter by letter</span>
         <button type="button" id="play" class="play" disabled aria-label="Play the message across the grid">&#9654; Play</button>
-        <span class="legend" id="legend"><b class="lg-in">message</b><b class="lg-key">key</b><b class="lg-out">code</b></span>
+        <span class="legend" id="legend"><b class="lg-in">plaintext</b><b class="lg-key">key</b><b class="lg-out">ciphertext</b></span>
       </div>
       <p class="hint">Hover over or tap a letter to see it on the grid, or press Play to watch the whole message.</p>
       <div id="tiles" class="tiles" role="group" aria-labelledby="tiles-label"></div>
 
       <label class="check classic" id="classic-row"><input id="classic" type="checkbox"> Classic paper style: capitals only, in blocks of five (hides word lengths)</label>
 
-      <label class="field-label" id="output-label" for="output">Coded message</label>
+      <label class="field-label" id="output-label" for="output">Ciphertext</label>
       <textarea id="output" rows="3" readonly></textarea>
 
       <div class="actions">
@@ -73,6 +73,6 @@
   <p class="fine">A note on strength: this is a fun code, not a lock. A patient person, or a free code-breaking website, can crack Vigenère text, especially long entries with a short keyword that repeats. A long keyphrase that never repeats is much harder.</p>
 </main>
 
-<script src="cipher.js?v=5"></script>
+<script src="cipher.js?v=6"></script>
 </body>
 </html>
