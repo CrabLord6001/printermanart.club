@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T19:54:39Z",
+ "updated": "2026-12-11T11:54:51Z",
  "chains": [
   {
    "name": "7 Brew",
@@ -1597,6 +1597,16 @@
    "web": "https://www.zaxbys.com/",
    "types": [
     "Chicken & Wings"
+   ]
+  },
+  {
+   "name": "PrimoHoagies",
+   "osm": [
+    "PrimoHoagies",
+    "Primo Hoagies"
+   ],
+   "types": [
+    "Sandwiches"
    ]
   }
  ],
@@ -4047,33 +4057,6 @@
    },
    "official": "https://www.greatamericancookies.com/rewards/",
    "added": "2026-12-03"
-  },
-  {
-   "start": "2026-12-04",
-   "end": "2026-12-10",
-   "ongoing": false,
-   "app_only": false,
-   "rewards": true,
-   "code": null,
-   "added": "2026-12-04",
-   "id": "freddys-bogo-custard-cookies",
-   "chain": "Freddy's",
-   "title": "BOGO Chocolate Chip Custard Cookies",
-   "details": "Rewards members who buy Chocolate Chip Custard Cookies, single or a 4-pack, get the same item free.",
-   "price": "BOGO",
-   "price_value": null,
-   "how": [
-    "in-store",
-    "drive-thru",
-    "app",
-    "online"
-   ],
-   "fine_print": "Freddy's Rewards members only. Good once.",
-   "source": {
-    "name": "The Krazy Coupon Lady, Dec 3, 2026",
-    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
-   },
-   "official": "https://www.freddys.com/"
   },
   {
    "start": null,
@@ -7682,6 +7665,128 @@
    },
    "official": null,
    "added": "2026-12-10"
+  },
+  {
+   "start": null,
+   "end": "2026-12-12",
+   "ongoing": false,
+   "app_only": true,
+   "rewards": true,
+   "code": null,
+   "official": "https://www.zaxbys.com/",
+   "added": "2026-12-11",
+   "id": "zaxbys-12-days-saucemas",
+   "chain": "Zaxby's",
+   "title": "12 Days of Saucemas app deals",
+   "details": "Zax Rewardz members get a different deal in the app each day through Dec 12.",
+   "price": "Varies",
+   "price_value": null,
+   "how": [
+    "app"
+   ],
+   "fine_print": "Zax Rewardz members. Finding the Sauce Boss figure in a restaurant gives a code for a free holiday treat in the app. The source does not list each day's deal or a start date.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 11, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/friday-food-deals"
+   }
+  },
+  {
+   "start": null,
+   "end": "2026-12-13",
+   "ongoing": false,
+   "app_only": true,
+   "rewards": true,
+   "code": null,
+   "official": "https://www.arbys.com/",
+   "added": "2026-12-11",
+   "id": "arbys-bogo-sandwich-dec13",
+   "chain": "Arby's",
+   "title": "Second sandwich free for rewards members",
+   "details": "Buy a sandwich in the app and get a second one free.",
+   "price": "BOGO",
+   "price_value": null,
+   "how": [
+    "app"
+   ],
+   "fine_print": "Arby's Rewards members, limit one.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 11, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
+   }
+  },
+  {
+   "start": null,
+   "end": "2027-01-06",
+   "ongoing": false,
+   "app_only": true,
+   "rewards": true,
+   "code": null,
+   "official": "https://www.tacobell.com/",
+   "added": "2026-12-11",
+   "id": "tacobell-free-quesarito-venmo",
+   "chain": "Taco Bell",
+   "title": "Free Quesarito with a $5 app order paid by Venmo",
+   "details": "Start the challenge in the app's Rewards tab, pay for a $5+ order with Venmo, and get a free Quesarito.",
+   "price": "Free",
+   "price_value": 0,
+   "how": [
+    "app"
+   ],
+   "fine_print": "Taco Bell Rewards members. The free Quesarito must be redeemed within 14 days.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 11, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
+   }
+  },
+  {
+   "start": null,
+   "end": "2026-12-31",
+   "ongoing": false,
+   "app_only": false,
+   "rewards": false,
+   "code": "DTFISH",
+   "official": "https://www.ljsilvers.com/",
+   "added": "2026-12-11",
+   "id": "ljs-date-night-30",
+   "chain": "Long John Silver's",
+   "title": "$30 Date Night meal",
+   "details": "A snack, two meals, two medium drinks, and a cheesecake slice for $30 online.",
+   "price": "$30",
+   "price_value": 30,
+   "how": [
+    "online"
+   ],
+   "fine_print": "Use code DTFISH online.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 11, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/friday-food-deals"
+   }
+  },
+  {
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "official": null,
+   "added": "2026-12-11",
+   "id": "primohoagies-new-member-10",
+   "chain": "PrimoHoagies",
+   "title": "$10 hoagie reward for new PrimoPerks members",
+   "details": "New PrimoPerks members get a $10 reward toward Primo-size hoagies.",
+   "price": "$10 off",
+   "price_value": null,
+   "how": [
+    "in-store",
+    "online",
+    "app"
+   ],
+   "fine_print": "New PrimoPerks enrollees only. The source gives no end date.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 11, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
+   }
   }
  ]
 }
