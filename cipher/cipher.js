@@ -100,7 +100,7 @@
     mark(cells[r][c], 'hit'); mark(rowHeads[r], 'on'); mark(colHeads[c], 'on');
     var p = L[c], k = L[r], x = L[(r + c) % 26];
     readout.innerHTML = mode === 'encode'
-      ? 'Your letter <b>' + p + '</b> (column) + key <b>' + k + '</b> (row) = code <b>' + x + '</b>'
+      ? 'Message letter <b>' + p + '</b> (column) + key <b>' + k + '</b> (row) = code <b>' + x + '</b>'
       : 'Code <b>' + x + '</b> sits in key row <b>' + k + '</b> under column <b>' + p + '</b>, so it decodes to <b>' + p + '</b>';
   }
   function showStep(idx, tileEl) {
@@ -161,12 +161,12 @@
     mode = m;
     for (var i = 0; i < modeBtns.length; i++) modeBtns[i].setAttribute('aria-pressed', modeBtns[i].dataset.mode === m ? 'true' : 'false');
     var enc = m === 'encode';
-    $('input-label').textContent = enc ? 'Your words' : 'Coded text';
-    $('output-label').textContent = enc ? 'Coded text' : 'Your words';
+    $('input-label').textContent = enc ? 'Message' : 'Coded message';
+    $('output-label').textContent = enc ? 'Coded message' : 'Message';
     $('legend').innerHTML = enc
-      ? '<b class="lg-in">yours</b><b class="lg-key">key</b><b class="lg-out">code</b>'
-      : '<b class="lg-in">code</b><b class="lg-key">key</b><b class="lg-out">yours</b>';
-    input.placeholder = enc ? 'Type or paste your text here.' : 'Paste the coded text here.';
+      ? '<b class="lg-in">message</b><b class="lg-key">key</b><b class="lg-out">code</b>'
+      : '<b class="lg-in">code</b><b class="lg-key">key</b><b class="lg-out">message</b>';
+    input.placeholder = enc ? 'Type or paste your message here.' : 'Paste the coded message here.';
     $('classic-row').hidden = !enc;
     update(false);
   }
