@@ -113,3 +113,18 @@ textarea { resize: vertical; min-height: 5.5em; }
 .tiles-head { align-items: center; }
 .play { font: 700 14px var(--mono); min-height: 36px; padding: 4px 14px; border: 2px solid var(--ink); border-radius: 999px; background: var(--paper); color: var(--ink); cursor: pointer; margin-right: auto; margin-left: 6px; }
 .play:disabled { opacity: .45; cursor: default; }
+
+/* Grid alphabet picker */
+.grid-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+#grid.big { font-size: clamp(7px, 2.1vw, 12px); }
+#grid.big th, #grid.big td { height: clamp(10px, 2.6vw, 17px); }
+.alpha { margin: 6px 4px 2px; }
+.alpha summary { cursor: pointer; font-weight: 700; font-size: 15px; min-height: 32px; display: flex; align-items: center; gap: 6px; }
+.alpha-body { padding: 4px 0 6px; }
+.alpha select { width: 100%; min-height: 44px; font: 16px var(--mono); color: var(--ink); background: rgba(255,255,255,.85); border: 2px solid var(--ink-2); border-radius: 6px; padding: 6px 10px; }
+.alpha input[type="text"] { width: 100%; }
+.alpha-now { font-size: 14px; margin: 10px 0 0; overflow-wrap: anywhere; }
+.alpha-now code { font: 700 14px var(--mono); letter-spacing: .08em; }
+.layout { grid-template-columns: minmax(0, 1fr); }
+.layout > * { min-width: 0; }
+@media (min-width: 960px) { .layout { grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); } }

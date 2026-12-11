@@ -1,8 +1,8 @@
 /* Offline copy of the Vigenère Converter. Caches only this folder's own
    files. Typed text and keyphrases never leave the page, so they are never
    seen here. Bump VERSION when any cached file changes. */
-var VERSION = 'vigenere-v6';
-var FILES = ['./', 'index.html', 'cipher.css?v=6', 'cipher.js?v=6', 'manifest.webmanifest',
+var VERSION = 'vigenere-v7';
+var FILES = ['./', 'index.html', 'cipher.css?v=7', 'cipher.js?v=7', 'manifest.webmanifest',
   'icon-192.png', 'icon-512.png', 'apple-touch-icon.png'];
 
 self.addEventListener('install', function (e) {
