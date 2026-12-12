@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T11:53:16Z",
+ "updated": "2026-12-12T19:52:14Z",
  "chains": [
   {
    "name": "7 Brew",
@@ -7956,6 +7956,32 @@
     "url": "https://www.webull.com/news/16053085211689984"
    },
    "official": "https://melt.com/",
+   "added": "2026-12-12"
+  },
+  {
+   "id": "potbelly-holiday-bogo-dec14",
+   "chain": "Potbelly",
+   "title": "Free sandwich or wrap with a sandwich purchase",
+   "details": "Perks members who buy a Big or Original sandwich or wrap get a free Original-size sandwich or wrap.",
+   "price": "BOGO",
+   "price_value": null,
+   "start": "2026-12-14",
+   "end": "2026-12-18",
+   "ongoing": false,
+   "how": [
+    "app",
+    "online",
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Dec. 14 to 18 only. One use per Perks member. Scan your Perks account in the shop.",
+   "source": {
+    "name": "QSR Magazine, Dec 11, 2026",
+    "url": "https://www.qsrmagazine.com/news/potbelly-rolls-out-holiday-bogo-offer-for-perks-members/"
+   },
+   "official": null,
    "added": "2026-12-12"
   }
  ]
