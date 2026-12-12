@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T19:54:06Z",
+ "updated": "2026-12-12T11:53:16Z",
  "chains": [
   {
    "name": "7 Brew",
@@ -1631,28 +1631,6 @@
   }
  ],
  "deals": [
-  {
-   "id": "dunkin-donut-fridays",
-   "chain": "Dunkin'",
-   "title": "Free Donut Fridays",
-   "details": "A free classic donut with any drink, every Friday.",
-   "price": "Free",
-   "price_value": 0,
-   "start": "2026-11-27",
-   "end": "2026-12-11",
-   "ongoing": true,
-   "how": [],
-   "app_only": false,
-   "rewards": true,
-   "code": null,
-   "fine_print": "Dunkin' Rewards members only, one per member each Friday, with any drink. Runs Fridays from Nov 27 through Dec 11.",
-   "source": {
-    "name": "The Krazy Coupon Lady, Nov 25, 2026",
-    "url": "https://thekrazycouponlady.com/tips/money/free-food-on-black-friday"
-   },
-   "official": "https://www.dunkindonuts.com/",
-   "added": "2026-11-26"
-  },
   {
    "id": "churchs-3pc-feast",
    "chain": "Church's Texas Chicken",
@@ -4880,30 +4858,6 @@
    }
   },
   {
-   "id": "teriyakimadness-teriyaki-day-bogo",
-   "chain": "Teriyaki Madness",
-   "title": "Free Chicken Teriyaki Bowl on Dec 11",
-   "details": "Buy a regular or large bowl and get a junior or regular Chicken Teriyaki Bowl free.",
-   "price": "Free",
-   "price_value": 0,
-   "start": "2026-12-11",
-   "end": "2026-12-11",
-   "ongoing": false,
-   "how": [
-    "app"
-   ],
-   "app_only": true,
-   "rewards": true,
-   "code": null,
-   "fine_print": "MAD Rewards in-app reward, National Chicken Teriyaki Day only. App orders that day also enter a free-bowls-for-a-year drawing (18+).",
-   "source": {
-    "name": "The Krazy Coupon Lady, Dec 6, 2026",
-    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
-   },
-   "official": null,
-   "added": "2026-12-06"
-  },
-  {
    "id": "teriyakimadness-free-delivery-week",
    "chain": "Teriyaki Madness",
    "title": "Free Delivery Week",
@@ -7955,6 +7909,54 @@
     "name": "The Krazy Coupon Lady, Dec 11, 2026",
     "url": "https://thekrazycouponlady.com/tips/money/food-promo-codes"
    }
+  },
+  {
+   "id": "chronictacos-bogo-burrito-dec14",
+   "chain": "Chronic Tacos",
+   "title": "Buy one burrito, get one free in the app",
+   "details": "Loyalty members buy a burrito and get a second of equal or lesser value free, Dec. 14 to 18.",
+   "price": "BOGO",
+   "price_value": null,
+   "start": "2026-12-14",
+   "end": "2026-12-18",
+   "ongoing": false,
+   "how": [
+    "app"
+   ],
+   "app_only": true,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Find it under Offers in the Chronic Tacos app. One use per member. Small, Surf & Turf, California, and breakfast burritos are excluded. Participating locations.",
+   "source": {
+    "name": "RestaurantNews.com, Dec 11, 2026",
+    "url": "https://www.restaurantnews.com/chronic-tacos-holiday-app-exclusive-buy-one-get-one-free-burrito-121126/"
+   },
+   "official": "https://www.chronictacos.com/",
+   "added": "2026-12-12"
+  },
+  {
+   "id": "themelt-free-meltburger-dec15",
+   "chain": "The Melt",
+   "title": "Free MeltBurger on Dec. 15",
+   "details": "The first 50 dine-in guests at each Melt get a free MeltBurger on Dec. 15.",
+   "price": "Free",
+   "price_value": 0,
+   "start": "2026-12-15",
+   "end": "2026-12-15",
+   "ongoing": false,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Starts when doors open at 10 a.m. Dine-in only, one per guest, while supplies last. No purchase needed.",
+   "source": {
+    "name": "PR Newswire via Webull, Dec 7, 2026",
+    "url": "https://www.webull.com/news/16053085211689984"
+   },
+   "official": "https://melt.com/",
+   "added": "2026-12-12"
   }
  ]
 }
