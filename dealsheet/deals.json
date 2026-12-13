@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T15:53:04Z",
+ "updated": "2026-12-13T19:53:35Z",
  "chains": [
   {
    "name": "7 Brew",
@@ -1649,6 +1649,26 @@
    ],
    "types": [
     "Sandwiches"
+   ]
+  },
+  {
+   "name": "Royal Farms",
+   "osm": [
+    "Royal Farms"
+   ],
+   "web": "https://royalfarms.com/",
+   "types": [
+    "Convenience"
+   ]
+  },
+  {
+   "name": "RaceTrac",
+   "osm": [
+    "RaceTrac"
+   ],
+   "web": "https://racetrac.com/",
+   "types": [
+    "Convenience"
    ]
   }
  ],
@@ -7911,6 +7931,123 @@
     "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
    },
    "official": null,
+   "added": "2026-12-13"
+  },
+  {
+   "id": "royalfarms-12-days-of-rofo",
+   "chain": "Royal Farms",
+   "title": "12 Days of ROFO daily deals",
+   "details": "Rewards members get a new deal each day, such as a $5 two-piece chicken box on Dec. 14, two sliders for $4 on Dec. 18, and a $3 breakfast sandwich on Dec. 21.",
+   "price": "Varies",
+   "price_value": null,
+   "start": "2026-12-13",
+   "end": "2026-12-24",
+   "ongoing": false,
+   "how": [
+    "in-store",
+    "app"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "areas": [
+    "MD",
+    "DE",
+    "PA",
+    "NJ",
+    "VA",
+    "WV",
+    "NC",
+    "SC"
+   ],
+   "fine_print": "ROFO Rewards members only; join in the app or by texting ROFO to 43751. One deal per day, each good only on its date. Subject to availability.",
+   "source": {
+    "name": "Royal Farms, Dec 8, 2026",
+    "url": "https://royalfarms.com/press-release/royal-farms-celebrates-the-holiday-season-with-12-days-of-rofo/"
+   },
+   "official": "https://royalfarms.com/press-release/royal-farms-celebrates-the-holiday-season-with-12-days-of-rofo/",
+   "added": "2026-12-13"
+  },
+  {
+   "id": "royalfarms-20-family-chicken",
+   "chain": "Royal Farms",
+   "title": "$20 12-piece chicken and family fry meal",
+   "details": "A 12-piece mixed chicken meal with a family-size fry for $20; four biscuits can be added for $3 more.",
+   "price": "$20",
+   "price_value": 20,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "areas": [
+    "MD",
+    "DE",
+    "PA",
+    "NJ",
+    "VA",
+    "WV",
+    "NC",
+    "SC"
+   ],
+   "fine_print": "Participating stores, for a limited time. The source gives no end date.",
+   "source": {
+    "name": "Royal Farms, Nov 4, 2026",
+    "url": "https://royalfarms.com/press-release/royal-farms-unveils-new-seasonal-deals-for-holiday-gatherings-and-everyday-savings/"
+   },
+   "official": "https://royalfarms.com/",
+   "added": "2026-12-13"
+  },
+  {
+   "id": "racetrac-4-holi-deal",
+   "chain": "RaceTrac",
+   "title": "$4 Holi-Deal breakfast or pizza combo",
+   "details": "A breakfast sandwich or pizza slice plus a small hot coffee or 20 oz. Coca-Cola for $4.",
+   "price": "$4",
+   "price_value": 4,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Participating RaceTrac stores. The source gives no end date.",
+   "source": {
+    "name": "RaceTrac, Dec 13, 2026",
+    "url": "https://racetrac.com/promotions"
+   },
+   "official": "https://racetrac.com/promotions",
+   "added": "2026-12-13"
+  },
+  {
+   "id": "racetrac-double-up",
+   "chain": "RaceTrac",
+   "title": "Double Up: 2 roller grill items for $4",
+   "details": "Two roller grill items for $4, two pizza slices for $5, or two classic breakfast sandwiches for $6.",
+   "price": "$4+",
+   "price_value": 4,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Participating RaceTrac stores, holiday season. The source gives no end date.",
+   "source": {
+    "name": "RaceTrac, Dec 13, 2026",
+    "url": "https://racetrac.com/promotions"
+   },
+   "official": "https://racetrac.com/promotions",
    "added": "2026-12-13"
   }
  ]
