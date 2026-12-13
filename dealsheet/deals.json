@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T11:52:32Z",
+ "updated": "2026-12-13T15:53:04Z",
  "chains": [
   {
    "name": "7 Brew",
@@ -241,6 +241,18 @@
    "web": "https://cava.com/",
    "types": [
     "Mediterranean"
+   ]
+  },
+  {
+   "name": "Charleys",
+   "osm": [
+    "Charleys Cheesesteaks",
+    "Charleys Philly Steaks",
+    "Charleys"
+   ],
+   "web": "https://www.charleys.com/",
+   "types": [
+    "Sandwiches"
    ]
   },
   {
@@ -7820,6 +7832,83 @@
    "source": {
     "name": "QSR Magazine, Dec 11, 2026",
     "url": "https://www.qsrmagazine.com/news/cheba-hut-launches-12-days-of-cheba-holiday-promotion/"
+   },
+   "official": null,
+   "added": "2026-12-13"
+  },
+  {
+   "id": "carlsjr-12-days-of-crave",
+   "chain": "Carl's Jr.",
+   "title": "12 Days of Crave daily rewards deals",
+   "details": "My Rewards members get a different offer each day, such as triple stars, a $1 drink, or 20% off.",
+   "price": "Varies",
+   "price_value": null,
+   "start": null,
+   "end": "2026-12-23",
+   "ongoing": false,
+   "how": [
+    "app",
+    "online",
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "One use per offer per member. Scan the app QR code in store, or order online or in the app. Dec. 14 is a $1 drink with purchase; Dec. 15 is 20% off.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 13, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
+   },
+   "official": null,
+   "added": "2026-12-13"
+  },
+  {
+   "id": "jasonsdeli-holiday-daily-deals",
+   "chain": "Jason's Deli",
+   "title": "Daily Deli Dollars holiday deals",
+   "details": "Deli Dollars members get a new offer each day, such as $5 off $30, a free cup of soup with an entree, or a free kids meal.",
+   "price": "Varies",
+   "price_value": null,
+   "start": "2026-12-13",
+   "end": "2026-12-23",
+   "ongoing": false,
+   "how": [
+    "in-store",
+    "online",
+    "app"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Redeem through your Deli Dollars account. Extra bonus points for checking in on several days. Dec. 18 is half off a second entree; Dec. 19 is a free kids meal with an adult entree.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 13, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
+   },
+   "official": null,
+   "added": "2026-12-13"
+  },
+  {
+   "id": "charleys-12-days-surprise-gift",
+   "chain": "Charleys",
+   "title": "Surprise gift with a $10 purchase",
+   "details": "Bite Club Rewards members who spend $10 get a surprise gift, such as free food or bonus points.",
+   "price": "Free gift",
+   "price_value": 0,
+   "start": null,
+   "end": "2026-12-21",
+   "ongoing": false,
+   "how": [
+    "in-store",
+    "app"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Part of 12 Days of Charleys. Limit one gift per day. Start date not given in the source.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 13, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
    },
    "official": null,
    "added": "2026-12-13"
