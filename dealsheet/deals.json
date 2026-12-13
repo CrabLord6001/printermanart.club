@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T19:52:14Z",
+ "updated": "2026-12-13T11:52:32Z",
  "chains": [
   {
    "name": "7 Brew",
@@ -1628,6 +1628,16 @@
    "types": [
     "Chicken & Wings"
    ]
+  },
+  {
+   "name": "Cheba Hut",
+   "osm": [
+    "Cheba Hut",
+    "Cheba Hut Toasted Subs"
+   ],
+   "types": [
+    "Sandwiches"
+   ]
   }
  ],
  "deals": [
@@ -2094,30 +2104,6 @@
    "source": {
     "name": "QSR Magazine, Nov 2026",
     "url": "https://www.qsrmagazine.com/food/burgers/white-castle-announces-holiday-deals-for-november-and-december/"
-   }
-  },
-  {
-   "price_value": null,
-   "start": "2026-12-01",
-   "end": "2026-12-12",
-   "ongoing": false,
-   "how": [
-    "app"
-   ],
-   "app_only": false,
-   "rewards": true,
-   "code": null,
-   "official": null,
-   "added": "2026-11-28",
-   "id": "elpolloloco-12-days",
-   "chain": "El Pollo Loco",
-   "title": "12 Days of Pollo",
-   "details": "A different daily deal for rewards members, such as BOGO burritos and $10 tostadas.",
-   "price": "Varies",
-   "fine_print": "Loco Rewards members. A Dec 6 roundup lists daily deals through Dec 12, such as $5 off $20 and three tacos for $6.",
-   "source": {
-    "name": "Nation's Restaurant News, Nov 18, 2026",
-    "url": "https://www.nrn.com/quick-service/el-pollo-loco-s-holiday-promotion-includes-coupon-wrapping-paper"
    }
   },
   {
@@ -2717,30 +2703,6 @@
    "added": "2026-12-01"
   },
   {
-   "id": "cava-12-days-delight",
-   "chain": "CAVA",
-   "title": "12 Days of Delight",
-   "details": "Rewards members unlock a daily surprise in the app, such as bonus points, free food, or merch.",
-   "price": "Varies",
-   "price_value": null,
-   "start": "2026-12-01",
-   "end": "2026-12-12",
-   "ongoing": false,
-   "how": [
-    "app"
-   ],
-   "app_only": true,
-   "rewards": true,
-   "code": null,
-   "fine_print": "CAVA Rewards members. Each daily reveal is also an entry to win free CAVA for a year. No purchase needed.",
-   "source": {
-    "name": "The Krazy Coupon Lady, Dec 1, 2026",
-    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
-   },
-   "official": "https://cava.com/",
-   "added": "2026-12-01"
-  },
-  {
    "id": "crumbl-12-days-rewards",
    "chain": "Crumbl",
    "title": "12 Days of Crumbl Rewards",
@@ -3205,30 +3167,6 @@
    "source": {
     "name": "Sporked, Nov 5, 2026",
     "url": "https://sporked.com/article/cinnabon-is-bringing-back-a-fan-favorite-holiday-menu-monthly-deals/"
-   }
-  },
-  {
-   "start": "2026-12-01",
-   "end": "2026-12-12",
-   "ongoing": false,
-   "app_only": true,
-   "rewards": true,
-   "code": null,
-   "official": "https://www.einsteinbros.com/",
-   "added": "2026-12-02",
-   "id": "einstein-12-days-everything",
-   "chain": "Einstein Bros. Bagels",
-   "title": "12 Days of Everything",
-   "details": "A different app deal each day, such as a $7 half dozen, $1 Coke, or $5 egg sandwich.",
-   "price": "Varies",
-   "price_value": null,
-   "how": [
-    "app"
-   ],
-   "fine_print": "Einstein Bros. Rewards members. Dec 2 $10 Brunch Box for Two; Dec 3 and 9 $7 half dozen; Dec 4 and 8 $1 Coke with purchase; Dec 5 free cold foam; Dec 6 free sweet treat; Dec 7 and 12 $5 Classic Egg Sandwich; Dec 10 $11 Baker's Dozen and shmear; Dec 11 $10 Brunch for Two. Redeeming enters a sweepstakes.",
-   "source": {
-    "name": "Hunt4Freebies, Nov 30, 2026",
-    "url": "https://www.hunt4freebies.com/einstein-bros-bagels-12-days-of-everything/"
    }
   },
   {
@@ -4309,30 +4247,6 @@
    "rewards": true,
    "code": null,
    "fine_print": "Once per day. Mondays through December 28.",
-   "source": {
-    "name": "The Krazy Coupon Lady, Dec 4, 2026",
-    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
-   },
-   "official": null,
-   "added": "2026-12-05"
-  },
-  {
-   "id": "surcheros-12-days",
-   "chain": "Surcheros",
-   "title": "12 days of app deals",
-   "details": "A different app deal each day, such as a free drink with an entree on Dec 5 and a $7 bowl on Dec 6.",
-   "price": "Varies",
-   "price_value": null,
-   "start": "2026-12-04",
-   "end": "2026-12-12",
-   "ongoing": false,
-   "how": [
-    "app"
-   ],
-   "app_only": true,
-   "rewards": false,
-   "code": null,
-   "fine_print": "One use per member per day. Dec 12 is BOGO half off entrees.",
    "source": {
     "name": "The Krazy Coupon Lady, Dec 4, 2026",
     "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
@@ -6221,30 +6135,6 @@
    "added": "2026-12-07"
   },
   {
-   "id": "kwiktrip-holiday-haul",
-   "chain": "Kwik Trip",
-   "title": "Holiday Haul daily freebies",
-   "details": "A different free item each day from Dec 7 to 12, such as a Celsius or Gatorade.",
-   "price": "Free",
-   "price_value": 0,
-   "start": "2026-12-07",
-   "end": "2026-12-12",
-   "ongoing": false,
-   "how": [
-    "in-store"
-   ],
-   "app_only": false,
-   "rewards": true,
-   "code": null,
-   "fine_print": "Kwik Rewards members, in-store purchase.",
-   "source": {
-    "name": "The Krazy Coupon Lady, Dec 7, 2026",
-    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
-   },
-   "official": null,
-   "added": "2026-12-07"
-  },
-  {
    "id": "quickchek-99c-add-on",
    "chain": "QuickChek",
    "title": "99-cent drink, side, or sweet add-on",
@@ -6510,30 +6400,6 @@
     "app"
    ],
    "fine_print": "Through Dec 13: free Golden Roll with $1+. Dec 14-20: three Wicked Wings with $5+. Dec 21-27: $5 off $25+. Then double points, then free Corn Nuggets with a combo."
-  },
-  {
-   "start": null,
-   "end": "2026-12-12",
-   "ongoing": false,
-   "app_only": true,
-   "rewards": false,
-   "code": null,
-   "official": "https://www.honeydewdonuts.com/",
-   "added": "2026-12-08",
-   "source": {
-    "name": "The Krazy Coupon Lady, Dec 8, 2026",
-    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
-   },
-   "id": "honeydew-10-off-10",
-   "chain": "Honey Dew Donuts",
-   "title": "10% off $10 in the app",
-   "details": "Take 10% off an app order of $10 or more.",
-   "price": "10% off",
-   "price_value": null,
-   "how": [
-    "app"
-   ],
-   "fine_print": "One per customer. The app also has $1 off a medium latte after noon."
   },
   {
    "start": null,
@@ -7565,33 +7431,6 @@
    "added": "2026-12-10"
   },
   {
-   "id": "krispykreme-day-of-dozens-dec12",
-   "chain": "Krispy Kreme",
-   "title": "$1 Original Glazed dozen with any dozen on Dec. 12",
-   "details": "Buy any dozen at regular price on Dec. 12 and get an Original Glazed dozen for $1.",
-   "price": "$1",
-   "price_value": 1,
-   "start": "2026-12-12",
-   "end": "2026-12-12",
-   "ongoing": false,
-   "how": [
-    "in-store",
-    "drive-thru",
-    "online",
-    "delivery"
-   ],
-   "app_only": false,
-   "rewards": false,
-   "code": "12",
-   "fine_print": "Limit two $1 dozens per guest in shop or drive-thru, one online. Use the code only for online pickup or delivery.",
-   "source": {
-    "name": "The Krazy Coupon Lady, Dec 10, 2026",
-    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
-   },
-   "official": null,
-   "added": "2026-12-10"
-  },
-  {
    "id": "krispykreme-sweater-dec18",
    "chain": "Krispy Kreme",
    "title": "Free doughnut for wearing a holiday sweater on Dec. 18",
@@ -7639,30 +7478,6 @@
    },
    "official": null,
    "added": "2026-12-10"
-  },
-  {
-   "start": null,
-   "end": "2026-12-12",
-   "ongoing": false,
-   "app_only": true,
-   "rewards": true,
-   "code": null,
-   "official": "https://www.zaxbys.com/",
-   "added": "2026-12-11",
-   "id": "zaxbys-12-days-saucemas",
-   "chain": "Zaxby's",
-   "title": "12 Days of Saucemas app deals",
-   "details": "Zax Rewardz members get a different deal in the app each day through Dec 12.",
-   "price": "Varies",
-   "price_value": null,
-   "how": [
-    "app"
-   ],
-   "fine_print": "Zax Rewardz members. Finding the Sauce Boss figure in a restaurant gives a code for a free holiday treat in the app. The source does not list each day's deal or a start date.",
-   "source": {
-    "name": "The Krazy Coupon Lady, Dec 11, 2026",
-    "url": "https://thekrazycouponlady.com/tips/money/friday-food-deals"
-   }
   },
   {
    "start": null,
@@ -7983,6 +7798,31 @@
    },
    "official": null,
    "added": "2026-12-12"
+  },
+  {
+   "id": "chebahut-12-days-free-munchie",
+   "chain": "Cheba Hut",
+   "title": "Free Munchie after a $10 visit",
+   "details": "Munchie Mob members who spend $10 or more between Dec. 13 and 24 earn a free Munchie to use later.",
+   "price": "Free",
+   "price_value": 0,
+   "start": "2026-12-13",
+   "end": "2027-01-08",
+   "ongoing": false,
+   "how": [
+    "app",
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Earn Dec. 13 to 24; the reward shows up in the Cheba Hut app Dec. 26 and works through Jan. 8. One per member. Double Not'Chos excluded. Participating shops.",
+   "source": {
+    "name": "QSR Magazine, Dec 11, 2026",
+    "url": "https://www.qsrmagazine.com/news/cheba-hut-launches-12-days-of-cheba-holiday-promotion/"
+   },
+   "official": null,
+   "added": "2026-12-13"
   }
  ]
 }
