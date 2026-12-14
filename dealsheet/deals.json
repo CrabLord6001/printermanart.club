@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T15:53:02Z",
+ "updated": "2026-12-14T19:53:39Z",
  "chains": [
   {
    "name": "7 Brew",
@@ -7955,6 +7955,183 @@
    },
    "official": null,
    "added": "2026-12-14"
+  },
+  {
+   "start": null,
+   "end": "2026-12-24",
+   "ongoing": false,
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "official": "https://hardees.com/",
+   "added": "2026-12-14",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 14, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
+   },
+   "id": "hardees-12-days-scratch-savings",
+   "chain": "Hardee's",
+   "title": "12 Days of Made from Scratch Savings",
+   "details": "Rewards members get a different offer each day, such as BOGO Biscuit 'N' Gravy on Dec 14 and a BOGO $3 Chicken Sandwich on Dec 16.",
+   "price": "Varies",
+   "price_value": null,
+   "how": [
+    "app",
+    "in-store",
+    "drive-thru"
+   ],
+   "fine_print": "Daily offers run through Dec 24; check the Hardee's app each day. Dec 15 gives 25 bonus Stars with any biscuit. Source gives no start date."
+  },
+  {
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "official": "https://www.jerseymikes.com/",
+   "added": "2026-12-14",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 14, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
+   },
+   "id": "jerseymikes-hot-italian-895",
+   "chain": "Jersey Mike's",
+   "title": "Mike's Hot Italian regular sub for $8.95",
+   "details": "The Mike's Hot Italian is back as a regular sub for $8.95.",
+   "price": "$8.95",
+   "price_value": 8.95,
+   "how": [
+    "in-store",
+    "app",
+    "online"
+   ],
+   "fine_print": "Limited time. No end date given. Prices may vary by location."
+  },
+  {
+   "start": null,
+   "end": "2027-01-03",
+   "ongoing": false,
+   "app_only": true,
+   "rewards": true,
+   "code": null,
+   "official": null,
+   "added": "2026-12-14",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 14, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
+   },
+   "id": "daves-free-small-shake-15",
+   "chain": "Dave's Hot Chicken",
+   "title": "Free small shake with $15 in the app",
+   "details": "Frequent Fryer members get a free small shake on an in-app order of $15 or more.",
+   "price": "Free with $15",
+   "price_value": 0,
+   "how": [
+    "app"
+   ],
+   "fine_print": "Sign in and apply the offer at checkout. One per account, while supplies last. Through Jan 3."
+  },
+  {
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "app_only": true,
+   "rewards": false,
+   "code": null,
+   "official": null,
+   "added": "2026-12-14",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 14, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
+   },
+   "id": "honeydew-2-off-sandwich-drink",
+   "chain": "Honey Dew Donuts",
+   "title": "$2 off a sandwich and drink",
+   "details": "Take $2 off when you buy a sandwich and a drink together using the app offer.",
+   "price": "$2 off",
+   "price_value": null,
+   "how": [
+    "app",
+    "in-store"
+   ],
+   "fine_print": "Redeem in the app. Both items in the same order; bottled drinks excluded. One per person. No end date given."
+  },
+  {
+   "start": "2026-12-16",
+   "end": "2026-12-16",
+   "ongoing": false,
+   "app_only": false,
+   "rewards": false,
+   "code": "CRAVEDAY26",
+   "official": null,
+   "added": "2026-12-14",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 14, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
+   },
+   "id": "pennstation-crave-day-dec16",
+   "chain": "Penn Station",
+   "title": "$4.99 small sub on Crave Day, Dec 16",
+   "details": "A small Chicken Teriyaki, Cheesesteak, or Italian sub for $4.99 on Dec 16.",
+   "price": "$4.99",
+   "price_value": 4.99,
+   "how": [
+    "online",
+    "app",
+    "in-store"
+   ],
+   "fine_print": "Use code CRAVEDAY26 online or in the app, or show the offer email in store. Limit five per order."
+  },
+  {
+   "start": "2026-12-14",
+   "end": "2026-12-19",
+   "ongoing": false,
+   "app_only": true,
+   "rewards": true,
+   "code": null,
+   "official": null,
+   "added": "2026-12-14",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 14, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
+   },
+   "id": "bubbakoos-daily-app-deals-dec14",
+   "chain": "Bubbakoo's Burritos",
+   "title": "Daily app deals, Dec 14 to 19",
+   "details": "A new in-app offer each day, such as BOGO bowls and burritos (Dec 14), $5 off $25 (Dec 16), and BOGO entrees (Dec 19).",
+   "price": "Varies",
+   "price_value": null,
+   "how": [
+    "app"
+   ],
+   "fine_print": "Other days: triple Bubbakoins (Dec 15), free double protein (Dec 17), $5 off $10 (Dec 18). Each offer good only on its day."
+  },
+  {
+   "start": null,
+   "end": "2026-12-18",
+   "ongoing": false,
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "official": null,
+   "added": "2026-12-14",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 14, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
+   },
+   "id": "potbelly-free-original-sandwich",
+   "chain": "Potbelly",
+   "title": "Free Original sandwich or wrap with a sandwich purchase",
+   "details": "Perks members get a free Original sandwich or wrap when they buy a BIG or Original.",
+   "price": "Free with purchase",
+   "price_value": 0,
+   "how": [
+    "app",
+    "online",
+    "in-store"
+   ],
+   "fine_print": "One per member. Perks members only. Through Dec 18."
   }
  ]
 }
