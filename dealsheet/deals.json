@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T11:53:35Z",
+ "updated": "2026-12-14T15:53:02Z",
  "chains": [
   {
    "name": "7 Brew",
@@ -7874,6 +7874,84 @@
    "source": {
     "name": "Haunted Attraction Network, Dec 12, 2026",
     "url": "https://hauntedattractionnetwork.com/burger-king-snoopy-meal/"
+   },
+   "official": null,
+   "added": "2026-12-14"
+  },
+  {
+   "id": "deltaco-5-epic-burrito-dec16",
+   "chain": "Del Taco",
+   "title": "$5 Epic Burrito for rewards members",
+   "details": "Del Yeah! Rewards members can get an Epic Burrito for $5.",
+   "price": "$5",
+   "price_value": 5,
+   "start": "2026-12-16",
+   "end": "2026-12-19",
+   "ongoing": false,
+   "how": [
+    "in-store",
+    "drive-thru",
+    "app"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Dec 16 to 19 only. Participating locations. Source does not say which Epic Burrito or list other limits.",
+   "source": {
+    "name": "NerdWallet, Dec 11, 2026",
+    "url": "https://www.nerdwallet.com/finance/news/december-restaurant-deals"
+   },
+   "official": null,
+   "added": "2026-12-14"
+  },
+  {
+   "id": "deltaco-holiday-percent-off",
+   "chain": "Del Taco",
+   "title": "15% off Dec 24, 20% off Dec 31",
+   "details": "Del Yeah! Rewards members get 15% off a $10+ order on Dec 24 and 20% off a $10+ order on Dec 31.",
+   "price": "Up to 20% off",
+   "price_value": null,
+   "start": "2026-12-24",
+   "end": "2026-12-31",
+   "ongoing": false,
+   "how": [
+    "in-store",
+    "drive-thru",
+    "app"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Only on Dec 24 and Dec 31. Discount is capped at $10. Participating locations.",
+   "source": {
+    "name": "NerdWallet, Dec 11, 2026",
+    "url": "https://www.nerdwallet.com/finance/news/december-restaurant-deals"
+   },
+   "official": null,
+   "added": "2026-12-14"
+  },
+  {
+   "id": "dunkin-free-donut-dec21",
+   "chain": "Dunkin'",
+   "title": "Free Classic donut with a drink on Dec 21",
+   "details": "Dunkin' Rewards members get a free Classic donut when they buy a drink.",
+   "price": "Free with drink",
+   "price_value": 0,
+   "start": "2026-12-21",
+   "end": "2026-12-21",
+   "ongoing": false,
+   "how": [
+    "in-store",
+    "drive-thru",
+    "app"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Dec 21 only. Bonus points also run Dec 20 to 24 (4x on ordered-ahead drinks Dec 20, 3x on bulk donuts Dec 22, 100 points on espresso drinks Dec 23, 4x on donuts Dec 24). Participating locations.",
+   "source": {
+    "name": "NerdWallet, Dec 11, 2026",
+    "url": "https://www.nerdwallet.com/finance/news/december-restaurant-deals"
    },
    "official": null,
    "added": "2026-12-14"
