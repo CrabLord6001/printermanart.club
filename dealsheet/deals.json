@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T19:53:35Z",
+ "updated": "2026-12-14T11:53:35Z",
  "chains": [
   {
    "name": "7 Brew",
@@ -2141,30 +2141,6 @@
   {
    "ongoing": false,
    "app_only": false,
-   "rewards": false,
-   "code": null,
-   "official": null,
-   "added": "2026-11-29",
-   "source": {
-    "name": "The Krazy Coupon Lady, Nov 28, 2026",
-    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
-   },
-   "start": null,
-   "price_value": 1,
-   "id": "bojangles-t2t-biscuit",
-   "chain": "Bojangles",
-   "title": "Biscuit coupon for a Tunnel to Towers donation",
-   "details": "Give $1 to Tunnel to Towers for a free Bo-Berry Biscuit coupon, or $5 for a Sausage Biscuit coupon.",
-   "price": "$1 donation",
-   "end": "2026-12-13",
-   "how": [
-    "online"
-   ],
-   "fine_print": "Donation is made on the Bojangles Foundation page."
-  },
-  {
-   "ongoing": false,
-   "app_only": false,
    "rewards": true,
    "code": null,
    "official": null,
@@ -4051,31 +4027,6 @@
     "url": "https://hip2save.com/deals/national-cookie-day/"
    },
    "official": "https://insomniacookies.com/"
-  },
-  {
-   "id": "7brew-7-days",
-   "chain": "7 Brew",
-   "title": "7 Days of 7 Brew holiday week",
-   "details": "A different offer each day, such as a free ornament with two drinks on Dec. 7, four medium drinks for $17 on Dec. 9, and two medium drinks for $9 on Dec. 13.",
-   "price": "Varies by day",
-   "price_value": null,
-   "start": "2026-12-07",
-   "end": "2026-12-13",
-   "ongoing": false,
-   "how": [
-    "drive-thru",
-    "app"
-   ],
-   "app_only": false,
-   "rewards": false,
-   "code": null,
-   "fine_print": "Participating stands only; some items while supplies last. App orders must be placed and picked up during the day's offer hours. The Dec. 8 gift card reward needs a 7 Brew Rewards account.",
-   "source": {
-    "name": "7 Brew, Dec 4, 2026",
-    "url": "https://7brew.com/7daysof7brew"
-   },
-   "official": "https://7brew.com/7daysof7brew",
-   "added": "2026-12-04"
   },
   {
    "id": "potbelly-half-off-shakes",
@@ -6386,30 +6337,6 @@
   },
   {
    "start": null,
-   "end": "2026-12-13",
-   "ongoing": false,
-   "app_only": false,
-   "rewards": false,
-   "code": "VARIETY9",
-   "official": "https://www.ljsilvers.com/",
-   "added": "2026-12-08",
-   "source": {
-    "name": "The Krazy Coupon Lady, Dec 8, 2026",
-    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
-   },
-   "id": "ljs-variety9",
-   "chain": "Long John Silver's",
-   "title": "$9 Variety Platter online",
-   "details": "Get a Variety Platter with two fish and three chicken pieces for $9 online.",
-   "price": "$9",
-   "price_value": 9,
-   "how": [
-    "online"
-   ],
-   "fine_print": "One per order. Use code VARIETY9 at online checkout."
-  },
-  {
-   "start": null,
    "end": "2027-01-10",
    "ongoing": false,
    "app_only": false,
@@ -6526,106 +6453,6 @@
    "source": {
     "name": "The Krazy Coupon Lady, Dec 8, 2026",
     "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
-   },
-   "official": null,
-   "added": "2026-12-08"
-  },
-  {
-   "id": "tropical-cheer26-bogo",
-   "chain": "Tropical Smoothie Cafe",
-   "title": "BOGO Tropic Bowl or food item",
-   "details": "Buy a regular-price Tropic Bowl or food item and get a second one free, online or in the app.",
-   "price": "BOGO",
-   "price_value": null,
-   "start": "2026-12-07",
-   "end": "2026-12-13",
-   "ongoing": false,
-   "how": [
-    "online",
-    "app"
-   ],
-   "app_only": false,
-   "rewards": false,
-   "code": "CHEER26",
-   "fine_print": "One free item per order; the cheaper item is free. Sides, sweets, snacks, and kids' items excluded. Not valid in the cafe or on third-party delivery.",
-   "source": {
-    "name": "EatDrinkDeals, Dec 7, 2026",
-    "url": "https://www.eatdrinkdeals.com/tropical-smoothie-coupons/"
-   },
-   "official": "https://www.tropicalsmoothiecafe.com/",
-   "added": "2026-12-08"
-  },
-  {
-   "id": "tropical-6-acai-bowl",
-   "chain": "Tropical Smoothie Cafe",
-   "title": "$6 Acai Bowls for rewards members",
-   "details": "Any Acai Bowl for $6 with a reward already loaded in Tropic Rewards accounts.",
-   "price": "$6",
-   "price_value": 6,
-   "start": null,
-   "end": "2026-12-13",
-   "ongoing": false,
-   "how": [
-    "online",
-    "app"
-   ],
-   "app_only": false,
-   "rewards": true,
-   "code": null,
-   "fine_print": "Reusable, but orders must be at least 60 minutes apart. Toppings and add-ins cost extra. Not valid on third-party delivery.",
-   "source": {
-    "name": "EatDrinkDeals, Dec 7, 2026",
-    "url": "https://www.eatdrinkdeals.com/tropical-smoothie-coupons/"
-   },
-   "official": "https://www.tropicalsmoothiecafe.com/",
-   "added": "2026-12-08"
-  },
-  {
-   "id": "subway-599-breakfast-meal",
-   "chain": "Subway",
-   "title": "$5.99 breakfast meal",
-   "details": "A 6-inch breakfast sub or flatbread, chips or two cookies, and a 20 oz drink for Sub Club members.",
-   "price": "$5.99",
-   "price_value": 5.99,
-   "start": null,
-   "end": "2026-12-13",
-   "ongoing": false,
-   "how": [
-    "app",
-    "online"
-   ],
-   "app_only": false,
-   "rewards": true,
-   "code": null,
-   "fine_print": "One-time offer in the app or online at participating stores. Excludes Deli Faves, the 5 Meat Italian, and the Big Hot Pastrami.",
-   "source": {
-    "name": "EatDrinkDeals, Dec 7, 2026",
-    "url": "https://www.eatdrinkdeals.com/subway-coupons-promo-codes/"
-   },
-   "official": "https://www.subway.com/en-us",
-   "added": "2026-12-08"
-  },
-  {
-   "id": "krispykreme-1-dozen-new-member",
-   "chain": "Krispy Kreme",
-   "title": "$1 Original Glazed dozen for new rewards members",
-   "details": "New rewards members get an Original Glazed dozen for $1 when they buy a regular-price dozen or 16-count Minis.",
-   "price": "$1",
-   "price_value": 1,
-   "start": null,
-   "end": "2026-12-13",
-   "ongoing": false,
-   "how": [
-    "in-store",
-    "online"
-   ],
-   "app_only": false,
-   "rewards": true,
-   "code": null,
-   "fine_print": "Sign up by Dec. 13, then redeem within two weeks. One per customer.",
-   "source": {
-    "name": "EatDrinkDeals, Dec 7, 2026",
-    "url": "https://www.eatdrinkdeals.com/krispy-kreme-donuts-special/"
    },
    "official": null,
    "added": "2026-12-08"
@@ -7513,30 +7340,6 @@
   },
   {
    "start": null,
-   "end": "2026-12-13",
-   "ongoing": false,
-   "app_only": true,
-   "rewards": true,
-   "code": null,
-   "official": "https://www.arbys.com/",
-   "added": "2026-12-11",
-   "id": "arbys-bogo-sandwich-dec13",
-   "chain": "Arby's",
-   "title": "Second sandwich free for rewards members",
-   "details": "Buy a sandwich in the app and get a second one free.",
-   "price": "BOGO",
-   "price_value": null,
-   "how": [
-    "app"
-   ],
-   "fine_print": "Arby's Rewards members, limit one.",
-   "source": {
-    "name": "The Krazy Coupon Lady, Dec 11, 2026",
-    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
-   }
-  },
-  {
-   "start": null,
    "end": "2027-01-06",
    "ongoing": false,
    "app_only": true,
@@ -8049,6 +7852,31 @@
    },
    "official": "https://racetrac.com/promotions",
    "added": "2026-12-13"
+  },
+  {
+   "id": "bk-snoopy-holiday-hangout",
+   "chain": "Burger King",
+   "title": "Snoopy's Holiday Hangout daily prize game",
+   "details": "Royal Perks members play once a day in the app for a free item with a $3 purchase, or bonus Crowns.",
+   "price": "Free with $3",
+   "price_value": 0,
+   "start": "2026-12-01",
+   "end": "2026-12-31",
+   "ongoing": false,
+   "how": [
+    "app",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Prizes include a Whopper Jr., cheeseburger, 4-piece nuggets, sundae pie, soft serve, or a drink. Dec 18 to 24 prizes are limited to desserts and drinks. Each prize expires at midnight the next day. Not for delivery. 48 contiguous states and D.C.",
+   "source": {
+    "name": "Haunted Attraction Network, Dec 12, 2026",
+    "url": "https://hauntedattractionnetwork.com/burger-king-snoopy-meal/"
+   },
+   "official": null,
+   "added": "2026-12-14"
   }
  ]
 }
