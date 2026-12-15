@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T19:53:39Z",
+ "updated": "2026-12-15T11:54:33Z",
  "chains": [
   {
    "name": "7 Brew",
@@ -1667,6 +1667,35 @@
     "RaceTrac"
    ],
    "web": "https://racetrac.com/",
+   "types": [
+    "Convenience"
+   ]
+  },
+  {
+   "name": "85°C Bakery Cafe",
+   "osm": [
+    "85°C Bakery Cafe",
+    "85C Bakery Cafe"
+   ],
+   "types": [
+    "Sweets"
+   ]
+  },
+  {
+   "name": "Beyond Juicery + Eatery",
+   "osm": [
+    "Beyond Juicery + Eatery"
+   ],
+   "types": [
+    "Salads & Smoothies"
+   ]
+  },
+  {
+   "name": "Parker's Kitchen",
+   "osm": [
+    "Parker's Kitchen",
+    "Parker's"
+   ],
    "types": [
     "Convenience"
    ]
@@ -4055,32 +4084,6 @@
    "added": "2026-12-05"
   },
   {
-   "id": "themelt-free-meltburger",
-   "chain": "The Melt",
-   "title": "Free MeltBurger reward",
-   "details": "Rewards members who buy a MeltBurger get a reward for a free one.",
-   "price": "Free",
-   "price_value": 0,
-   "start": null,
-   "end": "2026-12-14",
-   "ongoing": false,
-   "how": [
-    "app",
-    "online",
-    "in-store"
-   ],
-   "app_only": false,
-   "rewards": true,
-   "code": null,
-   "fine_print": "Earn by December 14; the reward is good through January 31, 2027. Worth up to $10.79, one per member.",
-   "source": {
-    "name": "The Krazy Coupon Lady, Dec 4, 2026",
-    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
-   },
-   "official": null,
-   "added": "2026-12-05"
-  },
-  {
    "id": "rubios-daily-surprise",
    "chain": "Rubio's",
    "title": "Daily surprise gift",
@@ -5032,10 +5035,10 @@
   {
    "id": "hteao-2-gallons-12",
    "chain": "HTeaO",
-   "title": "Two gallons of tea for $12",
-   "details": "Preorder two gallons of tea for $12 and pick them up Dec 23 or 24.",
-   "price": "$12",
-   "price_value": 12,
+   "title": "Two gallons of tea for $10",
+   "details": "Preorder two gallons of tea for $10, or four for $20, and pick them up Dec 23 or 24.",
+   "price": "$10",
+   "price_value": 10,
    "start": "2026-12-17",
    "end": "2026-12-22",
    "ongoing": false,
@@ -5046,10 +5049,10 @@
    "app_only": false,
    "rewards": false,
    "code": null,
-   "fine_print": "Preorder Dec 17-22 in store or in the app; pickup Dec 23-24.",
+   "fine_print": "Preorder Dec 17-22 in store or in the app; pickup Dec 23-24. No limit on bundles.",
    "source": {
-    "name": "The Krazy Coupon Lady, Dec 6, 2026",
-    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+    "name": "The Krazy Coupon Lady, Dec 15, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
    },
    "official": null,
    "added": "2026-12-06"
@@ -7677,9 +7680,9 @@
    "app_only": false,
    "rewards": true,
    "code": null,
-   "fine_print": "One use per offer per member. Scan the app QR code in store, or order online or in the app. Dec. 14 is a $1 drink with purchase; Dec. 15 is 20% off.",
+   "fine_print": "One use per offer per member. Scan the app QR code in store, or order online or in the app. Coming up: free large fries and drink with an entree (Dec 16), $2 shake (Dec 17), 30% off (Dec 18), $5 off $15 (Dec 19), 50% off (Dec 23).",
    "source": {
-    "name": "The Krazy Coupon Lady, Dec 13, 2026",
+    "name": "The Krazy Coupon Lady, Dec 15, 2026",
     "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
    },
    "official": null,
@@ -8108,30 +8111,129 @@
    "fine_print": "Other days: triple Bubbakoins (Dec 15), free double protein (Dec 17), $5 off $10 (Dec 18). Each offer good only on its day."
   },
   {
+   "official": null,
+   "added": "2026-12-15",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 15, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
+   },
+   "code": null,
+   "ongoing": false,
+   "app_only": true,
+   "rewards": false,
    "start": null,
-   "end": "2026-12-18",
+   "id": "85c-bogo-half-holiday-pastries",
+   "chain": "85°C Bakery Cafe",
+   "title": "Buy one holiday pastry, get one half off",
+   "details": "Get 50% off a second select holiday pastry with a coupon in the 85°C app.",
+   "price": "BOGO 50% off",
+   "price_value": null,
+   "end": "2026-12-31",
+   "how": [
+    "app",
+    "in-store"
+   ],
+   "fine_print": "Log in to the app to use the coupon. One per customer. Select holiday pastries only."
+  },
+  {
+   "official": null,
+   "added": "2026-12-15",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 15, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
+   },
+   "code": "POWER",
+   "ongoing": true,
+   "app_only": false,
+   "rewards": false,
+   "start": null,
+   "id": "beyond-tuesday-499-smoothie",
+   "chain": "Beyond Juicery + Eatery",
+   "title": "$4.99 smoothies on Tuesday afternoons",
+   "details": "Smoothies are $4.99 on Tuesdays from 2 to 5 PM with a promo code.",
+   "price": "$4.99",
+   "price_value": 4.99,
+   "end": null,
+   "how": [
+    "in-store",
+    "online",
+    "app"
+   ],
+   "fine_print": "Tuesdays 2-5 PM only. Source gives no end date."
+  },
+  {
+   "official": null,
+   "added": "2026-12-15",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 15, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
+   },
+   "code": null,
    "ongoing": false,
    "app_only": false,
    "rewards": true,
-   "code": null,
-   "official": null,
-   "added": "2026-12-14",
-   "source": {
-    "name": "The Krazy Coupon Lady, Dec 14, 2026",
-    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
-   },
-   "id": "potbelly-free-original-sandwich",
-   "chain": "Potbelly",
-   "title": "Free Original sandwich or wrap with a sandwich purchase",
-   "details": "Perks members get a free Original sandwich or wrap when they buy a BIG or Original.",
+   "start": "2026-12-15",
+   "id": "kwiktrip-holiday-haul",
+   "chain": "Kwik Trip",
+   "title": "Holiday Haul: a free item each day",
+   "details": "Kwik Rewards members get a different free item each day with an in-store purchase, Dec 15 to 19.",
    "price": "Free with purchase",
    "price_value": 0,
+   "end": "2026-12-19",
    "how": [
-    "app",
-    "online",
-    "in-store"
+    "in-store",
+    "app"
    ],
-   "fine_print": "One per member. Perks members only. Through Dec 18."
+   "fine_print": "Add the offer in the app. While supplies last. Items include a protein bar (Dec 15), granola bar (Dec 16), and a 20 oz. soda (Dec 19)."
+  },
+  {
+   "official": null,
+   "added": "2026-12-15",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 15, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
+   },
+   "code": null,
+   "ongoing": false,
+   "app_only": false,
+   "rewards": true,
+   "start": null,
+   "id": "parkers-12-days-free-snack",
+   "chain": "Parker's Kitchen",
+   "title": "12 Days of Christmas free snack or drink",
+   "details": "Parker's Rewards members get a different free snack or drink each day through Dec 24.",
+   "price": "Free",
+   "price_value": 0,
+   "end": "2026-12-24",
+   "how": [
+    "in-store",
+    "app"
+   ],
+   "fine_print": "Add the day's offer in the app, then enter your registered mobile number at checkout."
+  },
+  {
+   "official": null,
+   "added": "2026-12-15",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 15, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
+   },
+   "code": null,
+   "ongoing": false,
+   "app_only": false,
+   "rewards": false,
+   "start": null,
+   "id": "cowboychicken-gift-card-bonus",
+   "chain": "Cowboy Chicken",
+   "title": "$10 bonus card with a $50 eGift card",
+   "details": "Buy a $50 eGift card and get a $10 bonus gift card.",
+   "price": "$10 bonus",
+   "price_value": null,
+   "end": "2026-12-31",
+   "how": [
+    "online"
+   ],
+   "fine_print": "Through Dec 31 for a limited time. Bonus card terms may differ from the gift card."
   }
  ]
 }
