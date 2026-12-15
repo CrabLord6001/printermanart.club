@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T11:54:33Z",
+ "updated": "2026-12-15T15:54:14Z",
  "chains": [
   {
    "name": "7 Brew",
@@ -4447,7 +4447,7 @@
    "price": "$5.99",
    "price_value": 5.99,
    "start": null,
-   "end": null,
+   "end": "2026-12-30",
    "ongoing": true,
    "how": [
     "in-store"
@@ -4455,10 +4455,10 @@
    "app_only": false,
    "rewards": true,
    "code": null,
-   "fine_print": "Mondays and Tuesdays. In-app coupon for rewards members. No end date given.",
+   "fine_print": "Mondays and Tuesdays through Dec 30. In-app coupon for rewards members.",
    "source": {
-    "name": "The Krazy Coupon Lady, Dec 4, 2026",
-    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
+    "name": "Hip2Save, Dec 11, 2026",
+    "url": "https://hip2save.com/deals/cheap-eats/"
    },
    "official": null,
    "added": "2026-12-05"
@@ -8234,6 +8234,106 @@
     "online"
    ],
    "fine_print": "Through Dec 31 for a limited time. Bonus card terms may differ from the gift card."
+  },
+  {
+   "id": "wingstop-70c-boneless-mon-tue",
+   "chain": "Wingstop",
+   "title": "70¢ boneless wings Mondays and Tuesdays",
+   "details": "Boneless wings cost 70 cents each on Mondays and Tuesdays.",
+   "price": "70¢ each",
+   "price_value": 0.7,
+   "start": null,
+   "end": null,
+   "ongoing": true,
+   "how": [
+    "in-store",
+    "online",
+    "app"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Prices may be higher in Alaska, California, and Hawaii. Participating stores. No end date given.",
+   "source": {
+    "name": "Hip2Save, Dec 11, 2026",
+    "url": "https://hip2save.com/deals/cheap-eats/"
+   },
+   "official": "https://www.wingstop.com/offers",
+   "added": "2026-12-15"
+  },
+  {
+   "id": "subway-free-footlong-50-gift-cards",
+   "chain": "Subway",
+   "title": "Free Footlong with every $50 in gift cards",
+   "details": "Buy $50 in Subway gift cards and get a code for a free Footlong.",
+   "price": "Free Footlong",
+   "price_value": null,
+   "start": null,
+   "end": "2026-12-31",
+   "ongoing": false,
+   "how": [
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Up to 4 free Footlongs per order. The free Footlong QR code arrives by email within 48 hours. Through Dec 31.",
+   "source": {
+    "name": "Hip2Save, Dec 11, 2026",
+    "url": "https://hip2save.com/deals/cheap-eats/"
+   },
+   "official": "https://www.subway.com/en-us/",
+   "added": "2026-12-15"
+  },
+  {
+   "id": "crumbl-99c-value-menu",
+   "chain": "Crumbl",
+   "title": "99¢ Cookie Thins and Dirty Sodas",
+   "details": "Cookie Thins and Dirty Sodas cost 99 cents each, with a combo from $1.69.",
+   "price": "99¢",
+   "price_value": 0.99,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "in-store",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Prices and availability vary by location; not every store sells Dirty Sodas. No end date given.",
+   "source": {
+    "name": "Hip2Save, Dec 11, 2026",
+    "url": "https://hip2save.com/deals/cheap-eats/"
+   },
+   "official": "https://crumblcookies.com/",
+   "added": "2026-12-15"
+  },
+  {
+   "id": "chickfila-2027-cow-calendar",
+   "chain": "Chick-fil-A",
+   "title": "2027 Cow Calendar with 12 food rewards",
+   "details": "Buy the 2027 Cow Calendar and get one free menu item reward each month next year.",
+   "price": "$10.99",
+   "price_value": 10.99,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "in-store",
+    "app"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "While supplies last; no end date given. Activate with a Chick-fil-A One account; each month's reward must be used that month. Limit five calendars per account. Price from Hip2Save (Nov 17, 2026); Chick-fil-A's page does not list it.",
+   "source": {
+    "name": "Hip2Save, Nov 17, 2026",
+    "url": "https://hip2save.com/deals/chick-fil-a-cow-calendar/"
+   },
+   "official": "https://www.chick-fil-a.com/cow-calendar",
+   "added": "2026-12-15"
   }
  ]
 }
