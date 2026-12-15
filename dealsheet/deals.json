@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T15:54:14Z",
+ "updated": "2026-12-15T19:53:41Z",
  "chains": [
   {
    "name": "7 Brew",
@@ -1696,6 +1696,16 @@
     "Parker's Kitchen",
     "Parker's"
    ],
+   "types": [
+    "Convenience"
+   ]
+  },
+  {
+   "name": "Weigel's",
+   "osm": [
+    "Weigel's"
+   ],
+   "web": "https://weigels.com/",
    "types": [
     "Convenience"
    ]
@@ -8333,6 +8343,34 @@
     "url": "https://hip2save.com/deals/chick-fil-a-cow-calendar/"
    },
    "official": "https://www.chick-fil-a.com/cow-calendar",
+   "added": "2026-12-15"
+  },
+  {
+   "id": "weigels-12-days-of-christmas",
+   "chain": "Weigel's",
+   "title": "12 Days of Christmas: free items each day",
+   "details": "myWeigel's Rewards members get a new set of free items in the app each day, Dec 13 to 24.",
+   "price": "Free",
+   "price_value": 0,
+   "start": "2026-12-13",
+   "end": "2026-12-24",
+   "ongoing": false,
+   "how": [
+    "in-store",
+    "app"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "areas": [
+    "TN"
+   ],
+   "fine_print": "East Tennessee stores only. Examples: Jalapeño Cheez-It, Jarritos, and Mantecadas (Dec 16); stuffed biscuit, SunnyD, and a protein bar (Dec 19). Not every day's items were published.",
+   "source": {
+    "name": "NACS, Dec 7, 2026",
+    "url": "https://convenience.org/stay-current/news/2026/december/7/weigel%E2%80%99s-unveils-12-days-of-christmas"
+   },
+   "official": null,
    "added": "2026-12-15"
   }
  ]
