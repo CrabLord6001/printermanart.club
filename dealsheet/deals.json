@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T11:53:40Z",
+ "updated": "2026-12-16T15:53:55Z",
  "chains": [
   {
    "name": "7 Brew",
@@ -1717,6 +1717,29 @@
    ],
    "types": [
     "Pizza & Italian"
+   ]
+  },
+  {
+   "name": "District Taco",
+   "osm": [
+    "District Taco"
+   ],
+   "web": "https://www.districttaco.com/",
+   "types": [
+    "Mexican"
+   ]
+  },
+  {
+   "name": "Pilot Flying J",
+   "osm": [
+    "Pilot",
+    "Flying J",
+    "Pilot Travel Center",
+    "Flying J Travel Center"
+   ],
+   "web": "https://pilotflyingj.com/",
+   "types": [
+    "Convenience"
    ]
   }
  ],
@@ -8361,6 +8384,107 @@
    },
    "official": null,
    "added": "2026-12-16"
+  },
+  {
+   "price_value": null,
+   "start": "2026-12-16",
+   "end": "2026-12-24",
+   "ongoing": false,
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 16, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+   },
+   "official": null,
+   "added": "2026-12-16",
+   "id": "districttaco-9-nights-navidad",
+   "chain": "District Taco",
+   "title": "9 Nights of Navidad rewards deals",
+   "details": "Rewards members get a different offer each night, such as bonus points, $2 off an entree, free app delivery, and a BOGO burrito.",
+   "price": "Varies",
+   "how": [
+    "in-store",
+    "app",
+    "online"
+   ],
+   "fine_print": "Offers change daily: double points Dec 16, BOGO build-your-own burrito Dec 22. Check the rewards account each day."
+  },
+  {
+   "price_value": 22,
+   "start": null,
+   "end": "2026-12-17",
+   "ongoing": false,
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 16, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+   },
+   "official": null,
+   "added": "2026-12-16",
+   "id": "krispykreme-2-dozen-22",
+   "chain": "Krispy Kreme",
+   "title": "Two dozen doughnuts for $22",
+   "details": "Buy two dozen doughnuts for $22 in shops or online.",
+   "price": "$22",
+   "how": [
+    "in-store",
+    "online"
+   ],
+   "fine_print": "No code needed. The source lists Dec 17 as the last day. Prices may vary by shop."
+  },
+  {
+   "price_value": 0,
+   "start": null,
+   "end": "2027-02-28",
+   "ongoing": false,
+   "app_only": true,
+   "rewards": true,
+   "code": null,
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 16, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+   },
+   "official": null,
+   "added": "2026-12-16",
+   "id": "pilot-flyingj-free-weekly-drink",
+   "chain": "Pilot Flying J",
+   "title": "Free drink every week in the app",
+   "details": "App users get one free fountain drink, coffee, or packaged drink each week.",
+   "price": "Free",
+   "how": [
+    "in-store",
+    "app"
+   ],
+   "fine_print": "Redeem in the myRewards Plus app. One per week. Runs through Feb 28, 2027."
+  },
+  {
+   "price_value": 0,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "app_only": true,
+   "rewards": false,
+   "code": null,
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 16, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+   },
+   "official": null,
+   "added": "2026-12-16",
+   "id": "scooters-new-app-free-medium",
+   "chain": "Scooter's Coffee",
+   "title": "Free medium drink after your first app order",
+   "details": "Place a first app order of $5 or more and get a coupon for a free medium drink.",
+   "price": "Free",
+   "how": [
+    "app",
+    "drive-thru"
+   ],
+   "fine_print": "New app users only. The coupon expires 14 days after it is issued. The source gives no end date for the offer."
   }
  ]
 }
