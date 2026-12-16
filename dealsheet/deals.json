@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T19:53:41Z",
+ "updated": "2026-12-16T11:53:40Z",
  "chains": [
   {
    "name": "7 Brew",
@@ -1709,6 +1709,15 @@
    "types": [
     "Convenience"
    ]
+  },
+  {
+   "name": "Stoner's Pizza Joint",
+   "osm": [
+    "Stoner's Pizza Joint"
+   ],
+   "types": [
+    "Pizza & Italian"
+   ]
   }
  ],
  "deals": [
@@ -2747,30 +2756,6 @@
     "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
    },
    "official": "https://www.caseys.com/",
-   "added": "2026-12-01"
-  },
-  {
-   "id": "crumbl-12-days-rewards",
-   "chain": "Crumbl",
-   "title": "12 Days of Crumbl Rewards",
-   "details": "A new reward in the app each day, plus a chance to win a year of Crumbl.",
-   "price": "Varies",
-   "price_value": null,
-   "start": "2026-12-04",
-   "end": "2026-12-15",
-   "ongoing": false,
-   "how": [
-    "app"
-   ],
-   "app_only": true,
-   "rewards": true,
-   "code": null,
-   "fine_print": "App only.",
-   "source": {
-    "name": "The Krazy Coupon Lady, Dec 1, 2026",
-    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
-   },
-   "official": "https://crumbl.com/",
    "added": "2026-12-01"
   },
   {
@@ -4491,30 +4476,6 @@
    "rewards": false,
    "code": null,
    "fine_print": "Mondays through Thursdays. Pick it under Hot Deals at checkout. No end date given.",
-   "source": {
-    "name": "The Krazy Coupon Lady, Dec 4, 2026",
-    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
-   },
-   "official": null,
-   "added": "2026-12-05"
-  },
-  {
-   "id": "dickeys-catering-10",
-   "chain": "Dickey's Barbecue Pit",
-   "title": "10% off catering",
-   "details": "Ten percent off catering orders of $100 or more.",
-   "price": "10% off",
-   "price_value": null,
-   "start": null,
-   "end": "2026-12-15",
-   "ongoing": false,
-   "how": [
-    "online"
-   ],
-   "app_only": false,
-   "rewards": false,
-   "code": "CATER85",
-   "fine_print": "Use code CATER85. Through December 15.",
    "source": {
     "name": "The Krazy Coupon Lady, Dec 4, 2026",
     "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
@@ -7598,30 +7559,6 @@
    "added": "2026-12-12"
   },
   {
-   "id": "themelt-free-meltburger-dec15",
-   "chain": "The Melt",
-   "title": "Free MeltBurger on Dec. 15",
-   "details": "The first 50 dine-in guests at each Melt get a free MeltBurger on Dec. 15.",
-   "price": "Free",
-   "price_value": 0,
-   "start": "2026-12-15",
-   "end": "2026-12-15",
-   "ongoing": false,
-   "how": [
-    "in-store"
-   ],
-   "app_only": false,
-   "rewards": false,
-   "code": null,
-   "fine_print": "Starts when doors open at 10 a.m. Dine-in only, one per guest, while supplies last. No purchase needed.",
-   "source": {
-    "name": "PR Newswire via Webull, Dec 7, 2026",
-    "url": "https://www.webull.com/news/16053085211689984"
-   },
-   "official": "https://melt.com/",
-   "added": "2026-12-12"
-  },
-  {
    "id": "potbelly-holiday-bogo-dec14",
    "chain": "Potbelly",
    "title": "Free sandwich or wrap with a sandwich purchase",
@@ -8372,6 +8309,58 @@
    },
    "official": null,
    "added": "2026-12-15"
+  },
+  {
+   "id": "stoners-rewards-daily-dec15",
+   "chain": "Stoner's Pizza Joint",
+   "title": "Daily rewards deals through Dec 23",
+   "details": "Rewards members get a different one-day offer each day, such as 50% off 5-piece wings with $20 on Dec 16 and $5 off $25 on Dec 17.",
+   "price": "Varies",
+   "price_value": null,
+   "start": "2026-12-15",
+   "end": "2026-12-23",
+   "ongoing": false,
+   "how": [
+    "app",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "One use per offer per rewards account. Dec 15 was $4 off a large or Really Big pizza. The source lists only the first three days.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 15, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+   },
+   "official": null,
+   "added": "2026-12-16"
+  },
+  {
+   "id": "popeyes-799-cajun-dip",
+   "chain": "Popeyes",
+   "title": "$7.99 Cajun Dip Sandwich",
+   "details": "Classic or Spicy chicken sandwich served with Cajun gravy for dipping.",
+   "price": "$7.99",
+   "price_value": 7.99,
+   "start": "2026-12-07",
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "in-store",
+    "drive-thru",
+    "app",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Limited time. The source gives no end date. Price may vary by location.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 15, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+   },
+   "official": null,
+   "added": "2026-12-16"
   }
  ]
 }
