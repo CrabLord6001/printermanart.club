@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T15:53:55Z",
+ "updated": "2026-12-16T19:53:20Z",
  "chains": [
   {
    "name": "7 Brew",
@@ -8485,6 +8485,130 @@
     "drive-thru"
    ],
    "fine_print": "New app users only. The coupon expires 14 days after it is issued. The source gives no end date for the offer."
+  },
+  {
+   "price_value": 3,
+   "start": null,
+   "end": null,
+   "ongoing": true,
+   "how": [
+    "in-store",
+    "online",
+    "app"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "official": null,
+   "added": "2026-12-16",
+   "id": "pizzahut-3-tuesday-personal-pan",
+   "chain": "Pizza Hut",
+   "title": "$3 Personal Pan Pizza on Tuesdays",
+   "details": "On Tuesdays, a one-topping Personal Pan Pizza costs $3 at participating stores.",
+   "price": "$3",
+   "fine_print": "Limit 4 per customer. Participating locations only. No end date given.",
+   "source": {
+    "name": "Hip2Save, Dec 11, 2026",
+    "url": "https://hip2save.com/?p=10831792"
+   }
+  },
+  {
+   "price_value": 3.99,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "online",
+    "app"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "official": null,
+   "added": "2026-12-16",
+   "id": "popeyes-399-cheese-bites",
+   "chain": "Popeyes",
+   "title": "$3.99 Cheese Bites for rewards members",
+   "details": "Popeyes Rewards members can get Cheese Bites for $3.99.",
+   "price": "$3.99",
+   "fine_print": "Rewards members only. No end date given.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 16, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
+   }
+  },
+  {
+   "price_value": 19.99,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "in-store",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "official": null,
+   "added": "2026-12-16",
+   "id": "campero-8pc-1999",
+   "chain": "Pollo Campero",
+   "title": "8 pieces of chicken for $19.99",
+   "details": "Eight pieces of chicken for $19.99, in store or online.",
+   "price": "$19.99",
+   "fine_print": "Limited time. No end date given.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 16, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
+   }
+  },
+  {
+   "price_value": 5.99,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "official": null,
+   "added": "2026-12-16",
+   "id": "smoothieking-599-chicken-flatbread",
+   "chain": "Smoothie King",
+   "title": "$5.99 Chicken Flatbreads",
+   "details": "Chicken flatbreads with chipotle, ranch, or pesto sauce for $5.99 each.",
+   "price": "$5.99",
+   "fine_print": "No end date given. Prices may vary by store.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 16, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
+   }
+  },
+  {
+   "price_value": 4.99,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "official": null,
+   "added": "2026-12-16",
+   "id": "smashburger-499-pickle-stack",
+   "chain": "Smashburger",
+   "title": "$4.99 Pickle Stack Smash",
+   "details": "The Pickle Stack Smash burger for $4.99 for a limited time.",
+   "price": "$4.99",
+   "fine_print": "Limited time. No end date given.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 16, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
+   }
   }
  ]
 }
