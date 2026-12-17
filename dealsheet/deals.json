@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T15:53:26Z",
+ "updated": "2026-12-17T19:53:43Z",
  "chains": [
   {
    "name": "7 Brew",
@@ -8935,6 +8935,31 @@
     "name": "The Krazy Coupon Lady, Dec 17, 2026",
     "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
    }
+  },
+  {
+   "id": "kfc-prime-uber-free-tenders",
+   "chain": "KFC",
+   "title": "Free 3-piece Tenders Combo for Prime members on Uber Eats",
+   "details": "Amazon Prime members get a free 3-piece Tenders Combo with a KFC order of $15 or more on Uber Eats, placed through Amazon.",
+   "price": "Free",
+   "price_value": 0,
+   "start": null,
+   "end": "2026-12-22",
+   "ongoing": false,
+   "how": [
+    "delivery",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Needs Amazon Prime and a $15+ Uber Eats order. Pickup or delivery. One per account. Start date not given.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 17, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
+   },
+   "official": null,
+   "added": "2026-12-17"
   }
  ]
 }
