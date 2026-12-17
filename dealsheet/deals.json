@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T19:53:20Z",
+ "updated": "2026-12-17T11:53:29Z",
  "chains": [
   {
    "name": "7 Brew",
@@ -1740,6 +1740,15 @@
    "web": "https://pilotflyingj.com/",
    "types": [
     "Convenience"
+   ]
+  },
+  {
+   "name": "Aroma Joe's",
+   "osm": [
+    "Aroma Joe's"
+   ],
+   "types": [
+    "Coffee & Breakfast"
    ]
   }
  ],
@@ -6187,30 +6196,6 @@
    }
   },
   {
-   "price_value": 0,
-   "start": "2026-12-16",
-   "end": "2026-12-16",
-   "ongoing": false,
-   "how": [
-    "in-store"
-   ],
-   "app_only": false,
-   "rewards": true,
-   "code": null,
-   "official": null,
-   "added": "2026-12-07",
-   "id": "whitecastle-free-side-dec16",
-   "chain": "White Castle",
-   "title": "Free small side (Dec. 16)",
-   "details": "Get a free small side, one day only.",
-   "price": "Free",
-   "fine_print": "Craver Nation Rewards members, in restaurant.",
-   "source": {
-    "name": "QSR Magazine, Nov 2026",
-    "url": "https://www.qsrmagazine.com/food/burgers/white-castle-announces-holiday-deals-for-november-and-december/"
-   }
-  },
-  {
    "price_value": null,
    "start": "2026-12-23",
    "end": "2026-12-23",
@@ -8031,32 +8016,6 @@
    "fine_print": "Redeem in the app. Both items in the same order; bottled drinks excluded. One per person. No end date given."
   },
   {
-   "start": "2026-12-16",
-   "end": "2026-12-16",
-   "ongoing": false,
-   "app_only": false,
-   "rewards": false,
-   "code": "CRAVEDAY26",
-   "official": null,
-   "added": "2026-12-14",
-   "source": {
-    "name": "The Krazy Coupon Lady, Dec 14, 2026",
-    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
-   },
-   "id": "pennstation-crave-day-dec16",
-   "chain": "Penn Station",
-   "title": "$4.99 small sub on Crave Day, Dec 16",
-   "details": "A small Chicken Teriyaki, Cheesesteak, or Italian sub for $4.99 on Dec 16.",
-   "price": "$4.99",
-   "price_value": 4.99,
-   "how": [
-    "online",
-    "app",
-    "in-store"
-   ],
-   "fine_print": "Use code CRAVEDAY26 online or in the app, or show the offer email in store. Limit five per order."
-  },
-  {
    "start": "2026-12-14",
    "end": "2026-12-19",
    "ongoing": false,
@@ -8609,6 +8568,156 @@
     "name": "The Krazy Coupon Lady, Dec 16, 2026",
     "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
    }
+  },
+  {
+   "id": "7eleven-125-snacks",
+   "chain": "7-Eleven",
+   "title": "Select snacks and candy for $1.25",
+   "details": "Some snacks and candy cost $1.25 each at 7-Eleven, Speedway, and Stripes stores.",
+   "price": "$1.25",
+   "price_value": 1.25,
+   "start": "2026-12-17",
+   "end": "2026-12-30",
+   "ongoing": false,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Select items only. Source does not list which snacks.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 17, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
+   },
+   "official": null,
+   "added": "2026-12-17"
+  },
+  {
+   "id": "aromajoes-12-days-giving",
+   "chain": "Aroma Joe's",
+   "title": "12 Days of Giving daily deals",
+   "details": "A new deal or giveaway each day in the AJ's Rewards app.",
+   "price": "Varies",
+   "price_value": null,
+   "start": null,
+   "end": "2026-12-24",
+   "ongoing": false,
+   "how": [
+    "app",
+    "in-store"
+   ],
+   "app_only": true,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Check the app or the chain's social pages for each day's offer. Source gives no start date.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 17, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
+   },
+   "official": null,
+   "added": "2026-12-17"
+  },
+  {
+   "id": "85c-holiday-cake-15-off",
+   "chain": "85°C Bakery Cafe",
+   "title": "15% off holiday cake preorders",
+   "details": "Preorder an 8-inch holiday cake online or in store and save 15%.",
+   "price": "15% off",
+   "price_value": null,
+   "start": null,
+   "end": "2026-12-18",
+   "ongoing": false,
+   "how": [
+    "in-store",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Order by Dec 18 for pickup Dec 19 to 25. Select cake flavors only.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 17, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
+   },
+   "official": null,
+   "added": "2026-12-17"
+  },
+  {
+   "id": "beyond-duo-deals",
+   "chain": "Beyond Juicery + Eatery",
+   "title": "Duo Deals for $10.95 or $18.95",
+   "details": "A breakfast scramble with a 12 oz. smoothie for $10.95, or a turkey club wrap with a Cinnamon Roll Smoothie for $18.95.",
+   "price": "From $10.95",
+   "price_value": 10.95,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "in-store",
+    "online",
+    "app"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Limited time. Source gives no end date.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 17, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
+   },
+   "official": null,
+   "added": "2026-12-17"
+  },
+  {
+   "id": "krispykreme-egift-5-bonus",
+   "chain": "Krispy Kreme",
+   "title": "$5 bonus card with $25 in eGift cards",
+   "details": "Buy $25 in Krispy Kreme eGift cards and get a $5 bonus eGift card.",
+   "price": "$5 bonus",
+   "price_value": null,
+   "start": null,
+   "end": "2026-12-31",
+   "ongoing": false,
+   "how": [
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "eGift cards only.",
+   "source": {
+    "name": "Spoon University, Dec 14, 2026",
+    "url": "https://spoonuniversity.com/news/holiday-food-deals-december-2026/"
+   },
+   "official": null,
+   "added": "2026-12-17"
+  },
+  {
+   "id": "dunkin-4x-points-holidays",
+   "chain": "Dunkin'",
+   "title": "Up to 4x points on Dec 20 and Dec 22 to 24",
+   "details": "Dunkin' Rewards members can earn up to four times the points on qualifying purchases on set days.",
+   "price": "Up to 4x points",
+   "price_value": null,
+   "start": "2026-12-20",
+   "end": "2026-12-24",
+   "ongoing": false,
+   "how": [
+    "app",
+    "in-store",
+    "drive-thru"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Dec 20 and Dec 22 to 24 only, not Dec 21. Qualifying purchases only.",
+   "source": {
+    "name": "Spoon University, Dec 14, 2026",
+    "url": "https://spoonuniversity.com/news/holiday-food-deals-december-2026/"
+   },
+   "official": null,
+   "added": "2026-12-17"
   }
  ]
 }
