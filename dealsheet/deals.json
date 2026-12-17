@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T11:53:29Z",
+ "updated": "2026-12-17T15:53:26Z",
  "chains": [
   {
    "name": "7 Brew",
@@ -1749,6 +1749,17 @@
    ],
    "types": [
     "Coffee & Breakfast"
+   ]
+  },
+  {
+   "name": "Baskin-Robbins",
+   "osm": [
+    "Baskin-Robbins",
+    "Baskin Robbins"
+   ],
+   "web": "https://www.baskinrobbins.com/",
+   "types": [
+    "Sweets"
    ]
   }
  ],
@@ -8718,6 +8729,212 @@
    },
    "official": null,
    "added": "2026-12-17"
+  },
+  {
+   "code": "NewYear26",
+   "ongoing": false,
+   "app_only": false,
+   "rewards": false,
+   "official": "https://fazolis.com/",
+   "added": "2026-12-17",
+   "start": "2026-12-29",
+   "id": "fazolis-bogo-fettuccine-newyear",
+   "chain": "Fazoli's",
+   "title": "Buy one, get one free Fettuccine Alfredo",
+   "details": "Buy a Fettuccine Alfredo and get a second one free with a promo code.",
+   "price": "BOGO",
+   "price_value": null,
+   "end": "2027-01-03",
+   "how": [
+    "in-store",
+    "app",
+    "online"
+   ],
+   "fine_print": "Use the code online, or in store through the app.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 17, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/new-years-restaurant-freebies"
+   }
+  },
+  {
+   "code": null,
+   "ongoing": true,
+   "app_only": false,
+   "rewards": false,
+   "official": "https://www.wingstop.com/",
+   "added": "2026-12-17",
+   "start": null,
+   "id": "wingstop-30-for-30-thu-sun",
+   "chain": "Wingstop",
+   "title": "30 wings for $30 on Thursdays and Sundays",
+   "details": "Get 30 wings for $30 every Thursday and Sunday, including Christmas Eve and New Year's Eve.",
+   "price": "$30",
+   "price_value": 30,
+   "end": "2027-01-03",
+   "how": [
+    "in-store",
+    "app",
+    "online"
+   ],
+   "fine_print": "$36 in Alaska and Hawaii.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 17, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/new-years-restaurant-freebies"
+   }
+  },
+  {
+   "code": null,
+   "ongoing": false,
+   "app_only": false,
+   "rewards": true,
+   "official": "https://www.krystal.com/",
+   "added": "2026-12-17",
+   "start": "2026-12-31",
+   "id": "krystal-1-krystals-nye",
+   "chain": "Krystal",
+   "title": "$1 Original Krystals on New Year's Eve",
+   "details": "Club Krystal members can get Original Krystals for $1 each on Dec. 31.",
+   "price": "$1",
+   "price_value": 1,
+   "end": "2026-12-31",
+   "how": [
+    "in-store",
+    "app"
+   ],
+   "fine_print": "Limit five per member. Participating locations.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 17, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/new-years-restaurant-freebies"
+   }
+  },
+  {
+   "code": null,
+   "ongoing": false,
+   "app_only": true,
+   "rewards": false,
+   "official": "https://baskinrobbins.com/en/deals",
+   "added": "2026-12-17",
+   "start": "2026-12-31",
+   "id": "baskinrobbins-31-off-nye",
+   "chain": "Baskin-Robbins",
+   "title": "31% off scoops on Dec. 31",
+   "details": "Get 31% off all ice cream scoops on New Year's Eve.",
+   "price": "31% off",
+   "price_value": null,
+   "end": "2026-12-31",
+   "how": [
+    "in-store",
+    "app"
+   ],
+   "fine_print": "The chain's deals page says the 31st-of-the-month discount is for BR App users, in shop only; waffle cones, toppings, and sundaes excluded.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 17, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/new-years-restaurant-freebies"
+   }
+  },
+  {
+   "code": null,
+   "ongoing": false,
+   "app_only": false,
+   "rewards": true,
+   "official": "https://www.roundtablepizza.com/",
+   "added": "2026-12-17",
+   "start": "2026-12-31",
+   "id": "roundtable-10-off-50-newyear",
+   "chain": "Round Table Pizza",
+   "title": "10% off orders of $50 or more",
+   "details": "Royal Rewards members get 10% off an order of $50 or more over New Year's.",
+   "price": "10% off",
+   "price_value": null,
+   "end": "2027-01-03",
+   "how": [
+    "in-store",
+    "app",
+    "online"
+   ],
+   "fine_print": "Royal Rewards members only.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 17, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/new-years-restaurant-freebies"
+   }
+  },
+  {
+   "code": null,
+   "ongoing": false,
+   "app_only": false,
+   "rewards": true,
+   "official": null,
+   "added": "2026-12-17",
+   "start": null,
+   "id": "elpolloloco-9-enchilada-bowl",
+   "chain": "El Pollo Loco",
+   "title": "$9 Cheesy Enchilada Double Chicken Bowl",
+   "details": "Rewards members can get the Cheesy Enchilada Double Chicken Bowl for $9 one time.",
+   "price": "$9",
+   "price_value": 9,
+   "end": "2026-12-20",
+   "how": [
+    "in-store",
+    "app",
+    "online"
+   ],
+   "fine_print": "One-time use. Apply in the app or online, or scan the app QR code in store. Start date not given.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 17, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+   }
+  },
+  {
+   "code": null,
+   "ongoing": false,
+   "app_only": false,
+   "rewards": true,
+   "official": null,
+   "added": "2026-12-17",
+   "start": null,
+   "id": "elpolloloco-15-six-tamales",
+   "chain": "El Pollo Loco",
+   "title": "Six tamales for $15",
+   "details": "Rewards members can get six tamales for $15 one time.",
+   "price": "$15",
+   "price_value": 15,
+   "end": "2026-12-24",
+   "how": [
+    "in-store",
+    "app",
+    "online"
+   ],
+   "fine_print": "One-time use. Loco Rewards members. Start date not given.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 17, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+   }
+  },
+  {
+   "code": null,
+   "ongoing": false,
+   "app_only": false,
+   "rewards": true,
+   "official": null,
+   "added": "2026-12-17",
+   "start": null,
+   "id": "elpolloloco-2-tamale-with-purchase",
+   "chain": "El Pollo Loco",
+   "title": "$2 tamale with any purchase",
+   "details": "Rewards members can add a tamale for $2 to any order, daily.",
+   "price": "$2",
+   "price_value": 2,
+   "end": "2026-12-24",
+   "how": [
+    "in-store",
+    "app",
+    "online"
+   ],
+   "fine_print": "Loco Rewards members. Available daily; start date not given.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 17, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+   }
   }
  ]
 }
