@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T19:53:43Z",
+ "updated": "2026-12-18T11:53:08Z",
  "chains": [
   {
    "name": "7 Brew",
@@ -4998,31 +4998,6 @@
    "added": "2026-12-06"
   },
   {
-   "id": "freddys-bogo-fry-sauce",
-   "chain": "Freddy's",
-   "title": "BOGO fry sauce bottles",
-   "details": "Rewards members buy one Take Home fry sauce and get one free.",
-   "price": "BOGO",
-   "price_value": null,
-   "start": "2026-12-11",
-   "end": "2026-12-17",
-   "ongoing": false,
-   "how": [
-    "in-store",
-    "app"
-   ],
-   "app_only": false,
-   "rewards": true,
-   "code": null,
-   "fine_print": "Freddy's rewards Take Home Deal, Dec 11-17.",
-   "source": {
-    "name": "The Krazy Coupon Lady, Dec 6, 2026",
-    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
-   },
-   "official": null,
-   "added": "2026-12-06"
-  },
-  {
    "id": "mobettahs-12-days",
    "chain": "Mo' Bettahs",
    "title": "12 Days of Christmas giveaways",
@@ -6572,32 +6547,6 @@
     "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
    },
    "official": "https://www.tacobell.com/",
-   "added": "2026-12-09"
-  },
-  {
-   "id": "churchs-5-off-25-dec11",
-   "title": "$5 off a $25 order",
-   "details": "Real Rewards members get $5 off an order of $25 or more.",
-   "price": "$5 off $25",
-   "price_value": null,
-   "start": "2026-12-11",
-   "end": "2026-12-17",
-   "how": [
-    "in-store",
-    "app",
-    "online"
-   ],
-   "fine_print": "Order online or in the app, or scan the rewards QR code in store.",
-   "chain": "Church's Texas Chicken",
-   "ongoing": false,
-   "app_only": false,
-   "rewards": true,
-   "code": null,
-   "source": {
-    "name": "The Krazy Coupon Lady, Dec 9, 2026",
-    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
-   },
-   "official": "https://www.churchs.com/",
    "added": "2026-12-09"
   },
   {
@@ -8380,31 +8329,6 @@
     "online"
    ],
    "fine_print": "Offers change daily: double points Dec 16, BOGO build-your-own burrito Dec 22. Check the rewards account each day."
-  },
-  {
-   "price_value": 22,
-   "start": null,
-   "end": "2026-12-17",
-   "ongoing": false,
-   "app_only": false,
-   "rewards": false,
-   "code": null,
-   "source": {
-    "name": "The Krazy Coupon Lady, Dec 16, 2026",
-    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
-   },
-   "official": null,
-   "added": "2026-12-16",
-   "id": "krispykreme-2-dozen-22",
-   "chain": "Krispy Kreme",
-   "title": "Two dozen doughnuts for $22",
-   "details": "Buy two dozen doughnuts for $22 in shops or online.",
-   "price": "$22",
-   "how": [
-    "in-store",
-    "online"
-   ],
-   "fine_print": "No code needed. The source lists Dec 17 as the last day. Prices may vary by shop."
   },
   {
    "price_value": 0,
