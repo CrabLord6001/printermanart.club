@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T11:53:08Z",
+ "updated": "2026-12-18T15:53:25Z",
  "chains": [
   {
    "name": "7 Brew",
@@ -1760,6 +1760,16 @@
    "web": "https://www.baskinrobbins.com/",
    "types": [
     "Sweets"
+   ]
+  },
+  {
+   "name": "Wing Snob",
+   "osm": [
+    "Wing Snob"
+   ],
+   "web": "https://www.wingsnob.com/",
+   "types": [
+    "Chicken & Wings"
    ]
   }
  ],
@@ -4151,7 +4161,7 @@
    "id": "portillos-season-surprises",
    "chain": "Portillo's",
    "title": "Perks holiday surprises",
-   "details": "Dated Perks offers: $1 shake with $5 (Dec 10-11), free delivery on $10 online orders (Dec 17-20), and $1 onion rings with $10 (Dec 31-Jan 3).",
+   "details": "Dated Perks offers: free delivery on $10 online orders (through Dec 20), a $10 bonus card with a $50 online gift card (Dec 21-22), and $1 onion rings with $10 (Dec 31-Jan 3).",
    "price": "$1+",
    "price_value": null,
    "start": "2026-12-07",
@@ -4167,7 +4177,7 @@
    "code": null,
    "fine_print": "Perks members only. Each offer runs only on its listed dates. Free delivery is once a day.",
    "source": {
-    "name": "The Krazy Coupon Lady, Dec 4, 2026",
+    "name": "The Krazy Coupon Lady, Dec 18, 2026",
     "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
    },
    "official": null,
@@ -8884,6 +8894,130 @@
    },
    "official": null,
    "added": "2026-12-17"
+  },
+  {
+   "start": "2026-12-18",
+   "end": "2026-12-18",
+   "ongoing": false,
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "official": "https://www.bk.com/",
+   "added": "2026-12-18",
+   "id": "bk-bogo-whopper-jr-dec18",
+   "chain": "Burger King",
+   "title": "BOGO Whopper Jr. on Dec 18",
+   "details": "Royal Perks members get a second Whopper Jr. free when they buy one.",
+   "price": "BOGO",
+   "price_value": null,
+   "how": [
+    "app",
+    "online"
+   ],
+   "fine_print": "Royal Perks members only. Online or in the app. December 18 only.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 18, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
+   }
+  },
+  {
+   "start": null,
+   "end": "2027-02-14",
+   "ongoing": false,
+   "app_only": false,
+   "rewards": false,
+   "code": "TOUCHDOWN",
+   "official": "https://www.littlecaesars.com/",
+   "added": "2026-12-18",
+   "id": "littlecaesars-touchdown-15-off",
+   "chain": "Little Caesars",
+   "title": "15% off $15 with code TOUCHDOWN",
+   "details": "Take 15% off an order of $15 or more, up to $5 off.",
+   "price": "15% off",
+   "price_value": null,
+   "how": [
+    "online",
+    "app"
+   ],
+   "fine_print": "Online or app orders. $5 maximum savings. One use per person per day.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 18, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
+   }
+  },
+  {
+   "start": null,
+   "end": "2026-12-20",
+   "ongoing": false,
+   "app_only": false,
+   "rewards": false,
+   "code": "WINBK9",
+   "official": "https://www.ljsilvers.com/",
+   "added": "2026-12-18",
+   "id": "ljs-9-variety-platter-winbk9",
+   "chain": "Long John Silver's",
+   "title": "$9 Variety Platter through Dec 20",
+   "details": "A Variety Platter for $9 with a promo code.",
+   "price": "$9",
+   "price_value": 9,
+   "how": [
+    "online",
+    "app"
+   ],
+   "fine_print": "Excludes cod. One per guest. Start date not given.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 18, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
+   }
+  },
+  {
+   "start": "2026-12-18",
+   "end": "2026-12-20",
+   "ongoing": false,
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "official": "https://www.wingsnob.com/",
+   "added": "2026-12-18",
+   "id": "wingsnob-weekend-online-dec18",
+   "chain": "Wing Snob",
+   "title": "Weekend online deals, Dec 18 to 20",
+   "details": "Six wings for $6 on Dec 18, a $7 Loaded Fry on Dec 19, and a $5 Sando on Dec 20.",
+   "price": "$5+",
+   "price_value": null,
+   "how": [
+    "online",
+    "app"
+   ],
+   "fine_print": "Online or app orders. One per person. Each price is good only on its day.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 18, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/friday-food-deals"
+   }
+  },
+  {
+   "start": null,
+   "end": null,
+   "ongoing": true,
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "official": "https://www.freebirds.com/",
+   "added": "2026-12-18",
+   "id": "freebirds-friday-family-kit-40",
+   "chain": "Freebirds World Burrito",
+   "title": "$40 Family Meal Kit on Fridays",
+   "details": "Five burritos or 10 tacos in a family meal kit for $40 on Fridays.",
+   "price": "$40",
+   "price_value": 40,
+   "how": [
+    "in-store"
+   ],
+   "fine_print": "Fridays, all day. Mention the offer when ordering. While supplies last. The source gives no end date.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 18, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/friday-food-deals"
+   }
   }
  ]
 }
