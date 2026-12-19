@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T15:53:25Z",
+ "updated": "2026-12-19T11:54:02Z",
  "chains": [
   {
    "name": "7 Brew",
@@ -1771,6 +1771,16 @@
    "types": [
     "Chicken & Wings"
    ]
+  },
+  {
+   "name": "Minsky's Pizza",
+   "osm": [
+    "Minsky's Pizza"
+   ],
+   "web": "https://www.minskys.com/",
+   "types": [
+    "Pizza & Italian"
+   ]
   }
  ],
  "deals": [
@@ -1972,8 +1982,8 @@
   {
    "id": "shakeshack-sundays",
    "chain": "Shake Shack",
-   "title": "Free sandwich on Sundays",
-   "details": "Every Sunday, a free Chicken Shack, ShackBurger, or 6-piece chicken bites with a $10 order.",
+   "title": "Free Chicken Shack on Sundays",
+   "details": "Every Sunday, a free Chicken Shack or Chicken Shack Lettuce Wrap with a $10 order.",
    "price": "Free",
    "price_value": 0,
    "ongoing": true,
@@ -1983,11 +1993,11 @@
     "online",
     "in-store"
    ],
-   "code": "SHACKSUNDAY",
-   "fine_print": "$10 minimum. Use code SHACKSUNDAY online, in the app, or at a kiosk. Sundays through December 27.",
+   "code": "CHICKENSUNDAY",
+   "fine_print": "$10 minimum, one per order. Use code CHICKENSUNDAY. Sundays through December 27. Earlier roundups listed code SHACKSUNDAY with more item choices; Dec 17 to 19 sources list only the Chicken Shack.",
    "source": {
-    "name": "Sporked, Nov 7, 2026",
-    "url": "https://sporked.com/article/every-fast-food-deal-this-week-9/"
+    "name": "Hip2Save, Dec 18, 2026",
+    "url": "https://hip2save.com/deals/shake-shack-promo-code/"
    },
    "start": null,
    "app_only": false,
@@ -3205,30 +3215,6 @@
    },
    "official": "https://www.jimmyjohns.com/",
    "added": "2026-12-01"
-  },
-  {
-   "start": "2026-12-04",
-   "end": "2026-12-18",
-   "ongoing": false,
-   "app_only": false,
-   "rewards": false,
-   "code": "41YEARSOFWOW",
-   "official": "https://www.cinnabon.com/",
-   "added": "2026-12-02",
-   "id": "cinnabon-topped-roll-30",
-   "chain": "Cinnabon",
-   "title": "30% off a Topped Roll",
-   "details": "Take 30% off your next Topped Roll with a promo code.",
-   "price": "30% off",
-   "price_value": null,
-   "how": [
-    "in-store"
-   ],
-   "fine_print": "Follow-up offer to the Dec 3 roll deal. The source does not say whether the code works online. The source does not print the year next to the dates.",
-   "source": {
-    "name": "Sporked, Nov 5, 2026",
-    "url": "https://sporked.com/article/cinnabon-is-bringing-back-a-fan-favorite-holiday-menu-monthly-deals/"
-   }
   },
   {
    "start": "2026-12-01",
@@ -5277,30 +5263,6 @@
    "added": "2026-12-06"
   },
   {
-   "id": "dunkin-free-tote-dec18",
-   "chain": "Dunkin'",
-   "title": "Free tote with six donuts on Dec 18",
-   "details": "Buy six or more donuts on Dec 18 and get a free tote bag.",
-   "price": "Free",
-   "price_value": 0,
-   "start": "2026-12-18",
-   "end": "2026-12-18",
-   "ongoing": false,
-   "how": [
-    "in-store"
-   ],
-   "app_only": false,
-   "rewards": false,
-   "code": null,
-   "fine_print": "Likely while supplies last; the source gives few details.",
-   "source": {
-    "name": "The Krazy Coupon Lady, Dec 6, 2026",
-    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
-   },
-   "official": null,
-   "added": "2026-12-06"
-  },
-  {
    "id": "nothingbundt-holiday-bonus-points",
    "chain": "Nothing Bundt Cakes",
    "title": "Holiday bonus points",
@@ -6489,7 +6451,7 @@
    "id": "shakeshack-ourtreat-weekly",
    "chain": "Shake Shack",
    "title": "Free weekly item with $10 (Compliments of the Shack)",
-   "details": "Spend $10 or more and get a free item that changes each week; through Dec. 14 it is a Chicken Shack.",
+   "details": "A free item that changes each week. Through Dec. 21, buy one Single ShackBurger and get a second one free.",
    "price": "Free",
    "price_value": 0,
    "start": "2026-12-06",
@@ -6503,10 +6465,10 @@
    "app_only": false,
    "rewards": false,
    "code": "OURTREAT",
-   "fine_print": "New items start Tuesdays (Dec. 8, 15, and 22); no deal the week between Christmas and New Year's. Works on the website, app, kiosks, or with a team member. The source gives no exact end date.",
+   "fine_print": "Code OURTREAT, all capitals. In the Shack, app, or website; no drive-thru or third-party delivery. One free Single per order; Doubles, Triples, and paid add-ons excluded. Continental U.S., not airports or stadiums. No deal the week between Christmas and New Year's.",
    "source": {
-    "name": "Sporked, Dec 2, 2026",
-    "url": "https://sporked.com/article/the-shake-shack-deal-you-wont-want-to-miss-this-week-use-this-code/"
+    "name": "Techlicious, Dec 17, 2026",
+    "url": "https://www.techlicious.com/blog/shake-shack-holiday-free-shackburger-deal/"
    },
    "official": "https://shakeshack.com/",
    "added": "2026-12-09"
@@ -7242,30 +7204,6 @@
    "added": "2026-12-10"
   },
   {
-   "id": "krispykreme-sweater-dec18",
-   "chain": "Krispy Kreme",
-   "title": "Free doughnut for wearing a holiday sweater on Dec. 18",
-   "details": "Wear a holiday sweater to a shop on Dec. 18 for a free Original Glazed or Classic Assorted Ring doughnut.",
-   "price": "Free",
-   "price_value": 0,
-   "start": "2026-12-18",
-   "end": "2026-12-18",
-   "ongoing": false,
-   "how": [
-    "in-store"
-   ],
-   "app_only": false,
-   "rewards": false,
-   "code": null,
-   "fine_print": "No purchase needed. One per guest while supplies last.",
-   "source": {
-    "name": "The Krazy Coupon Lady, Dec 10, 2026",
-    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
-   },
-   "official": null,
-   "added": "2026-12-10"
-  },
-  {
    "id": "coldstone-welcome-bogo",
    "chain": "Cold Stone Creamery",
    "title": "Free Creation when you join rewards",
@@ -7511,56 +7449,6 @@
     "name": "The Krazy Coupon Lady, Dec 11, 2026",
     "url": "https://thekrazycouponlady.com/tips/money/food-promo-codes"
    }
-  },
-  {
-   "id": "chronictacos-bogo-burrito-dec14",
-   "chain": "Chronic Tacos",
-   "title": "Buy one burrito, get one free in the app",
-   "details": "Loyalty members buy a burrito and get a second of equal or lesser value free, Dec. 14 to 18.",
-   "price": "BOGO",
-   "price_value": null,
-   "start": "2026-12-14",
-   "end": "2026-12-18",
-   "ongoing": false,
-   "how": [
-    "app"
-   ],
-   "app_only": true,
-   "rewards": true,
-   "code": null,
-   "fine_print": "Find it under Offers in the Chronic Tacos app. One use per member. Small, Surf & Turf, California, and breakfast burritos are excluded. Participating locations.",
-   "source": {
-    "name": "RestaurantNews.com, Dec 11, 2026",
-    "url": "https://www.restaurantnews.com/chronic-tacos-holiday-app-exclusive-buy-one-get-one-free-burrito-121126/"
-   },
-   "official": "https://www.chronictacos.com/",
-   "added": "2026-12-12"
-  },
-  {
-   "id": "potbelly-holiday-bogo-dec14",
-   "chain": "Potbelly",
-   "title": "Free sandwich or wrap with a sandwich purchase",
-   "details": "Perks members who buy a Big or Original sandwich or wrap get a free Original-size sandwich or wrap.",
-   "price": "BOGO",
-   "price_value": null,
-   "start": "2026-12-14",
-   "end": "2026-12-18",
-   "ongoing": false,
-   "how": [
-    "app",
-    "online",
-    "in-store"
-   ],
-   "app_only": false,
-   "rewards": true,
-   "code": null,
-   "fine_print": "Dec. 14 to 18 only. One use per Perks member. Scan your Perks account in the shop.",
-   "source": {
-    "name": "QSR Magazine, Dec 11, 2026",
-    "url": "https://www.qsrmagazine.com/news/potbelly-rolls-out-holiday-bogo-offer-for-perks-members/"
-   },
-   "official": null,
-   "added": "2026-12-12"
   },
   {
    "id": "chebahut-12-days-free-munchie",
@@ -8564,31 +8452,6 @@
    "added": "2026-12-17"
   },
   {
-   "id": "85c-holiday-cake-15-off",
-   "chain": "85°C Bakery Cafe",
-   "title": "15% off holiday cake preorders",
-   "details": "Preorder an 8-inch holiday cake online or in store and save 15%.",
-   "price": "15% off",
-   "price_value": null,
-   "start": null,
-   "end": "2026-12-18",
-   "ongoing": false,
-   "how": [
-    "in-store",
-    "online"
-   ],
-   "app_only": false,
-   "rewards": false,
-   "code": null,
-   "fine_print": "Order by Dec 18 for pickup Dec 19 to 25. Select cake flavors only.",
-   "source": {
-    "name": "The Krazy Coupon Lady, Dec 17, 2026",
-    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
-   },
-   "official": null,
-   "added": "2026-12-17"
-  },
-  {
    "id": "beyond-duo-deals",
    "chain": "Beyond Juicery + Eatery",
    "title": "Duo Deals for $10.95 or $18.95",
@@ -8896,31 +8759,6 @@
    "added": "2026-12-17"
   },
   {
-   "start": "2026-12-18",
-   "end": "2026-12-18",
-   "ongoing": false,
-   "app_only": false,
-   "rewards": true,
-   "code": null,
-   "official": "https://www.bk.com/",
-   "added": "2026-12-18",
-   "id": "bk-bogo-whopper-jr-dec18",
-   "chain": "Burger King",
-   "title": "BOGO Whopper Jr. on Dec 18",
-   "details": "Royal Perks members get a second Whopper Jr. free when they buy one.",
-   "price": "BOGO",
-   "price_value": null,
-   "how": [
-    "app",
-    "online"
-   ],
-   "fine_print": "Royal Perks members only. Online or in the app. December 18 only.",
-   "source": {
-    "name": "The Krazy Coupon Lady, Dec 18, 2026",
-    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
-   }
-  },
-  {
    "start": null,
    "end": "2027-02-14",
    "ongoing": false,
@@ -9018,6 +8856,81 @@
     "name": "The Krazy Coupon Lady, Dec 18, 2026",
     "url": "https://thekrazycouponlady.com/tips/money/friday-food-deals"
    }
+  },
+  {
+   "id": "bk-royal-perks-daily-dec19",
+   "chain": "Burger King",
+   "title": "Royal Perks daily deals, Dec 19 to 24",
+   "details": "A different order-ahead deal each day for Royal Perks members, such as $3 Chicken Fries on Dec 19 and two cookies for $1 on Dec 24.",
+   "price": "Varies",
+   "price_value": null,
+   "start": "2026-12-19",
+   "end": "2026-12-24",
+   "ongoing": false,
+   "how": [
+    "app",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Royal Perks members, order ahead. Dec 19 $3 Chicken Fries; Dec 20 free cheeseburger with $5; Dec 22 free hamburger with $3; Dec 23 $2 French Toast Sticks; Dec 24 two cookies for $1. The source lists no Dec 21 deal.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 19, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
+   },
+   "official": "https://www.bk.com/",
+   "added": "2026-12-19"
+  },
+  {
+   "id": "7eleven-newyear-15-off-7now",
+   "chain": "7-Eleven",
+   "title": "$15 off a $30 7NOW delivery on Jan 1",
+   "details": "Take $15 off a 7NOW delivery order of $30 or more with a promo code.",
+   "price": "$15 off",
+   "price_value": null,
+   "start": "2027-01-01",
+   "end": "2027-01-01",
+   "ongoing": false,
+   "how": [
+    "delivery",
+    "app"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": "NEWYEAR",
+   "fine_print": "7NOW delivery orders of $30 or more. January 1 only.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 17, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/new-years-restaurant-freebies"
+   },
+   "official": null,
+   "added": "2026-12-19"
+  },
+  {
+   "id": "minskys-nye-2027-pizza",
+   "chain": "Minsky's Pizza",
+   "title": "$20.27 large gourmet pizza, Dec 31 and Jan 1",
+   "details": "VIP members get a large gourmet pizza for $20.27 with a code, plus smaller discounts on other crusts and salads.",
+   "price": "$20.27",
+   "price_value": 20.27,
+   "start": "2026-12-31",
+   "end": "2027-01-01",
+   "ongoing": false,
+   "how": [
+    "online",
+    "delivery"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": "NY2027",
+   "fine_print": "Minsky's VIP members, online orders for dine-in, carryout, curbside, or delivery. Other codes: GF2 ($2 off gluten-free crust), ONEOFFC ($1 off cauliflower crust), NYSAL (20% off salads).",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 17, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/new-years-restaurant-freebies"
+   },
+   "official": null,
+   "added": "2026-12-19"
   }
  ]
 }
