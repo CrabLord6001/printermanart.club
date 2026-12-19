@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T11:54:02Z",
+ "updated": "2026-12-19T15:52:41Z",
  "chains": [
   {
    "name": "7 Brew",
@@ -1780,6 +1780,17 @@
    "web": "https://www.minskys.com/",
    "types": [
     "Pizza & Italian"
+   ]
+  },
+  {
+   "name": "Miguel's Jr.",
+   "osm": [
+    "Miguel's Jr.",
+    "Miguel's Jr"
+   ],
+   "web": "https://www.miguelsjr.com/",
+   "types": [
+    "Mexican"
    ]
   }
  ],
@@ -3788,13 +3799,13 @@
   {
    "id": "biggby-bragel-1-off",
    "chain": "Biggby Coffee",
-   "title": "$1 off a Bragel or Maple Waffle Sandwich",
-   "details": "Rewards members save $1 on a Bragel or Maple Waffle Sandwich bought with a Peppermint Stick or Snow Mint Mocha latte.",
+   "title": "$1 off a Bragel or Maple Waffle Sandwich on Mondays",
+   "details": "On Mondays, buy a Peppermint Stick or Snow Mint Mocha latte and save $1 on a Bragel or Maple Waffle Sandwich.",
    "price": "$1 off",
    "price_value": null,
    "start": null,
-   "end": null,
-   "ongoing": false,
+   "end": "2027-01-04",
+   "ongoing": true,
    "how": [
     "in-store",
     "app"
@@ -3802,10 +3813,10 @@
    "app_only": false,
    "rewards": true,
    "code": null,
-   "fine_print": "No end date given. Dec. 24 has a separate drink offer.",
+   "fine_print": "Mondays through Jan. 4, 2027, at participating shops. Dec. 24 has a separate drink offer.",
    "source": {
-    "name": "The Krazy Coupon Lady, Dec 2, 2026",
-    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+    "name": "BIGGBY Coffee press release (PR Newswire), Nov 4, 2026",
+    "url": "https://www.webull.com/news/15866807012072448"
    },
    "official": "https://www.biggby.com/",
    "added": "2026-12-03"
@@ -8928,6 +8939,82 @@
    "source": {
     "name": "The Krazy Coupon Lady, Dec 17, 2026",
     "url": "https://thekrazycouponlady.com/tips/money/new-years-restaurant-freebies"
+   },
+   "official": null,
+   "added": "2026-12-19"
+  },
+  {
+   "id": "biggby-christmas-eve-drink",
+   "chain": "Biggby Coffee",
+   "title": "BOGO or $1 off a large specialty drink, Dec 24",
+   "details": "On Christmas Eve, pick either buy one, get one or $1 off a 20- or 24-oz specialty drink.",
+   "price": "BOGO or $1 off",
+   "price_value": null,
+   "start": "2026-12-24",
+   "end": "2026-12-24",
+   "ongoing": false,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "The release gives no other terms; check with your local shop.",
+   "source": {
+    "name": "BIGGBY Coffee press release (PR Newswire), Nov 4, 2026",
+    "url": "https://www.webull.com/news/15866807012072448"
+   },
+   "official": null,
+   "added": "2026-12-19"
+  },
+  {
+   "id": "carvel-holiday-gift-card-bonus",
+   "chain": "Carvel",
+   "title": "$5 reward card per $25 in gift cards",
+   "details": "Buy $25 or more in Carvel gift cards online in one order and get a $5 reward card by email for each $25.",
+   "price": "$5 bonus",
+   "price_value": null,
+   "start": "2026-11-01",
+   "end": "2027-01-03",
+   "ongoing": false,
+   "how": [
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Reward cards are good Jan. 1-31, 2027, at participating shops, one per transaction.",
+   "source": {
+    "name": "Carvel gift card terms, Dec 19, 2026",
+    "url": "https://carvel.com/gift-cards/terms"
+   },
+   "official": "https://carvel.com/gift-cards/terms",
+   "added": "2026-12-19"
+  },
+  {
+   "id": "miguelsjr-gift-card-bonus-dec",
+   "chain": "Miguel's Jr.",
+   "title": "Bonus card with each $25 gift card",
+   "details": "Each $25 gift card bought in December earns a $5 bonus card in store or a $10 e-bonus card online.",
+   "price": "$5-$10 bonus",
+   "price_value": null,
+   "start": "2026-12-01",
+   "end": "2026-12-31",
+   "ongoing": false,
+   "how": [
+    "in-store",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "areas": [
+    "CA"
+   ],
+   "fine_print": "Southern California chain. Bonus cards are good Jan. 2 through Feb. 28, 2027, at Miguel's Jr. only.",
+   "source": {
+    "name": "Miguel's Jr. press release (PR Newswire), Nov 2, 2026",
+    "url": "https://www.webull.com/news/15854539026752512"
    },
    "official": null,
    "added": "2026-12-19"
