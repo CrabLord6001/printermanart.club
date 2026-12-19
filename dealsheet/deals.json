@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T15:52:41Z",
+ "updated": "2026-12-19T19:53:36Z",
  "chains": [
   {
    "name": "7 Brew",
@@ -8885,7 +8885,7 @@
    "app_only": false,
    "rewards": true,
    "code": null,
-   "fine_print": "Royal Perks members, order ahead. Dec 19 $3 Chicken Fries; Dec 20 free cheeseburger with $5; Dec 22 free hamburger with $3; Dec 23 $2 French Toast Sticks; Dec 24 two cookies for $1. The source lists no Dec 21 deal.",
+   "fine_print": "Royal Perks members, order ahead. Dec 19 $3 Chicken Fries; Dec 20 free cheeseburger with $5; Dec 21 4x Crowns on breakfast; Dec 22 free hamburger with $3; Dec 23 $2 French Toast Sticks or large hash browns; Dec 24 two cookies for $1. One offer per day.",
    "source": {
     "name": "The Krazy Coupon Lady, Dec 19, 2026",
     "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
@@ -9017,6 +9017,33 @@
     "url": "https://www.webull.com/news/15854539026752512"
    },
    "official": null,
+   "added": "2026-12-19"
+  },
+  {
+   "id": "wendys-999-daves-double-combo",
+   "chain": "Wendy's",
+   "title": "$9.99 Dave's Double Combo",
+   "details": "A Dave's Double with small fries and a small drink for $9.99.",
+   "price": "$9.99",
+   "price_value": 9.99,
+   "start": "2026-12-17",
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "in-store",
+    "drive-thru",
+    "app",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Limited time; Wendy's gives no end date. Participating U.S. locations; price may vary and delivery may cost more. No substitutions, not combinable with other offers.",
+   "source": {
+    "name": "Wendy's press release, Dec 17, 2026",
+    "url": "https://s1.q4cdn.com/202642389/files/doc_news/Wendys-Doubles-Down-on-Fresh-Beef-and-Exceptional-Value-with-New-9-99-Daves-Double-Combo-2026.pdf"
+   },
+   "official": "https://www.wendys.com/",
    "added": "2026-12-19"
   }
  ]
