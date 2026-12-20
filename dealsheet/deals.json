@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T19:53:36Z",
+ "updated": "2026-12-20T11:55:44Z",
  "chains": [
   {
    "name": "7 Brew",
@@ -5250,30 +5250,6 @@
    "added": "2026-12-06"
   },
   {
-   "id": "tacojohns-feed-your-fiesta",
-   "chain": "Taco John's",
-   "title": "Feed Your Fiesta rewards deals",
-   "details": "TJ Rewards members get Feed Your Fiesta deals from Dec 17 to 19.",
-   "price": "Varies",
-   "price_value": null,
-   "start": "2026-12-17",
-   "end": "2026-12-19",
-   "ongoing": false,
-   "how": [
-    "app"
-   ],
-   "app_only": true,
-   "rewards": true,
-   "code": null,
-   "fine_print": "TJ Rewards members. The source does not list the individual offers.",
-   "source": {
-    "name": "The Krazy Coupon Lady, Dec 6, 2026",
-    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
-   },
-   "official": null,
-   "added": "2026-12-06"
-  },
-  {
    "id": "nothingbundt-holiday-bonus-points",
    "chain": "Nothing Bundt Cakes",
    "title": "Holiday bonus points",
@@ -5420,30 +5396,6 @@
    },
    "official": null,
    "added": "2026-12-06"
-  },
-  {
-   "id": "chickensaladchick-cozy-free-small",
-   "chain": "Chicken Salad Chick",
-   "title": "Free Small Quick Chick on Dec 12 and 19",
-   "details": "Buy a Large Quick Chick and get a Small Quick Chick free on Dec 12 or Dec 19.",
-   "price": "Free",
-   "price_value": 0,
-   "start": "2026-12-12",
-   "end": "2026-12-19",
-   "ongoing": false,
-   "how": [
-    "online"
-   ],
-   "app_only": false,
-   "rewards": false,
-   "code": "COZY",
-   "fine_print": "Use code COZY. One per order.",
-   "source": {
-    "name": "The Krazy Coupon Lady, Dec 7, 2026",
-    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
-   },
-   "official": null,
-   "added": "2026-12-07"
   },
   {
    "id": "captainds-2-cake-slices-5",
@@ -7706,32 +7658,6 @@
    "added": "2026-12-14"
   },
   {
-   "id": "deltaco-5-epic-burrito-dec16",
-   "chain": "Del Taco",
-   "title": "$5 Epic Burrito for rewards members",
-   "details": "Del Yeah! Rewards members can get an Epic Burrito for $5.",
-   "price": "$5",
-   "price_value": 5,
-   "start": "2026-12-16",
-   "end": "2026-12-19",
-   "ongoing": false,
-   "how": [
-    "in-store",
-    "drive-thru",
-    "app"
-   ],
-   "app_only": false,
-   "rewards": true,
-   "code": null,
-   "fine_print": "Dec 16 to 19 only. Participating locations. Source does not say which Epic Burrito or list other limits.",
-   "source": {
-    "name": "NerdWallet, Dec 11, 2026",
-    "url": "https://www.nerdwallet.com/finance/news/december-restaurant-deals"
-   },
-   "official": null,
-   "added": "2026-12-14"
-  },
-  {
    "id": "deltaco-holiday-percent-off",
    "chain": "Del Taco",
    "title": "15% off Dec 24, 20% off Dec 31",
@@ -7885,30 +7811,6 @@
    "fine_print": "Redeem in the app. Both items in the same order; bottled drinks excluded. One per person. No end date given."
   },
   {
-   "start": "2026-12-14",
-   "end": "2026-12-19",
-   "ongoing": false,
-   "app_only": true,
-   "rewards": true,
-   "code": null,
-   "official": null,
-   "added": "2026-12-14",
-   "source": {
-    "name": "The Krazy Coupon Lady, Dec 14, 2026",
-    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
-   },
-   "id": "bubbakoos-daily-app-deals-dec14",
-   "chain": "Bubbakoo's Burritos",
-   "title": "Daily app deals, Dec 14 to 19",
-   "details": "A new in-app offer each day, such as BOGO bowls and burritos (Dec 14), $5 off $25 (Dec 16), and BOGO entrees (Dec 19).",
-   "price": "Varies",
-   "price_value": null,
-   "how": [
-    "app"
-   ],
-   "fine_print": "Other days: triple Bubbakoins (Dec 15), free double protein (Dec 17), $5 off $10 (Dec 18). Each offer good only on its day."
-  },
-  {
    "official": null,
    "added": "2026-12-15",
    "source": {
@@ -7958,31 +7860,6 @@
     "app"
    ],
    "fine_print": "Tuesdays 2-5 PM only. Source gives no end date."
-  },
-  {
-   "official": null,
-   "added": "2026-12-15",
-   "source": {
-    "name": "The Krazy Coupon Lady, Dec 15, 2026",
-    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
-   },
-   "code": null,
-   "ongoing": false,
-   "app_only": false,
-   "rewards": true,
-   "start": "2026-12-15",
-   "id": "kwiktrip-holiday-haul",
-   "chain": "Kwik Trip",
-   "title": "Holiday Haul: a free item each day",
-   "details": "Kwik Rewards members get a different free item each day with an in-store purchase, Dec 15 to 19.",
-   "price": "Free with purchase",
-   "price_value": 0,
-   "end": "2026-12-19",
-   "how": [
-    "in-store",
-    "app"
-   ],
-   "fine_print": "Add the offer in the app. While supplies last. Items include a protein bar (Dec 15), granola bar (Dec 16), and a 20 oz. soda (Dec 19)."
   },
   {
    "official": null,
@@ -9045,6 +8922,54 @@
    },
    "official": "https://www.wendys.com/",
    "added": "2026-12-19"
+  },
+  {
+   "id": "schlotzskys-weekend-5-pizza",
+   "chain": "Schlotzsky's",
+   "title": "$5 pizzas Friday to Sunday after 5 PM",
+   "details": "Personal pizzas are $5 on Friday, Saturday, and Sunday evenings; premium pizzas cost $2 more.",
+   "price": "$5",
+   "price_value": 5,
+   "start": null,
+   "end": null,
+   "ongoing": true,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "After 5 PM at participating locations. No end date given. Excludes add-ons, substitutions, kids' and gluten-free pizzas, and third-party delivery. Not valid with other offers.",
+   "source": {
+    "name": "EatDrinkDeals, Dec 2, 2026",
+    "url": "https://www.eatdrinkdeals.com/schlotzskys-deals-and-specials"
+   },
+   "official": "https://www.schlotzskys.com/",
+   "added": "2026-12-20"
+  },
+  {
+   "id": "schlotzskys-wednesday-bogo-pizza",
+   "chain": "Schlotzsky's",
+   "title": "BOGO gourmet pizza on Wednesdays",
+   "details": "Buy one gourmet pizza and get a second one free, all day on Wednesdays.",
+   "price": "BOGO",
+   "price_value": null,
+   "start": null,
+   "end": null,
+   "ongoing": true,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Select locations only, so check with your store. No end date given.",
+   "source": {
+    "name": "EatDrinkDeals, Dec 2, 2026",
+    "url": "https://www.eatdrinkdeals.com/schlotzskys-deals-and-specials"
+   },
+   "official": "https://www.schlotzskys.com/",
+   "added": "2026-12-20"
   }
  ]
 }
