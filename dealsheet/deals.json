@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T11:55:44Z",
+ "updated": "2026-12-20T15:52:51Z",
  "chains": [
   {
    "name": "7 Brew",
@@ -1791,6 +1791,17 @@
    "web": "https://www.miguelsjr.com/",
    "types": [
     "Mexican"
+   ]
+  },
+  {
+   "name": "Noah's New York Bagels",
+   "osm": [
+    "Noah's New York Bagels",
+    "Noah's Bagels"
+   ],
+   "web": "https://www.noahs.com/",
+   "types": [
+    "Coffee & Breakfast"
    ]
   }
  ],
@@ -8970,6 +8981,108 @@
    },
    "official": "https://www.schlotzskys.com/",
    "added": "2026-12-20"
+  },
+  {
+   "start": null,
+   "end": null,
+   "ongoing": true,
+   "app_only": false,
+   "code": null,
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 14, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/monday-restaurant-deals"
+   },
+   "official": null,
+   "added": "2026-12-20",
+   "id": "moes-monday-699-burrito-bowl",
+   "chain": "Moe's Southwest Grill",
+   "title": "$6.99 burrito or bowl on Mondays",
+   "details": "Moe Rewards members get a burrito or bowl for $6.99 on Mondays.",
+   "price": "$6.99",
+   "price_value": 6.99,
+   "how": [
+    "in-store",
+    "online",
+    "app"
+   ],
+   "rewards": true,
+   "fine_print": "Excludes Moe Meat Moe Cheese, Edgy Veggie, and kids' items. No end date given."
+  },
+  {
+   "start": null,
+   "end": null,
+   "ongoing": true,
+   "app_only": false,
+   "code": null,
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 14, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/monday-restaurant-deals"
+   },
+   "official": null,
+   "added": "2026-12-20",
+   "id": "cowboychicken-monday-kids-free",
+   "chain": "Cowboy Chicken",
+   "title": "Free kids' meal on Monday nights",
+   "details": "Kids 10 and under get a free kids' meal with an adult entree after 4 PM on Mondays.",
+   "price": "Free",
+   "price_value": 0,
+   "how": [
+    "in-store"
+   ],
+   "rewards": false,
+   "fine_print": "Up to four free kids' meals per order. No end date given."
+  },
+  {
+   "start": null,
+   "end": null,
+   "ongoing": true,
+   "app_only": false,
+   "code": null,
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 14, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/monday-restaurant-deals"
+   },
+   "official": null,
+   "added": "2026-12-20",
+   "id": "quiznos-monday-799-honey-bacon",
+   "chain": "Quiznos",
+   "title": "$7.99 8-inch Honey Bacon Club on Mondays",
+   "details": "An 8-inch Honey Bacon Club sub for $7.99 on Mondays.",
+   "price": "$7.99",
+   "price_value": 7.99,
+   "how": [
+    "in-store",
+    "online",
+    "delivery"
+   ],
+   "rewards": false,
+   "fine_print": "Pickup, delivery, or in store. No end date given."
+  },
+  {
+   "start": null,
+   "end": null,
+   "ongoing": true,
+   "app_only": false,
+   "code": null,
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 14, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/monday-restaurant-deals"
+   },
+   "official": null,
+   "added": "2026-12-20",
+   "id": "noahs-monday-30-off-bakers-dozen",
+   "chain": "Noah's New York Bagels",
+   "title": "30% off a Baker's Dozen on Mondays",
+   "details": "Rewards members get 30% off a Baker's Dozen of bagels on Mondays.",
+   "price": "30% off",
+   "price_value": null,
+   "how": [
+    "in-store",
+    "online",
+    "app"
+   ],
+   "rewards": true,
+   "fine_print": "Rewards members only. No end date given."
   }
  ]
 }
