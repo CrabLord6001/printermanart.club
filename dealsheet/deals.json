@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T15:54:18Z",
+ "updated": "2026-12-21T19:56:26Z",
  "chains": [
   {
    "name": "7 Brew",
@@ -1854,6 +1854,16 @@
    "types": [
     "Convenience"
    ]
+  },
+  {
+   "name": "Auntie Anne's",
+   "osm": [
+    "Auntie Anne's"
+   ],
+   "web": "https://www.auntieannes.com/",
+   "types": [
+    "Sweets"
+   ]
   }
  ],
  "deals": [
@@ -2094,11 +2104,11 @@
    "code": "BOGO50",
    "fine_print": "4 PM to close local time on weekdays, or all day Saturday and Sunday. Use BOGO50 online or in the app.",
    "source": {
-    "name": "EatDrinkDeals, Nov 27, 2026",
-    "url": "https://www.eatdrinkdeals.com/subway-coupons-promo-codes/"
+    "name": "The Freebie Guy, Dec 8, 2026",
+    "url": "https://thefreebieguy.com/best-subway-coupons-promo-codes/"
    },
    "start": null,
-   "end": "2026-12-29",
+   "end": "2027-01-04",
    "app_only": false,
    "rewards": false,
    "official": null,
@@ -2187,16 +2197,16 @@
    "price": "$6",
    "price_value": 6,
    "start": null,
-   "end": "2026-12-29",
+   "end": "2026-12-31",
    "ongoing": false,
    "how": [],
    "app_only": false,
    "rewards": false,
    "code": null,
-   "fine_print": "Runs through Dec 29. The source gives no start date.",
+   "fine_print": "Runs through Dec 31. The source gives no start date.",
    "source": {
-    "name": "The Krazy Coupon Lady, Nov 25, 2026",
-    "url": "https://thekrazycouponlady.com/tips/money/free-food-on-black-friday"
+    "name": "The Krazy Coupon Lady, Dec 20, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
    },
    "official": "https://www.dunkindonuts.com/",
    "added": "2026-11-26"
@@ -9259,6 +9269,906 @@
     "url": "https://www.thetrucker.com/trucking-news/the-nation/pilot-gives-elite-drivers-two-free-drinks-a-week-through-february"
    },
    "official": "https://pilotcompany.com/pilot-app",
+   "added": "2026-12-21"
+  },
+  {
+   "id": "subway-buy2-get1-dec22",
+   "chain": "Subway",
+   "title": "Buy two Footlongs, get one free",
+   "details": "Sub Club members who buy two Footlongs get a third one free through Dec 22.",
+   "price": "Buy 2, get 1",
+   "price_value": null,
+   "start": null,
+   "end": "2026-12-22",
+   "ongoing": false,
+   "how": [
+    "app",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "One use. The free Footlong must cost the same or less. Deli Faves, the 5 Meat Italian, and the Big Hot Pastrami are excluded. Add-ons cost extra.",
+   "source": {
+    "name": "EatDrinkDeals, Dec 20, 2026",
+    "url": "https://www.eatdrinkdeals.com/subway-deals-specials/"
+   },
+   "official": null,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "subway-499-sub-of-the-day",
+   "chain": "Subway",
+   "title": "$4.99 Sub of the Day",
+   "details": "A different 6-inch sub each day for $4.99, or $6.99 with a small drink and chips or two cookies.",
+   "price": "$4.99",
+   "price_value": 4.99,
+   "start": null,
+   "end": null,
+   "ongoing": true,
+   "how": [
+    "in-store",
+    "app",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "The sub changes daily. A Footlong meal is $3 more. The source gives no end date.",
+   "source": {
+    "name": "EatDrinkDeals, Dec 20, 2026",
+    "url": "https://www.eatdrinkdeals.com/subway-deals-specials/"
+   },
+   "official": null,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "subway-399-deli-faves-pockets",
+   "chain": "Subway",
+   "title": "$3.99 Deli Faves and Protein Pockets",
+   "details": "Four 6-inch Deli Faves subs or four Protein Pocket wraps for $3.99 each.",
+   "price": "$3.99",
+   "price_value": 3.99,
+   "start": "2026-04-28",
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "in-store",
+    "app",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Part of the Fresh Value Menu. The source gives no end date.",
+   "source": {
+    "name": "EatDrinkDeals, Dec 20, 2026",
+    "url": "https://www.eatdrinkdeals.com/subway-deals-specials/"
+   },
+   "official": null,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "kfc-bogo-bowl-combo",
+   "chain": "KFC",
+   "title": "BOGO Bowl Combo",
+   "details": "KFC Rewards members who buy one Bowl Combo get a second one free.",
+   "price": "BOGO",
+   "price_value": null,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "app",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "One per account, at participating stores. The free combo must match the paid one. The source gives no end date.",
+   "source": {
+    "name": "EatDrinkDeals, Dec 20, 2026",
+    "url": "https://www.eatdrinkdeals.com/kfc-coupons-deals-specials/"
+   },
+   "official": null,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "kfc-7-box-feast",
+   "chain": "KFC",
+   "title": "Box Feasts from $7",
+   "details": "A Snacker, 5-piece nuggets, fries, and a medium drink for $7, with larger boxes at $9 and $11.",
+   "price": "From $7",
+   "price_value": 7,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "in-store",
+    "app",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Offers vary by location. The source gives no end date.",
+   "source": {
+    "name": "EatDrinkDeals, Dec 20, 2026",
+    "url": "https://www.eatdrinkdeals.com/kfc-coupons-deals-specials/"
+   },
+   "official": null,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "mcalisters-tea-pass-499",
+   "chain": "McAlister's Deli",
+   "title": "30 days of tea for $4.99",
+   "details": "Rewards members who sign up for Tea Pass get one tea a day for 30 days for $4.99.",
+   "price": "$4.99",
+   "price_value": 4.99,
+   "start": null,
+   "end": "2027-01-14",
+   "ongoing": false,
+   "how": [
+    "in-store",
+    "app",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Sign up by Jan 14, 2027. Renews at $7.99 every 30 days until canceled. Flavor shots cost extra.",
+   "source": {
+    "name": "EatDrinkDeals, Dec 20, 2026",
+    "url": "https://www.eatdrinkdeals.com/mcalisters-deals-and-specials/"
+   },
+   "official": null,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "mcalisters-gift-card-bonus",
+   "chain": "McAlister's Deli",
+   "title": "$5 reward with $25 in gift cards",
+   "details": "Buy $25 or more in gift cards in one transaction and get a $5 reward card.",
+   "price": "$5 bonus",
+   "price_value": null,
+   "start": null,
+   "end": "2026-12-31",
+   "ongoing": false,
+   "how": [
+    "in-store",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "A McAlister's Rewards account is needed to use the reward. It is good through Jan 31, 2027.",
+   "source": {
+    "name": "EatDrinkDeals, Dec 20, 2026",
+    "url": "https://www.eatdrinkdeals.com/mcalisters-deals-and-specials/"
+   },
+   "official": null,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "caribou-beans-bogo-half",
+   "chain": "Caribou Coffee",
+   "title": "Second bag of beans half off",
+   "details": "Caribou Perks members who buy one bag of coffee beans get a second bag for 50% off.",
+   "price": "BOGO 50% off",
+   "price_value": null,
+   "start": "2026-12-20",
+   "end": "2026-12-23",
+   "ongoing": false,
+   "how": [
+    "in-store",
+    "app",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": "BOGO50BEANS",
+   "fine_print": "Once per day. Use the code at online checkout. Not on third-party delivery orders.",
+   "source": {
+    "name": "EatDrinkDeals, Dec 20, 2026",
+    "url": "https://www.eatdrinkdeals.com/caribou-special/"
+   },
+   "official": null,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "caribou-new-member-drink",
+   "chain": "Caribou Coffee",
+   "title": "Free drink for new Perks members",
+   "details": "Join Caribou Perks and make a first purchase to get a free drink.",
+   "price": "Free",
+   "price_value": 0,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "in-store",
+    "app"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "New members only. The source gives no end date.",
+   "source": {
+    "name": "EatDrinkDeals, Dec 20, 2026",
+    "url": "https://www.eatdrinkdeals.com/caribou-special/"
+   },
+   "official": null,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "whataburger-more-for-4",
+   "chain": "Whataburger",
+   "title": "More for $4 menu",
+   "details": "Four smaller sandwiches, such as the Patty Melt Jr., for $4 each.",
+   "price": "$4",
+   "price_value": 4,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "in-store",
+    "drive-thru",
+    "app",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Add a small fries and drink for $3 more. Prices and participation vary. The source gives no end date.",
+   "source": {
+    "name": "EatDrinkDeals, Dec 19, 2026",
+    "url": "https://www.eatdrinkdeals.com/whataburger-specials-deals/"
+   },
+   "official": null,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "wendys-799-daves-single-combo",
+   "chain": "Wendy's",
+   "title": "$7.99 Dave's Single Combo",
+   "details": "A Dave's Single with small fries and a small drink for $7.99.",
+   "price": "$7.99",
+   "price_value": 7.99,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "in-store",
+    "drive-thru",
+    "app",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Limited time; the source gives no end date. Prices vary by store.",
+   "source": {
+    "name": "EatDrinkDeals, Dec 19, 2026",
+    "url": "https://www.eatdrinkdeals.com/wendys-coupons-wendys-specials-2/"
+   },
+   "official": null,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "tacobell-free-delivery-cantina",
+   "chain": "Taco Bell",
+   "title": "No delivery fee on Cantina Menu orders",
+   "details": "Rewards members pay no delivery fee when they order Cantina Menu items.",
+   "price": "Free delivery",
+   "price_value": null,
+   "start": null,
+   "end": "2027-01-06",
+   "ongoing": false,
+   "how": [
+    "delivery",
+    "app"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Once per day at participating locations. Other fees may still apply.",
+   "source": {
+    "name": "EatDrinkDeals, Dec 18, 2026",
+    "url": "https://www.eatdrinkdeals.com/taco-bell-coupons-freebies/"
+   },
+   "official": null,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "tacobell-luxe-value-menu",
+   "chain": "Taco Bell",
+   "title": "Luxe Value Menu, items $3 or less",
+   "details": "A set menu of items that each cost $3 or less.",
+   "price": "$3 or less",
+   "price_value": 3,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "in-store",
+    "drive-thru",
+    "app",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Prices vary by location. The source gives no end date.",
+   "source": {
+    "name": "EatDrinkDeals, Dec 18, 2026",
+    "url": "https://www.eatdrinkdeals.com/taco-bell-coupons-freebies/"
+   },
+   "official": null,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "whitecastle-1-off-combo",
+   "chain": "White Castle",
+   "title": "$1 off any combo meal",
+   "details": "Take $1 off any combo meal with a code.",
+   "price": "$1 off",
+   "price_value": null,
+   "start": null,
+   "end": "2027-01-31",
+   "ongoing": false,
+   "how": [
+    "in-store",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": "WC1OFF",
+   "fine_print": "No app needed. Participation may vary.",
+   "source": {
+    "name": "The Freebie Guy, Dec 16, 2026",
+    "url": "https://thefreebieguy.com/white-castle-food-deals/"
+   },
+   "official": null,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "whitecastle-bogo-cheese-slider",
+   "chain": "White Castle",
+   "title": "BOGO Cheese Slider",
+   "details": "Buy one Cheese Slider and get one free with a code.",
+   "price": "BOGO",
+   "price_value": null,
+   "start": null,
+   "end": "2026-12-31",
+   "ongoing": false,
+   "how": [
+    "in-store",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": "BOGOCHEESE",
+   "fine_print": "No app needed. Participation may vary.",
+   "source": {
+    "name": "The Freebie Guy, Dec 16, 2026",
+    "url": "https://thefreebieguy.com/white-castle-food-deals/"
+   },
+   "official": null,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "whitecastle-5-sloppy-joe",
+   "chain": "White Castle",
+   "title": "$5 Sloppy Joe combo",
+   "details": "Two Sloppy Joe Sliders, small Mac and Cheese Nibblers, and a small soft drink for $5.",
+   "price": "$5",
+   "price_value": 5,
+   "start": null,
+   "end": "2027-01-31",
+   "ongoing": false,
+   "how": [
+    "in-store",
+    "drive-thru"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "While supplies last. Prices may vary, and cheese costs extra.",
+   "source": {
+    "name": "Brand Eating, Dec 16, 2026",
+    "url": "https://www.brandeating.com/2026/12/white-castle-sloppy-joe-sliders-and-mac-and-cheese-nibblers-2026.html"
+   },
+   "official": null,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "krispykreme-free-rudolph-doughnut",
+   "chain": "Krispy Kreme",
+   "title": "Free Rudolph Collection doughnut",
+   "details": "Rewards members get one free Rudolph Collection doughnut with any purchase.",
+   "price": "Free with purchase",
+   "price_value": 0,
+   "start": "2026-12-01",
+   "end": "2026-12-23",
+   "ongoing": false,
+   "how": [
+    "in-store",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "One per customer while supplies last. Scan the app in the shop or add the reward online. Not valid for delivery or in grocery stores.",
+   "source": {
+    "name": "Ready Set Gwinnett, Dec 3, 2026",
+    "url": "https://www.readysetgwinnett.com/krispy-kreme-rewards-members-can-score-a-free-rudolph-christmas-doughnut-with-purchase-thru-12-23/"
+   },
+   "official": null,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "firehouse-holiday-match-up",
+   "chain": "Firehouse Subs",
+   "title": "Holiday Match-Up daily game",
+   "details": "Rewards members play once a day in the app to win 100 to 1,000 points toward free food.",
+   "price": "Bonus points",
+   "price_value": null,
+   "start": null,
+   "end": "2026-12-31",
+   "ongoing": false,
+   "how": [
+    "app"
+   ],
+   "app_only": true,
+   "rewards": true,
+   "code": null,
+   "fine_print": "No purchase needed. The prizes are Firehouse Rewards points.",
+   "source": {
+    "name": "The Freebie Guy, Dec 19, 2026",
+    "url": "https://thefreebieguy.com/firehouse-subs-deals-freebies/"
+   },
+   "official": null,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "kwiktrip-holiday-haul",
+   "chain": "Kwik Trip",
+   "title": "Holiday Haul: a free item each day",
+   "details": "Kwik Rewards members get a different free item each day with a store purchase, such as Sour Patch Kids on Dec 22 and a coffee on Dec 25.",
+   "price": "Free with purchase",
+   "price_value": 0,
+   "start": "2026-12-01",
+   "end": "2026-12-25",
+   "ongoing": false,
+   "how": [
+    "in-store",
+    "app"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Add the offer in the app before you check out. Each offer is good for one day. Fuel, lottery, and gift cards do not count as the purchase. While supplies last.",
+   "source": {
+    "name": "Thrifty Minnesota, Dec 2, 2026",
+    "url": "https://thriftyminnesota.com/kwiktrip-holiday-haul-get-free-food-or-beverages-every-day/"
+   },
+   "official": null,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "smashburger-wednesday-kids-free",
+   "chain": "Smashburger",
+   "title": "Kids eat free on Wednesdays",
+   "details": "A free kids' meal with the purchase of an adult meal on Wednesdays.",
+   "price": "Free",
+   "price_value": 0,
+   "start": null,
+   "end": "2026-12-31",
+   "ongoing": true,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Ages 12 and under. The adult meal must include an entree, side, and drink.",
+   "source": {
+    "name": "The Freebie Guy, Nov 27, 2026",
+    "url": "https://thefreebieguy.com/kids-eat-free-meal-deals/"
+   },
+   "official": null,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "capriottis-free-grilled-cheese",
+   "chain": "Capriotti's",
+   "title": "Free grilled cheese with an adult entree",
+   "details": "Rewards members get a free kids' grilled cheese with each adult entree.",
+   "price": "Free",
+   "price_value": 0,
+   "start": null,
+   "end": "2026-12-31",
+   "ongoing": false,
+   "how": [
+    "in-store",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Use the reward in the shop or online.",
+   "source": {
+    "name": "Drugstore Divas, Dec 17, 2026",
+    "url": "https://www.drugstoredivas.net/first-day-of-winter-deals/"
+   },
+   "official": null,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "auntieannes-gift-card-bonus-2026",
+   "chain": "Auntie Anne's",
+   "title": "$5 bonus with $25 in gift cards",
+   "details": "Buy $25 in gift cards and get a $5 bonus.",
+   "price": "$5 bonus",
+   "price_value": null,
+   "start": null,
+   "end": "2026-12-31",
+   "ongoing": false,
+   "how": [
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "The bonus card is good Jan 1 to 31, 2027.",
+   "source": {
+    "name": "EatDrinkDeals, Dec 18, 2026",
+    "url": "https://www.eatdrinkdeals.com/restaurant-gift-cards-2026-holiday/"
+   },
+   "official": null,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "bajafresh-gift-card-bonus-2026",
+   "chain": "Baja Fresh",
+   "title": "$15 bonus with $50 in gift cards",
+   "details": "Buy $50 in gift cards and get a $15 bonus.",
+   "price": "$15 bonus",
+   "price_value": null,
+   "start": "2026-11-02",
+   "end": "2026-12-31",
+   "ongoing": false,
+   "how": [
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Online only, while supplies last. The bonus eCard is good through Feb 28, 2027.",
+   "source": {
+    "name": "EatDrinkDeals, Dec 18, 2026",
+    "url": "https://www.eatdrinkdeals.com/restaurant-gift-cards-2026-holiday/"
+   },
+   "official": null,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "blaze-gift-card-bonus-2026",
+   "chain": "Blaze Pizza",
+   "title": "$5 bonus with $25 in gift cards",
+   "details": "Buy $25 in gift cards and get a $5 bonus.",
+   "price": "$5 bonus",
+   "price_value": null,
+   "start": "2026-11-01",
+   "end": "2026-12-31",
+   "ongoing": false,
+   "how": [
+    "in-store",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "The bonus is a $5-off code for one online order through Jan 15, 2027, at participating locations.",
+   "source": {
+    "name": "EatDrinkDeals, Dec 18, 2026",
+    "url": "https://www.eatdrinkdeals.com/restaurant-gift-cards-2026-holiday/"
+   },
+   "official": null,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "blimpie-gift-card-bonus-2026",
+   "chain": "Blimpie",
+   "title": "$15 bonus with $50 in gift cards",
+   "details": "Buy $50 in gift cards and get a $15 bonus.",
+   "price": "$15 bonus",
+   "price_value": null,
+   "start": "2026-11-02",
+   "end": "2026-12-31",
+   "ongoing": false,
+   "how": [
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Online only, while supplies last. The bonus eCard is good through Feb 28, 2027.",
+   "source": {
+    "name": "EatDrinkDeals, Dec 18, 2026",
+    "url": "https://www.eatdrinkdeals.com/restaurant-gift-cards-2026-holiday/"
+   },
+   "official": null,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "coldstone-gift-card-bonus-2026",
+   "chain": "Cold Stone Creamery",
+   "title": "$15 bonus with $50 in gift cards",
+   "details": "Buy $50 in gift cards and get a $15 bonus.",
+   "price": "$15 bonus",
+   "price_value": null,
+   "start": "2026-11-02",
+   "end": "2026-12-31",
+   "ongoing": false,
+   "how": [
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Online only, while supplies last. The bonus eCard is good through Feb 28, 2027.",
+   "source": {
+    "name": "EatDrinkDeals, Dec 18, 2026",
+    "url": "https://www.eatdrinkdeals.com/restaurant-gift-cards-2026-holiday/"
+   },
+   "official": null,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "cinnabon-gift-card-bonus-2026",
+   "chain": "Cinnabon",
+   "title": "$5 bonus with $25 in gift cards",
+   "details": "Buy $25 in gift cards and get a $5 bonus.",
+   "price": "$5 bonus",
+   "price_value": null,
+   "start": "2026-11-01",
+   "end": "2026-12-31",
+   "ongoing": false,
+   "how": [
+    "in-store",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "One $5 reward code for each $25 spent in one transaction. The source gives no expiration date for the code.",
+   "source": {
+    "name": "EatDrinkDeals, Dec 18, 2026",
+    "url": "https://www.eatdrinkdeals.com/restaurant-gift-cards-2026-holiday/"
+   },
+   "official": null,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "habit-gift-card-bonus-2026",
+   "chain": "Habit Burger & Grill",
+   "title": "$5 bonus with $25 in gift cards",
+   "details": "Buy $25 in gift cards and get a $5 bonus.",
+   "price": "$5 bonus",
+   "price_value": null,
+   "start": "2026-11-27",
+   "end": "2026-12-24",
+   "ongoing": false,
+   "how": [
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "E-gift cards only. The bonus is good Jan 1 to 30, 2027, at the register only, not at kiosks, online, or in the app.",
+   "source": {
+    "name": "EatDrinkDeals, Dec 18, 2026",
+    "url": "https://www.eatdrinkdeals.com/restaurant-gift-cards-2026-holiday/"
+   },
+   "official": null,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "jamba-gift-card-bonus-2026",
+   "chain": "Jamba",
+   "title": "$5 bonus with $25 in gift cards",
+   "details": "Buy $25 in gift cards and get a $5 bonus.",
+   "price": "$5 bonus",
+   "price_value": null,
+   "start": "2026-11-01",
+   "end": "2026-12-31",
+   "ongoing": false,
+   "how": [
+    "in-store",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Unlock the reward in Jamba Rewards and use it by Jan 31, 2027.",
+   "source": {
+    "name": "EatDrinkDeals, Dec 18, 2026",
+    "url": "https://www.eatdrinkdeals.com/restaurant-gift-cards-2026-holiday/"
+   },
+   "official": null,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "moes-gift-card-bonus-2026",
+   "chain": "Moe's Southwest Grill",
+   "title": "$10 bonus with $25 in gift cards",
+   "details": "Buy $25 in gift cards and get a $10 bonus.",
+   "price": "$10 bonus",
+   "price_value": null,
+   "start": null,
+   "end": "2026-12-31",
+   "ongoing": false,
+   "how": [
+    "in-store",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "The bonus comes as two $5 codes, one per transaction, good through Feb 28, 2027. Unlock them in Moe Rewards.",
+   "source": {
+    "name": "EatDrinkDeals, Dec 18, 2026",
+    "url": "https://www.eatdrinkdeals.com/restaurant-gift-cards-2026-holiday/"
+   },
+   "official": null,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "noodles-gift-card-bonus-2026",
+   "chain": "Noodles & Company",
+   "title": "$10 bonus with $50 in gift cards",
+   "details": "Buy $50 in gift cards and get a $10 bonus.",
+   "price": "$10 bonus",
+   "price_value": null,
+   "start": "2026-11-04",
+   "end": "2026-12-31",
+   "ongoing": false,
+   "how": [
+    "in-store",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "The bonus card is good through Jan 13, 2027.",
+   "source": {
+    "name": "EatDrinkDeals, Dec 18, 2026",
+    "url": "https://www.eatdrinkdeals.com/restaurant-gift-cards-2026-holiday/"
+   },
+   "official": null,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "panera-gift-card-bonus-2026",
+   "chain": "Panera Bread",
+   "title": "$10 bonus with $50 in gift cards",
+   "details": "Buy $50 in gift cards and get a $10 bonus.",
+   "price": "$10 bonus",
+   "price_value": null,
+   "start": "2026-11-04",
+   "end": "2026-12-31",
+   "ongoing": false,
+   "how": [
+    "in-store",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "One transaction, at participating cafes or online. The bonus card is good Jan 1 to 31, 2027.",
+   "source": {
+    "name": "EatDrinkDeals, Dec 18, 2026",
+    "url": "https://www.eatdrinkdeals.com/restaurant-gift-cards-2026-holiday/"
+   },
+   "official": null,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "smashburger-gift-card-bonus-2026",
+   "chain": "Smashburger",
+   "title": "$10 bonus with $25 in gift cards",
+   "details": "Buy $25 in gift cards and get a $10 bonus.",
+   "price": "$10 bonus",
+   "price_value": null,
+   "start": "2026-11-02",
+   "end": "2026-12-27",
+   "ongoing": false,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Physical cards bought in the restaurant only. The bonus coupon is good Dec 28, 2026, to Mar 1, 2027.",
+   "source": {
+    "name": "EatDrinkDeals, Dec 18, 2026",
+    "url": "https://www.eatdrinkdeals.com/restaurant-gift-cards-2026-holiday/"
+   },
+   "official": null,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "whitecastle-gift-card-bonus-2026",
+   "chain": "White Castle",
+   "title": "$5 bonus with $25 in gift cards",
+   "details": "Buy $25 in gift cards and get a $5 bonus.",
+   "price": "$5 bonus",
+   "price_value": null,
+   "start": null,
+   "end": "2026-12-31",
+   "ongoing": false,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Bought at a restaurant, while supplies last. The source gives no expiration date for the bonus.",
+   "source": {
+    "name": "EatDrinkDeals, Dec 18, 2026",
+    "url": "https://www.eatdrinkdeals.com/restaurant-gift-cards-2026-holiday/"
+   },
+   "official": null,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "carlsjr-20-off-gift-cards",
+   "chain": "Carl's Jr.",
+   "title": "20% back on online gift cards",
+   "details": "Buy $25 or more in online gift cards and get 20% back as a bonus gift card.",
+   "price": "20% back",
+   "price_value": null,
+   "start": "2026-12-02",
+   "end": "2026-12-24",
+   "ongoing": false,
+   "how": [
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Up to $20 in bonus cards per customer. The bonus card expires Jan 31, 2027.",
+   "source": {
+    "name": "EatDrinkDeals, Dec 18, 2026",
+    "url": "https://www.eatdrinkdeals.com/restaurant-gift-cards-2026-holiday/"
+   },
+   "official": null,
+   "added": "2026-12-21"
+  },
+  {
+   "id": "shakeshack-gift-card-bonus-2026",
+   "chain": "Shake Shack",
+   "title": "$5 voucher with $25 in gift cards",
+   "details": "Buy $25 in physical gift cards and get a $5 voucher.",
+   "price": "$5 bonus",
+   "price_value": null,
+   "start": null,
+   "end": "2026-12-25",
+   "ongoing": false,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "While supplies last; some locations do not take part. Vouchers expire Dec 31, 2027.",
+   "source": {
+    "name": "Hip2Save, Dec 18, 2026",
+    "url": "https://hip2save.com/deals/shake-shack-promo-code/"
+   },
+   "official": null,
    "added": "2026-12-21"
   }
  ]
