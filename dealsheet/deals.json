@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T15:52:51Z",
+ "updated": "2026-12-21T11:54:32Z",
  "chains": [
   {
    "name": "7 Brew",
@@ -1802,6 +1802,46 @@
    "web": "https://www.noahs.com/",
    "types": [
     "Coffee & Breakfast"
+   ]
+  },
+  {
+   "name": "Farmer Boys",
+   "osm": [
+    "Farmer Boys"
+   ],
+   "web": "https://www.farmerboys.com/",
+   "types": [
+    "Burgers"
+   ]
+  },
+  {
+   "name": "Fresh Brothers",
+   "osm": [
+    "Fresh Brothers"
+   ],
+   "web": "https://www.freshbrothers.com/",
+   "types": [
+    "Pizza & Italian"
+   ]
+  },
+  {
+   "name": "Hot Head Burritos",
+   "osm": [
+    "Hot Head Burritos"
+   ],
+   "web": "https://hotheadburritos.com/",
+   "types": [
+    "Mexican"
+   ]
+  },
+  {
+   "name": "Original ChopShop",
+   "osm": [
+    "Original ChopShop"
+   ],
+   "web": "https://originalchopshop.com/",
+   "types": [
+    "Salads & Smoothies"
    ]
   }
  ],
@@ -4398,31 +4438,6 @@
    "added": "2026-12-05"
   },
   {
-   "id": "parisbaguette-daily-deals",
-   "chain": "Paris Baguette",
-   "title": "Daily PB Rewards deals",
-   "details": "Daily rewards offers, like a free pastry on Dec 9 and $5 coffee and pastry on Dec 10.",
-   "price": "Varies",
-   "price_value": null,
-   "start": "2026-12-09",
-   "end": "2026-12-20",
-   "ongoing": false,
-   "how": [
-    "app",
-    "in-store"
-   ],
-   "app_only": false,
-   "rewards": true,
-   "code": null,
-   "fine_print": "PB Rewards members only. Offer changes daily.",
-   "source": {
-    "name": "The Krazy Coupon Lady, Dec 4, 2026",
-    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
-   },
-   "official": null,
-   "added": "2026-12-05"
-  },
-  {
    "id": "ljs-wednesday-25-off",
    "chain": "Long John Silver's",
    "title": "25% off $20 on Wednesdays",
@@ -4788,30 +4803,6 @@
     "name": "Slickdeals, Dec 1, 2026",
     "url": "https://daily.slickdeals.net/food/best-fast-food-deals-this-week/"
    }
-  },
-  {
-   "id": "teriyakimadness-free-delivery-week",
-   "chain": "Teriyaki Madness",
-   "title": "Free Delivery Week",
-   "details": "No delivery fee for one week.",
-   "price": "Free delivery",
-   "price_value": 0,
-   "start": "2026-12-14",
-   "end": "2026-12-20",
-   "ongoing": false,
-   "how": [
-    "delivery"
-   ],
-   "app_only": false,
-   "rewards": false,
-   "code": null,
-   "fine_print": "The source does not say how to redeem; check the app or website.",
-   "source": {
-    "name": "The Krazy Coupon Lady, Dec 6, 2026",
-    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
-   },
-   "official": null,
-   "added": "2026-12-06"
   },
   {
    "id": "teriyakimadness-new-year-20-off",
@@ -8562,32 +8553,6 @@
    "official": null,
    "added": "2026-12-17",
    "start": null,
-   "id": "elpolloloco-9-enchilada-bowl",
-   "chain": "El Pollo Loco",
-   "title": "$9 Cheesy Enchilada Double Chicken Bowl",
-   "details": "Rewards members can get the Cheesy Enchilada Double Chicken Bowl for $9 one time.",
-   "price": "$9",
-   "price_value": 9,
-   "end": "2026-12-20",
-   "how": [
-    "in-store",
-    "app",
-    "online"
-   ],
-   "fine_print": "One-time use. Apply in the app or online, or scan the app QR code in store. Start date not given.",
-   "source": {
-    "name": "The Krazy Coupon Lady, Dec 17, 2026",
-    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
-   }
-  },
-  {
-   "code": null,
-   "ongoing": false,
-   "app_only": false,
-   "rewards": true,
-   "official": null,
-   "added": "2026-12-17",
-   "start": null,
    "id": "elpolloloco-15-six-tamales",
    "chain": "El Pollo Loco",
    "title": "Six tamales for $15",
@@ -8680,56 +8645,6 @@
    "source": {
     "name": "The Krazy Coupon Lady, Dec 18, 2026",
     "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
-   }
-  },
-  {
-   "start": null,
-   "end": "2026-12-20",
-   "ongoing": false,
-   "app_only": false,
-   "rewards": false,
-   "code": "WINBK9",
-   "official": "https://www.ljsilvers.com/",
-   "added": "2026-12-18",
-   "id": "ljs-9-variety-platter-winbk9",
-   "chain": "Long John Silver's",
-   "title": "$9 Variety Platter through Dec 20",
-   "details": "A Variety Platter for $9 with a promo code.",
-   "price": "$9",
-   "price_value": 9,
-   "how": [
-    "online",
-    "app"
-   ],
-   "fine_print": "Excludes cod. One per guest. Start date not given.",
-   "source": {
-    "name": "The Krazy Coupon Lady, Dec 18, 2026",
-    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
-   }
-  },
-  {
-   "start": "2026-12-18",
-   "end": "2026-12-20",
-   "ongoing": false,
-   "app_only": false,
-   "rewards": false,
-   "code": null,
-   "official": "https://www.wingsnob.com/",
-   "added": "2026-12-18",
-   "id": "wingsnob-weekend-online-dec18",
-   "chain": "Wing Snob",
-   "title": "Weekend online deals, Dec 18 to 20",
-   "details": "Six wings for $6 on Dec 18, a $7 Loaded Fry on Dec 19, and a $5 Sando on Dec 20.",
-   "price": "$5+",
-   "price_value": null,
-   "how": [
-    "online",
-    "app"
-   ],
-   "fine_print": "Online or app orders. One per person. Each price is good only on its day.",
-   "source": {
-    "name": "The Krazy Coupon Lady, Dec 18, 2026",
-    "url": "https://thekrazycouponlady.com/tips/money/friday-food-deals"
    }
   },
   {
@@ -9083,6 +8998,232 @@
    ],
    "rewards": true,
    "fine_print": "Rewards members only. No end date given."
+  },
+  {
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "official": "https://www.bubbakoos.com",
+   "added": "2026-12-21",
+   "id": "bubbakoos-2-bowls-22",
+   "chain": "Bubbakoo's Burritos",
+   "title": "Two burrito bowls with chips and salsa for $22",
+   "details": "Two build-your-own chicken burrito bowls plus chips and salsa for $22.",
+   "price": "$22",
+   "price_value": 22,
+   "how": [
+    "in-store",
+    "online"
+   ],
+   "fine_print": "Mention the deal in store. No end date given.",
+   "source": {
+    "name": "Bubbakoo's Burritos, Dec 21, 2026",
+    "url": "https://www.bubbakoos.com"
+   }
+  },
+  {
+   "start": null,
+   "end": "2026-12-31",
+   "ongoing": false,
+   "app_only": true,
+   "rewards": true,
+   "code": null,
+   "official": null,
+   "added": "2026-12-21",
+   "id": "bubbakoos-holiday-drop",
+   "chain": "Bubbakoo's Burritos",
+   "title": "Holiday Drop daily rewards deals",
+   "details": "Rewards members get a loyalty-tier reward on Dec. 21 and daily queso offers Dec. 26 to 31 in the app.",
+   "price": "Varies",
+   "price_value": null,
+   "how": [
+    "app"
+   ],
+   "fine_print": "The Dec. 21 reward is good through Jan. 15. Offers vary by day.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 20, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+   }
+  },
+  {
+   "start": null,
+   "end": "2027-01-03",
+   "ongoing": false,
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "official": "https://hotheadburritos.com/",
+   "added": "2026-12-21",
+   "id": "hothead-2-dippers-599",
+   "chain": "Hot Head Burritos",
+   "title": "Two Dippers for $5.99",
+   "details": "Two toasted rolled tortillas with a choice of meat or potatoes, cheese, and sauce.",
+   "price": "$5.99",
+   "price_value": 5.99,
+   "how": [
+    "in-store",
+    "online",
+    "app"
+   ],
+   "fine_print": "End date from a deal roundup; the chain page lists none.",
+   "source": {
+    "name": "Hot Head Burritos, Dec 21, 2026",
+    "url": "https://hotheadburritos.com/"
+   }
+  },
+  {
+   "start": null,
+   "end": null,
+   "ongoing": true,
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "official": "https://www.burger21.com/",
+   "added": "2026-12-21",
+   "id": "burger21-21st-bonus-points",
+   "chain": "Burger 21",
+   "title": "100 bonus points on the 21st of each month",
+   "details": "Patty Perks members earn 100 bonus points on a purchase made with their account on the 21st.",
+   "price": "100 points",
+   "price_value": null,
+   "how": [
+    "in-store",
+    "online"
+   ],
+   "fine_print": "Members only. No end date given.",
+   "source": {
+    "name": "Burger 21, Dec 21, 2026",
+    "url": "https://www.burger21.com/"
+   }
+  },
+  {
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "official": "https://daveshotchicken.com/",
+   "added": "2026-12-21",
+   "id": "daves-hot-mozz-299",
+   "chain": "Dave's Hot Chicken",
+   "title": "Hot Mozz from $2.99",
+   "details": "The new Hot Mozz side starts at $2.99 for a limited time.",
+   "price": "From $2.99",
+   "price_value": 2.99,
+   "how": [
+    "in-store",
+    "online",
+    "app"
+   ],
+   "fine_print": "Limited time. No end date given.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 20, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+   }
+  },
+  {
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "official": "https://www.farmerboys.com/",
+   "added": "2026-12-21",
+   "id": "farmerboys-1499-best-combo",
+   "chain": "Farmer Boys",
+   "title": "$14.99 Farmer's Best Combo",
+   "details": "A Farmer's Burger, a regular drink, and zucchini sticks, onion rings, or fries.",
+   "price": "$14.99",
+   "price_value": 14.99,
+   "how": [
+    "in-store",
+    "drive-thru",
+    "online"
+   ],
+   "fine_print": "No end date given.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 20, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+   }
+  },
+  {
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "official": "https://originalchopshop.com",
+   "added": "2026-12-21",
+   "id": "originalchopshop-happy-holidays-reward",
+   "chain": "Original ChopShop",
+   "title": "Holiday reward after a $10 visit",
+   "details": "Spend $10 in the shop with a linked Chops Loyalty account to get a free item or $3 to $10 off.",
+   "price": "Varies",
+   "price_value": null,
+   "how": [
+    "in-store",
+    "app"
+   ],
+   "fine_print": "Find it under Chop Gifts in the app. No end date given.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 20, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+   }
+  },
+  {
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "app_only": true,
+   "rewards": false,
+   "code": null,
+   "official": "https://www.freshbrothers.com/",
+   "added": "2026-12-21",
+   "id": "freshbrothers-free-breadsticks-app",
+   "chain": "Fresh Brothers",
+   "title": "Free breadsticks in the app",
+   "details": "Log in to the app and claim a free breadsticks reward.",
+   "price": "Free",
+   "price_value": 0,
+   "how": [
+    "app"
+   ],
+   "fine_print": "One per order. No end date given.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 20, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+   }
+  },
+  {
+   "start": null,
+   "end": "2026-12-27",
+   "ongoing": false,
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "official": "https://parisbaguette.com/",
+   "added": "2026-12-21",
+   "id": "parisbaguette-2-cakes-50-points",
+   "chain": "Paris Baguette",
+   "title": "50 bonus points with two holiday cakes",
+   "details": "PB Rewards members earn 50 bonus points when buying any two holiday cakes.",
+   "price": "50 points",
+   "price_value": null,
+   "how": [
+    "in-store",
+    "app"
+   ],
+   "fine_print": "Members only.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 20, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+   }
   }
  ]
 }
