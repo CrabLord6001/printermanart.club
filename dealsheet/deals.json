@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T11:56:44Z",
+ "updated": "2026-12-22T15:54:54Z",
  "chains": [
   {
    "name": "7 Brew",
@@ -1939,6 +1939,65 @@
    "types": [
     "Coffee & Breakfast"
    ]
+  },
+  {
+   "name": "Yesway / Allsup's",
+   "osm": [
+    "Yesway",
+    "Allsup's"
+   ],
+   "types": [
+    "Convenience"
+   ]
+  },
+  {
+   "name": "Bruster's",
+   "osm": [
+    "Bruster's",
+    "Bruster's Real Ice Cream"
+   ],
+   "types": [
+    "Sweets"
+   ]
+  },
+  {
+   "name": "Peet's Coffee",
+   "osm": [
+    "Peet's Coffee",
+    "Peet's Coffee & Tea"
+   ],
+   "types": [
+    "Coffee & Breakfast"
+   ]
+  },
+  {
+   "name": "Mr. Charlie's",
+   "osm": [
+    "Mr. Charlie's"
+   ],
+   "types": [
+    "Burgers"
+   ]
+  },
+  {
+   "name": "D'Angelo",
+   "osm": [
+    "D'Angelo",
+    "D'Angelo Grilled Sandwiches"
+   ],
+   "types": [
+    "Sandwiches"
+   ]
+  },
+  {
+   "name": "Yoshinoya",
+   "osm": [
+    "Yoshinoya"
+   ],
+   "types": [
+    "Asian"
+   ],
+   "web": "https://www.yoshinoyaamerica.com/"
   }
  ],
  "deals": [
@@ -10876,10 +10935,10 @@
    "app_only": false,
    "rewards": true,
    "code": null,
-   "fine_print": "One time, good for 14 days, while supplies last. The source gives no end date.",
+   "fine_print": "One time, good for 14 days, while supplies last. From Dec 22 to Jan 6, a Quesarito is also a choice. The source gives no end date.",
    "source": {
-    "name": "TrySpree, Dec 21, 2026",
-    "url": "https://www.tryspree.com/food-deals-today"
+    "name": "The Freebie Guy, Dec 22, 2026",
+    "url": "https://thefreebieguy.com/cheap-tuesday-food-deals/"
    },
    "official": null,
    "added": "2026-12-22"
@@ -11657,6 +11716,498 @@
    "source": {
     "name": "The Krazy Coupon Lady, Dec 16, 2026",
     "url": "https://thekrazycouponlady.com/tips/money/restaurant-gift-cards"
+   },
+   "official": null,
+   "added": "2026-12-22"
+  },
+  {
+   "id": "mooyah-second-burger-free-dec24",
+   "chain": "MOOYAH",
+   "title": "Second burger free with a burger and shareable fry",
+   "details": "Buy a burger and a shareable fry and get a second burger free.",
+   "price": "BOGO",
+   "price_value": null,
+   "start": null,
+   "end": "2026-12-24",
+   "ongoing": false,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "The source lists no code and does not say if it works online.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 22, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+   },
+   "official": null,
+   "added": "2026-12-22"
+  },
+  {
+   "id": "chipotle-gift-card-bonus-2026",
+   "chain": "Chipotle",
+   "title": "$10 bonus with $50 in eGift cards",
+   "details": "Buy $50 or more in eGift cards on Chipotle's website and get a $10 bonus code.",
+   "price": "$10 bonus",
+   "price_value": null,
+   "start": "2026-12-22",
+   "end": "2026-12-25",
+   "ongoing": false,
+   "how": [
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "First 15,000 purchases only. Bonus code expires Jan 8, 2027.",
+   "source": {
+    "name": "Hunt4Freebies, Dec 2026",
+    "url": "https://coupons.hunt4freebies.com/chipotle-buy-50-in-egift-cards-get-a-10-bonus-code-dec-22-25/"
+   },
+   "official": null,
+   "added": "2026-12-22"
+  },
+  {
+   "id": "tacobell-luxe-new-items-jan7",
+   "chain": "Taco Bell",
+   "title": "New Luxe Value items from $1.79",
+   "details": "Crunchwrap Dipper for $1.79, Chicken Crunchadilla for $1.99, and Crispy Chicken Rollup for $2.29, starting Jan 7.",
+   "price": "From $1.79",
+   "price_value": 1.79,
+   "start": "2027-01-07",
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "in-store",
+    "drive-thru"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Participating locations, while supplies last. Prices vary and delivery costs more. No end date given.",
+   "source": {
+    "name": "QSR Magazine, Dec 21, 2026",
+    "url": "https://www.qsrmagazine.com/news/taco-bell-refreshes-luxe-value-menu-with-three-new-items/"
+   },
+   "official": null,
+   "added": "2026-12-22"
+  },
+  {
+   "id": "yesway-12-happy-holidays",
+   "chain": "Yesway / Allsup's",
+   "title": "12 Happy HoliDAYS free daily item",
+   "details": "Rewards members get a free item each day: Mamba Fruit Chews Dec 22, Black Rifle Energy Dec 23, and a 16 oz Mountain Dew Dec 24.",
+   "price": "Free",
+   "price_value": 0,
+   "start": "2026-12-13",
+   "end": "2026-12-24",
+   "ongoing": false,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Participating stores. Enter your rewards mobile number at checkout.",
+   "source": {
+    "name": "Yesway press release (PR Newswire), Nov 5, 2026",
+    "url": "https://finviz.com/news/417547/yesway-brings-holiday-cheer-savings-and-friendly-competition-to-its-stores-this-holiday-season"
+   },
+   "official": null,
+   "added": "2026-12-22"
+  },
+  {
+   "id": "yesway-allways-thursday-free",
+   "chain": "Yesway / Allsup's",
+   "title": "Free item on Thursdays",
+   "details": "Rewards members get a free share-size Snickers Xtreme on Dec 24 and a 12 oz Minute Maid juice on Dec 31.",
+   "price": "Free",
+   "price_value": 0,
+   "start": null,
+   "end": "2026-12-31",
+   "ongoing": true,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Participating stores. Enter your rewards mobile number at checkout.",
+   "source": {
+    "name": "Yesway press release (PR Newswire), Nov 5, 2026",
+    "url": "https://finviz.com/news/417547/yesway-brings-holiday-cheer-savings-and-friendly-competition-to-its-stores-this-holiday-season"
+   },
+   "official": null,
+   "added": "2026-12-22"
+  },
+  {
+   "id": "yesway-holiday-combos",
+   "chain": "Yesway / Allsup's",
+   "title": "Holiday food and drink combos from $4",
+   "details": "A beef and bean burrito or a corn dog with a Tallsup drink for $4, or a breakfast biscuit or croissant with a 16 oz coffee for $5.",
+   "price": "From $4",
+   "price_value": 4,
+   "start": "2026-11-04",
+   "end": "2027-01-05",
+   "ongoing": false,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Participating stores. A 20 oz fountain drink alone is $1.",
+   "source": {
+    "name": "Yesway press release (PR Newswire), Nov 5, 2026",
+    "url": "https://finviz.com/news/417547/yesway-brings-holiday-cheer-savings-and-friendly-competition-to-its-stores-this-holiday-season"
+   },
+   "official": null,
+   "added": "2026-12-22"
+  },
+  {
+   "id": "whataburger-whatacheer-2026",
+   "chain": "Whataburger",
+   "title": "WhataCheer daily app offers",
+   "details": "A new offer shows up in the Whataburger app each day through Dec 23.",
+   "price": "Varies",
+   "price_value": null,
+   "start": null,
+   "end": "2026-12-23",
+   "ongoing": false,
+   "how": [
+    "app"
+   ],
+   "app_only": true,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Open the app to see the day's offer. The source does not list the offers.",
+   "source": {
+    "name": "The Freebie Guy, Dec 22, 2026",
+    "url": "https://thefreebieguy.com/cheap-tuesday-food-deals/"
+   },
+   "official": null,
+   "added": "2026-12-22"
+  },
+  {
+   "id": "yogurtland-12-days-froyo",
+   "chain": "Yogurtland",
+   "title": "12 Days of Froyo Deals",
+   "details": "Rewards members get a froyo deal, with the last one on Dec 22.",
+   "price": "Varies",
+   "price_value": null,
+   "start": null,
+   "end": "2026-12-22",
+   "ongoing": false,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "The source does not list the offers; check your rewards account.",
+   "source": {
+    "name": "The Freebie Guy, Dec 22, 2026",
+    "url": "https://thefreebieguy.com/cheap-tuesday-food-deals/"
+   },
+   "official": null,
+   "added": "2026-12-22"
+  },
+  {
+   "id": "hardees-tuesday-bogo-tenders",
+   "chain": "Hardee's",
+   "title": "BOGO 3-piece tenders on Tuesdays",
+   "details": "Buy a 3-piece order of hand-breaded chicken tenders and get another free on Tuesdays.",
+   "price": "BOGO",
+   "price_value": null,
+   "start": null,
+   "end": null,
+   "ongoing": true,
+   "how": [
+    "in-store",
+    "drive-thru"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Participation varies. The source gives no end date or redemption details.",
+   "source": {
+    "name": "The Freebie Guy, Dec 22, 2026",
+    "url": "https://thefreebieguy.com/cheap-tuesday-food-deals/"
+   },
+   "official": null,
+   "added": "2026-12-22"
+  },
+  {
+   "id": "shakeshack-app-1-3-5",
+   "chain": "Shake Shack",
+   "title": "$1 sodas, $3 fries, and $5 shakes in the app",
+   "details": "Order in the app or on the website for $1 sodas, $3 crinkle-cut fries, and $5 shakes.",
+   "price": "From $1",
+   "price_value": 1,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "app",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Limited-time shakes are not included. Offers vary by store. The source gives no end date.",
+   "source": {
+    "name": "EatDrinkDeals, Dec 17, 2026",
+    "url": "https://www.eatdrinkdeals.com/shake-shack-coupons-specials/"
+   },
+   "official": null,
+   "added": "2026-12-22"
+  },
+  {
+   "id": "quiznos-thursday-799-turkey-club",
+   "chain": "Quiznos",
+   "title": "$7.99 8-inch Ultimate Turkey Club on Thursdays",
+   "details": "The Thursday Sub of the Day is an 8-inch Ultimate Turkey Club for $7.99.",
+   "price": "$7.99",
+   "price_value": 7.99,
+   "start": null,
+   "end": null,
+   "ongoing": true,
+   "how": [
+    "app"
+   ],
+   "app_only": true,
+   "rewards": false,
+   "code": null,
+   "fine_print": "App orders only. The source gives no end date.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 17, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/thirsty-thursday-food-deals"
+   },
+   "official": null,
+   "added": "2026-12-22"
+  },
+  {
+   "id": "brusters-thursday-half-banana-split",
+   "chain": "Bruster's",
+   "title": "Half-price banana split on Thursdays",
+   "details": "Bring your own banana on a Thursday and get a banana split for half off.",
+   "price": "50% off",
+   "price_value": null,
+   "start": null,
+   "end": null,
+   "ongoing": true,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "The source gives no end date or other terms.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 17, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/thirsty-thursday-food-deals"
+   },
+   "official": null,
+   "added": "2026-12-22"
+  },
+  {
+   "id": "hothead-leroys-499-online",
+   "chain": "Hot Head Burritos",
+   "title": "$4.99 Leroy's Online Deals",
+   "details": "Pick from $4.99 items such as a Burrito Supreme, Three-Cheese Nachos, or two Founder's Chicken Tacos.",
+   "price": "$4.99",
+   "price_value": 4.99,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "online",
+    "app"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Online or app orders only. The source gives no end date.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 22, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+   },
+   "official": null,
+   "added": "2026-12-22"
+  },
+  {
+   "id": "rubios-7-meal-menu",
+   "chain": "Rubio's",
+   "title": "$7+ Meal Menu",
+   "details": "Two-taco combos for $7 to $9, Fish & Chips for $7.99, and burritos, salads, and taco trios for $8 to $9.99.",
+   "price": "From $7",
+   "price_value": 7,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "The source gives no end date or redemption details.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 22, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+   },
+   "official": null,
+   "added": "2026-12-22"
+  },
+  {
+   "id": "peets-holiday-blend-25-off",
+   "chain": "Peet's Coffee",
+   "title": "25% off Holiday Blend coffee",
+   "details": "Save 25% on regular or decaf Holiday Blend as whole bean, ground, or K-Cup pods.",
+   "price": "25% off",
+   "price_value": null,
+   "start": null,
+   "end": "2026-12-25",
+   "ongoing": false,
+   "how": [
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": "HOLIDAY",
+   "fine_print": "One-time online purchases only, while supplies last.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 22, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+   },
+   "official": null,
+   "added": "2026-12-22"
+  },
+  {
+   "id": "mrcharlies-daily-in-store",
+   "chain": "Mr. Charlie's",
+   "title": "A different in-store deal each day",
+   "details": "Examples: a free Not Burger with $15 on Tuesdays, two sandwiches for $10 on Wednesdays, and a free Frowny Meal with $15 on Thursdays.",
+   "price": "Varies",
+   "price_value": null,
+   "start": null,
+   "end": null,
+   "ongoing": true,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "In store only. The source gives no end date.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 22, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+   },
+   "official": null,
+   "added": "2026-12-22"
+  },
+  {
+   "id": "dangelo-text-free-sandwich",
+   "chain": "D'Angelo",
+   "title": "Free sandwich for text sign-up",
+   "details": "Text STEAK to 40518 to join and get a free sandwich when you buy a drink.",
+   "price": "Free with drink",
+   "price_value": 0,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "New England locations. Offers vary by store. The source gives no end date.",
+   "source": {
+    "name": "EatDrinkDeals, Dec 20, 2026",
+    "url": "https://www.eatdrinkdeals.com/dangelos-coupons-specials/"
+   },
+   "official": null,
+   "added": "2026-12-22",
+   "areas": [
+    "CT",
+    "MA",
+    "ME",
+    "NH",
+    "RI",
+    "VT"
+   ]
+  },
+  {
+   "id": "zaxbys-new-member-snak",
+   "chain": "Zaxby's",
+   "title": "Free Big Zax Snak meal for new members",
+   "details": "Join Zax Rewards and get a coupon for a free Big Zax Snak meal.",
+   "price": "Free",
+   "price_value": 0,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "app"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "The source gives no end date or purchase rule; check the reward in the app.",
+   "source": {
+    "name": "EatDrinkDeals, Dec 20, 2026",
+    "url": "https://www.eatdrinkdeals.com/zaxbys-specials-deals/"
+   },
+   "official": null,
+   "added": "2026-12-22"
+  },
+  {
+   "id": "yoshinoya-new-member-bowl",
+   "chain": "Yoshinoya",
+   "title": "Free regular bowl for new rewards members",
+   "details": "Join Yoshinoya Rewards and get a free regular bowl when you buy a drink.",
+   "price": "Free with drink",
+   "price_value": 0,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "app"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "New members only. The source gives no end date.",
+   "source": {
+    "name": "Frugally Delish, Dec 16, 2026",
+    "url": "https://www.frugallydelish.com/yoshinoya-9-combo-bowl-today-12-days-of-delight/"
+   },
+   "official": null,
+   "added": "2026-12-22"
+  },
+  {
+   "id": "dq-free-delivery-15",
+   "chain": "Dairy Queen",
+   "title": "Free delivery on $15 or more",
+   "details": "Get free delivery on orders of $15 or more, up to a $5.50 credit.",
+   "price": "Free delivery",
+   "price_value": null,
+   "start": null,
+   "end": "2027-01-03",
+   "ongoing": false,
+   "how": [
+    "delivery"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Credit tops out at $5.50. The source does not say where to order.",
+   "source": {
+    "name": "DealsFinders, Dec 20, 2026",
+    "url": "https://dealsfinders.com/25-sunday-food-deals-december-20-2026-bogo-wings-free-fries-and-more/"
    },
    "official": null,
    "added": "2026-12-22"
