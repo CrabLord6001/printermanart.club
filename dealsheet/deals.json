@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T15:54:54Z",
+ "updated": "2026-12-22T19:55:39Z",
  "chains": [
   {
    "name": "7 Brew",
@@ -1998,6 +1998,24 @@
     "Asian"
    ],
    "web": "https://www.yoshinoyaamerica.com/"
+  },
+  {
+   "name": "Rush Bowls",
+   "osm": [
+    "Rush Bowls"
+   ],
+   "types": [
+    "Salads & Smoothies"
+   ]
+  },
+  {
+   "name": "Barrio Burrito Bar",
+   "osm": [
+    "Barrio Burrito Bar"
+   ],
+   "types": [
+    "Mexican"
+   ]
   }
  ],
  "deals": [
@@ -12208,6 +12226,599 @@
    "source": {
     "name": "DealsFinders, Dec 20, 2026",
     "url": "https://dealsfinders.com/25-sunday-food-deals-december-20-2026-bogo-wings-free-fries-and-more/"
+   },
+   "official": null,
+   "added": "2026-12-22"
+  },
+  {
+   "id": "wienerschnitzel-wednesday-4-chili-dogs",
+   "chain": "Wienerschnitzel",
+   "title": "4 chili dogs for $4 on Wednesdays",
+   "details": "Four chili dogs for $4 every Wednesday.",
+   "price": "$4",
+   "price_value": 4,
+   "start": null,
+   "end": null,
+   "ongoing": true,
+   "how": [
+    "in-store",
+    "drive-thru"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Sold in multiples of four at participating locations. No end date given.",
+   "source": {
+    "name": "The Freebie Guy, Dec 16, 2026",
+    "url": "https://thefreebieguy.com/cheap-wednesday-food-deals/"
+   },
+   "official": null,
+   "added": "2026-12-22"
+  },
+  {
+   "id": "whichwich-wednesday-wicked-7",
+   "chain": "Which Wich",
+   "title": "$7 Regular Wicked sandwich on Wednesdays",
+   "details": "A Regular size Wicked sandwich for $7 on Wednesdays.",
+   "price": "$7",
+   "price_value": 7,
+   "start": null,
+   "end": null,
+   "ongoing": true,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Price may vary by location. No end date given.",
+   "source": {
+    "name": "EatDrinkDeals, Dec 17, 2026",
+    "url": "https://www.eatdrinkdeals.com/wednesday-restaurant-deals-and-specials-2/"
+   },
+   "official": null,
+   "added": "2026-12-22"
+  },
+  {
+   "id": "rushbowls-wednesday-bogo-dec",
+   "chain": "Rush Bowls",
+   "title": "BOGO bowls and smoothies on Wednesdays",
+   "details": "Buy one bowl or smoothie and get another free on Wednesdays in December.",
+   "price": "BOGO",
+   "price_value": null,
+   "start": null,
+   "end": "2026-12-30",
+   "ongoing": true,
+   "how": [
+    "online",
+    "app"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": "BOWLRUSH",
+   "fine_print": "Order in the app or online with the code. Offers can vary by store.",
+   "source": {
+    "name": "EatDrinkDeals, Dec 17, 2026",
+    "url": "https://www.eatdrinkdeals.com/rush-bowls-specials-promo-codes/"
+   },
+   "official": null,
+   "added": "2026-12-22"
+  },
+  {
+   "id": "rushbowls-friday-half-smoothies",
+   "chain": "Rush Bowls",
+   "title": "Half-price smoothies on Friday afternoons",
+   "details": "Smoothies are half off from 3 to 6 PM on Fridays.",
+   "price": "50% off",
+   "price_value": null,
+   "start": null,
+   "end": null,
+   "ongoing": true,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "In-store orders only. No end date given.",
+   "source": {
+    "name": "EatDrinkDeals, Dec 17, 2026",
+    "url": "https://www.eatdrinkdeals.com/rush-bowls-specials-promo-codes/"
+   },
+   "official": null,
+   "added": "2026-12-22"
+  },
+  {
+   "id": "rushbowls-12-days-of-rush",
+   "chain": "Rush Bowls",
+   "title": "12 Days of Rush daily gifts",
+   "details": "Rewards members get a different gift in the app each day.",
+   "price": "Varies",
+   "price_value": null,
+   "start": "2026-12-12",
+   "end": "2026-12-23",
+   "ongoing": false,
+   "how": [
+    "app"
+   ],
+   "app_only": true,
+   "rewards": true,
+   "code": null,
+   "fine_print": "The source does not list the daily gifts.",
+   "source": {
+    "name": "EatDrinkDeals, Dec 17, 2026",
+    "url": "https://www.eatdrinkdeals.com/rush-bowls-specials-promo-codes/"
+   },
+   "official": null,
+   "added": "2026-12-22"
+  },
+  {
+   "id": "rushbowls-gift-card-bonus-2026",
+   "chain": "Rush Bowls",
+   "title": "$30 gift card for $20",
+   "details": "Pay $20 and get $30 in gift cards.",
+   "price": "$20",
+   "price_value": 20,
+   "start": null,
+   "end": "2026-12-31",
+   "ongoing": false,
+   "how": [
+    "in-store",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": "GIFTRUSH",
+   "fine_print": "Use code GIFTRUSH. Offers can vary by store.",
+   "source": {
+    "name": "EatDrinkDeals, Dec 17, 2026",
+    "url": "https://www.eatdrinkdeals.com/rush-bowls-specials-promo-codes/"
+   },
+   "official": null,
+   "added": "2026-12-22"
+  },
+  {
+   "id": "zaxbys-20-wings-20",
+   "chain": "Zaxby's",
+   "title": "20 wings for $20 or 30 for $30",
+   "details": "A 20-piece wing order for $20, or 30 pieces for $30.",
+   "price": "$20",
+   "price_value": 20,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "online",
+    "app"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "The source gives few terms and no end date, so check the app or website first.",
+   "source": {
+    "name": "EatDrinkDeals, Dec 20, 2026",
+    "url": "https://www.eatdrinkdeals.com/zaxbys-specials-deals/"
+   },
+   "official": null,
+   "added": "2026-12-22"
+  },
+  {
+   "id": "ljs-549-fish-basket",
+   "chain": "Long John Silver's",
+   "title": "$5.49 Fish Basket",
+   "details": "SEAcret Society rewards members can get a Fish Basket for $5.49.",
+   "price": "$5.49",
+   "price_value": 5.49,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "in-store",
+    "app"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Rewards members only. The source gives no end date.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 22, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+   },
+   "official": null,
+   "added": "2026-12-22"
+  },
+  {
+   "id": "tacocabana-1-bean-cheese-pies",
+   "chain": "Taco Cabana",
+   "title": "$1 Bean & Cheese Pies",
+   "details": "Bean & Cheese Pies for $1 each through Dec 31.",
+   "price": "$1",
+   "price_value": 1,
+   "start": null,
+   "end": "2026-12-31",
+   "ongoing": false,
+   "how": [
+    "in-store",
+    "drive-thru"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "The source does not list order limits.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 22, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+   },
+   "official": null,
+   "added": "2026-12-22"
+  },
+  {
+   "id": "rustytaco-new-member-taco",
+   "chain": "Rusty Taco",
+   "title": "Free taco for new members",
+   "details": "Join Friends of Rusty and get a free taco.",
+   "price": "Free",
+   "price_value": 0,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "New members only. The source gives no end date.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 22, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+   },
+   "official": null,
+   "added": "2026-12-22"
+  },
+  {
+   "id": "lamadeleine-999-french-toast",
+   "chain": "la Madeleine",
+   "title": "$9.99 French Toast Breakfast on weekdays",
+   "details": "French toast, eggs, and bacon or sausage for $9.99, all day Monday to Friday.",
+   "price": "$9.99",
+   "price_value": 9.99,
+   "start": null,
+   "end": null,
+   "ongoing": true,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Dine-in only. The source gives no end date.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 22, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+   },
+   "official": null,
+   "added": "2026-12-22"
+  },
+  {
+   "id": "lamadeleine-family-pasta-2999",
+   "chain": "la Madeleine",
+   "title": "Family Pasta Bundles from $29.99",
+   "details": "Pasta for four with a baguette, starting at $29.99.",
+   "price": "From $29.99",
+   "price_value": 29.99,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "The source gives no end date.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 22, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+   },
+   "official": null,
+   "added": "2026-12-22"
+  },
+  {
+   "id": "pizzahut-triple-treat-gameday",
+   "chain": "Pizza Hut",
+   "title": "Triple Treat Box Gameday Edition",
+   "details": "Two medium one-topping pizzas, breadsticks, and cinnamon sticks from $21.99.",
+   "price": "From $21.99",
+   "price_value": 21.99,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "in-store",
+    "online",
+    "app"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Limited time. A 2-liter Pepsi is $2 more. The source gives no end date.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 22, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+   },
+   "official": null,
+   "added": "2026-12-22"
+  },
+  {
+   "id": "culvers-gift-card-bonus-2026",
+   "chain": "Culver's",
+   "title": "$10 voucher with $40 in gift cards",
+   "details": "Get a $10 voucher for every $40 in gift cards you buy at the restaurant.",
+   "price": "$10 bonus",
+   "price_value": null,
+   "start": "2026-11-23",
+   "end": "2026-12-27",
+   "ongoing": false,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "In-store only. One voucher per visit; vouchers are good through Mar 31, 2027.",
+   "source": {
+    "name": "DealsFinders, Dec 21, 2026",
+    "url": "https://dealsfinders.com/fastfood-coupons/"
+   },
+   "official": null,
+   "added": "2026-12-22"
+  },
+  {
+   "id": "7eleven-1-snack-pies",
+   "chain": "7-Eleven",
+   "title": "$1 Snack Pies",
+   "details": "Select 7-Select Snack Pies are $1 each.",
+   "price": "$1",
+   "price_value": 1,
+   "start": "2026-10-28",
+   "end": "2027-01-05",
+   "ongoing": false,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Participating stores. Flavors vary; tax is extra.",
+   "source": {
+    "name": "DealsFinders, Dec 21, 2026",
+    "url": "https://dealsfinders.com/fastfood-coupons/"
+   },
+   "official": null,
+   "added": "2026-12-22"
+  },
+  {
+   "id": "wendys-2-off-biggie-bag-delivery",
+   "chain": "Wendy's",
+   "title": "$2 off a Biggie Bag delivery order",
+   "details": "Take $2 off a qualifying Biggie Bag order delivered through the Wendy's app.",
+   "price": "$2 off",
+   "price_value": null,
+   "start": "2026-11-29",
+   "end": "2027-01-03",
+   "ongoing": false,
+   "how": [
+    "app",
+    "delivery"
+   ],
+   "app_only": true,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Needs a Wendy's account. Fees apply, and delivery orders do not earn points.",
+   "source": {
+    "name": "DealsFinders, Dec 21, 2026",
+    "url": "https://dealsfinders.com/fastfood-coupons/"
+   },
+   "official": null,
+   "added": "2026-12-22"
+  },
+  {
+   "id": "jerseymikes-1-off-regular",
+   "chain": "Jersey Mike's",
+   "title": "$1 off any regular sub",
+   "details": "Take $1 off a regular sub in the app with a promo code.",
+   "price": "$1 off",
+   "price_value": null,
+   "start": null,
+   "end": "2027-03-31",
+   "ongoing": false,
+   "how": [
+    "app"
+   ],
+   "app_only": true,
+   "rewards": true,
+   "code": "1OFFREG4U",
+   "fine_print": "Rewards members only. Cannot be combined with other codes or Shore Points.",
+   "source": {
+    "name": "DealsFinders, Dec 21, 2026",
+    "url": "https://dealsfinders.com/fastfood-coupons/"
+   },
+   "official": null,
+   "added": "2026-12-22"
+  },
+  {
+   "id": "arbys-new-member-welcome",
+   "chain": "Arby's",
+   "title": "Welcome offer for new rewards members",
+   "details": "New accounts get an offer such as a free Classic Roast Beef with a purchase or 25% off a first digital order.",
+   "price": "Varies",
+   "price_value": null,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "in-store",
+    "online",
+    "app"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "The offer can differ, so check the Deals tab in the app. No end date given.",
+   "source": {
+    "name": "DealsFinders, Dec 21, 2026",
+    "url": "https://dealsfinders.com/fastfood-coupons/"
+   },
+   "official": null,
+   "added": "2026-12-22"
+  },
+  {
+   "id": "dunkin-new-member-drink",
+   "chain": "Dunkin'",
+   "title": "Free medium drink for new members",
+   "details": "Join Dunkin' Rewards and get a free medium hot or iced drink with a purchase in your first 7 days.",
+   "price": "Free",
+   "price_value": 0,
+   "start": null,
+   "end": "2027-02-28",
+   "ongoing": false,
+   "how": [
+    "in-store",
+    "drive-thru",
+    "app"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Needs a qualifying purchase at a participating store.",
+   "source": {
+    "name": "DealsFinders, Dec 21, 2026",
+    "url": "https://dealsfinders.com/fastfood-coupons/"
+   },
+   "official": null,
+   "added": "2026-12-22"
+  },
+  {
+   "id": "jimmyjohns-new-member-sandwich",
+   "chain": "Jimmy John's",
+   "title": "Free sandwich after your first rewards order",
+   "details": "New rewards members earn a free regular sandwich after a first order of $5 or more.",
+   "price": "Free",
+   "price_value": 0,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "online",
+    "app"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Good for a regular Favorite, Original, or Plain Slim. No end date given.",
+   "source": {
+    "name": "DealsFinders, Dec 21, 2026",
+    "url": "https://dealsfinders.com/fastfood-coupons/"
+   },
+   "official": null,
+   "added": "2026-12-22"
+  },
+  {
+   "id": "daves-new-member-drink",
+   "chain": "Dave's Hot Chicken",
+   "title": "Free drink for new members",
+   "details": "New Frequent Fryer members get a free drink with their first qualifying order.",
+   "price": "Free",
+   "price_value": 0,
+   "start": null,
+   "end": "2027-03-31",
+   "ongoing": false,
+   "how": [
+    "in-store",
+    "online",
+    "app"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Not for DoorDash or Uber Eats orders. One reward per order.",
+   "source": {
+    "name": "DealsFinders, Dec 21, 2026",
+    "url": "https://dealsfinders.com/fastfood-coupons/"
+   },
+   "official": null,
+   "added": "2026-12-22"
+  },
+  {
+   "id": "panda-new-member-welcome",
+   "chain": "Panda Express",
+   "title": "Welcome offer for new rewards members",
+   "details": "Join Panda Rewards for up to 25% off a first order or a free small entree with a purchase.",
+   "price": "Up to 25% off",
+   "price_value": null,
+   "start": null,
+   "end": "2027-02-28",
+   "ongoing": false,
+   "how": [
+    "online",
+    "app"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Participating stores.",
+   "source": {
+    "name": "DealsFinders, Dec 21, 2026",
+    "url": "https://dealsfinders.com/fastfood-coupons/"
+   },
+   "official": null,
+   "added": "2026-12-22"
+  },
+  {
+   "id": "smashburger-school-15-off",
+   "chain": "Smashburger",
+   "title": "15% off for students and school staff",
+   "details": "Show a school ID and take 15% off an order in the restaurant.",
+   "price": "15% off",
+   "price_value": null,
+   "start": null,
+   "end": "2027-05-31",
+   "ongoing": false,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Mention it at checkout. One per transaction; cannot be combined.",
+   "source": {
+    "name": "DealsFinders, Dec 21, 2026",
+    "url": "https://dealsfinders.com/fastfood-coupons/"
+   },
+   "official": null,
+   "added": "2026-12-22"
+  },
+  {
+   "id": "barrioburrito-2-off-shrimp",
+   "chain": "Barrio Burrito Bar",
+   "title": "$2 off Dynamite Shrimp",
+   "details": "Rewards members take $2 off Dynamite Shrimp in the app.",
+   "price": "$2 off",
+   "price_value": null,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "app"
+   ],
+   "app_only": true,
+   "rewards": true,
+   "code": "SHRIMPME",
+   "fine_print": "One use per account. The source gives no end date.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 21, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/food-promo-codes"
    },
    "official": null,
    "added": "2026-12-22"
