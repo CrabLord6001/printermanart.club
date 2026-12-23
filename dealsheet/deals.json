@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T15:55:33Z",
+ "updated": "2026-12-23T19:55:57Z",
  "chains": [
   {
    "name": "7 Brew",
@@ -2127,6 +2127,84 @@
    "web": "https://www.pickupstix.com/",
    "types": [
     "Asian"
+   ]
+  },
+  {
+   "name": "Naf Naf Grill",
+   "osm": [
+    "Naf Naf Grill",
+    "Naf Naf"
+   ],
+   "web": "https://www.nafnafgrill.com",
+   "types": [
+    "Mediterranean"
+   ]
+  },
+  {
+   "name": "Kyochon Chicken",
+   "osm": [
+    "Kyochon Chicken",
+    "Kyochon"
+   ],
+   "web": "https://www.kyochonus.com/",
+   "types": [
+    "Chicken & Wings"
+   ]
+  },
+  {
+   "name": "My Burger",
+   "osm": [
+    "My Burger"
+   ],
+   "web": "https://www.myburgerusa.com",
+   "types": [
+    "Burgers"
+   ]
+  },
+  {
+   "name": "WaBa Grill",
+   "osm": [
+    "WaBa Grill"
+   ],
+   "types": [
+    "Asian"
+   ]
+  },
+  {
+   "name": "Tiff's Treats",
+   "osm": [
+    "Tiff's Treats"
+   ],
+   "web": "https://www.cookiedelivery.com/",
+   "types": [
+    "Sweets"
+   ]
+  },
+  {
+   "name": "Slice House",
+   "osm": [
+    "Slice House"
+   ],
+   "types": [
+    "Pizza & Italian"
+   ]
+  },
+  {
+   "name": "Barry Bagels",
+   "osm": [
+    "Barry Bagels"
+   ],
+   "types": [
+    "Coffee & Breakfast"
+   ]
+  },
+  {
+   "name": "Flower Child",
+   "osm": [
+    "Flower Child"
+   ],
+   "types": [
+    "Salads & Smoothies"
    ]
   }
  ],
@@ -4641,30 +4719,6 @@
    "rewards": false,
    "code": null,
    "fine_print": "No end date given. Prices may vary by location.",
-   "source": {
-    "name": "The Krazy Coupon Lady, Dec 4, 2026",
-    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
-   },
-   "official": null,
-   "added": "2026-12-05"
-  },
-  {
-   "id": "popeyes-2-sandwiches-9",
-   "chain": "Popeyes",
-   "title": "2 chicken sandwiches for $9",
-   "details": "Rewards members can get two chicken sandwiches for $9 in the app.",
-   "price": "$9",
-   "price_value": 9,
-   "start": null,
-   "end": null,
-   "ongoing": false,
-   "how": [
-    "app"
-   ],
-   "app_only": true,
-   "rewards": true,
-   "code": null,
-   "fine_print": "Rewards members, in-app only. No end date given.",
    "source": {
     "name": "The Krazy Coupon Lady, Dec 4, 2026",
     "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
@@ -14245,6 +14299,562 @@
    "source": {
     "name": "DealsFinders, Dec 22, 2026",
     "url": "https://dealsfinders.com/fastfood-coupons/"
+   },
+   "official": null,
+   "added": "2026-12-23"
+  },
+  {
+   "id": "nafnaf-half-off-holiday-sweater",
+   "chain": "Naf Naf Grill",
+   "title": "Half off an entree in a holiday sweater",
+   "details": "Wear a holiday sweater to the restaurant and get one entree for half price.",
+   "price": "50% off",
+   "price_value": null,
+   "start": "2026-12-23",
+   "end": "2026-12-24",
+   "ongoing": false,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Dec 23 and 24 only. Dine-in; mention the offer when you order. Participating locations.",
+   "source": {
+    "name": "DealsonMeals, Dec 23, 2026",
+    "url": "https://www.dealsonmeals.app/deals/national/naf-naf-grill/half-off-entree-holiday-sweater"
+   },
+   "official": null,
+   "added": "2026-12-23"
+  },
+  {
+   "id": "nafnaf-999-pita-meal",
+   "chain": "Naf Naf Grill",
+   "title": "$9.99 Pita Meal Deal",
+   "details": "A stuffed pita with chicken shawarma or falafel, fries or lentil soup, and a fountain drink.",
+   "price": "$9.99",
+   "price_value": 9.99,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "in-store",
+    "online",
+    "app"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Launched Jan 7, 2026 as a limited-time deal with no end date given. Naf Naf's home page still shows it.",
+   "source": {
+    "name": "Naf Naf Grill press release (PR Newswire), Jan 7, 2026",
+    "url": "https://www.prnewswire.com/news-releases/naf-naf-grill-launches-its-biggest-value-yet-with-the-new-9-99-pita-meal-deal-302655014.html"
+   },
+   "official": "https://www.nafnafgrill.com",
+   "added": "2026-12-23"
+  },
+  {
+   "id": "pizzahut-pick-2-699",
+   "chain": "Pizza Hut",
+   "title": "Pick two or more for $6.99 each",
+   "details": "Choose two or more pizzas, wings, sides, or desserts for $6.99 each.",
+   "price": "$6.99 each",
+   "price_value": 6.99,
+   "start": "2026-12-08",
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "online",
+    "app"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Two-item minimum. Pizza Hut's coupon page lists $7 each. Prices are higher in some places, including California. No end date given.",
+   "source": {
+    "name": "DealsonMeals, Dec 23, 2026",
+    "url": "https://www.dealsonmeals.app/deals/national/pizza-hut/pick-2-or-more-for-6-99-each"
+   },
+   "official": "https://www.pizzahut.com/c/content/coupons",
+   "added": "2026-12-23"
+  },
+  {
+   "id": "potbelly-799-combo",
+   "chain": "Potbelly",
+   "title": "$7.99 combo",
+   "details": "A Skinny turkey, ham, or chicken sandwich with chips and a regular fountain drink.",
+   "price": "$7.99",
+   "price_value": 7.99,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Participating locations. No end date given.",
+   "source": {
+    "name": "DealsonMeals, Dec 23, 2026",
+    "url": "https://www.dealsonmeals.app/deals/national/potbelly/799-combo-or-pick-your-pair"
+   },
+   "official": null,
+   "added": "2026-12-23"
+  },
+  {
+   "id": "potbelly-new-member-original",
+   "chain": "Potbelly",
+   "title": "Free Original sandwich for new Perks members",
+   "details": "Join Potbelly Perks, spend $5 on your first order, and get a free Original sandwich.",
+   "price": "Free",
+   "price_value": 0,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "app",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "New members only. Cannot be combined with other offers. No end date given.",
+   "source": {
+    "name": "DealsonMeals, Dec 23, 2026",
+    "url": "https://www.dealsonmeals.app/deals/national/potbelly/free-original-sandwich-new-members"
+   },
+   "official": null,
+   "added": "2026-12-23"
+  },
+  {
+   "id": "chickfila-new-member-nuggets",
+   "chain": "Chick-fil-A",
+   "title": "Free 8-count nuggets for new app members",
+   "details": "Create a Chick-fil-A One account, make a first purchase, and get free 8-count nuggets.",
+   "price": "Free",
+   "price_value": 0,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "app",
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "New members only; your reward may differ. No end date given.",
+   "source": {
+    "name": "DealsonMeals, Dec 16, 2026",
+    "url": "https://www.dealsonmeals.app/deals/national/chick-fil-a/free-8ct-nuggets-for-new-app"
+   },
+   "official": "https://www.chick-fil-a.com/one",
+   "added": "2026-12-23"
+  },
+  {
+   "id": "chickfila-seahawks-red-zone",
+   "chain": "Chick-fil-A",
+   "title": "Free chicken sandwich after a Seahawks red zone stop",
+   "details": "When the Seahawks make a red zone stop at a home game, claim a free Original Chicken Sandwich in the app.",
+   "price": "Free",
+   "price_value": 0,
+   "start": "2026-09-09",
+   "end": "2027-01-10",
+   "ongoing": false,
+   "how": [
+    "app"
+   ],
+   "app_only": true,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Puget Sound area restaurants only. Use it within 3 days of claiming.",
+   "source": {
+    "name": "DealsonMeals, Dec 23, 2026",
+    "url": "https://www.dealsonmeals.app/deals/wa/chick-fil-a/free-sandwich-seahawks-red-zone-stop-2026"
+   },
+   "official": null,
+   "added": "2026-12-23",
+   "areas": [
+    "WA"
+   ]
+  },
+  {
+   "id": "chickfila-bucs-20-points",
+   "chain": "Chick-fil-A",
+   "title": "Free entree when the Bucs score 20 or more",
+   "details": "When the Tampa Bay Buccaneers score at least 20 points, get a free entree in the app.",
+   "price": "Free",
+   "price_value": 0,
+   "start": "2026-09-09",
+   "end": "2027-01-10",
+   "ongoing": false,
+   "how": [
+    "app"
+   ],
+   "app_only": true,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Tampa Bay area restaurants only. Check the app after the game.",
+   "source": {
+    "name": "DealsonMeals, Dec 16, 2026",
+    "url": "https://www.dealsonmeals.app/deals/fl/chick-fil-a/free-entree-bucs-20-points-2026"
+   },
+   "official": null,
+   "added": "2026-12-23",
+   "areas": [
+    "FL"
+   ]
+  },
+  {
+   "id": "chickfila-timberwolves-free-throws",
+   "chain": "Chick-fil-A",
+   "title": "Free chicken after missed free throws",
+   "details": "If a visiting team misses two free throws in a row in the fourth quarter of a Timberwolves home game, claim free chicken in the app.",
+   "price": "Free",
+   "price_value": 0,
+   "start": "2026-10-05",
+   "end": "2027-06-30",
+   "ongoing": false,
+   "how": [
+    "app"
+   ],
+   "app_only": true,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Twin Cities and St. Cloud only. Claim by 10:30 AM the next day and use it by 9 PM. Location services must be on.",
+   "source": {
+    "name": "DealsonMeals, Dec 23, 2026",
+    "url": "https://www.dealsonmeals.app/deals/mn/chick-fil-a/free-chicken-timberwolves-missed-free-throws"
+   },
+   "official": null,
+   "added": "2026-12-23",
+   "areas": [
+    "MN"
+   ]
+  },
+  {
+   "id": "mcd-texans-free-mcnuggets",
+   "chain": "McDonald's",
+   "title": "Free 6-piece McNuggets after a Texans passing touchdown",
+   "details": "The day after the Texans score a passing touchdown, get six free McNuggets in the app.",
+   "price": "Free",
+   "price_value": 0,
+   "start": "2026-09-11",
+   "end": "2027-01-04",
+   "ongoing": false,
+   "how": [
+    "app"
+   ],
+   "app_only": true,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Houston-area restaurants only. A minimum purchase may apply.",
+   "source": {
+    "name": "DealsonMeals, Dec 23, 2026",
+    "url": "https://www.dealsonmeals.app/deals/tx/mcdonalds/free-mcnuggets-texans-passing-td"
+   },
+   "official": null,
+   "added": "2026-12-23",
+   "areas": [
+    "TX"
+   ]
+  },
+  {
+   "id": "kyochon-tuesday-15-off-wings",
+   "chain": "Kyochon Chicken",
+   "title": "15% off wings on Tuesdays",
+   "details": "Order wings in the Kyochon app on a Tuesday and get 15% off.",
+   "price": "15% off",
+   "price_value": null,
+   "start": "2026-12-08",
+   "end": null,
+   "ongoing": true,
+   "how": [
+    "app"
+   ],
+   "app_only": true,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Needs a free app account. No end date given.",
+   "source": {
+    "name": "DealsonMeals, Dec 23, 2026",
+    "url": "https://www.dealsonmeals.app/deals/national/kyochon-chicken/15-off-wings-tuesday-app"
+   },
+   "official": null,
+   "added": "2026-12-23"
+  },
+  {
+   "id": "myburger-student-15-off",
+   "chain": "My Burger",
+   "title": "15% off with a student ID",
+   "details": "Show a valid student ID at the counter and get 15% off your order.",
+   "price": "15% off",
+   "price_value": null,
+   "start": "2026-12-18",
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Orders up to $20 for the person with the ID. No end date given.",
+   "source": {
+    "name": "DealsonMeals, Dec 23, 2026",
+    "url": "https://www.dealsonmeals.app/deals/national/my-burger/15-off-with-student-id"
+   },
+   "official": null,
+   "added": "2026-12-23"
+  },
+  {
+   "id": "waba-free-dumplings-dec23",
+   "chain": "WaBa Grill",
+   "title": "Free 10-piece dumplings with a Family Meal",
+   "details": "Rewards members get 10 original or chili crisp dumplings free with a Family Meal.",
+   "price": "Free with meal",
+   "price_value": 0,
+   "start": "2026-12-21",
+   "end": "2026-12-23",
+   "ongoing": false,
+   "how": [
+    "app",
+    "online",
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Family Meals start at $32.99. One use. Not for third-party delivery. Through Dec 23.",
+   "source": {
+    "name": "DealsonMeals, Dec 23, 2026",
+    "url": "https://www.dealsonmeals.app/deals/national/waba-grill/free-10pc-dumplings-family-meal"
+   },
+   "official": null,
+   "added": "2026-12-23"
+  },
+  {
+   "id": "tacobell-build-luxe-cravings-box",
+   "chain": "Taco Bell",
+   "title": "Build Your Own Luxe Cravings Box for $6.29",
+   "details": "Pick a specialty item, a taco or burrito, a side, and a medium fountain drink.",
+   "price": "$6.29",
+   "price_value": 6.29,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "app",
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "The source says sign-up is required. Prices vary by location. No end date given.",
+   "source": {
+    "name": "DealsonMeals, Dec 23, 2026",
+    "url": "https://www.dealsonmeals.app/deals/national/taco-bell/build-your-own-luxe-cravings-box"
+   },
+   "official": null,
+   "added": "2026-12-23"
+  },
+  {
+   "id": "wingstop-detroit-5-menu",
+   "chain": "Wingstop",
+   "title": "$5 Flavor Cravings menu in Detroit",
+   "details": "Four wings, two tenders, a tender sandwich, Voodoo Fries, or Cajun Corn for $5 or less each.",
+   "price": "$5 or less",
+   "price_value": 5,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "in-store",
+    "online",
+    "app"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Participating Detroit locations only. Delivery needs a $5 order. No end date given.",
+   "source": {
+    "name": "DealsFinders, Dec 22, 2026",
+    "url": "https://dealsfinders.com/fastfood-coupons/"
+   },
+   "official": null,
+   "added": "2026-12-23",
+   "areas": [
+    "MI"
+   ]
+  },
+  {
+   "id": "wingstop-combos-under-10",
+   "chain": "Wingstop",
+   "title": "Meal combos under $10",
+   "details": "Three crispy tenders or a chicken sandwich with a drink, a regular side, and a dip for less than $10.",
+   "price": "Under $10",
+   "price_value": 10,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "in-store",
+    "online",
+    "app"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Participating locations, before tax and fees. Premium choices cost extra. No end date given.",
+   "source": {
+    "name": "DealsFinders, Dec 22, 2026",
+    "url": "https://dealsfinders.com/fastfood-coupons/"
+   },
+   "official": null,
+   "added": "2026-12-23"
+  },
+  {
+   "id": "panda-survey-free-small-entree",
+   "chain": "Panda Express",
+   "title": "Free small entree for a receipt survey",
+   "details": "Fill out the survey on your receipt and get a code for a free small entree with your next two-entree plate.",
+   "price": "Free with plate",
+   "price_value": 0,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "in-store",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "One code per receipt. Participating locations. No end date given.",
+   "source": {
+    "name": "DealsFinders, Dec 22, 2026",
+    "url": "https://dealsfinders.com/fastfood-coupons/"
+   },
+   "official": null,
+   "added": "2026-12-23"
+  },
+  {
+   "id": "tiffstreats-30-off-santa30",
+   "chain": "Tiff's Treats",
+   "title": "30% off cookies",
+   "details": "Take 30% off an order of $24 or more with a promo code.",
+   "price": "30% off",
+   "price_value": null,
+   "start": null,
+   "end": "2026-12-31",
+   "ongoing": false,
+   "how": [
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": "SANTA30",
+   "fine_print": "The source calls this a regional offer but does not name the areas.",
+   "source": {
+    "name": "DealsFinders, Dec 23, 2026",
+    "url": "https://dealsfinders.com/25-restaurant-deals-wednesday-december-23-bogo-free-and-more/"
+   },
+   "official": null,
+   "added": "2026-12-23"
+  },
+  {
+   "id": "pennstation-gift-card-bonus-2026",
+   "chain": "Penn Station",
+   "title": "$5 bonus with $25 in gift cards",
+   "details": "Buy $25 in gift cards and get a $5 bonus.",
+   "price": "$5 bonus",
+   "price_value": null,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Holiday season offer; the source gives no exact dates and does not say if it applies online.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 16, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/restaurant-gift-cards"
+   },
+   "official": null,
+   "added": "2026-12-23"
+  },
+  {
+   "id": "slicehouse-gift-card-bonus-2026",
+   "chain": "Slice House",
+   "title": "Free pizza slice card with a gift card",
+   "details": "Buy a gift card in the store and get a bonus card for a free slice of pizza.",
+   "price": "Free slice",
+   "price_value": null,
+   "start": null,
+   "end": "2026-12-31",
+   "ongoing": false,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Use the bonus card Jan 1 to 31, 2027.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 16, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/restaurant-gift-cards"
+   },
+   "official": null,
+   "added": "2026-12-23"
+  },
+  {
+   "id": "barrybagels-gift-card-bonus-2026",
+   "chain": "Barry Bagels",
+   "title": "$5 bonus with $25 in gift cards",
+   "details": "Buy $25 in gift cards in the store and get a $5 bonus.",
+   "price": "$5 bonus",
+   "price_value": null,
+   "start": null,
+   "end": "2026-12-31",
+   "ongoing": false,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "In-store purchases only.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 16, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/restaurant-gift-cards"
+   },
+   "official": null,
+   "added": "2026-12-23"
+  },
+  {
+   "id": "flowerchild-gift-card-bonus-2026",
+   "chain": "Flower Child",
+   "title": "$10 bonus with $50 in gift cards",
+   "details": "Buy $50 in gift cards and get a $10 promo card.",
+   "price": "$10 bonus",
+   "price_value": null,
+   "start": "2026-11-01",
+   "end": "2026-12-31",
+   "ongoing": false,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Use the promo card by Feb 28, 2027. The source does not say if it applies online.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 16, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/restaurant-gift-cards"
    },
    "official": null,
    "added": "2026-12-23"
