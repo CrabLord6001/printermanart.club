@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T19:55:39Z",
+ "updated": "2026-12-23T11:55:40Z",
  "chains": [
   {
    "name": "7 Brew",
@@ -2016,6 +2016,46 @@
    "types": [
     "Mexican"
    ]
+  },
+  {
+   "name": "Tim Hortons",
+   "osm": [
+    "Tim Hortons"
+   ],
+   "web": "https://www.timhortons.com/",
+   "types": [
+    "Coffee & Breakfast"
+   ]
+  },
+  {
+   "name": "Toppers Pizza",
+   "osm": [
+    "Toppers Pizza"
+   ],
+   "web": "https://www.toppers.com/",
+   "types": [
+    "Pizza & Italian"
+   ]
+  },
+  {
+   "name": "Torchy's Tacos",
+   "osm": [
+    "Torchy's Tacos"
+   ],
+   "web": "https://torchystacos.com/",
+   "types": [
+    "Mexican"
+   ]
+  },
+  {
+   "name": "Papa Murphy's",
+   "osm": [
+    "Papa Murphy's"
+   ],
+   "web": "https://www.papamurphys.com/",
+   "types": [
+    "Pizza & Italian"
+   ]
   }
  ],
  "deals": [
@@ -3186,18 +3226,18 @@
    "price": "Free",
    "price_value": 0,
    "start": null,
-   "end": null,
+   "end": "2026-12-27",
    "ongoing": true,
    "how": [
     "in-store"
    ],
    "app_only": false,
    "rewards": false,
-   "code": null,
-   "fine_print": "Kids 12 and under. The source gives no end date.",
+   "code": "KEF2026",
+   "fine_print": "Kids 12 and under. Sundays through Dec 27. Use the code online or in the app.",
    "source": {
-    "name": "The Krazy Coupon Lady, Dec 1, 2026",
-    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+    "name": "The Krazy Coupon Lady, Dec 22, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/food-promo-codes"
    },
    "official": "https://modpizza.com/",
    "added": "2026-12-01"
@@ -4125,25 +4165,26 @@
    "id": "smashburger-afternoon-bogo-half",
    "chain": "Smashburger",
    "title": "Afternoon buy one, get one half off",
-   "details": "SmashRewards members get a second item half off from 2 to 5 p.m. local time.",
+   "details": "Buy one entree and get a second half off, weekdays from 2 to 5 p.m. local time.",
    "price": "BOGO 50%",
    "price_value": null,
-   "start": null,
-   "end": "2026-12-31",
+   "start": "2026-11-23",
+   "end": "2027-01-01",
    "ongoing": true,
    "how": [
     "in-store",
-    "app"
+    "app",
+    "online"
    ],
    "app_only": false,
-   "rewards": true,
-   "code": null,
-   "fine_print": "Daily 2-5 p.m. local; rewards members only.",
+   "rewards": false,
+   "code": "SABOGO50",
+   "fine_print": "Monday to Friday, 2-5 p.m. Use the code online or in the app, or mention the offer in the restaurant. No catering or third-party delivery.",
    "source": {
-    "name": "Sporked, Nov 21, 2026",
-    "url": "https://sporked.com/article/every-fast-food-deal-this-week-10/"
+    "name": "Smashburger, read Dec 23, 2026",
+    "url": "https://smashburger.com/smash-access-details"
    },
-   "official": "https://smashburger.com/",
+   "official": "https://smashburger.com/smash-access-details",
    "added": "2026-12-03"
   },
   {
@@ -5175,31 +5216,6 @@
    "source": {
     "name": "The Krazy Coupon Lady, Dec 6, 2026",
     "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
-   },
-   "official": null,
-   "added": "2026-12-06"
-  },
-  {
-   "id": "hteao-2-gallons-12",
-   "chain": "HTeaO",
-   "title": "Two gallons of tea for $10",
-   "details": "Preorder two gallons of tea for $10, or four for $20, and pick them up Dec 23 or 24.",
-   "price": "$10",
-   "price_value": 10,
-   "start": "2026-12-17",
-   "end": "2026-12-22",
-   "ongoing": false,
-   "how": [
-    "in-store",
-    "app"
-   ],
-   "app_only": false,
-   "rewards": false,
-   "code": null,
-   "fine_print": "Preorder Dec 17-22 in store or in the app; pickup Dec 23-24. No limit on bundles.",
-   "source": {
-    "name": "The Krazy Coupon Lady, Dec 15, 2026",
-    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
    },
    "official": null,
    "added": "2026-12-06"
@@ -6560,30 +6576,6 @@
    },
    "official": "https://www.marcos.com/",
    "added": "2026-12-08"
-  },
-  {
-   "id": "tacobell-1-nacho-fries-dec22",
-   "chain": "Taco Bell",
-   "title": "$1 Nacho Fries Tuesday Drop on Dec 22",
-   "details": "Regular Nacho Fries for $1 in the app for the first 20,000 people who claim the drop.",
-   "price": "$1",
-   "price_value": 1,
-   "start": "2026-12-22",
-   "end": "2026-12-22",
-   "ongoing": false,
-   "how": [
-    "app"
-   ],
-   "app_only": true,
-   "rewards": true,
-   "code": null,
-   "fine_print": "The drop opens at 2:59 PM ET; limited to the first 20,000 claims.",
-   "source": {
-    "name": "The Krazy Coupon Lady, Dec 9, 2026",
-    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
-   },
-   "official": "https://www.tacobell.com/",
-   "added": "2026-12-09"
   },
   {
    "id": "churchs-3-free-biscuits-dec24",
@@ -8622,31 +8614,6 @@
    }
   },
   {
-   "id": "kfc-prime-uber-free-tenders",
-   "chain": "KFC",
-   "title": "Free 3-piece Tenders Combo for Prime members on Uber Eats",
-   "details": "Amazon Prime members get a free 3-piece Tenders Combo with a KFC order of $15 or more on Uber Eats, placed through Amazon.",
-   "price": "Free",
-   "price_value": 0,
-   "start": null,
-   "end": "2026-12-22",
-   "ongoing": false,
-   "how": [
-    "delivery",
-    "online"
-   ],
-   "app_only": false,
-   "rewards": false,
-   "code": null,
-   "fine_print": "Needs Amazon Prime and a $15+ Uber Eats order. Pickup or delivery. One per account. Start date not given.",
-   "source": {
-    "name": "The Krazy Coupon Lady, Dec 17, 2026",
-    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
-   },
-   "official": null,
-   "added": "2026-12-17"
-  },
-  {
    "start": null,
    "end": "2027-02-14",
    "ongoing": false,
@@ -9272,31 +9239,6 @@
     "url": "https://www.thetrucker.com/trucking-news/the-nation/pilot-gives-elite-drivers-two-free-drinks-a-week-through-february"
    },
    "official": "https://pilotcompany.com/pilot-app",
-   "added": "2026-12-21"
-  },
-  {
-   "id": "subway-buy2-get1-dec22",
-   "chain": "Subway",
-   "title": "Buy two Footlongs, get one free",
-   "details": "Sub Club members who buy two Footlongs get a third one free through Dec 22.",
-   "price": "Buy 2, get 1",
-   "price_value": null,
-   "start": null,
-   "end": "2026-12-22",
-   "ongoing": false,
-   "how": [
-    "app",
-    "online"
-   ],
-   "app_only": false,
-   "rewards": true,
-   "code": null,
-   "fine_print": "One use. The free Footlong must cost the same or less. Deli Faves, the 5 Meat Italian, and the Big Hot Pastrami are excluded. Add-ons cost extra.",
-   "source": {
-    "name": "EatDrinkDeals, Dec 20, 2026",
-    "url": "https://www.eatdrinkdeals.com/subway-deals-specials/"
-   },
-   "official": null,
    "added": "2026-12-21"
   },
   {
@@ -11908,30 +11850,6 @@
    "added": "2026-12-22"
   },
   {
-   "id": "yogurtland-12-days-froyo",
-   "chain": "Yogurtland",
-   "title": "12 Days of Froyo Deals",
-   "details": "Rewards members get a froyo deal, with the last one on Dec 22.",
-   "price": "Varies",
-   "price_value": null,
-   "start": null,
-   "end": "2026-12-22",
-   "ongoing": false,
-   "how": [
-    "in-store"
-   ],
-   "app_only": false,
-   "rewards": true,
-   "code": null,
-   "fine_print": "The source does not list the offers; check your rewards account.",
-   "source": {
-    "name": "The Freebie Guy, Dec 22, 2026",
-    "url": "https://thefreebieguy.com/cheap-tuesday-food-deals/"
-   },
-   "official": null,
-   "added": "2026-12-22"
-  },
-  {
    "id": "hardees-tuesday-bogo-tenders",
    "chain": "Hardee's",
    "title": "BOGO 3-piece tenders on Tuesdays",
@@ -12822,6 +12740,724 @@
    },
    "official": null,
    "added": "2026-12-22"
+  },
+  {
+   "id": "shakeshack-bogo-shackburger-dec31",
+   "chain": "Shake Shack",
+   "title": "BOGO single ShackBurger",
+   "details": "Buy a single ShackBurger and get another one free through Dec 31.",
+   "price": "BOGO",
+   "price_value": null,
+   "start": null,
+   "end": "2026-12-31",
+   "ongoing": false,
+   "how": [
+    "in-store",
+    "app",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": "OURTREAT",
+   "fine_print": "Order in the app, on the website, or at a kiosk. Shacks close at 6 PM Dec 24 and all day Dec 25.",
+   "source": {
+    "name": "Brand Eating, Dec 22, 2026",
+    "url": "https://www.brandeating.com/2026/12/shake-shack-shackburger-bogo-end-of-december-2026.html"
+   },
+   "official": null,
+   "added": "2026-12-23"
+  },
+  {
+   "id": "smashburger-bogo-burger-dec22",
+   "chain": "Smashburger",
+   "title": "BOGO burger for SmashRewards members",
+   "details": "Buy any burger and get a beef or black bean burger of equal or lesser value free.",
+   "price": "BOGO",
+   "price_value": null,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "in-store",
+    "app",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "One per account. No chicken, limited-time items, or third-party delivery. Some members did not see the offer in their account. The source gives no end date.",
+   "source": {
+    "name": "Slickdeals, Dec 22, 2026",
+    "url": "https://slickdeals.net/f/20574609-smashburger-bogo-single-smashburgers"
+   },
+   "official": null,
+   "added": "2026-12-23"
+  },
+  {
+   "id": "wendys-1-cent-jbc-dec30",
+   "chain": "Wendy's",
+   "title": "Jr. Bacon Cheeseburger for 1 cent",
+   "details": "Rewards members get a Jr. Bacon Cheeseburger for a penny with a purchase on Dec 30.",
+   "price": "$0.01",
+   "price_value": 0.01,
+   "start": "2026-12-30",
+   "end": "2026-12-30",
+   "ongoing": false,
+   "how": [
+    "app",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "One day only, for National Bacon Day. Needs an app or online purchase.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 23, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/wednesday-food-deals"
+   },
+   "official": null,
+   "added": "2026-12-23"
+  },
+  {
+   "id": "wingsnob-50-fan-pack-dec23",
+   "chain": "Wing Snob",
+   "title": "50-piece Fan Pack for $50",
+   "details": "A 50-piece wing pack for $50, one day only.",
+   "price": "$50",
+   "price_value": 50,
+   "start": "2026-12-23",
+   "end": "2026-12-23",
+   "ongoing": false,
+   "how": [
+    "app",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Dec 23 only. One order per person.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 23, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/wednesday-food-deals"
+   },
+   "official": null,
+   "added": "2026-12-23"
+  },
+  {
+   "id": "tijuanaflats-free-entree-dec27",
+   "chain": "Tijuana Flats",
+   "title": "Free adult entree with a purchase",
+   "details": "Flathead Rewards members get a free adult entree with any purchase through Dec 27.",
+   "price": "Free with purchase",
+   "price_value": 0,
+   "start": null,
+   "end": "2026-12-27",
+   "ongoing": false,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Rewards members only. Check your account for how to redeem.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 23, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
+   },
+   "official": null,
+   "added": "2026-12-23"
+  },
+  {
+   "id": "tijuanaflats-taco-kit-2699",
+   "chain": "Tijuana Flats",
+   "title": "Taco Meal Kit for $26.99",
+   "details": "A taco kit that feeds a family of four.",
+   "price": "$26.99",
+   "price_value": 26.99,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Limited time. The source gives no end date.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 23, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
+   },
+   "official": null,
+   "added": "2026-12-23"
+  },
+  {
+   "id": "timhortons-2-holiday-drinks",
+   "chain": "Tim Hortons",
+   "title": "$2 holiday drinks, any size",
+   "details": "Rewards members pay $2 for a Candy Cane Iced Capp, Elf Hot Chocolate, Biscoff Latte, or Biscoff Iced Capp.",
+   "price": "$2",
+   "price_value": 2,
+   "start": null,
+   "end": "2027-01-03",
+   "ongoing": false,
+   "how": [
+    "app",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Tims Rewards members, online or in the app only.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 23, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
+   },
+   "official": null,
+   "added": "2026-12-23"
+  },
+  {
+   "id": "toppers-2-large-stix-2499",
+   "chain": "Toppers Pizza",
+   "title": "Two large pizzas and Topperstix for $24.99",
+   "details": "Two large two-topping pizzas with a single order of Original Topperstix.",
+   "price": "$24.99",
+   "price_value": 24.99,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "in-store",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "The source gives no end date.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 23, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
+   },
+   "official": null,
+   "added": "2026-12-23"
+  },
+  {
+   "id": "toppers-free-triple-stix",
+   "chain": "Toppers Pizza",
+   "title": "Free Triple Topperstix with a large House Pizza",
+   "details": "Order any large House Pizza and get Triple Topperstix free.",
+   "price": "Free with purchase",
+   "price_value": 0,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "in-store",
+    "online",
+    "delivery"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Carryout or delivery. The source gives no end date.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 23, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
+   },
+   "official": null,
+   "added": "2026-12-23"
+  },
+  {
+   "id": "torchys-taco-two-step",
+   "chain": "Torchy's Tacos",
+   "title": "Taco Two-Step from $9.95",
+   "details": "Two select tacos, chips and salsa, and a fountain drink.",
+   "price": "From $9.95",
+   "price_value": 9.95,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Limited time. The source gives no end date.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 23, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
+   },
+   "official": null,
+   "added": "2026-12-23"
+  },
+  {
+   "id": "torchys-queso-gold-card-2027",
+   "chain": "Torchy's Tacos",
+   "title": "Free queso daily with $250 in gift cards",
+   "details": "Buy $250 in gift cards and get a card for one free queso a day through 2027.",
+   "price": "Free queso",
+   "price_value": null,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "In store, while supplies last. The queso card expires Dec 31, 2027. The source gives no end date for the offer.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 23, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
+   },
+   "official": null,
+   "added": "2026-12-23"
+  },
+  {
+   "id": "smashburger-asu-20-off",
+   "chain": "Smashburger",
+   "title": "20% off for Arizona State",
+   "details": "Arizona State students, staff, faculty, and alumni get 20% off any order.",
+   "price": "20% off",
+   "price_value": null,
+   "start": null,
+   "end": "2027-05-31",
+   "ongoing": false,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "areas": [
+    "AZ"
+   ],
+   "fine_print": "Participating Arizona locations. Show an ASU ID or proof of alumni status. One per transaction.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 23, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
+   },
+   "official": null,
+   "added": "2026-12-23"
+  },
+  {
+   "id": "7eleven-2-iced-cappuccinos-6",
+   "chain": "7-Eleven",
+   "title": "Two iced cappuccinos for $6",
+   "details": "Rewards members get two 7-Select Iced Cappuccinos for $6.",
+   "price": "$6",
+   "price_value": 6,
+   "start": null,
+   "end": "2027-01-05",
+   "ongoing": false,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "7Rewards or Speedy Rewards members.",
+   "source": {
+    "name": "DealsFinders, Dec 22, 2026",
+    "url": "https://dealsfinders.com/fastfood-coupons/"
+   },
+   "official": null,
+   "added": "2026-12-23"
+  },
+  {
+   "id": "papamurphys-stuffed-crust-1399",
+   "chain": "Papa Murphy's",
+   "title": "Large Cheesy Stuffed Crust pizza for $13.99",
+   "details": "A large one-topping pizza with cheese-stuffed crust.",
+   "price": "$13.99",
+   "price_value": 13.99,
+   "start": null,
+   "end": "2027-01-03",
+   "ongoing": false,
+   "how": [
+    "in-store",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "$14.99 in California and $15.99 in Alaska. Take-and-bake; not valid with other offers.",
+   "source": {
+    "name": "DealsFinders, Dec 20, 2026",
+    "url": "https://dealsfinders.com/coupons/papa-murphys/"
+   },
+   "official": null,
+   "added": "2026-12-23"
+  },
+  {
+   "id": "papamurphys-chicken-pesto-1299",
+   "chain": "Papa Murphy's",
+   "title": "Large Chicken Pesto pizza for $12.99",
+   "details": "A large Chicken Pesto pizza on thin or original crust.",
+   "price": "$12.99",
+   "price_value": 12.99,
+   "start": null,
+   "end": "2027-01-10",
+   "ongoing": false,
+   "how": [
+    "in-store",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "$13.99 in California and $14.99 in Alaska. No substitutions. Family size is $3 more.",
+   "source": {
+    "name": "DealsFinders, Dec 20, 2026",
+    "url": "https://dealsfinders.com/coupons/papa-murphys/"
+   },
+   "official": null,
+   "added": "2026-12-23"
+  },
+  {
+   "id": "papamurphys-1-medium-new-member",
+   "chain": "Papa Murphy's",
+   "title": "$1 medium pizza for new members",
+   "details": "Join MySLICE Rewards and get a medium one-topping pizza for $1.",
+   "price": "$1",
+   "price_value": 1,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "in-store",
+    "app",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "New members only; phone check required. Use within two weeks. No third-party delivery. The source gives no end date.",
+   "source": {
+    "name": "DealsFinders, Dec 20, 2026",
+    "url": "https://dealsfinders.com/coupons/papa-murphys/"
+   },
+   "official": null,
+   "added": "2026-12-23"
+  },
+  {
+   "id": "papamurphys-2-topping-1099",
+   "chain": "Papa Murphy's",
+   "title": "Large two-topping pizza for $10.99",
+   "details": "A large two-topping pizza ordered online.",
+   "price": "$10.99",
+   "price_value": 10.99,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Participating locations; $14.99 in Alaska. The source gives no end date.",
+   "source": {
+    "name": "DealsFinders, Dec 20, 2026",
+    "url": "https://dealsfinders.com/coupons/papa-murphys/"
+   },
+   "official": null,
+   "added": "2026-12-23"
+  },
+  {
+   "id": "papamurphys-699-mix-match",
+   "chain": "Papa Murphy's",
+   "title": "$6.99 Mix & Match",
+   "details": "Pick two or more listed items for $6.99 each.",
+   "price": "$6.99 each",
+   "price_value": 6.99,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Two-item minimum at select locations. The source gives no end date.",
+   "source": {
+    "name": "DealsFinders, Dec 20, 2026",
+    "url": "https://dealsfinders.com/coupons/papa-murphys/"
+   },
+   "official": null,
+   "added": "2026-12-23"
+  },
+  {
+   "id": "hungryhowies-33-deal",
+   "chain": "Hungry Howie's",
+   "title": "$33 Howie Deal",
+   "details": "Two large two-topping pizzas, three-cheese Howie Bread, and a 2-liter Pepsi.",
+   "price": "$33",
+   "price_value": 33,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": "HOWIE3",
+   "fine_print": "Online only. Delivery and premium crusts cost extra. The source gives no end date.",
+   "source": {
+    "name": "DealsFinders, Dec 22, 2026",
+    "url": "https://dealsfinders.com/pizza-deals-coupons-promo-codes-you-can-use-today/"
+   },
+   "official": null,
+   "added": "2026-12-23"
+  },
+  {
+   "id": "hungryhowies-22-deal",
+   "chain": "Hungry Howie's",
+   "title": "$22 Howie Deal",
+   "details": "Two medium one-topping pizzas and one Howie Bread.",
+   "price": "$22",
+   "price_value": 22,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": "HOWIE2",
+   "fine_print": "Online only. Delivery and extra toppings cost extra. The source gives no end date.",
+   "source": {
+    "name": "DealsFinders, Dec 22, 2026",
+    "url": "https://dealsfinders.com/pizza-deals-coupons-promo-codes-you-can-use-today/"
+   },
+   "official": null,
+   "added": "2026-12-23"
+  },
+  {
+   "id": "hungryhowies-11-pepperoni-duo",
+   "chain": "Hungry Howie's",
+   "title": "Large Pepperoni Duo for $11",
+   "details": "A large Pepperoni Duo pizza for $11.",
+   "price": "$11",
+   "price_value": 11,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": "LGPIZZA",
+   "fine_print": "Online only. Deep Dish and Detroit-Style are excluded. The source gives no end date.",
+   "source": {
+    "name": "DealsFinders, Dec 22, 2026",
+    "url": "https://dealsfinders.com/pizza-deals-coupons-promo-codes-you-can-use-today/"
+   },
+   "official": null,
+   "added": "2026-12-23"
+  },
+  {
+   "id": "hungryhowies-749-mix-match",
+   "chain": "Hungry Howie's",
+   "title": "$7.49 Mix & Match",
+   "details": "Pick two or more listed items for $7.49 each.",
+   "price": "$7.49 each",
+   "price_value": 7.49,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Online only, two-item minimum. Some stores do not take part. The source gives no end date.",
+   "source": {
+    "name": "DealsFinders, Dec 22, 2026",
+    "url": "https://dealsfinders.com/pizza-deals-coupons-promo-codes-you-can-use-today/"
+   },
+   "official": null,
+   "added": "2026-12-23"
+  },
+  {
+   "id": "blaze-lunch-799",
+   "chain": "Blaze Pizza",
+   "title": "Lunch deals from $7.99",
+   "details": "Half a pizza and a small drink for $7.99, or two lunch items and a drink for $10.99.",
+   "price": "From $7.99",
+   "price_value": 7.99,
+   "start": null,
+   "end": null,
+   "ongoing": true,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Monday to Friday until 4 PM, in store only. One per guest. The source gives no end date.",
+   "source": {
+    "name": "DealsFinders, Dec 22, 2026",
+    "url": "https://dealsfinders.com/pizza-deals-coupons-promo-codes-you-can-use-today/"
+   },
+   "official": null,
+   "added": "2026-12-23"
+  },
+  {
+   "id": "blaze-feed-family-35",
+   "chain": "Blaze Pizza",
+   "title": "Feed the Family for $35",
+   "details": "Three 11-inch pizzas plus two extras such as cheesy bread, salad, or dessert.",
+   "price": "$35",
+   "price_value": 35,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "in-store",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Crust upgrades cost extra. Cannot be combined. The source gives no end date.",
+   "source": {
+    "name": "DealsFinders, Dec 22, 2026",
+    "url": "https://dealsfinders.com/pizza-deals-coupons-promo-codes-you-can-use-today/"
+   },
+   "official": null,
+   "added": "2026-12-23"
+  },
+  {
+   "id": "dominos-799-carryout",
+   "chain": "Domino's",
+   "title": "Carryout deal from $7.99",
+   "details": "A large one-topping pizza, 8 wings or boneless chicken, or a three-topping personal pizza for carryout.",
+   "price": "From $7.99",
+   "price_value": 7.99,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "in-store",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Carryout only. Specialty and XL pizzas are excluded. The source gives no end date.",
+   "source": {
+    "name": "DealsFinders, Dec 22, 2026",
+    "url": "https://dealsfinders.com/pizza-deals-coupons-promo-codes-you-can-use-today/"
+   },
+   "official": null,
+   "added": "2026-12-23"
+  },
+  {
+   "id": "dominos-perfect-combo-1999",
+   "chain": "Domino's",
+   "title": "Perfect Combo from $19.99",
+   "details": "Two medium or personal one-topping pizzas and two 16-piece orders of bread bites.",
+   "price": "From $19.99",
+   "price_value": 19.99,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "in-store",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "No substitutions. Pan and stuffed crust cost extra. The source gives no end date.",
+   "source": {
+    "name": "DealsFinders, Dec 22, 2026",
+    "url": "https://dealsfinders.com/pizza-deals-coupons-promo-codes-you-can-use-today/"
+   },
+   "official": null,
+   "added": "2026-12-23"
+  },
+  {
+   "id": "littlecaesars-more-for-999",
+   "chain": "Little Caesars",
+   "title": "Two items for $9.99",
+   "details": "Choose two items from the More for $9.99 menu.",
+   "price": "$9.99",
+   "price_value": 9.99,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "in-store",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Pick a store first to see its items and price. The source gives no end date.",
+   "source": {
+    "name": "DealsFinders, Dec 22, 2026",
+    "url": "https://dealsfinders.com/pizza-deals-coupons-promo-codes-you-can-use-today/"
+   },
+   "official": null,
+   "added": "2026-12-23"
+  },
+  {
+   "id": "littlecaesars-slices-n-stix-499",
+   "chain": "Little Caesars",
+   "title": "Detroit-Style Slices-N-Stix from $4.99",
+   "details": "Two deep dish pepperoni slices, four pieces of cheese bread, and sauce.",
+   "price": "From $4.99",
+   "price_value": 4.99,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Online only. Cannot be combined with other offers. The source gives no end date.",
+   "source": {
+    "name": "DealsFinders, Dec 22, 2026",
+    "url": "https://dealsfinders.com/pizza-deals-coupons-promo-codes-you-can-use-today/"
+   },
+   "official": null,
+   "added": "2026-12-23"
+  },
+  {
+   "id": "littlecaesars-599-mix-n-match",
+   "chain": "Little Caesars",
+   "title": "$5.99 Mix-N-Match",
+   "details": "Pick two or more listed pizzas or wings for $5.99 each.",
+   "price": "$5.99 each",
+   "price_value": 5.99,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "in-store",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Two-item minimum. Limited time. The source gives no end date.",
+   "source": {
+    "name": "DealsFinders, Dec 22, 2026",
+    "url": "https://dealsfinders.com/pizza-deals-coupons-promo-codes-you-can-use-today/"
+   },
+   "official": null,
+   "added": "2026-12-23"
   }
  ]
 }
