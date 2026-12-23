@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T11:55:40Z",
+ "updated": "2026-12-23T15:55:33Z",
  "chains": [
   {
    "name": "7 Brew",
@@ -2055,6 +2055,78 @@
    "web": "https://www.papamurphys.com/",
    "types": [
     "Pizza & Italian"
+   ]
+  },
+  {
+   "name": "Jacksons Food Stores",
+   "osm": [
+    "Jacksons",
+    "Jacksons Food Stores",
+    "ExtraMile"
+   ],
+   "web": "https://jacksons.com/",
+   "types": [
+    "Convenience"
+   ]
+  },
+  {
+   "name": "Villa Italian Kitchen",
+   "osm": [
+    "Villa Italian Kitchen"
+   ],
+   "web": "https://www.villaitaliankitchen.com/",
+   "types": [
+    "Pizza & Italian"
+   ]
+  },
+  {
+   "name": "PDQ",
+   "osm": [
+    "PDQ"
+   ],
+   "types": [
+    "Chicken & Wings"
+   ]
+  },
+  {
+   "name": "Mazzio's",
+   "osm": [
+    "Mazzio's",
+    "Mazzio's Italian Eatery"
+   ],
+   "types": [
+    "Pizza & Italian"
+   ]
+  },
+  {
+   "name": "Lennys Grill & Subs",
+   "osm": [
+    "Lennys Grill & Subs",
+    "Lenny's"
+   ],
+   "web": "https://www.lennys.com/",
+   "types": [
+    "Sandwiches"
+   ]
+  },
+  {
+   "name": "Taco Bueno",
+   "osm": [
+    "Taco Bueno"
+   ],
+   "web": "https://tacobueno.com/",
+   "types": [
+    "Mexican"
+   ]
+  },
+  {
+   "name": "Pick Up Stix",
+   "osm": [
+    "Pick Up Stix"
+   ],
+   "web": "https://www.pickupstix.com/",
+   "types": [
+    "Asian"
    ]
   }
  ],
@@ -5347,11 +5419,11 @@
    "id": "daves-rickmas-meal",
    "chain": "Dave's Hot Chicken",
    "title": "Rickmas Meal for $14.99",
-   "details": "A holiday meal bundle priced at $14.99, starting Dec 8.",
+   "details": "Chicken Bites with fried pickle chips or a Slider with fries, plus Rickmas ranch and a figurine.",
    "price": "$14.99",
    "price_value": 14.99,
    "start": "2026-12-08",
-   "end": null,
+   "end": "2027-01-15",
    "ongoing": false,
    "how": [
     "in-store"
@@ -5359,10 +5431,10 @@
    "app_only": false,
    "rewards": false,
    "code": null,
-   "fine_print": "The source gives no end date or meal contents.",
+   "fine_print": "While supplies last. The Jan 15 end date comes from DealsFinders.",
    "source": {
-    "name": "The Krazy Coupon Lady, Dec 6, 2026",
-    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
+    "name": "DealsFinders, Dec 22, 2026",
+    "url": "https://dealsfinders.com/fastfood-coupons/"
    },
    "official": null,
    "added": "2026-12-06"
@@ -5827,7 +5899,7 @@
    "app_only": false,
    "rewards": false,
    "code": null,
-   "fine_print": "The source gives no end date. A Family Four Pack is $29.99.",
+   "fine_print": "The source gives no end date.",
    "source": {
     "name": "The Krazy Coupon Lady, Dec 7, 2026",
     "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
@@ -13455,6 +13527,724 @@
    "source": {
     "name": "DealsFinders, Dec 22, 2026",
     "url": "https://dealsfinders.com/pizza-deals-coupons-promo-codes-you-can-use-today/"
+   },
+   "official": null,
+   "added": "2026-12-23"
+  },
+  {
+   "id": "jacksons-free-coffee-dec24",
+   "chain": "Jacksons Food Stores",
+   "title": "Free coffee on Dec 24 and 25",
+   "details": "Anyone can get a free coffee on Christmas Eve and Christmas Day.",
+   "price": "Free",
+   "price_value": 0,
+   "start": "2026-12-24",
+   "end": "2026-12-25",
+   "ongoing": false,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "areas": [
+    "ID",
+    "NV",
+    "OR",
+    "WA",
+    "AZ",
+    "CA",
+    "MT",
+    "UT"
+   ],
+   "fine_print": "No membership or app needed. Participating Jacksons and ExtraMile by Jacksons stores. The page does not give cup sizes.",
+   "source": {
+    "name": "Jacksons Food Stores, Dec 2026",
+    "url": "https://jacksons.com/jacksons-food-stores-brings-back-12-days-of-giving-with-free-daily-treats-for-customers/"
+   },
+   "official": "https://jacksons.com/jacksons-food-stores-brings-back-12-days-of-giving-with-free-daily-treats-for-customers/",
+   "added": "2026-12-23"
+  },
+  {
+   "id": "villa-new-member-free-slice",
+   "chain": "Villa Italian Kitchen",
+   "title": "Free cheese slice for new members",
+   "details": "Join VRG Rewards and get a free Neapolitan cheese slice plus 500 points.",
+   "price": "Free",
+   "price_value": 0,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "New members only. Redeem in store at participating locations. No end date given.",
+   "source": {
+    "name": "Hunt4Freebies, Dec 21, 2026",
+    "url": "https://www.hunt4freebies.com/free-neapolitan-cheese-slice-at-villa-italian-kitchen-for-new-vrg-rewards-members/"
+   },
+   "official": "https://www.villaitaliankitchen.com/rewards",
+   "added": "2026-12-23"
+  },
+  {
+   "id": "whichwich-new-member-drink",
+   "chain": "Which Wich",
+   "title": "Free regular drink for new members",
+   "details": "Join Vibe Club Rewards and get a free regular drink.",
+   "price": "Free",
+   "price_value": 0,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "New members only. No end date given.",
+   "source": {
+    "name": "Hunt4Freebies, Dec 21, 2026",
+    "url": "https://www.hunt4freebies.com/free-drink-at-which-wich-when-you-join-vibe-club-rewards/"
+   },
+   "official": "https://www.whichwich.com",
+   "added": "2026-12-23"
+  },
+  {
+   "id": "whichwich-deal-of-the-day",
+   "chain": "Which Wich",
+   "title": "Wich Deal of the Day from $7",
+   "details": "A regular-size featured sandwich each day, starting at $7.",
+   "price": "From $7",
+   "price_value": 7,
+   "start": null,
+   "end": null,
+   "ongoing": true,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Participating locations. Larger sizes, drinks, chips, and some toppings cost extra. Cannot be combined with other offers. No end date given.",
+   "source": {
+    "name": "Which Wich, Dec 14, 2026",
+    "url": "https://www.whichwich.com"
+   },
+   "official": "https://www.whichwich.com",
+   "added": "2026-12-23"
+  },
+  {
+   "id": "pdq-holiday-family-bucket",
+   "chain": "PDQ",
+   "title": "Holiday Family Bucket Bundle for $39.99",
+   "details": "15 tenders, large fries, large broccoli, four cookies, and an 8 oz. sauce.",
+   "price": "$39.99",
+   "price_value": 39.99,
+   "start": null,
+   "end": "2026-12-31",
+   "ongoing": false,
+   "how": [
+    "in-store",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Through December. Ask for it by name in store, or order online.",
+   "source": {
+    "name": "DealsonMeals, Dec 22, 2026",
+    "url": "https://www.dealsonmeals.app/deals/national/pdq-chicken/holiday-family-bucket-bundle-39-99"
+   },
+   "official": null,
+   "added": "2026-12-23"
+  },
+  {
+   "id": "mazzios-holiday-family-bundle",
+   "chain": "Mazzio's",
+   "title": "Holiday Family Bundle for $26.99",
+   "details": "A pizza, Cheese Dippers, and a Calzone Ring for $26.99.",
+   "price": "$26.99",
+   "price_value": 26.99,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Limited time at participating locations. No end date given.",
+   "source": {
+    "name": "DealsonMeals, Dec 22, 2026",
+    "url": "https://www.dealsonmeals.app/deals/national/mazzios/2699-holiday-family-bundle"
+   },
+   "official": null,
+   "added": "2026-12-23"
+  },
+  {
+   "id": "lennys-11-days-lenmas",
+   "chain": "Lennys Grill & Subs",
+   "title": "11 Days of Len-mas daily deals",
+   "details": "A new deal each day through Dec 24.",
+   "price": "Varies",
+   "price_value": null,
+   "start": "2026-12-14",
+   "end": "2026-12-24",
+   "ongoing": false,
+   "how": [
+    "in-store",
+    "app",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Check the app for each day's deal. Works in store, online, and in the app.",
+   "source": {
+    "name": "DealsonMeals, Dec 22, 2026",
+    "url": "https://www.dealsonmeals.app/deals/national/lennys-grill-and-subs/lennys-11-days-of-len-mas-2026"
+   },
+   "official": null,
+   "added": "2026-12-23"
+  },
+  {
+   "id": "tacobueno-12-days-bueno",
+   "chain": "Taco Bueno",
+   "title": "12 Days of Bueno rewards gifts",
+   "details": "Rewards members get a new gift in the app each day.",
+   "price": "Varies",
+   "price_value": null,
+   "start": "2026-12-14",
+   "end": "2026-12-25",
+   "ongoing": false,
+   "how": [
+    "app"
+   ],
+   "app_only": true,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Rewards members only. Runs 12 days from Dec 14. The source does not list the later gifts.",
+   "source": {
+    "name": "DealsonMeals, Dec 22, 2026",
+    "url": "https://www.dealsonmeals.app/deals/national/taco-bueno/taco-bueno-12-days-of-bueno-2026"
+   },
+   "official": null,
+   "added": "2026-12-23"
+  },
+  {
+   "id": "pickupstix-15-off-catering",
+   "chain": "Pick Up Stix",
+   "title": "15% off catering of $250 or more",
+   "details": "Save 15% and get a chocolate-dipped fortune cookie for each guest.",
+   "price": "15% off",
+   "price_value": null,
+   "start": "2026-12-08",
+   "end": "2026-12-31",
+   "ongoing": false,
+   "how": [
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": "HOLIDAY26",
+   "fine_print": "$250 minimum before tax. Order online or by phone. Cannot be combined with other offers.",
+   "source": {
+    "name": "DealsonMeals, Dec 22, 2026",
+    "url": "https://www.dealsonmeals.app/deals/national/pick-up-stix/free-appetizer-platter-catering"
+   },
+   "official": null,
+   "added": "2026-12-23"
+  },
+  {
+   "id": "culvers-bogo-concrete-mixers",
+   "chain": "Culver's",
+   "title": "BOGO medium Concrete Mixer",
+   "details": "Buy a medium Concrete Mixer and get a second one free.",
+   "price": "BOGO",
+   "price_value": null,
+   "start": "2026-12-21",
+   "end": "2026-12-23",
+   "ongoing": false,
+   "how": [
+    "app"
+   ],
+   "app_only": true,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Delicious Rewards members, ordered in the app. Participating locations, while supplies last.",
+   "source": {
+    "name": "DealsonMeals, Dec 22, 2026",
+    "url": "https://www.dealsonmeals.app/deals/national/culvers/bogo-concrete-mixers-rewards"
+   },
+   "official": null,
+   "added": "2026-12-23"
+  },
+  {
+   "id": "dominos-bogo-large-1253",
+   "chain": "Domino's",
+   "title": "BOGO large pizza with code 1253",
+   "details": "Buy a large pizza at menu price and get another large free.",
+   "price": "BOGO",
+   "price_value": null,
+   "start": "2026-12-07",
+   "end": "2026-12-31",
+   "ongoing": false,
+   "how": [
+    "online",
+    "delivery"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": "1253",
+   "fine_print": "Participating locations only, so the code may not work at every store. The free pizza must cost the same or less. Some crusts and toppings cost extra.",
+   "source": {
+    "name": "DealsonMeals, Dec 22, 2026",
+    "url": "https://www.dealsonmeals.app/deals/national/dominos/bogo-large-pizza-code-1253"
+   },
+   "official": null,
+   "added": "2026-12-23"
+  },
+  {
+   "id": "papajohns-tuesday-second-2",
+   "chain": "Papa Johns",
+   "title": "Second large or XL pizza for $2 on Tuesdays",
+   "details": "Buy a large or XL pizza on Tuesday and get a second one for $2.",
+   "price": "$2",
+   "price_value": 2,
+   "start": "2026-10-06",
+   "end": "2026-12-31",
+   "ongoing": true,
+   "how": [
+    "app"
+   ],
+   "app_only": true,
+   "rewards": false,
+   "code": null,
+   "fine_print": "App orders only, with an account. Participating locations. Cannot be combined with other offers.",
+   "source": {
+    "name": "DealsonMeals, Dec 22, 2026",
+    "url": "https://www.dealsonmeals.app/deals/national/papa-johns/bogo-2-tuesday-large-xl"
+   },
+   "official": null,
+   "added": "2026-12-23"
+  },
+  {
+   "id": "subway-2-footlongs-1299",
+   "chain": "Subway",
+   "title": "Two Footlongs for $12.99",
+   "details": "Sub Club members get two Footlongs for $12.99 with a code.",
+   "price": "$12.99",
+   "price_value": 12.99,
+   "start": "2026-11-16",
+   "end": "2026-12-31",
+   "ongoing": false,
+   "how": [
+    "app",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": "FL1299",
+   "fine_print": "One use. Excludes Deli Faves and 5 Meat Italian. Participating restaurants; not in AK or HI. Cannot be combined with other offers.",
+   "source": {
+    "name": "DealsonMeals, Dec 22, 2026",
+    "url": "https://www.dealsonmeals.app/deals/al/subway/two-footlongs-12-99"
+   },
+   "official": null,
+   "added": "2026-12-23"
+  },
+  {
+   "id": "bk-free-fries-3",
+   "chain": "Burger King",
+   "title": "Free fries with a $3 purchase",
+   "details": "Royal Perks members get any size fries free once a week with a $3 purchase.",
+   "price": "Free with $3",
+   "price_value": 0,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "app"
+   ],
+   "app_only": true,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Add the offer in the app first. No end date given.",
+   "source": {
+    "name": "DealsonMeals, Dec 22, 2026",
+    "url": "https://www.dealsonmeals.app/restaurant/burger-king/national"
+   },
+   "official": null,
+   "added": "2026-12-23"
+  },
+  {
+   "id": "bk-5-duo-7-trio",
+   "chain": "Burger King",
+   "title": "$5 Duo or $7 Trio",
+   "details": "Pick two listed items for $5 or three for $7.",
+   "price": "From $5",
+   "price_value": 5,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Choices include the Whopper Jr., Original Chicken Sandwich, 8-piece Chicken Fries, medium fries, and a medium drink. May vary by location. No end date given.",
+   "source": {
+    "name": "DealsonMeals, Dec 22, 2026",
+    "url": "https://www.dealsonmeals.app/restaurant/burger-king/national"
+   },
+   "official": null,
+   "added": "2026-12-23"
+  },
+  {
+   "id": "bk-new-member-free-sandwich",
+   "chain": "Burger King",
+   "title": "Free sandwich for new Royal Perks members",
+   "details": "Pick a free Whopper Jr. or Original Chicken Sandwich with a $3 purchase.",
+   "price": "Free with $3",
+   "price_value": 0,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "app",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Good for 14 days after you join. Order ahead. Not for delivery, and not at breakfast in most places. No end date given.",
+   "source": {
+    "name": "DealsonMeals, Dec 22, 2026",
+    "url": "https://www.dealsonmeals.app/restaurant/burger-king/national"
+   },
+   "official": null,
+   "added": "2026-12-23"
+  },
+  {
+   "id": "mcd-under-3-menu",
+   "chain": "McDonald's",
+   "title": "Under $3 Menu",
+   "details": "Items under $3, such as a McChicken, McDouble, 4-piece McNuggets, small fries, or Sausage Biscuit.",
+   "price": "Under $3",
+   "price_value": null,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "in-store",
+    "drive-thru"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Breakfast and lunch items differ. Prices may vary by location. No end date given.",
+   "source": {
+    "name": "EatDrinkDeals, Dec 21, 2026",
+    "url": "https://www.eatdrinkdeals.com/mcdonalds-dollar-menu/"
+   },
+   "official": null,
+   "added": "2026-12-23"
+  },
+  {
+   "id": "mcd-4-breakfast-meal",
+   "chain": "McDonald's",
+   "title": "$4 Breakfast Meal Deal",
+   "details": "A Sausage McMuffin or Sausage Biscuit with hash browns and a small coffee.",
+   "price": "$4",
+   "price_value": 4,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "in-store",
+    "drive-thru"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Breakfast hours only. Prices may vary by location. No end date given.",
+   "source": {
+    "name": "EatDrinkDeals, Dec 21, 2026",
+    "url": "https://www.eatdrinkdeals.com/mcdonalds-dollar-menu/"
+   },
+   "official": null,
+   "added": "2026-12-23"
+  },
+  {
+   "id": "hardees-original-bag-599",
+   "chain": "Hardee's",
+   "title": "Original Bag for $5.99",
+   "details": "A sandwich, a chicken tender wrap, fries, and a drink.",
+   "price": "From $5.99",
+   "price_value": 5.99,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "The source also lists $6.99 and $7.99 versions, so check your store. No end date given.",
+   "source": {
+    "name": "EatDrinkDeals, Dec 14, 2026",
+    "url": "https://eatdrinkdeals.com/hardees-specials-deals"
+   },
+   "official": null,
+   "added": "2026-12-23"
+  },
+  {
+   "id": "hardees-2-tender-wraps-5",
+   "chain": "Hardee's",
+   "title": "Two Tender Wraps for $5",
+   "details": "Get two chicken tender wraps for $5.",
+   "price": "$5",
+   "price_value": 5,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Participating locations only. No end date given.",
+   "source": {
+    "name": "EatDrinkDeals, Dec 14, 2026",
+    "url": "https://eatdrinkdeals.com/hardees-specials-deals"
+   },
+   "official": null,
+   "added": "2026-12-23"
+  },
+  {
+   "id": "hardees-2-for-5-breakfast",
+   "chain": "Hardee's",
+   "title": "Two breakfast items for $5",
+   "details": "Mix and match a Sausage & Egg Biscuit, Cinnamon Raisin Biscuit, or Biscuit and Gravy.",
+   "price": "$5",
+   "price_value": 5,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Can vary by store. No end date given.",
+   "source": {
+    "name": "EatDrinkDeals, Dec 14, 2026",
+    "url": "https://eatdrinkdeals.com/hardees-specials-deals"
+   },
+   "official": null,
+   "added": "2026-12-23"
+  },
+  {
+   "id": "hardees-5-off-10-december",
+   "chain": "Hardee's",
+   "title": "$5 off $10 in December",
+   "details": "My Rewards members get $5 off a $10 order with the Goodness Pass, renewed weekly.",
+   "price": "$5 off",
+   "price_value": null,
+   "start": "2026-12-01",
+   "end": "2026-12-31",
+   "ongoing": false,
+   "how": [
+    "app",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "App or online orders only. Not for delivery.",
+   "source": {
+    "name": "EatDrinkDeals, Dec 14, 2026",
+    "url": "https://eatdrinkdeals.com/hardees-specials-deals"
+   },
+   "official": null,
+   "added": "2026-12-23"
+  },
+  {
+   "id": "hardees-steak-menu-2-3",
+   "chain": "Hardee's",
+   "title": "Steak breakfast item for $2 or $3",
+   "details": "My Rewards members get one Steak Menu item, such as a Steak Biscuit or Steak Burrito, for $2 or $3.",
+   "price": "From $2",
+   "price_value": 2,
+   "start": null,
+   "end": "2026-12-31",
+   "ongoing": false,
+   "how": [
+    "app",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "App or online orders only. Good for seven days after you select it. Not for delivery or combos.",
+   "source": {
+    "name": "EatDrinkDeals, Dec 14, 2026",
+    "url": "https://eatdrinkdeals.com/hardees-specials-deals"
+   },
+   "official": null,
+   "added": "2026-12-23"
+  },
+  {
+   "id": "jerseymikes-2-off-regular",
+   "chain": "Jersey Mike's",
+   "title": "$2 off any regular sub",
+   "details": "Take $2 off a regular sub in the app with a promo code.",
+   "price": "$2 off",
+   "price_value": null,
+   "start": null,
+   "end": "2027-09-16",
+   "ongoing": false,
+   "how": [
+    "app"
+   ],
+   "app_only": true,
+   "rewards": true,
+   "code": "2OFFREG4U",
+   "fine_print": "You must be signed in to your account in the app.",
+   "source": {
+    "name": "DealsFinders, Dec 22, 2026",
+    "url": "https://dealsfinders.com/fastfood-coupons/"
+   },
+   "official": null,
+   "added": "2026-12-23"
+  },
+  {
+   "id": "hueymagoos-family-four-pack",
+   "chain": "Huey Magoo's",
+   "title": "Family Four Pack for $29.99",
+   "details": "Eight tenders, 20 Tender Bites, four dips, two large fries, and Texas toast.",
+   "price": "$29.99",
+   "price_value": 29.99,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "in-store",
+    "delivery"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Limited time. Large drinks can be added for $2.50 each. No end date given.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 23, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+   },
+   "official": null,
+   "added": "2026-12-23"
+  },
+  {
+   "id": "cornerbakery-free-dessert-sample",
+   "chain": "Corner Bakery Cafe",
+   "title": "Free dessert sample each day",
+   "details": "Stop in for a free surprise dessert sample at lunch or dinner.",
+   "price": "Free",
+   "price_value": 0,
+   "start": null,
+   "end": null,
+   "ongoing": true,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "11 AM to 1 PM and 5 to 7 PM local time. Company-owned cafes only. No end date given.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 23, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+   },
+   "official": null,
+   "added": "2026-12-23"
+  },
+  {
+   "id": "tacobell-9-discovery-luxe-box",
+   "chain": "Taco Bell",
+   "title": "$9 Discovery Luxe Box",
+   "details": "A Birria Dipping Quesadilla, Beef Chalupa Supreme, chips and cheese sauce, and a medium drink.",
+   "price": "$9",
+   "price_value": 9,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Prices vary by store. No end date given.",
+   "source": {
+    "name": "EatDrinkDeals, Dec 18, 2026",
+    "url": "https://www.eatdrinkdeals.com/taco-bell-coupons-freebies/"
+   },
+   "official": null,
+   "added": "2026-12-23"
+  },
+  {
+   "id": "tacobell-recap-free-nacho-fries",
+   "chain": "Taco Bell",
+   "title": "Free Nacho Fries after a Recap order",
+   "details": "Finish the 2026 Recap challenge with one order and get free regular Nacho Fries on a later order.",
+   "price": "Free",
+   "price_value": 0,
+   "start": null,
+   "end": "2026-12-31",
+   "ongoing": false,
+   "how": [
+    "app"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Finish by 7:59 PM Pacific on Dec 31. DealsFinders says the free fries need a later order of $10 or more.",
+   "source": {
+    "name": "Fat Kid Deals, Dec 21, 2026",
+    "url": "https://www.fatkiddeals.com/blog/cheap-places-to-eat-between-christmas-and-new-years-dec-22-31"
+   },
+   "official": null,
+   "added": "2026-12-23"
+  },
+  {
+   "id": "chipotle-new-member-guac",
+   "chain": "Chipotle",
+   "title": "Free guacamole for new rewards members",
+   "details": "Join Chipotle Rewards and get free guacamole after your first order.",
+   "price": "Free",
+   "price_value": 0,
+   "start": null,
+   "end": "2027-02-28",
+   "ongoing": false,
+   "how": [
+    "app",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "New members only.",
+   "source": {
+    "name": "DealsFinders, Dec 22, 2026",
+    "url": "https://dealsfinders.com/fastfood-coupons/"
    },
    "official": null,
    "added": "2026-12-23"
