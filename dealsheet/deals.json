@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T19:55:57Z",
+ "updated": "2026-12-24T11:55:14Z",
  "chains": [
   {
    "name": "7 Brew",
@@ -2206,6 +2206,36 @@
    "types": [
     "Salads & Smoothies"
    ]
+  },
+  {
+   "name": "Saladworks",
+   "osm": [
+    "Saladworks"
+   ],
+   "web": "https://www.saladworks.com/",
+   "types": [
+    "Salads & Smoothies"
+   ]
+  },
+  {
+   "name": "Sheetz",
+   "osm": [
+    "Sheetz"
+   ],
+   "web": "https://www.sheetz.com/",
+   "types": [
+    "Convenience"
+   ]
+  },
+  {
+   "name": "Wawa",
+   "osm": [
+    "Wawa"
+   ],
+   "web": "https://www.wawa.com/",
+   "types": [
+    "Convenience"
+   ]
   }
  ],
  "deals": [
@@ -2556,7 +2586,7 @@
   {
    "price_value": 0,
    "start": null,
-   "end": "2026-12-31",
+   "end": "2027-03-31",
    "ongoing": false,
    "how": [
     "app"
@@ -2571,16 +2601,16 @@
    "title": "Free medium fries with $1 purchase",
    "details": "Get a free medium fries when you spend $1 or more in the app.",
    "price": "Free",
-   "fine_print": "Once a week through Dec 31. Must opt in to Rewards. Not valid on McDelivery. Participating restaurants.",
+   "fine_print": "Once a week through Mar 31, 2027. Must opt in to Rewards. Not valid on McDelivery. Participating restaurants.",
    "source": {
-    "name": "McDonald's, Nov 28, 2026",
+    "name": "McDonald's, read Dec 24, 2026",
     "url": "https://www.mcdonalds.com/us/en-us/holiday-deals.html"
    }
   },
   {
    "price_value": 2,
    "start": null,
-   "end": "2026-12-31",
+   "end": "2027-03-31",
    "ongoing": false,
    "how": [
     "app"
@@ -2595,9 +2625,9 @@
    "title": "$2 breakfast sandwich",
    "details": "Pick a breakfast sandwich such as an Egg McMuffin or McGriddles for $2 in the app.",
    "price": "$2",
-   "fine_print": "Once a week through Dec 31. Must opt in to Rewards. Not valid on McDelivery. Participating restaurants.",
+   "fine_print": "Once a week through Mar 31, 2027. Must opt in to Rewards. Not valid on McDelivery. Participating restaurants.",
    "source": {
-    "name": "McDonald's, Nov 28, 2026",
+    "name": "McDonald's, read Dec 24, 2026",
     "url": "https://www.mcdonalds.com/us/en-us/holiday-deals.html"
    }
   },
@@ -3025,8 +3055,8 @@
   {
    "id": "mcd-free-snack-wrap-new-app",
    "chain": "McDonald's",
-   "title": "Free Snack Wrap for new app users",
-   "details": "A free Ranch or Spicy Snack Wrap with a first app order of $1 or more.",
+   "title": "Free large fries for new app users",
+   "details": "Free large fries with a first app order of $1 or more.",
    "price": "Free",
    "price_value": 0,
    "start": null,
@@ -3040,7 +3070,7 @@
    "code": null,
    "fine_print": "New app users only, one time. Must opt in to Rewards; can take up to 48 hours to show up. McDonald's says it runs through the last day of the month but names no month, so no end date is listed.",
    "source": {
-    "name": "McDonald's, Dec 1, 2026",
+    "name": "McDonald's, read Dec 24, 2026",
     "url": "https://www.mcdonalds.com/us/en-us/holiday-deals.html"
    },
    "official": "https://www.mcdonalds.com/us/en-us/holiday-deals.html",
@@ -4648,32 +4678,6 @@
    "added": "2026-12-05"
   },
   {
-   "id": "qdoba-full-moon-queso",
-   "chain": "Qdoba",
-   "title": "Free queso and chips on Dec 23",
-   "details": "Rewards members get a free medium queso and chips with an entree on the full moon.",
-   "price": "Free",
-   "price_value": 0,
-   "start": "2026-12-23",
-   "end": "2026-12-23",
-   "ongoing": false,
-   "how": [
-    "app",
-    "online",
-    "in-store"
-   ],
-   "app_only": false,
-   "rewards": true,
-   "code": null,
-   "fine_print": "December 23 only, with an entree purchase.",
-   "source": {
-    "name": "The Krazy Coupon Lady, Dec 4, 2026",
-    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
-   },
-   "official": null,
-   "added": "2026-12-05"
-  },
-  {
    "id": "schlotzskys-monday-double-points",
    "chain": "Schlotzsky's",
    "title": "Double points on Mondays",
@@ -5315,30 +5319,6 @@
    "rewards": false,
    "code": null,
    "fine_print": "Each deal is revealed on its day; the source does not list them ahead of time.",
-   "source": {
-    "name": "The Krazy Coupon Lady, Dec 6, 2026",
-    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
-   },
-   "official": null,
-   "added": "2026-12-06"
-  },
-  {
-   "id": "mobettahs-12-days",
-   "chain": "Mo' Bettahs",
-   "title": "12 Days of Christmas giveaways",
-   "details": "Daily giveaways for rewards members from Dec 12 to Dec 23.",
-   "price": "Varies",
-   "price_value": null,
-   "start": "2026-12-12",
-   "end": "2026-12-23",
-   "ongoing": false,
-   "how": [
-    "app"
-   ],
-   "app_only": false,
-   "rewards": true,
-   "code": null,
-   "fine_print": "Makana Rewards members. The source does not list the daily offers.",
    "source": {
     "name": "The Krazy Coupon Lady, Dec 6, 2026",
     "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
@@ -6410,30 +6390,6 @@
    }
   },
   {
-   "price_value": null,
-   "start": "2026-12-23",
-   "end": "2026-12-23",
-   "ongoing": false,
-   "how": [
-    "app"
-   ],
-   "app_only": true,
-   "rewards": true,
-   "code": null,
-   "official": null,
-   "added": "2026-12-07",
-   "id": "whitecastle-20-off-mobile-dec23",
-   "chain": "White Castle",
-   "title": "20% off a mobile order (Dec. 23)",
-   "details": "Take 20% off a mobile order, one day only.",
-   "price": "20% off",
-   "fine_print": "Craver Nation Rewards members, mobile orders only.",
-   "source": {
-    "name": "QSR Magazine, Nov 2026",
-    "url": "https://www.qsrmagazine.com/food/burgers/white-castle-announces-holiday-deals-for-november-and-december/"
-   }
-  },
-  {
    "price_value": 4,
    "start": null,
    "end": "2027-01-03",
@@ -6881,31 +6837,6 @@
     "app"
    ],
    "fine_print": "Order online or in the app. Limited time; the source gives no end date."
-  },
-  {
-   "start": "2026-12-12",
-   "end": "2026-12-23",
-   "ongoing": false,
-   "app_only": false,
-   "rewards": true,
-   "code": null,
-   "official": "https://www.sarkujapan.com/",
-   "source": {
-    "name": "The Krazy Coupon Lady, Dec 10, 2026",
-    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
-   },
-   "added": "2026-12-10",
-   "id": "sarku-12-days-giving",
-   "chain": "Sarku Japan",
-   "title": "12 Days of Giving",
-   "details": "A different rewards deal each day, such as $4 off $20 on Dec 13 or two Chicken Teriyaki entrees for $16 on Dec 22.",
-   "price": "Varies",
-   "price_value": null,
-   "how": [
-    "in-store",
-    "app"
-   ],
-   "fine_print": "Sarku Rewards members. Dec 12 double points; Dec 13 $4 off $20; Dec 15 free drink with $5; Dec 16 150 bonus points; Dec 18 $3 off $15; Dec 19 second teriyaki entree $5.99; Dec 20 20% off $10 (max $4); Dec 21 free side with $5; Dec 22 two teriyaki entrees $16. Dec 14, 17, and 23 are prize drawings."
   },
   {
    "start": null,
@@ -7634,58 +7565,6 @@
    "added": "2026-12-13"
   },
   {
-   "id": "carlsjr-12-days-of-crave",
-   "chain": "Carl's Jr.",
-   "title": "12 Days of Crave daily rewards deals",
-   "details": "My Rewards members get a different offer each day, such as triple stars, a $1 drink, or 20% off.",
-   "price": "Varies",
-   "price_value": null,
-   "start": null,
-   "end": "2026-12-23",
-   "ongoing": false,
-   "how": [
-    "app",
-    "online",
-    "in-store"
-   ],
-   "app_only": false,
-   "rewards": true,
-   "code": null,
-   "fine_print": "One use per offer per member. Scan the app QR code in store, or order online or in the app. Coming up: free large fries and drink with an entree (Dec 16), $2 shake (Dec 17), 30% off (Dec 18), $5 off $15 (Dec 19), 50% off (Dec 23).",
-   "source": {
-    "name": "The Krazy Coupon Lady, Dec 15, 2026",
-    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
-   },
-   "official": null,
-   "added": "2026-12-13"
-  },
-  {
-   "id": "jasonsdeli-holiday-daily-deals",
-   "chain": "Jason's Deli",
-   "title": "Daily Deli Dollars holiday deals",
-   "details": "Deli Dollars members get a new offer each day, such as $5 off $30, a free cup of soup with an entree, or a free kids meal.",
-   "price": "Varies",
-   "price_value": null,
-   "start": "2026-12-13",
-   "end": "2026-12-23",
-   "ongoing": false,
-   "how": [
-    "in-store",
-    "online",
-    "app"
-   ],
-   "app_only": false,
-   "rewards": true,
-   "code": null,
-   "fine_print": "Redeem through your Deli Dollars account. Extra bonus points for checking in on several days. Dec. 18 is half off a second entree; Dec. 19 is a free kids meal with an adult entree.",
-   "source": {
-    "name": "The Krazy Coupon Lady, Dec 13, 2026",
-    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
-   },
-   "official": null,
-   "added": "2026-12-13"
-  },
-  {
    "id": "royalfarms-12-days-of-rofo",
    "chain": "Royal Farms",
    "title": "12 Days of ROFO daily deals",
@@ -8181,31 +8060,6 @@
    },
    "official": null,
    "added": "2026-12-15"
-  },
-  {
-   "id": "stoners-rewards-daily-dec15",
-   "chain": "Stoner's Pizza Joint",
-   "title": "Daily rewards deals through Dec 23",
-   "details": "Rewards members get a different one-day offer each day, such as 50% off 5-piece wings with $20 on Dec 16 and $5 off $25 on Dec 17.",
-   "price": "Varies",
-   "price_value": null,
-   "start": "2026-12-15",
-   "end": "2026-12-23",
-   "ongoing": false,
-   "how": [
-    "app",
-    "online"
-   ],
-   "app_only": false,
-   "rewards": true,
-   "code": null,
-   "fine_print": "One use per offer per rewards account. Dec 15 was $4 off a large or Really Big pizza. The source lists only the first three days.",
-   "source": {
-    "name": "The Krazy Coupon Lady, Dec 15, 2026",
-    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
-   },
-   "official": null,
-   "added": "2026-12-16"
   },
   {
    "id": "popeyes-799-cajun-dip",
@@ -9522,32 +9376,6 @@
    "added": "2026-12-21"
   },
   {
-   "id": "caribou-beans-bogo-half",
-   "chain": "Caribou Coffee",
-   "title": "Second bag of beans half off",
-   "details": "Caribou Perks members who buy one bag of coffee beans get a second bag for 50% off.",
-   "price": "BOGO 50% off",
-   "price_value": null,
-   "start": "2026-12-20",
-   "end": "2026-12-23",
-   "ongoing": false,
-   "how": [
-    "in-store",
-    "app",
-    "online"
-   ],
-   "app_only": false,
-   "rewards": true,
-   "code": "BOGO50BEANS",
-   "fine_print": "Once per day. Use the code at online checkout. Not on third-party delivery orders.",
-   "source": {
-    "name": "EatDrinkDeals, Dec 20, 2026",
-    "url": "https://www.eatdrinkdeals.com/caribou-special/"
-   },
-   "official": null,
-   "added": "2026-12-21"
-  },
-  {
    "id": "caribou-new-member-drink",
    "chain": "Caribou Coffee",
    "title": "Free drink for new Perks members",
@@ -9749,31 +9577,6 @@
    "source": {
     "name": "Brand Eating, Dec 16, 2026",
     "url": "https://www.brandeating.com/2026/12/white-castle-sloppy-joe-sliders-and-mac-and-cheese-nibblers-2026.html"
-   },
-   "official": null,
-   "added": "2026-12-21"
-  },
-  {
-   "id": "krispykreme-free-rudolph-doughnut",
-   "chain": "Krispy Kreme",
-   "title": "Free Rudolph Collection doughnut",
-   "details": "Rewards members get one free Rudolph Collection doughnut with any purchase.",
-   "price": "Free with purchase",
-   "price_value": 0,
-   "start": "2026-12-01",
-   "end": "2026-12-23",
-   "ongoing": false,
-   "how": [
-    "in-store",
-    "online"
-   ],
-   "app_only": false,
-   "rewards": true,
-   "code": null,
-   "fine_print": "One per customer while supplies last. Scan the app in the shop or add the reward online. Not valid for delivery or in grocery stores.",
-   "source": {
-    "name": "Ready Set Gwinnett, Dec 3, 2026",
-    "url": "https://www.readysetgwinnett.com/krispy-kreme-rewards-members-can-score-a-free-rudolph-christmas-doughnut-with-purchase-thru-12-23/"
    },
    "official": null,
    "added": "2026-12-21"
@@ -10433,31 +10236,6 @@
    "rewards": true,
    "code": null,
    "fine_print": "Rewards members only.",
-   "source": {
-    "name": "The Krazy Coupon Lady, Dec 22, 2026",
-    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
-   },
-   "official": null,
-   "added": "2026-12-22"
-  },
-  {
-   "id": "potbelly-perks-bogo-dec23",
-   "chain": "Potbelly",
-   "title": "BOGO sandwich for Perks members",
-   "details": "Buy a Big or Original sandwich and get an Original free.",
-   "price": "BOGO",
-   "price_value": null,
-   "start": null,
-   "end": "2026-12-23",
-   "ongoing": false,
-   "how": [
-    "in-store",
-    "online"
-   ],
-   "app_only": false,
-   "rewards": true,
-   "code": null,
-   "fine_print": "One per customer, in shop or online.",
    "source": {
     "name": "The Krazy Coupon Lady, Dec 22, 2026",
     "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
@@ -11952,30 +11730,6 @@
    "added": "2026-12-22"
   },
   {
-   "id": "whataburger-whatacheer-2026",
-   "chain": "Whataburger",
-   "title": "WhataCheer daily app offers",
-   "details": "A new offer shows up in the Whataburger app each day through Dec 23.",
-   "price": "Varies",
-   "price_value": null,
-   "start": null,
-   "end": "2026-12-23",
-   "ongoing": false,
-   "how": [
-    "app"
-   ],
-   "app_only": true,
-   "rewards": false,
-   "code": null,
-   "fine_print": "Open the app to see the day's offer. The source does not list the offers.",
-   "source": {
-    "name": "The Freebie Guy, Dec 22, 2026",
-    "url": "https://thefreebieguy.com/cheap-tuesday-food-deals/"
-   },
-   "official": null,
-   "added": "2026-12-22"
-  },
-  {
    "id": "hardees-tuesday-bogo-tenders",
    "chain": "Hardee's",
    "title": "BOGO 3-piece tenders on Tuesdays",
@@ -12365,30 +12119,6 @@
    "rewards": false,
    "code": null,
    "fine_print": "In-store orders only. No end date given.",
-   "source": {
-    "name": "EatDrinkDeals, Dec 17, 2026",
-    "url": "https://www.eatdrinkdeals.com/rush-bowls-specials-promo-codes/"
-   },
-   "official": null,
-   "added": "2026-12-22"
-  },
-  {
-   "id": "rushbowls-12-days-of-rush",
-   "chain": "Rush Bowls",
-   "title": "12 Days of Rush daily gifts",
-   "details": "Rewards members get a different gift in the app each day.",
-   "price": "Varies",
-   "price_value": null,
-   "start": "2026-12-12",
-   "end": "2026-12-23",
-   "ongoing": false,
-   "how": [
-    "app"
-   ],
-   "app_only": true,
-   "rewards": true,
-   "code": null,
-   "fine_print": "The source does not list the daily gifts.",
    "source": {
     "name": "EatDrinkDeals, Dec 17, 2026",
     "url": "https://www.eatdrinkdeals.com/rush-bowls-specials-promo-codes/"
@@ -12937,31 +12667,6 @@
    "rewards": true,
    "code": null,
    "fine_print": "One day only, for National Bacon Day. Needs an app or online purchase.",
-   "source": {
-    "name": "The Krazy Coupon Lady, Dec 23, 2026",
-    "url": "https://thekrazycouponlady.com/tips/money/wednesday-food-deals"
-   },
-   "official": null,
-   "added": "2026-12-23"
-  },
-  {
-   "id": "wingsnob-50-fan-pack-dec23",
-   "chain": "Wing Snob",
-   "title": "50-piece Fan Pack for $50",
-   "details": "A 50-piece wing pack for $50, one day only.",
-   "price": "$50",
-   "price_value": 50,
-   "start": "2026-12-23",
-   "end": "2026-12-23",
-   "ongoing": false,
-   "how": [
-    "app",
-    "online"
-   ],
-   "app_only": false,
-   "rewards": false,
-   "code": null,
-   "fine_print": "Dec 23 only. One order per person.",
    "source": {
     "name": "The Krazy Coupon Lady, Dec 23, 2026",
     "url": "https://thekrazycouponlady.com/tips/money/wednesday-food-deals"
@@ -13815,30 +13520,6 @@
    "added": "2026-12-23"
   },
   {
-   "id": "culvers-bogo-concrete-mixers",
-   "chain": "Culver's",
-   "title": "BOGO medium Concrete Mixer",
-   "details": "Buy a medium Concrete Mixer and get a second one free.",
-   "price": "BOGO",
-   "price_value": null,
-   "start": "2026-12-21",
-   "end": "2026-12-23",
-   "ongoing": false,
-   "how": [
-    "app"
-   ],
-   "app_only": true,
-   "rewards": true,
-   "code": null,
-   "fine_print": "Delicious Rewards members, ordered in the app. Participating locations, while supplies last.",
-   "source": {
-    "name": "DealsonMeals, Dec 22, 2026",
-    "url": "https://www.dealsonmeals.app/deals/national/culvers/bogo-concrete-mixers-rewards"
-   },
-   "official": null,
-   "added": "2026-12-23"
-  },
-  {
    "id": "dominos-bogo-large-1253",
    "chain": "Domino's",
    "title": "BOGO large pizza with code 1253",
@@ -14609,32 +14290,6 @@
    "added": "2026-12-23"
   },
   {
-   "id": "waba-free-dumplings-dec23",
-   "chain": "WaBa Grill",
-   "title": "Free 10-piece dumplings with a Family Meal",
-   "details": "Rewards members get 10 original or chili crisp dumplings free with a Family Meal.",
-   "price": "Free with meal",
-   "price_value": 0,
-   "start": "2026-12-21",
-   "end": "2026-12-23",
-   "ongoing": false,
-   "how": [
-    "app",
-    "online",
-    "in-store"
-   ],
-   "app_only": false,
-   "rewards": true,
-   "code": null,
-   "fine_print": "Family Meals start at $32.99. One use. Not for third-party delivery. Through Dec 23.",
-   "source": {
-    "name": "DealsonMeals, Dec 23, 2026",
-    "url": "https://www.dealsonmeals.app/deals/national/waba-grill/free-10pc-dumplings-family-meal"
-   },
-   "official": null,
-   "added": "2026-12-23"
-  },
-  {
    "id": "tacobell-build-luxe-cravings-box",
    "chain": "Taco Bell",
    "title": "Build Your Own Luxe Cravings Box for $6.29",
@@ -14858,6 +14513,561 @@
    },
    "official": null,
    "added": "2026-12-23"
+  },
+  {
+   "id": "wendys-biggie-deals-4-6-8",
+   "chain": "Wendy's",
+   "title": "Biggie Deals for $4, $6, and $8",
+   "details": "Two items for $4, a four-item Biggie Bag for $6, or two sandwiches with fries and a drink for $8.",
+   "price": "From $4",
+   "price_value": 4,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "in-store",
+    "drive-thru",
+    "app",
+    "delivery"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "From lunch on. Prices and choices vary by location, and delivery fees may apply. No end date given.",
+   "source": {
+    "name": "Wendy's, read Dec 23, 2026",
+    "url": "https://www.wendys.com/mealdeals"
+   },
+   "official": "https://www.wendys.com/mealdeals",
+   "added": "2026-12-24"
+  },
+  {
+   "id": "bk-free-cheeseburger-5-dec31",
+   "chain": "Burger King",
+   "title": "Free cheeseburger with a $5 order",
+   "details": "Spend $5 or more before tax online or in the app and get a free cheeseburger.",
+   "price": "Free with $5",
+   "price_value": 0,
+   "start": "2026-12-20",
+   "end": "2026-12-31",
+   "ongoing": false,
+   "how": [
+    "app",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Royal Perks sign-up needed. May vary by location.",
+   "source": {
+    "name": "DealsonMeals, Dec 24, 2026",
+    "url": "https://www.dealsonmeals.app/deals/national/burger-king/free-cheeseburger-5-min-purchase"
+   },
+   "official": null,
+   "added": "2026-12-24"
+  },
+  {
+   "id": "shakeshack-free-truffle-sauce",
+   "chain": "Shake Shack",
+   "title": "Free black truffle sauce with any order",
+   "details": "Add the sauce and at least one other item, then enter the code.",
+   "price": "Free",
+   "price_value": 0,
+   "start": "2026-12-22",
+   "end": "2026-12-31",
+   "ongoing": false,
+   "how": [
+    "in-store",
+    "app",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": "TRUFFLE",
+   "fine_print": "Kiosk, app, or website orders at participating U.S. locations, while supplies last. The source says sign-up is needed.",
+   "source": {
+    "name": "DealsonMeals, Dec 24, 2026",
+    "url": "https://www.dealsonmeals.app/deals/national/shake-shack/free-black-truffle-sauce"
+   },
+   "official": null,
+   "added": "2026-12-24"
+  },
+  {
+   "id": "saladworks-warm-wishes-soup",
+   "chain": "Saladworks",
+   "title": "Free small soup in January",
+   "details": "Add a soup to an entree by Dec 31 and get a card for a free small soup in January.",
+   "price": "Free soup",
+   "price_value": null,
+   "start": "2026-12-22",
+   "end": "2026-12-31",
+   "ongoing": false,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Use the card Jan 1 to 31, 2027, in the store only. One per person per order. Participating locations.",
+   "source": {
+    "name": "DealsonMeals, Dec 24, 2026",
+    "url": "https://www.dealsonmeals.app/deals/national/saladworks/free-small-soup-warm-wishes-card"
+   },
+   "official": null,
+   "added": "2026-12-24"
+  },
+  {
+   "id": "jasonsdeli-free-soup-side-5",
+   "chain": "Jason's Deli",
+   "title": "Free cup of soup or side with $5",
+   "details": "Spend $5 or more and get a free cup of soup or a homemade side.",
+   "price": "Free with $5",
+   "price_value": 0,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "in-store",
+    "app",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "One use. Dine-in, to-go, or curbside; in the store, give your phone number at the register. Varies by location. The source gives no end date.",
+   "source": {
+    "name": "DealsonMeals, Dec 24, 2026",
+    "url": "https://www.dealsonmeals.app/deals/national/jasons-deli/free-soup-or-side-with-5-purchase"
+   },
+   "official": null,
+   "added": "2026-12-24"
+  },
+  {
+   "id": "caseys-free-frozen-drink-friday",
+   "chain": "Casey's",
+   "title": "Free medium frozen drink on Fridays",
+   "details": "Casey's Rewards members can redeem a free medium frozen drink in the app on Fridays.",
+   "price": "Free",
+   "price_value": 0,
+   "start": null,
+   "end": null,
+   "ongoing": true,
+   "how": [
+    "app"
+   ],
+   "app_only": true,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Fridays only, for a limited time. The source gives no end date and does not say if a purchase is needed.",
+   "source": {
+    "name": "DealsonMeals, Dec 24, 2026",
+    "url": "https://www.dealsonmeals.app/deals/national/caseys/free-frozen-drink-friday"
+   },
+   "official": null,
+   "added": "2026-12-24"
+  },
+  {
+   "id": "deltaco-wednesday-hookup",
+   "chain": "Del Taco",
+   "title": "Wednesday rewards offer",
+   "details": "On Wednesdays, members get a rotating offer, such as a free quesadilla, free fries with $5, or BOGO bean and cheese burritos.",
+   "price": "Varies",
+   "price_value": null,
+   "start": null,
+   "end": null,
+   "ongoing": true,
+   "how": [
+    "app",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Del Yeah! Rewards members. Save the offer first; one per day. Not on third-party delivery. The source gives no end date.",
+   "source": {
+    "name": "DealsonMeals, Dec 24, 2026",
+    "url": "https://www.dealsonmeals.app/deals/national/del-taco/wednesday-hookup"
+   },
+   "official": null,
+   "added": "2026-12-24"
+  },
+  {
+   "id": "bahamabucks-free-sno-new-member",
+   "chain": "Bahama Buck's",
+   "title": "Free small Signature Sno for new members",
+   "details": "Join Surf Club Rewards and get a free small Signature Sno after your first qualifying purchase.",
+   "price": "Free",
+   "price_value": 0,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "app"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "The source does not say what counts as a qualifying purchase and gives no end date.",
+   "source": {
+    "name": "DealsonMeals, Dec 24, 2026",
+    "url": "https://www.dealsonmeals.app/deals/national/bahama-bucks/free-small-signature-sno-app-checkin"
+   },
+   "official": null,
+   "added": "2026-12-24"
+  },
+  {
+   "id": "tijuanaflats-text-free-entree",
+   "chain": "Tijuana Flats",
+   "title": "Free adult entree for text sign-up",
+   "details": "Join The Hot Line text list and get a code for one free adult entree, up to $13.49.",
+   "price": "Free",
+   "price_value": 0,
+   "start": "2026-12-03",
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Code comes by text and expires in two weeks. Steak and shrimp cost extra. Not on third-party delivery or with the daily specials. The source gives no end date.",
+   "source": {
+    "name": "DealsonMeals, Dec 24, 2026",
+    "url": "https://www.dealsonmeals.app/deals/national/tijuana-flats/free-adult-entree-hot-line-optin"
+   },
+   "official": null,
+   "added": "2026-12-24"
+  },
+  {
+   "id": "mcd-eagles-sack-big-mac",
+   "chain": "McDonald's",
+   "title": "Free Big Mac after an Eagles sack",
+   "details": "When the Eagles record a sack, get a free Big Mac in the app with a $2 purchase.",
+   "price": "Free with $2",
+   "price_value": 0,
+   "start": "2026-09-11",
+   "end": "2027-01-04",
+   "ongoing": false,
+   "how": [
+    "app"
+   ],
+   "app_only": true,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Philadelphia-area restaurants only. The app sets the redemption window each week.",
+   "source": {
+    "name": "DealsonMeals, Dec 24, 2026",
+    "url": "https://www.dealsonmeals.app/deals/pa/mcdonalds/free-big-mac-eagles-sack"
+   },
+   "official": null,
+   "added": "2026-12-24",
+   "areas": [
+    "PA"
+   ]
+  },
+  {
+   "id": "dunkin-eagles-monday-coffee",
+   "chain": "Dunkin'",
+   "title": "Free medium coffee on Eagles Mondays",
+   "details": "Rewards members get a free medium hot or iced coffee with any purchase on Mondays in the Eagles regular season.",
+   "price": "Free with purchase",
+   "price_value": 0,
+   "start": "2026-09-10",
+   "end": "2027-01-04",
+   "ongoing": true,
+   "how": [
+    "in-store",
+    "app"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Philadelphia-area locations only. Check the Dunkin' app, since details can change.",
+   "source": {
+    "name": "DealsonMeals, Dec 24, 2026",
+    "url": "https://www.dealsonmeals.app/deals/pa/dunkin/free-coffee-eagles-mondays"
+   },
+   "official": null,
+   "added": "2026-12-24",
+   "areas": [
+    "PA"
+   ]
+  },
+  {
+   "id": "krispykreme-panthers-td-doughnut",
+   "chain": "Krispy Kreme",
+   "title": "Free doughnut after a Panthers touchdown",
+   "details": "Get a free Original Glazed doughnut when the Carolina Panthers score a touchdown.",
+   "price": "Free",
+   "price_value": 0,
+   "start": "2026-09-10",
+   "end": "2027-01-04",
+   "ongoing": false,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Charlotte-area shops only. Details can change, so check with your shop first.",
+   "source": {
+    "name": "DealsonMeals, Dec 24, 2026",
+    "url": "https://www.dealsonmeals.app/deals/nc/krispy-kreme/free-donut-panthers-td"
+   },
+   "official": null,
+   "added": "2026-12-24",
+   "areas": [
+    "NC"
+   ]
+  },
+  {
+   "id": "whataburger-jaguars-win",
+   "chain": "Whataburger",
+   "title": "Free Whataburger after a Jaguars win",
+   "details": "Each time the Jaguars win, a free Whataburger unlocks in the app.",
+   "price": "Free",
+   "price_value": 0,
+   "start": "2026-09-11",
+   "end": "2027-01-04",
+   "ongoing": false,
+   "how": [
+    "app"
+   ],
+   "app_only": true,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Jacksonville-area restaurants only. Participating locations may vary.",
+   "source": {
+    "name": "DealsonMeals, Dec 24, 2026",
+    "url": "https://www.dealsonmeals.app/deals/fl/whataburger/free-whataburger-jaguars-win"
+   },
+   "official": null,
+   "added": "2026-12-24",
+   "areas": [
+    "FL"
+   ]
+  },
+  {
+   "id": "habit-free-kids-meal-dec25",
+   "chain": "Habit Burger & Grill",
+   "title": "Free kids meal with a $10 purchase",
+   "details": "MyHabit Rewards members get a free kids meal when they spend $10.",
+   "price": "Free with $10",
+   "price_value": 0,
+   "start": null,
+   "end": "2026-12-25",
+   "ongoing": false,
+   "how": [
+    "app",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Look under My Offers in the app or on the website.",
+   "source": {
+    "name": "EatDrinkDeals, Dec 24, 2026",
+    "url": "https://www.eatdrinkdeals.com/thursday-restaurant-deals-and-specials/"
+   },
+   "official": null,
+   "added": "2026-12-24"
+  },
+  {
+   "id": "dickeys-weekend-party-pack",
+   "chain": "Dickey's Barbecue Pit",
+   "title": "Weekend Party Pack for $19.41",
+   "details": "One pound of pulled pork, a large side of barbecue beans, and Texas toast on Saturdays and Sundays.",
+   "price": "$19.41",
+   "price_value": 19.41,
+   "start": null,
+   "end": null,
+   "ongoing": true,
+   "how": [
+    "in-store",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Saturdays and Sundays only. Availability varies by location. The source gives no end date.",
+   "source": {
+    "name": "EatDrinkDeals, Dec 24, 2026",
+    "url": "https://www.eatdrinkdeals.com/thursday-restaurant-deals-and-specials/"
+   },
+   "official": null,
+   "added": "2026-12-24"
+  },
+  {
+   "id": "einstein-free-coffee-online",
+   "chain": "Einstein Bros. Bagels",
+   "title": "Free coffee with an online order",
+   "details": "Rewards members get a free coffee each day with any online order.",
+   "price": "Free with order",
+   "price_value": 0,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "app",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Find it on the Rewards page in the app. The source gives no end date.",
+   "source": {
+    "name": "EatDrinkDeals, Dec 24, 2026",
+    "url": "https://www.eatdrinkdeals.com/thursday-restaurant-deals-and-specials/"
+   },
+   "official": null,
+   "added": "2026-12-24"
+  },
+  {
+   "id": "brueggers-free-coffee-online",
+   "chain": "Bruegger's Bagels",
+   "title": "Free coffee with an online order",
+   "details": "Rewards members get a free hot or iced coffee each day when they buy something else online or in the app.",
+   "price": "Free with purchase",
+   "price_value": 0,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "app",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Add it from the Rewards icon in the app. Needs another purchase. The source gives no end date.",
+   "source": {
+    "name": "EatDrinkDeals, Dec 24, 2026",
+    "url": "https://www.eatdrinkdeals.com/thursday-restaurant-deals-and-specials/"
+   },
+   "official": null,
+   "added": "2026-12-24"
+  },
+  {
+   "id": "checkers-thursday-2-off-drink",
+   "chain": "Checkers",
+   "title": "$2 off any drink on Thursdays",
+   "details": "Rewards members take $2 off a drink of any size on Thursdays.",
+   "price": "$2 off",
+   "price_value": null,
+   "start": null,
+   "end": null,
+   "ongoing": true,
+   "how": [
+    "app"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Also at Rally's. Uses a reward in the app. The source gives no end date.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 17, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/thirsty-thursday-food-deals"
+   },
+   "official": null,
+   "added": "2026-12-24"
+  },
+  {
+   "id": "sheetz-free-coffee-holidays",
+   "chain": "Sheetz",
+   "title": "Free self-serve coffee, Dec 24 to Jan 1",
+   "details": "Rewards members get one free self-serve hot or iced coffee of any size.",
+   "price": "Free",
+   "price_value": 0,
+   "start": "2026-12-24",
+   "end": "2027-01-01",
+   "ongoing": false,
+   "how": [
+    "app",
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "One per member for the whole period. Add it under the OFFERZ tab in the app first.",
+   "source": {
+    "name": "NACS, Dec 21, 2026",
+    "url": "https://convenience.org/stay-current/news/2026/december/21/sheetz-to-offer-free-holiday-coffee-and-fuel-savings_marketing"
+   },
+   "official": null,
+   "added": "2026-12-24"
+  },
+  {
+   "id": "sheetz-3-5-7-menu",
+   "chain": "Sheetz",
+   "title": "$3, $5, and $7 value menu",
+   "details": "Items include $3 breakfast burritos, a $5 grilled chicken sandwich, and a $7 turkey sub meal.",
+   "price": "From $3",
+   "price_value": 3,
+   "start": "2026-10-28",
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Called Big Freakin' Dealz. The source gives no end date.",
+   "source": {
+    "name": "C-Store Dive, Nov 30, 2026",
+    "url": "https://www.cstoredive.com/news/sheetz-shakes-up-its-value-menu/875729/"
+   },
+   "official": null,
+   "added": "2026-12-24"
+  },
+  {
+   "id": "sheetz-12-days-2026",
+   "chain": "Sheetz",
+   "title": "12 Days of Sheetz daily deals",
+   "details": "Rewards members get a new deal in the app each day through Christmas.",
+   "price": "Varies",
+   "price_value": null,
+   "start": null,
+   "end": "2026-12-25",
+   "ongoing": false,
+   "how": [
+    "app"
+   ],
+   "app_only": true,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Select products and menu items. The source does not list each deal.",
+   "source": {
+    "name": "The Freebie Guy, Dec 23, 2026",
+    "url": "https://thefreebieguy.com/sheetz-deals/"
+   },
+   "official": null,
+   "added": "2026-12-24"
+  },
+  {
+   "id": "wawa-value-menu-jan4",
+   "chain": "Wawa",
+   "title": "Value menu from $2",
+   "details": "A sausage biscuit for $2, a strawberry banana smoothie for $4, and an Italian Shorti hoagie for $5, starting Jan 4.",
+   "price": "From $2",
+   "price_value": 2,
+   "start": "2027-01-04",
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Items will rotate during the year. The source gives no end date or other terms.",
+   "source": {
+    "name": "The Philadelphia Inquirer, Dec 22, 2026",
+    "url": "https://www.inquirer.com/consumer/wawa-value-menu-prices-new-ceo-stores-2027-20261222.html"
+   },
+   "official": null,
+   "added": "2026-12-24"
   }
  ]
 }
