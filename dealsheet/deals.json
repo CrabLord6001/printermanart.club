@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T15:56:44Z",
+ "updated": "2026-12-24T19:56:10Z",
  "chains": [
   {
    "name": "7 Brew",
@@ -7805,7 +7805,7 @@
    "fine_print": "Limited time. No end date given. Prices may vary by location."
   },
   {
-   "start": null,
+   "start": "2026-12-12",
    "end": "2027-01-03",
    "ongoing": false,
    "app_only": true,
@@ -7814,19 +7814,19 @@
    "official": null,
    "added": "2026-12-14",
    "source": {
-    "name": "The Krazy Coupon Lady, Dec 14, 2026",
-    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
+    "name": "DealsonMeals, Dec 24, 2026",
+    "url": "https://www.dealsonmeals.app/deals/national/daves-hot-chicken/free-small-peppermint-oreo-shake-15-order"
    },
    "id": "daves-free-small-shake-15",
    "chain": "Dave's Hot Chicken",
-   "title": "Free small shake with $15 in the app",
-   "details": "Frequent Fryer members get a free small shake on an in-app order of $15 or more.",
-   "price": "Free with $15",
+   "title": "Free small shake with any app order",
+   "details": "Frequent Fryer members get a free small Peppermint Oreo Shake with any in-app purchase.",
+   "price": "Free with purchase",
    "price_value": 0,
    "how": [
     "app"
    ],
-   "fine_print": "Sign in and apply the offer at checkout. One per account, while supplies last. Through Jan 3."
+   "fine_print": "Apply the reward at checkout. One per account, while supplies last. Earlier sources listed a $15 minimum; the current listing says there is none."
   },
   {
    "start": null,
@@ -9300,8 +9300,8 @@
    "details": "KFC Rewards members who buy one Bowl Combo get a second one free.",
    "price": "BOGO",
    "price_value": null,
-   "start": null,
-   "end": null,
+   "start": "2026-12-17",
+   "end": "2027-01-03",
    "ongoing": false,
    "how": [
     "app",
@@ -9310,10 +9310,10 @@
    "app_only": false,
    "rewards": true,
    "code": null,
-   "fine_print": "One per account, at participating stores. The free combo must match the paid one. The source gives no end date.",
+   "fine_print": "Famous Bowl or Mac & Cheese Bowl combos. Redeem in the Deals tab of the app or on KFC.com. The free combo must match the paid one. Participating stores.",
    "source": {
-    "name": "EatDrinkDeals, Dec 20, 2026",
-    "url": "https://www.eatdrinkdeals.com/kfc-coupons-deals-specials/"
+    "name": "DealsonMeals, Dec 24, 2026",
+    "url": "https://www.dealsonmeals.app/deals/national/kfc/bogo-famous-bowl-combo-rewards-members-only"
    },
    "official": null,
    "added": "2026-12-21"
@@ -15391,6 +15391,472 @@
     "url": "https://www.dealsonmeals.app/deals/national/thundercloud-subs/1-dollar-off-meatball-sub"
    },
    "official": "https://thundercloud.com/",
+   "added": "2026-12-24"
+  },
+  {
+   "id": "portofsubs-free-small-classic-dec24",
+   "chain": "Port of Subs",
+   "title": "Free small Classic Sub with any sub",
+   "details": "Rewards members who buy a sub of any size can add a free small Classic Sub.",
+   "price": "Free with sub",
+   "price_value": 0,
+   "start": "2026-12-24",
+   "end": "2026-12-30",
+   "ongoing": false,
+   "how": [
+    "app",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Select the reward at checkout in the app or online account. Participating locations.",
+   "source": {
+    "name": "DealsonMeals, Dec 24, 2026",
+    "url": "https://www.dealsonmeals.app/deals/national/port-of-subs/free-sub-4-visits"
+   },
+   "official": "https://www.portofsubs.com/rewards/",
+   "added": "2026-12-24"
+  },
+  {
+   "id": "portofsubs-2-off-item-dec20",
+   "chain": "Port of Subs",
+   "title": "$2 off any menu item",
+   "details": "Rewards members can take $2 off any one item, including subs.",
+   "price": "$2 off",
+   "price_value": null,
+   "start": "2026-12-20",
+   "end": "2026-12-26",
+   "ongoing": false,
+   "how": [
+    "app",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Redeem in the app or online account. Participating locations. The source lists no minimum purchase.",
+   "source": {
+    "name": "DealsonMeals, Dec 24, 2026",
+    "url": "https://www.dealsonmeals.app/deals/national/port-of-subs/2-off-any-item-12-days-of-christmas"
+   },
+   "official": "https://www.portofsubs.com/rewards/",
+   "added": "2026-12-24"
+  },
+  {
+   "id": "portofsubs-free-double-meat-dec21",
+   "chain": "Port of Subs",
+   "title": "Free double meat on any sub",
+   "details": "Rewards members can add double meat to a sub at no extra charge.",
+   "price": "Free add-on",
+   "price_value": 0,
+   "start": "2026-12-21",
+   "end": "2026-12-27",
+   "ongoing": false,
+   "how": [
+    "app",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Select the reward at checkout in the app or online account. Participating locations.",
+   "source": {
+    "name": "DealsonMeals, Dec 24, 2026",
+    "url": "https://www.dealsonmeals.app/deals/national/port-of-subs/free-double-meat-2-foot-sub"
+   },
+   "official": "https://www.portofsubs.com/rewards/",
+   "added": "2026-12-24"
+  },
+  {
+   "id": "saladworks-3-off-10-dec24",
+   "chain": "Saladworks",
+   "title": "$3 off $10 or more",
+   "details": "Rewards members take $3 off an order of $10 or more.",
+   "price": "$3 off $10",
+   "price_value": null,
+   "start": "2026-12-24",
+   "end": "2026-12-27",
+   "ongoing": false,
+   "how": [
+    "app",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Sign in to your rewards account before checkout. Participating locations.",
+   "source": {
+    "name": "DealsonMeals, Dec 24, 2026",
+    "url": "https://www.dealsonmeals.app/deals/national/saladworks/3-off-10-purchase"
+   },
+   "official": "https://www.saladworks.com/",
+   "added": "2026-12-24"
+  },
+  {
+   "id": "jimmyjohns-5-off-20-dec27",
+   "chain": "Jimmy John's",
+   "title": "$5 off $20 or more",
+   "details": "Rewards members take $5 off an order of $20 or more before tax.",
+   "price": "$5 off $20",
+   "price_value": null,
+   "start": "2026-12-21",
+   "end": "2026-12-27",
+   "ongoing": false,
+   "how": [
+    "app",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Claim it in the app or on the website. One use per member. No group orders or other discounts. Participating locations.",
+   "source": {
+    "name": "DealsonMeals, Dec 24, 2026",
+    "url": "https://www.dealsonmeals.app/deals/national/jimmy-johns/5-off-20-plus-digital-rewards"
+   },
+   "official": "https://www.jimmyjohns.com/promos",
+   "added": "2026-12-24"
+  },
+  {
+   "id": "bahamabucks-bogo-any-dec31",
+   "chain": "Bahama Buck's",
+   "title": "BOGO any drink or treat",
+   "details": "Buy any product on the menu and get one free through the app.",
+   "price": "BOGO",
+   "price_value": null,
+   "start": "2026-12-22",
+   "end": "2026-12-31",
+   "ongoing": false,
+   "how": [
+    "app"
+   ],
+   "app_only": true,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Needs a free account and the app. The source lists no product limits.",
+   "source": {
+    "name": "DealsonMeals, Dec 24, 2026",
+    "url": "https://www.dealsonmeals.app/deals/national/bahama-bucks/bogo-any-product-red-bull-challenge"
+   },
+   "official": "https://bahamabucks.com/",
+   "added": "2026-12-24"
+  },
+  {
+   "id": "blackrock-free-ornament-12",
+   "chain": "Black Rock Coffee Bar",
+   "title": "Free holiday ornament with $12",
+   "details": "Spend $12 or more on any order and ask for a free holiday ornament when you pay.",
+   "price": "Free with $12",
+   "price_value": 0,
+   "start": "2026-12-15",
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "No sign-up needed. Runs during the holiday promotion; the source gives no end date.",
+   "source": {
+    "name": "DealsonMeals, Dec 24, 2026",
+    "url": "https://www.dealsonmeals.app/deals/national/black-rock-coffee-bar/free-holiday-ornament-with-12-purchase"
+   },
+   "official": null,
+   "added": "2026-12-24"
+  },
+  {
+   "id": "andys-3-yummy-drink-dec26",
+   "chain": "Andy's Frozen Custard",
+   "title": "$3 Yummy Drink on Dec 26",
+   "details": "FANdys Loyalty members get a Yummy Drink for $3 on the day after Christmas.",
+   "price": "$3",
+   "price_value": 3,
+   "start": "2026-12-26",
+   "end": "2026-12-26",
+   "ongoing": false,
+   "how": [
+    "in-store",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Sign in to your loyalty account that day and apply the reward.",
+   "source": {
+    "name": "DealsonMeals, Dec 24, 2026",
+    "url": "https://www.dealsonmeals.app/deals/national/andys-frozen-custard/3-yummy-drink-reward-dec-26"
+   },
+   "official": "https://eatandys.com/",
+   "added": "2026-12-24"
+  },
+  {
+   "id": "smashburger-egift-bonus-dec23",
+   "chain": "Smashburger",
+   "title": "$10 bonus with $25 in e-gift cards",
+   "details": "Buy e-gift cards online and get a $10 bonus card for every $25.",
+   "price": "$10 bonus",
+   "price_value": null,
+   "start": "2026-12-23",
+   "end": "2026-12-25",
+   "ongoing": false,
+   "how": [
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Up to $100 in bonus cards. Use them by Mar 1, 2027, one per transaction. Participating U.S. locations.",
+   "source": {
+    "name": "EatDrinkDeals, Dec 24, 2026",
+    "url": "https://www.eatdrinkdeals.com/smashburger-coupons-specials/"
+   },
+   "official": null,
+   "added": "2026-12-24"
+  },
+  {
+   "id": "smashburger-first-responders-25",
+   "chain": "Smashburger",
+   "title": "25% off for first responders",
+   "details": "Firefighters, police, medical workers, and U.S. military take 25% off in the restaurant.",
+   "price": "25% off",
+   "price_value": null,
+   "start": null,
+   "end": "2026-12-31",
+   "ongoing": false,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Show a valid ID or wear your uniform. Not valid online, in the app, or for delivery.",
+   "source": {
+    "name": "EatDrinkDeals, Dec 24, 2026",
+    "url": "https://www.eatdrinkdeals.com/smashburger-coupons-specials/"
+   },
+   "official": null,
+   "added": "2026-12-24"
+  },
+  {
+   "id": "carlsjr-appy-hour",
+   "chain": "Carl's Jr.",
+   "title": "Appy Hour: $1 drinks, $2 sides, $3 shakes",
+   "details": "Order in the app from 2 to 5 PM for $1 fountain drinks, $2 sides or appetizers, and $3 shakes.",
+   "price": "From $1",
+   "price_value": 1,
+   "start": null,
+   "end": "2027-01-20",
+   "ongoing": true,
+   "how": [
+    "app"
+   ],
+   "app_only": true,
+   "rewards": false,
+   "code": null,
+   "fine_print": "A separate app coupon takes 25% off drinks, sides, and shakes from 2 to 5 PM and 8 PM to 3 AM; the Jan 20 end date is for that coupon. Offers vary by store.",
+   "source": {
+    "name": "EatDrinkDeals, Dec 23, 2026",
+    "url": "https://www.eatdrinkdeals.com/carls-jr-coupons-promo-codes/"
+   },
+   "official": null,
+   "added": "2026-12-24"
+  },
+  {
+   "id": "carlsjr-new-member-sandwich",
+   "chain": "Carl's Jr.",
+   "title": "Free sandwich for new members",
+   "details": "Join My Rewards and get a free Western Bacon Cheeseburger, Famous Star, or Hand-Breaded Chicken Sandwich with a $1 purchase.",
+   "price": "Free with $1",
+   "price_value": 0,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "app",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Add the sandwich and one other item, then pick the offer before checkout. One offer per order. No end date given.",
+   "source": {
+    "name": "Carl's Jr., read Dec 24, 2026",
+    "url": "https://www.carlsjr.com/rewards"
+   },
+   "official": "https://www.carlsjr.com/rewards",
+   "added": "2026-12-24"
+  },
+  {
+   "id": "wayback-catering-20-off-200",
+   "chain": "Wayback Burgers",
+   "title": "$20 off catering of $200 or more",
+   "details": "Take $20 off a catering order of $200 or more with a code.",
+   "price": "$20 off",
+   "price_value": null,
+   "start": null,
+   "end": "2026-12-31",
+   "ongoing": false,
+   "how": [
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": "CATER20",
+   "fine_print": "Pickup or delivery. The source does not say how to place the order.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 24, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
+   },
+   "official": null,
+   "added": "2026-12-24"
+  },
+  {
+   "id": "bk-899-whopper-meal",
+   "chain": "Burger King",
+   "title": "$8.99 Whopper or chicken sandwich meal",
+   "details": "A Whopper, Original Chicken Sandwich, or Royal Crispy Chicken with small fries and a small drink.",
+   "price": "$8.99",
+   "price_value": 8.99,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "app",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Listed on Burger King's offers page. A Whopper Meal for Two is $17.99. Offers vary by store. The source gives no end date.",
+   "source": {
+    "name": "EatDrinkDeals, Dec 23, 2026",
+    "url": "https://www.eatdrinkdeals.com/burgerking-menu/"
+   },
+   "official": null,
+   "added": "2026-12-24"
+  },
+  {
+   "id": "jitb-jumbo-jack-for-two",
+   "chain": "Jack in the Box",
+   "title": "Jumbo Jack Meal Deal for Two for $11.99",
+   "details": "Two Jumbo Jack Cheeseburgers, two small fries, and two drinks.",
+   "price": "$11.99",
+   "price_value": 11.99,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "app",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Digital orders only at participating locations. Price may vary. The source gives no end date.",
+   "source": {
+    "name": "Brand Eating, Dec 16, 2026",
+    "url": "https://www.brandeating.com/p/current-menu-promotions.html"
+   },
+   "official": null,
+   "added": "2026-12-24"
+  },
+  {
+   "id": "pizzahut-melt-mondays",
+   "chain": "Pizza Hut",
+   "title": "$4.99 Melts on Mondays",
+   "details": "Pizza Hut Melts cost $4.99 on Mondays.",
+   "price": "$4.99",
+   "price_value": 4.99,
+   "start": null,
+   "end": null,
+   "ongoing": true,
+   "how": [
+    "in-store",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Limit four per customer. The source gives no end date or ordering details.",
+   "source": {
+    "name": "Brand Eating, Dec 16, 2026",
+    "url": "https://www.brandeating.com/p/current-menu-promotions.html"
+   },
+   "official": null,
+   "added": "2026-12-24"
+  },
+  {
+   "id": "wienerschnitzel-chili-lovers-999",
+   "chain": "Wienerschnitzel",
+   "title": "$9.99 Chili Lover's Combo",
+   "details": "A chili cheese dog, a chili cheeseburger, chili cheese fries, and a small drink.",
+   "price": "$9.99",
+   "price_value": 9.99,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "The source gives no end date or ordering details.",
+   "source": {
+    "name": "Brand Eating, Dec 16, 2026",
+    "url": "https://www.brandeating.com/p/current-menu-promotions.html"
+   },
+   "official": null,
+   "added": "2026-12-24"
+  },
+  {
+   "id": "tacojohns-wednesday-breakfast-burrito",
+   "chain": "Taco John's",
+   "title": "$3.19 breakfast burrito on Wednesdays",
+   "details": "A Meat & Potato Breakfast Burrito for $3.19 every Wednesday.",
+   "price": "$3.19",
+   "price_value": 3.19,
+   "start": null,
+   "end": null,
+   "ongoing": true,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Participating locations. No end date given.",
+   "source": {
+    "name": "Taco John's, Mar 9, 2026",
+    "url": "https://tacojohns.com/building-on-taco-tuesday-taco-johns-expands-daily-deals-to-deliver-even-more-value/"
+   },
+   "official": "https://tacojohns.com/building-on-taco-tuesday-taco-johns-expands-daily-deals-to-deliver-even-more-value/",
+   "added": "2026-12-24"
+  },
+  {
+   "id": "tacojohns-thursday-taco-bravo",
+   "chain": "Taco John's",
+   "title": "$2.79 Taco Bravo on Thursdays",
+   "details": "A Taco Bravo for $2.79 every Thursday.",
+   "price": "$2.79",
+   "price_value": 2.79,
+   "start": null,
+   "end": null,
+   "ongoing": true,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Participating locations. No end date given; announced in March 2026, so confirm the price first.",
+   "source": {
+    "name": "Taco John's, Mar 9, 2026",
+    "url": "https://tacojohns.com/building-on-taco-tuesday-taco-johns-expands-daily-deals-to-deliver-even-more-value/"
+   },
+   "official": "https://tacojohns.com/building-on-taco-tuesday-taco-johns-expands-daily-deals-to-deliver-even-more-value/",
    "added": "2026-12-24"
   }
  ]
