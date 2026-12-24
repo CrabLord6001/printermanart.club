@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T11:55:14Z",
+ "updated": "2026-12-24T15:56:44Z",
  "chains": [
   {
    "name": "7 Brew",
@@ -2235,6 +2235,26 @@
    "web": "https://www.wawa.com/",
    "types": [
     "Convenience"
+   ]
+  },
+  {
+   "name": "Velvet Taco",
+   "osm": [
+    "Velvet Taco"
+   ],
+   "types": [
+    "Mexican"
+   ]
+  },
+  {
+   "name": "ThunderCloud Subs",
+   "osm": [
+    "ThunderCloud Subs",
+    "Thundercloud Subs"
+   ],
+   "web": "https://thundercloud.com/",
+   "types": [
+    "Sandwiches"
    ]
   }
  ],
@@ -4896,10 +4916,10 @@
    "app_only": false,
    "rewards": true,
    "code": null,
-   "fine_print": "Rewards members only. Offer changes daily.",
+   "fine_print": "Rewards members only. Offer changes daily. Check in at a store on Dec 24 to get the free regular drink, which is good Dec 26 to 31.",
    "source": {
-    "name": "The Krazy Coupon Lady, Dec 4, 2026",
-    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
+    "name": "DealsonMeals, Dec 24, 2026",
+    "url": "https://www.dealsonmeals.app/deals/national/the-coffee-bean-and-tea-leaf/coffee-bean-free-regular-drink-dec-24-2026"
    },
    "official": null,
    "added": "2026-12-05"
@@ -15067,6 +15087,310 @@
     "url": "https://www.inquirer.com/consumer/wawa-value-menu-prices-new-ceo-stores-2027-20261222.html"
    },
    "official": null,
+   "added": "2026-12-24"
+  },
+  {
+   "id": "dunkin-free-3-munchkins-jan8",
+   "chain": "Dunkin'",
+   "title": "Free 3-count Munchkins, Jan 8 to 14",
+   "details": "Rewards members get three free Munchkins donut holes once during the week.",
+   "price": "Free",
+   "price_value": 0,
+   "start": "2027-01-08",
+   "end": "2027-01-14",
+   "ongoing": false,
+   "how": [
+    "app",
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "One use per member at participating U.S. stores.",
+   "source": {
+    "name": "Dunkin' press release via Webull, Dec 2026",
+    "url": "https://www.webull.com/news/16103236414620672"
+   },
+   "official": null,
+   "added": "2026-12-24"
+  },
+  {
+   "id": "dunkin-free-protein-dairy-jan6",
+   "chain": "Dunkin'",
+   "title": "Free Protein Dairy add-in, Jan 6 to 12",
+   "details": "Rewards members can add Protein Dairy to any drink at no charge.",
+   "price": "Free add-in",
+   "price_value": 0,
+   "start": "2027-01-06",
+   "end": "2027-01-12",
+   "ongoing": false,
+   "how": [
+    "app",
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Activate it in the app first. Covers up to $1 per use. Cold foam, flavors, and other changes may cost extra.",
+   "source": {
+    "name": "Dunkin' press release via Webull, Dec 2026",
+    "url": "https://www.webull.com/news/16103236414620672"
+   },
+   "official": null,
+   "added": "2026-12-24"
+  },
+  {
+   "id": "dunkin-january-bonus-points",
+   "chain": "Dunkin'",
+   "title": "January bonus point days",
+   "details": "Rewards members earn 100 bonus points on order-ahead Mondays, plus extra points on other set days.",
+   "price": "Bonus points",
+   "price_value": null,
+   "start": "2026-12-30",
+   "end": "2027-01-25",
+   "ongoing": false,
+   "how": [
+    "app",
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Dec 30: 4x points on Protein Dairy drinks. Jan 4, 11, 18, 25: 100 points on order-ahead. Jan 8, 15, 22: 100 points on a drink and donut. Jan 11 to 15: 3x points on banana items. Most need activation in the app.",
+   "source": {
+    "name": "Dunkin' press release via Webull, Dec 2026",
+    "url": "https://www.webull.com/news/16103236414620672"
+   },
+   "official": null,
+   "added": "2026-12-24"
+  },
+  {
+   "id": "greatamerican-cookie-week-jan4",
+   "chain": "Great American Cookies",
+   "title": "Free cookie during Cookie Week, Jan 4 to 8",
+   "details": "Rewards members get a free Original Chocolate Chip or Sugar Cookie.",
+   "price": "Free",
+   "price_value": 0,
+   "start": "2027-01-04",
+   "end": "2027-01-08",
+   "ongoing": false,
+   "how": [
+    "in-store",
+    "online",
+    "app"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "One use per member at participating locations. The rewards program is free to join.",
+   "source": {
+    "name": "Hunt4Freebies, Dec 23, 2026",
+    "url": "https://www.hunt4freebies.com/free-cookie-great-american-cookies-cookie-week/"
+   },
+   "official": "https://www.greatamericancookies.com/rewards/",
+   "added": "2026-12-24"
+  },
+  {
+   "id": "portofsubs-25-off-dec23",
+   "chain": "Port of Subs",
+   "title": "25% off your order",
+   "details": "Rewards members can take 25% off one order through Dec 29.",
+   "price": "25% off",
+   "price_value": null,
+   "start": "2026-12-23",
+   "end": "2026-12-29",
+   "ongoing": false,
+   "how": [
+    "app",
+    "online",
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Claim it in the app or your online account. Participating locations. Not for catering.",
+   "source": {
+    "name": "DealsonMeals, Dec 24, 2026",
+    "url": "https://www.dealsonmeals.app/deals/national/port-of-subs/25-off-order-12-days-christmas-day-11"
+   },
+   "official": null,
+   "added": "2026-12-24"
+  },
+  {
+   "id": "portofsubs-free-treat-dec22",
+   "chain": "Port of Subs",
+   "title": "Free chips, dessert, or fountain drink",
+   "details": "Rewards members can add one of the three free to an order through Dec 28.",
+   "price": "Free with order",
+   "price_value": 0,
+   "start": "2026-12-22",
+   "end": "2026-12-28",
+   "ongoing": false,
+   "how": [
+    "app",
+    "online",
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Add the reward at checkout in the app or online. Participating locations. The source lists no minimum purchase.",
+   "source": {
+    "name": "DealsonMeals, Dec 24, 2026",
+    "url": "https://www.dealsonmeals.app/deals/national/port-of-subs/free-treat-with-2foot-sub"
+   },
+   "official": null,
+   "added": "2026-12-24"
+  },
+  {
+   "id": "subway-899-footlong-meal",
+   "chain": "Subway",
+   "title": "Footlong meal for $8.99",
+   "details": "Sub Club members get a Footlong, chips, and a small fountain drink with a code.",
+   "price": "$8.99",
+   "price_value": 8.99,
+   "start": "2026-11-16",
+   "end": "2026-12-31",
+   "ongoing": false,
+   "how": [
+    "app",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": "FLMEAL899",
+   "fine_print": "One use. Excludes Deli Faves and 5 Meat Italian. Fountain drinks are not available for delivery. Participating restaurants; not in AK or HI. Cannot be combined with other offers.",
+   "source": {
+    "name": "DealsonMeals, Dec 24, 2026",
+    "url": "https://www.dealsonmeals.app/deals/al/subway/899-footlong-meal"
+   },
+   "official": null,
+   "added": "2026-12-24"
+  },
+  {
+   "id": "bk-meal-deals-599",
+   "chain": "Burger King",
+   "title": "Meal deals from $5.99",
+   "details": "A Double Cheeseburger and small fries for $5.99, or 8-piece Chicken Fries and large fries for $6.99.",
+   "price": "From $5.99",
+   "price_value": 5.99,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "app",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Listed on Burger King's offers page. Also two Whopper Jr. sandwiches and two small fries for $10.99. Offers vary by store. No end date given.",
+   "source": {
+    "name": "EatDrinkDeals, Dec 23, 2026",
+    "url": "https://www.eatdrinkdeals.com/burgerking-menu/"
+   },
+   "official": null,
+   "added": "2026-12-24"
+  },
+  {
+   "id": "bk-bogo-original-chicken",
+   "chain": "Burger King",
+   "title": "BOGO Original Chicken Sandwich",
+   "details": "Buy one Original Chicken Sandwich and get one free.",
+   "price": "BOGO",
+   "price_value": null,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "app",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Listed on Burger King's offers page. Offers vary by store. No end date given.",
+   "source": {
+    "name": "EatDrinkDeals, Dec 23, 2026",
+    "url": "https://www.eatdrinkdeals.com/burgerking-menu/"
+   },
+   "official": null,
+   "added": "2026-12-24"
+  },
+  {
+   "id": "popeyes-2-sandwiches-9",
+   "chain": "Popeyes",
+   "title": "Two chicken sandwiches for $9",
+   "details": "An in-app offer for two chicken sandwiches.",
+   "price": "$9",
+   "price_value": 9,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "app"
+   ],
+   "app_only": true,
+   "rewards": false,
+   "code": null,
+   "fine_print": "App only. The source gives no end date.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 24, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+   },
+   "official": null,
+   "added": "2026-12-24"
+  },
+  {
+   "id": "velvettaco-2-tacos-drink-10",
+   "chain": "Velvet Taco",
+   "title": "Any two tacos and a drink for $10",
+   "details": "Pick any two tacos and get a fountain drink. Add a side or protein cup for $3.",
+   "price": "$10",
+   "price_value": 10,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "The source gives no end date or ordering details.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 24, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+   },
+   "official": null,
+   "added": "2026-12-24"
+  },
+  {
+   "id": "thundercloud-1-off-meatball",
+   "chain": "ThunderCloud Subs",
+   "title": "$1 off a Meatball Sub",
+   "details": "A small Meatball Sub is $4.75 and a large is $6.25.",
+   "price": "From $4.75",
+   "price_value": 4.75,
+   "start": "2026-12-02",
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "in-store",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "areas": [
+    "TX"
+   ],
+   "fine_print": "Not at the airport shop. No additions or substitutions. Not valid with other offers. No end date given.",
+   "source": {
+    "name": "DealsonMeals, Dec 24, 2026",
+    "url": "https://www.dealsonmeals.app/deals/national/thundercloud-subs/1-dollar-off-meatball-sub"
+   },
+   "official": "https://thundercloud.com/",
    "added": "2026-12-24"
   }
  ]
