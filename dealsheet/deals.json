@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T11:55:56Z",
+ "updated": "2026-12-25T15:55:36Z",
  "chains": [
   {
    "name": "7 Brew",
@@ -6393,10 +6393,10 @@
    "title": "Two Double Cheese Sliders for $4",
    "details": "Get two Double Cheese Sliders for $4.",
    "price": "$4",
-   "fine_print": "Runs through Jan. 3, 2027. The source does not say if rewards membership is needed.",
+   "fine_print": "Through Jan 3, 2027. You can also add a sack of fries or a 40-ounce drink to a 20-Slider Crave Clutch for $2. The source does not say if rewards membership is needed.",
    "source": {
-    "name": "Sporked, Dec 6, 2026",
-    "url": "https://sporked.com/article/every-fast-food-deal-this-week-11/"
+    "name": "The Krazy Coupon Lady, Dec 25, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
    }
   },
   {
@@ -15766,6 +15766,245 @@
    "source": {
     "name": "The Krazy Coupon Lady, Dec 25, 2026",
     "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
+   },
+   "official": null,
+   "added": "2026-12-25"
+  },
+  {
+   "id": "wingstop-boneless-meal-deal-1699",
+   "chain": "Wingstop",
+   "title": "Boneless Meal Deal for $16.99",
+   "details": "20 boneless wings in up to four flavors, a large fry, and two dips.",
+   "price": "$16.99",
+   "price_value": 16.99,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "online",
+    "app"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Online or app orders for pickup or delivery. Limited time. The source gives no end date.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 25, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+   },
+   "official": null,
+   "added": "2026-12-25"
+  },
+  {
+   "id": "wingstop-flavor-lineup-2499",
+   "chain": "Wingstop",
+   "title": "Flavor Lineup bundles for $24.99",
+   "details": "Pick 24 boneless wings, 10 tenders, or 10 boneless wings and six tenders. Each comes with a large fry and a large ranch.",
+   "price": "$24.99",
+   "price_value": 24.99,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "online",
+    "app"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Online or app orders only. The source gives no end date.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 25, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+   },
+   "official": null,
+   "added": "2026-12-25"
+  },
+  {
+   "id": "wingsnob-primetime-cravings-1999",
+   "chain": "Wing Snob",
+   "title": "Primetime Cravings bundle from $19.99",
+   "details": "16 wings, a large fry, and two dippers.",
+   "price": "From $19.99",
+   "price_value": 19.99,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "$19.99 with boneless wings or $24.99 with traditional. The source gives no end date and does not say how to order.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 25, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+   },
+   "official": null,
+   "added": "2026-12-25"
+  },
+  {
+   "id": "wingsnob-tackle-pack-2999",
+   "chain": "Wing Snob",
+   "title": "Tackle Pack for $29.99",
+   "details": "10 traditional wings, 10 boneless wings, a large fry, and two dippers.",
+   "price": "$29.99",
+   "price_value": 29.99,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "in-store",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "The source gives no end date.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 25, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+   },
+   "official": null,
+   "added": "2026-12-25"
+  },
+  {
+   "id": "wingsnob-weekday-lunch",
+   "chain": "Wing Snob",
+   "title": "Weekday lunch for under $10",
+   "details": "Two tenders or a chicken sandwich with a regular fry and a drink, 11 AM to 4 PM on weekdays.",
+   "price": "Under $10",
+   "price_value": null,
+   "start": null,
+   "end": null,
+   "ongoing": true,
+   "how": [
+    "in-store",
+    "app"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Find the deal in the app. Dine-in or in-store orders only. The source gives no end date.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 25, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+   },
+   "official": null,
+   "added": "2026-12-25"
+  },
+  {
+   "id": "jerseymikes-mini-bundle-799",
+   "chain": "Jersey Mike's",
+   "title": "Mini Bundle for $7.99",
+   "details": "A mini cold sub and a bag of chips.",
+   "price": "$7.99",
+   "price_value": 7.99,
+   "start": "2026-10-12",
+   "end": null,
+   "ongoing": false,
+   "how": [],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Limited time. Price varies by location. The source gives no end date and does not say how to order.",
+   "source": {
+    "name": "Nation's Restaurant News, Oct 12, 2026",
+    "url": "https://www.nrn.com/fast-casual/jersey-mike-s-rolls-out-mini-bundles-for-7-99"
+   },
+   "official": null,
+   "added": "2026-12-25"
+  },
+  {
+   "id": "checkers-4-unbeatable-meal",
+   "chain": "Checkers",
+   "title": "$4 Unbeatable Meal Deal",
+   "details": "A tender wrap, spicy chicken sandwich, or burger with a small fry, 8 Chicken Bites, and a small drink.",
+   "price": "$4",
+   "price_value": 4,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Participating Checkers and Rally's. $5 in some markets, including California. Still on Brand Eating's current list, updated Dec 16. No end date given.",
+   "source": {
+    "name": "QSR Magazine, Jul 23, 2026",
+    "url": "https://www.qsrmagazine.com/news/checkers-rallys-launches-new-4-unbeatable-meal-deal/"
+   },
+   "official": null,
+   "added": "2026-12-25"
+  },
+  {
+   "id": "sheetz-double-points-dec27",
+   "chain": "Sheetz",
+   "title": "Double points on food and drinks",
+   "details": "My Sheetz Rewardz members earn double points on any food or drink purchase.",
+   "price": "2x points",
+   "price_value": null,
+   "start": null,
+   "end": "2026-12-27",
+   "ongoing": false,
+   "how": [
+    "in-store",
+    "app"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Activate in the app. One use per day.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 25, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/friday-food-deals"
+   },
+   "official": null,
+   "added": "2026-12-25"
+  },
+  {
+   "id": "wawa-3-iced-espresso-dec27",
+   "chain": "Wawa",
+   "title": "Iced espresso and matcha drinks from $3",
+   "details": "Seasonal iced espresso and matcha drinks start at $3, including some holiday flavors.",
+   "price": "From $3",
+   "price_value": 3,
+   "start": null,
+   "end": "2026-12-27",
+   "ongoing": false,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Select flavors. The source does not say if a rewards account is needed.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 25, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/friday-food-deals"
+   },
+   "official": null,
+   "added": "2026-12-25"
+  },
+  {
+   "id": "churchs-24-wings-1999",
+   "chain": "Church's Texas Chicken",
+   "title": "24 wings for $19.99",
+   "details": "24 wings with four dipping sauces.",
+   "price": "$19.99",
+   "price_value": 19.99,
+   "start": null,
+   "end": "2026-12-27",
+   "ongoing": false,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Valid through December 27.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 25, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/friday-food-deals"
    },
    "official": null,
    "added": "2026-12-25"
