@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T15:55:36Z",
+ "updated": "2026-12-25T19:55:50Z",
  "chains": [
   {
    "name": "7 Brew",
@@ -2297,6 +2297,38 @@
    "types": [
     "Chicken & Wings"
    ]
+  },
+  {
+   "name": "Wiseguy Pizza",
+   "osm": [
+    "Wiseguy Pizza",
+    "Wiseguy NY Pizza"
+   ],
+   "types": [
+    "Pizza & Italian"
+   ]
+  },
+  {
+   "name": "Rosati's Pizza",
+   "osm": [
+    "Rosati's Pizza",
+    "Rosati's"
+   ],
+   "web": "https://myrosatis.com/",
+   "types": [
+    "Pizza & Italian"
+   ]
+  },
+  {
+   "name": "Sombrero Mexican Food",
+   "osm": [
+    "Sombrero Mexican Food",
+    "Sombrero"
+   ],
+   "web": "https://sombreromex.com/",
+   "types": [
+    "Mexican"
+   ]
   }
  ],
  "deals": [
@@ -3170,7 +3202,7 @@
    "price": "$3",
    "price_value": 3,
    "start": "2026-11-11",
-   "end": "2027-12-31",
+   "end": "2027-01-31",
    "ongoing": false,
    "how": [
     "in-store"
@@ -3178,10 +3210,10 @@
    "app_only": false,
    "rewards": false,
    "code": null,
-   "fine_print": "One free Jr. Frosty per visit with a purchase. Not good on Frostys with mix-ins, swirls, or toppings. While supplies last at participating U.S. restaurants.",
+   "fine_print": "Tags are sold through Jan 31, 2027, while supplies last, and work through Dec 31, 2027. One free Jr. Frosty per visit with a purchase. No mix-ins, swirls, or toppings.",
    "source": {
-    "name": "EatDrinkDeals, Nov 23, 2026",
-    "url": "https://www.eatdrinkdeals.com/wendys-coupons-wendys-specials-2/"
+    "name": "TrySpree, Dec 24, 2026",
+    "url": "https://www.tryspree.com/food-deals-today"
    },
    "official": null,
    "added": "2026-12-01"
@@ -16008,6 +16040,303 @@
    },
    "official": null,
    "added": "2026-12-25"
+  },
+  {
+   "id": "littlecaesars-5off30",
+   "chain": "Little Caesars",
+   "title": "$5 off $30 with code 5OFF30",
+   "details": "Take $5 off an online or app order of $30 or more.",
+   "price": "$5 off",
+   "price_value": null,
+   "start": null,
+   "end": "2027-01-17",
+   "ongoing": false,
+   "how": [
+    "online",
+    "app"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": "5OFF30",
+   "fine_print": "Pickup or delivery at participating stores. One use per person per day. Not on third-party delivery apps.",
+   "source": {
+    "name": "The Little Caesars Menu, Dec 24, 2026",
+    "url": "https://thelittlecaesarsmenu.com/deals/"
+   },
+   "official": null,
+   "added": "2026-12-25"
+  },
+  {
+   "id": "littlecaesars-delivery20",
+   "chain": "Little Caesars",
+   "title": "20% off delivery of $25 or more",
+   "details": "Take 20% off a delivery order of $25 or more, up to $5 off.",
+   "price": "20% off",
+   "price_value": null,
+   "start": null,
+   "end": "2027-01-17",
+   "ongoing": false,
+   "how": [
+    "online",
+    "app",
+    "delivery"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": "DELIVERY20",
+   "fine_print": "$5 maximum savings. One use per person per day at participating stores. Not on third-party delivery apps.",
+   "source": {
+    "name": "The Little Caesars Menu, Dec 24, 2026",
+    "url": "https://thelittlecaesarsmenu.com/deals/"
+   },
+   "official": null,
+   "added": "2026-12-25"
+  },
+  {
+   "id": "subway-649-6inch-meal",
+   "chain": "Subway",
+   "title": "6-inch meal for $6.49",
+   "details": "A 6-inch sub, chips, and a small fountain drink with a Sub Club promo code.",
+   "price": "$6.49",
+   "price_value": 6.49,
+   "start": "2026-11-16",
+   "end": "2026-12-31",
+   "ongoing": false,
+   "how": [
+    "app",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": "6INCHMEAL649",
+   "fine_print": "Sub Club members, app or online. One use. Excludes wraps, Deli Faves, and 5 Meat Italian. Not in AK or HI.",
+   "source": {
+    "name": "DealsonMeals, Dec 25, 2026",
+    "url": "https://www.dealsonmeals.app/deals/al/subway/649-6-inch-meal"
+   },
+   "official": null,
+   "added": "2026-12-25"
+  },
+  {
+   "id": "mcalisters-new-member-tea",
+   "chain": "McAlister's Deli",
+   "title": "Free tea for new members",
+   "details": "Join McAlister's Rewards and get a free tea.",
+   "price": "Free",
+   "price_value": 0,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "app",
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "FreebieMom says to use it within 30 days and that flavor shots cost extra. The chain gives no end date.",
+   "source": {
+    "name": "McAlister's Deli, Dec 25, 2026",
+    "url": "https://www.mcalistersdeli.com/rewards?"
+   },
+   "official": "https://www.mcalistersdeli.com/rewards?",
+   "added": "2026-12-25"
+  },
+  {
+   "id": "tacobell-tuesday-drops",
+   "chain": "Taco Bell",
+   "title": "Tuesday Drops, 5 PM Eastern",
+   "details": "Rewards members can claim a new limited offer each Tuesday at 2 PM Pacific, from free food to $1 items.",
+   "price": "Varies",
+   "price_value": null,
+   "start": null,
+   "end": null,
+   "ongoing": true,
+   "how": [
+    "app",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "First come, first served, and it can sell out. The offer changes each week. The source gives no end date.",
+   "source": {
+    "name": "DealsonMeals, Dec 2026",
+    "url": "https://www.dealsonmeals.app/deals/national/taco-bell/tuesday-drops"
+   },
+   "official": null,
+   "added": "2026-12-25"
+  },
+  {
+   "id": "kfc-free-large-fries-8pc",
+   "chain": "KFC",
+   "title": "Free large fries with an 8-piece order",
+   "details": "KFC Rewards members get free large fries with an 8-piece bucket or 8-piece chicken meal.",
+   "price": "Free with purchase",
+   "price_value": 0,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "online",
+    "app"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Online or app at participating locations. One per account. The source last checked it Dec 10 and gives no end date.",
+   "source": {
+    "name": "DealsFinders, Dec 25, 2026",
+    "url": "https://dealsfinders.com/fastfood-coupons/"
+   },
+   "official": null,
+   "added": "2026-12-25"
+  },
+  {
+   "id": "7eleven-laredo-5-7-meals",
+   "chain": "7-Eleven",
+   "title": "Laredo Taco meals for $5 or $7",
+   "details": "Two breakfast tacos and a small coffee for $5, or two lunch tacos and a Big Gulp for $7.",
+   "price": "From $5",
+   "price_value": 5,
+   "start": null,
+   "end": "2027-01-05",
+   "ongoing": false,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Laredo Taco Company locations. Participating stores, plus tax. The chain's press release gave an Oct 27 end date; 7-Eleven later told Restaurant Dive the deals run through Jan 5.",
+   "source": {
+    "name": "Restaurant Dive, Sep 28, 2026",
+    "url": "https://www.restaurantdive.com/news/7-eleven-adds-value-menus/831454/"
+   },
+   "official": "https://corp.7-eleven.com/corp-press-releases/7-eleven-inc-restaurants-make-mealtime-easier-with-new-value-menus",
+   "added": "2026-12-25"
+  },
+  {
+   "id": "7eleven-roost-speedy-value",
+   "chain": "7-Eleven",
+   "title": "Raise the Roost and Speedy Cafe items, $4 or less",
+   "details": "Chicken biscuits, wraps, 4-piece nuggets, and breakfast sandwiches for $4 or less.",
+   "price": "$4 or less",
+   "price_value": 4,
+   "start": null,
+   "end": "2027-01-05",
+   "ongoing": false,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Raise the Roost and Speedy Cafe locations. Participating stores, plus tax. The chain's press release gave an Oct 27 end date; 7-Eleven later told Restaurant Dive the deals run through Jan 5.",
+   "source": {
+    "name": "Restaurant Dive, Sep 28, 2026",
+    "url": "https://www.restaurantdive.com/news/7-eleven-adds-value-menus/831454/"
+   },
+   "official": "https://corp.7-eleven.com/corp-press-releases/7-eleven-inc-restaurants-make-mealtime-easier-with-new-value-menus",
+   "added": "2026-12-25"
+  },
+  {
+   "id": "7eleven-red-bull-2-650",
+   "chain": "7-Eleven",
+   "title": "Two Red Bull Winter Editions for $6.50",
+   "details": "Two 12 oz Red Bull Winter Edition drinks for $6.50.",
+   "price": "$6.50",
+   "price_value": 6.5,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Limited time. The source gives no end date.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 25, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+   },
+   "official": null,
+   "added": "2026-12-25"
+  },
+  {
+   "id": "wiseguy-big-slice-combo",
+   "chain": "Wiseguy Pizza",
+   "title": "Big Slice Combo for $7.25",
+   "details": "A cheese or pepperoni slice, garlic knots, and a soda.",
+   "price": "$7.25",
+   "price_value": 7.25,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "The source gives no end date and does not say how to order.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 25, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+   },
+   "official": null,
+   "added": "2026-12-25"
+  },
+  {
+   "id": "rosatis-free-breadsticks",
+   "chain": "Rosati's Pizza",
+   "title": "Free breadsticks with a $20 order",
+   "details": "Get free breadsticks when your online order is $20 or more.",
+   "price": "Free with purchase",
+   "price_value": 0,
+   "start": "2026-12-24",
+   "end": "2027-01-06",
+   "ongoing": false,
+   "how": [
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": "442562603393",
+   "fine_print": "One per order. Not good on alcohol, catering, or slices, or with other coupons. Offers can vary by location.",
+   "source": {
+    "name": "DealsonMeals, Dec 25, 2026",
+    "url": "https://www.dealsonmeals.app/deals/national/rosatis-pizza/free-breadsticks-20-order"
+   },
+   "official": null,
+   "added": "2026-12-25"
+  },
+  {
+   "id": "sombrero-fiestadeal-1159",
+   "chain": "Sombrero Mexican Food",
+   "title": "FiestaDeal Combo for $11.59",
+   "details": "A taco or bean tostada, a Jr. Bean & Cheese Burrito, chips, and a 22 oz drink.",
+   "price": "$11.59",
+   "price_value": 11.59,
+   "start": "2026-12-17",
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "in-store",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Limited time at participating locations. Price may vary, plus tax. No end date given.",
+   "source": {
+    "name": "DealsonMeals, Dec 25, 2026",
+    "url": "https://www.dealsonmeals.app/deals/national/sombrero-mexican-food/fiestadeal-combo-11-59"
+   },
+   "official": null,
+   "added": "2026-12-25",
+   "areas": [
+    "CA"
+   ]
   }
  ]
 }
