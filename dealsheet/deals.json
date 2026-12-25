@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T19:56:10Z",
+ "updated": "2026-12-25T11:55:56Z",
  "chains": [
   {
    "name": "7 Brew",
@@ -2256,6 +2256,47 @@
    "types": [
     "Sandwiches"
    ]
+  },
+  {
+   "name": "Kung Fu Tea",
+   "osm": [
+    "Kung Fu Tea"
+   ],
+   "web": "https://www.kungfutea.com/",
+   "types": [
+    "Sweets"
+   ]
+  },
+  {
+   "name": "Jet's Pizza",
+   "osm": [
+    "Jet's Pizza"
+   ],
+   "web": "https://www.jetspizza.com/",
+   "types": [
+    "Pizza & Italian"
+   ]
+  },
+  {
+   "name": "Circle K",
+   "osm": [
+    "Circle K"
+   ],
+   "web": "https://www.circlek.com/",
+   "types": [
+    "Convenience"
+   ]
+  },
+  {
+   "name": "Nando's Peri-Peri",
+   "osm": [
+    "Nando's",
+    "Nando's Peri-Peri"
+   ],
+   "web": "https://www.nandosperiperi.com/",
+   "types": [
+    "Chicken & Wings"
+   ]
   }
  ],
  "deals": [
@@ -2589,18 +2630,18 @@
    "price": "$6",
    "price_value": 6,
    "start": null,
-   "end": "2026-12-31",
+   "end": null,
    "ongoing": false,
    "how": [],
    "app_only": false,
    "rewards": false,
    "code": null,
-   "fine_print": "Runs through Dec 31. The source gives no start date.",
+   "fine_print": "Limited time at participating shops. Dunkin' says it continues into 2027 and gives no end date.",
    "source": {
-    "name": "The Krazy Coupon Lady, Dec 20, 2026",
-    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
+    "name": "Dunkin' press release, Dec 2026",
+    "url": "https://news.dunkindonuts.com/news/dunkin-new-menu-december-2026"
    },
-   "official": "https://www.dunkindonuts.com/",
+   "official": "https://news.dunkindonuts.com/news/dunkin-new-menu-december-2026",
    "added": "2026-11-26"
   },
   {
@@ -3203,8 +3244,8 @@
    "details": "Any Footlong for $6.99 with a Sub Club promo code.",
    "price": "$6.99",
    "price_value": 6.99,
-   "start": null,
-   "end": null,
+   "start": "2026-11-16",
+   "end": "2026-12-31",
    "ongoing": false,
    "how": [
     "app",
@@ -3212,11 +3253,11 @@
    ],
    "app_only": false,
    "rewards": true,
-   "code": "699FL",
-   "fine_print": "Sub Club members, app or online. The code does not work at every location. No end date given.",
+   "code": "FL699",
+   "fine_print": "Sub Club members, app or online. One use. Excludes Deli Faves and 5 Meat Italian. Not in AK or HI. An earlier source listed the code as 699FL.",
    "source": {
-    "name": "EatDrinkDeals, Nov 27, 2026",
-    "url": "https://www.eatdrinkdeals.com/subway-coupons-promo-codes/"
+    "name": "DealsonMeals, Dec 25, 2026",
+    "url": "https://www.dealsonmeals.app/deals/al/subway/699-footlong-rewards"
    },
    "official": null,
    "added": "2026-12-01"
@@ -4210,31 +4251,6 @@
    "added": "2026-12-02"
   },
   {
-   "id": "caseys-24-days-rewards",
-   "chain": "Casey's",
-   "title": "24 Days of Casey's Rewards",
-   "details": "A different reward each day for Casey's Rewards members through Christmas Eve.",
-   "price": "Varies",
-   "price_value": null,
-   "start": "2026-12-01",
-   "end": "2026-12-24",
-   "ongoing": false,
-   "how": [
-    "in-store",
-    "app"
-   ],
-   "app_only": false,
-   "rewards": true,
-   "code": null,
-   "fine_print": "Daily offer changes; check the app. Excludes fuel.",
-   "source": {
-    "name": "The Krazy Coupon Lady, Dec 2, 2026",
-    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
-   },
-   "official": "https://www.caseys.com/",
-   "added": "2026-12-03"
-  },
-  {
    "id": "checkers-wings-dollar",
    "chain": "Checkers",
    "title": "Classic wings for $1 each",
@@ -4646,32 +4662,6 @@
    "added": "2026-12-05"
   },
   {
-   "id": "portofsubs-12-days",
-   "chain": "Port of Subs",
-   "title": "12 Days of Christmas offers",
-   "details": "A new surprise offer each day, from $1 off up to a free small sub.",
-   "price": "Varies",
-   "price_value": null,
-   "start": "2026-12-13",
-   "end": "2026-12-24",
-   "ongoing": false,
-   "how": [
-    "app",
-    "online",
-    "in-store"
-   ],
-   "app_only": false,
-   "rewards": false,
-   "code": null,
-   "fine_print": "Offer changes daily from December 13 to 24. Source does not say if membership is needed.",
-   "source": {
-    "name": "The Krazy Coupon Lady, Dec 4, 2026",
-    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
-   },
-   "official": null,
-   "added": "2026-12-05"
-  },
-  {
    "id": "qdoba-tuesday-double-points",
    "chain": "Qdoba",
    "title": "Double points on Tuesdays",
@@ -4818,31 +4808,6 @@
    "rewards": false,
    "code": "WED25",
    "fine_print": "Use code WED25. No end date given.",
-   "source": {
-    "name": "The Krazy Coupon Lady, Dec 4, 2026",
-    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
-   },
-   "official": null,
-   "added": "2026-12-05"
-  },
-  {
-   "id": "freddys-bogo-custard-pints",
-   "chain": "Freddy's",
-   "title": "BOGO custard pints and quarts",
-   "details": "Freddy's Rewards members can buy one pint or quart of frozen custard and get one free.",
-   "price": "BOGO",
-   "price_value": null,
-   "start": "2026-12-18",
-   "end": "2026-12-24",
-   "ongoing": false,
-   "how": [
-    "app",
-    "in-store"
-   ],
-   "app_only": false,
-   "rewards": true,
-   "code": null,
-   "fine_print": "Rewards members only. December 18 to 24.",
    "source": {
     "name": "The Krazy Coupon Lady, Dec 4, 2026",
     "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
@@ -6706,35 +6671,6 @@
    "added": "2026-12-09"
   },
   {
-   "start": "2026-12-12",
-   "end": "2026-12-24",
-   "ongoing": false,
-   "app_only": false,
-   "rewards": true,
-   "code": null,
-   "official": null,
-   "source": {
-    "name": "The Krazy Coupon Lady, Dec 10, 2026",
-    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
-   },
-   "added": "2026-12-10",
-   "id": "goodtimes-colorado-holiday-deals",
-   "chain": "Good Times",
-   "title": "Holiday deals for GT Rewards members",
-   "details": "GT Rewards members with a linked card get holiday offers in Colorado, Dec 12 to 24.",
-   "price": "Varies",
-   "price_value": null,
-   "how": [
-    "in-store",
-    "drive-thru",
-    "app"
-   ],
-   "areas": [
-    "CO"
-   ],
-   "fine_print": "Colorado stores only. Offers include items like BOGO sides, custard, or burritos; check the app for each day's deal."
-  },
-  {
    "start": null,
    "end": null,
    "ongoing": false,
@@ -7412,32 +7348,6 @@
    }
   },
   {
-   "start": "2026-12-18",
-   "end": "2026-12-24",
-   "ongoing": false,
-   "app_only": false,
-   "rewards": true,
-   "code": null,
-   "official": "https://www.churchs.com/",
-   "added": "2026-12-11",
-   "id": "churchs-20-off-family-meals-dec18",
-   "chain": "Church's Texas Chicken",
-   "title": "20% off Family Meals",
-   "details": "Real Rewards members get 20% off a full-priced Family Meal, up to $5 off.",
-   "price": "20% off",
-   "price_value": null,
-   "how": [
-    "in-store",
-    "app",
-    "online"
-   ],
-   "fine_print": "Shows up in the app's Bonus Offers that week; no code needed. Not for third-party delivery; one per order.",
-   "source": {
-    "name": "QSR Magazine, Dec 8, 2026",
-    "url": "https://www.qsrmagazine.com/growth/marketing-promotions/churchs-texas-chicken-unveils-holiday-deals-for-real-rewards-members/"
-   }
-  },
-  {
    "start": null,
    "end": null,
    "ongoing": false,
@@ -7585,41 +7495,6 @@
    "added": "2026-12-13"
   },
   {
-   "id": "royalfarms-12-days-of-rofo",
-   "chain": "Royal Farms",
-   "title": "12 Days of ROFO daily deals",
-   "details": "Rewards members get a new deal each day, such as a $5 two-piece chicken box on Dec. 14, two sliders for $4 on Dec. 18, and a $3 breakfast sandwich on Dec. 21.",
-   "price": "Varies",
-   "price_value": null,
-   "start": "2026-12-13",
-   "end": "2026-12-24",
-   "ongoing": false,
-   "how": [
-    "in-store",
-    "app"
-   ],
-   "app_only": false,
-   "rewards": true,
-   "code": null,
-   "areas": [
-    "MD",
-    "DE",
-    "PA",
-    "NJ",
-    "VA",
-    "WV",
-    "NC",
-    "SC"
-   ],
-   "fine_print": "ROFO Rewards members only; join in the app or by texting ROFO to 43751. One deal per day, each good only on its date. Subject to availability.",
-   "source": {
-    "name": "Royal Farms, Dec 8, 2026",
-    "url": "https://royalfarms.com/press-release/royal-farms-celebrates-the-holiday-season-with-12-days-of-rofo/"
-   },
-   "official": "https://royalfarms.com/press-release/royal-farms-celebrates-the-holiday-season-with-12-days-of-rofo/",
-   "added": "2026-12-13"
-  },
-  {
    "id": "royalfarms-20-family-chicken",
    "chain": "Royal Farms",
    "title": "$20 12-piece chicken and family fry meal",
@@ -7751,32 +7626,6 @@
    },
    "official": null,
    "added": "2026-12-14"
-  },
-  {
-   "start": null,
-   "end": "2026-12-24",
-   "ongoing": false,
-   "app_only": false,
-   "rewards": true,
-   "code": null,
-   "official": "https://hardees.com/",
-   "added": "2026-12-14",
-   "source": {
-    "name": "The Krazy Coupon Lady, Dec 14, 2026",
-    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
-   },
-   "id": "hardees-12-days-scratch-savings",
-   "chain": "Hardee's",
-   "title": "12 Days of Made from Scratch Savings",
-   "details": "Rewards members get a different offer each day, such as BOGO Biscuit 'N' Gravy on Dec 14 and a BOGO $3 Chicken Sandwich on Dec 16.",
-   "price": "Varies",
-   "price_value": null,
-   "how": [
-    "app",
-    "in-store",
-    "drive-thru"
-   ],
-   "fine_print": "Daily offers run through Dec 24; check the Hardee's app each day. Dec 15 gives 25 bonus Stars with any biscuit. Source gives no start date."
   },
   {
    "start": null,
@@ -7914,31 +7763,6 @@
    "code": null,
    "ongoing": false,
    "app_only": false,
-   "rewards": true,
-   "start": null,
-   "id": "parkers-12-days-free-snack",
-   "chain": "Parker's Kitchen",
-   "title": "12 Days of Christmas free snack or drink",
-   "details": "Parker's Rewards members get a different free snack or drink each day through Dec 24.",
-   "price": "Free",
-   "price_value": 0,
-   "end": "2026-12-24",
-   "how": [
-    "in-store",
-    "app"
-   ],
-   "fine_print": "Add the day's offer in the app, then enter your registered mobile number at checkout."
-  },
-  {
-   "official": null,
-   "added": "2026-12-15",
-   "source": {
-    "name": "The Krazy Coupon Lady, Dec 15, 2026",
-    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
-   },
-   "code": null,
-   "ongoing": false,
-   "app_only": false,
    "rewards": false,
    "start": null,
    "id": "cowboychicken-gift-card-bonus",
@@ -8054,34 +7878,6 @@
    "added": "2026-12-15"
   },
   {
-   "id": "weigels-12-days-of-christmas",
-   "chain": "Weigel's",
-   "title": "12 Days of Christmas: free items each day",
-   "details": "myWeigel's Rewards members get a new set of free items in the app each day, Dec 13 to 24.",
-   "price": "Free",
-   "price_value": 0,
-   "start": "2026-12-13",
-   "end": "2026-12-24",
-   "ongoing": false,
-   "how": [
-    "in-store",
-    "app"
-   ],
-   "app_only": false,
-   "rewards": true,
-   "code": null,
-   "areas": [
-    "TN"
-   ],
-   "fine_print": "East Tennessee stores only. Examples: Jalapeño Cheez-It, Jarritos, and Mantecadas (Dec 16); stuffed biscuit, SunnyD, and a protein bar (Dec 19). Not every day's items were published.",
-   "source": {
-    "name": "NACS, Dec 7, 2026",
-    "url": "https://convenience.org/stay-current/news/2026/december/7/weigel%E2%80%99s-unveils-12-days-of-christmas"
-   },
-   "official": null,
-   "added": "2026-12-15"
-  },
-  {
    "id": "popeyes-799-cajun-dip",
    "chain": "Popeyes",
    "title": "$7.99 Cajun Dip Sandwich",
@@ -8107,32 +7903,6 @@
    },
    "official": null,
    "added": "2026-12-16"
-  },
-  {
-   "price_value": null,
-   "start": "2026-12-16",
-   "end": "2026-12-24",
-   "ongoing": false,
-   "app_only": false,
-   "rewards": true,
-   "code": null,
-   "source": {
-    "name": "The Krazy Coupon Lady, Dec 16, 2026",
-    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
-   },
-   "official": null,
-   "added": "2026-12-16",
-   "id": "districttaco-9-nights-navidad",
-   "chain": "District Taco",
-   "title": "9 Nights of Navidad rewards deals",
-   "details": "Rewards members get a different offer each night, such as bonus points, $2 off an entree, free app delivery, and a BOGO burrito.",
-   "price": "Varies",
-   "how": [
-    "in-store",
-    "app",
-    "online"
-   ],
-   "fine_print": "Offers change daily: double points Dec 16, BOGO build-your-own burrito Dec 22. Check the rewards account each day."
   },
   {
    "price_value": 0,
@@ -8333,31 +8103,6 @@
    "added": "2026-12-17"
   },
   {
-   "id": "aromajoes-12-days-giving",
-   "chain": "Aroma Joe's",
-   "title": "12 Days of Giving daily deals",
-   "details": "A new deal or giveaway each day in the AJ's Rewards app.",
-   "price": "Varies",
-   "price_value": null,
-   "start": null,
-   "end": "2026-12-24",
-   "ongoing": false,
-   "how": [
-    "app",
-    "in-store"
-   ],
-   "app_only": true,
-   "rewards": true,
-   "code": null,
-   "fine_print": "Check the app or the chain's social pages for each day's offer. Source gives no start date.",
-   "source": {
-    "name": "The Krazy Coupon Lady, Dec 17, 2026",
-    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
-   },
-   "official": null,
-   "added": "2026-12-17"
-  },
-  {
    "id": "beyond-duo-deals",
    "chain": "Beyond Juicery + Eatery",
    "title": "Duo Deals for $10.95 or $18.95",
@@ -8400,32 +8145,6 @@
    "rewards": false,
    "code": null,
    "fine_print": "eGift cards only.",
-   "source": {
-    "name": "Spoon University, Dec 14, 2026",
-    "url": "https://spoonuniversity.com/news/holiday-food-deals-december-2026/"
-   },
-   "official": null,
-   "added": "2026-12-17"
-  },
-  {
-   "id": "dunkin-4x-points-holidays",
-   "chain": "Dunkin'",
-   "title": "Up to 4x points on Dec 20 and Dec 22 to 24",
-   "details": "Dunkin' Rewards members can earn up to four times the points on qualifying purchases on set days.",
-   "price": "Up to 4x points",
-   "price_value": null,
-   "start": "2026-12-20",
-   "end": "2026-12-24",
-   "ongoing": false,
-   "how": [
-    "app",
-    "in-store",
-    "drive-thru"
-   ],
-   "app_only": false,
-   "rewards": true,
-   "code": null,
-   "fine_print": "Dec 20 and Dec 22 to 24 only, not Dec 21. Qualifying purchases only.",
    "source": {
     "name": "Spoon University, Dec 14, 2026",
     "url": "https://spoonuniversity.com/news/holiday-food-deals-december-2026/"
@@ -8562,58 +8281,6 @@
    }
   },
   {
-   "code": null,
-   "ongoing": false,
-   "app_only": false,
-   "rewards": true,
-   "official": null,
-   "added": "2026-12-17",
-   "start": null,
-   "id": "elpolloloco-15-six-tamales",
-   "chain": "El Pollo Loco",
-   "title": "Six tamales for $15",
-   "details": "Rewards members can get six tamales for $15 one time.",
-   "price": "$15",
-   "price_value": 15,
-   "end": "2026-12-24",
-   "how": [
-    "in-store",
-    "app",
-    "online"
-   ],
-   "fine_print": "One-time use. Loco Rewards members. Start date not given.",
-   "source": {
-    "name": "The Krazy Coupon Lady, Dec 17, 2026",
-    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
-   }
-  },
-  {
-   "code": null,
-   "ongoing": false,
-   "app_only": false,
-   "rewards": true,
-   "official": null,
-   "added": "2026-12-17",
-   "start": null,
-   "id": "elpolloloco-2-tamale-with-purchase",
-   "chain": "El Pollo Loco",
-   "title": "$2 tamale with any purchase",
-   "details": "Rewards members can add a tamale for $2 to any order, daily.",
-   "price": "$2",
-   "price_value": 2,
-   "end": "2026-12-24",
-   "how": [
-    "in-store",
-    "app",
-    "online"
-   ],
-   "fine_print": "Loco Rewards members. Available daily; start date not given.",
-   "source": {
-    "name": "The Krazy Coupon Lady, Dec 17, 2026",
-    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
-   }
-  },
-  {
    "start": null,
    "end": "2027-02-14",
    "ongoing": false,
@@ -8663,31 +8330,6 @@
    }
   },
   {
-   "id": "bk-royal-perks-daily-dec19",
-   "chain": "Burger King",
-   "title": "Royal Perks daily deals, Dec 19 to 24",
-   "details": "A different order-ahead deal each day for Royal Perks members, such as $3 Chicken Fries on Dec 19 and two cookies for $1 on Dec 24.",
-   "price": "Varies",
-   "price_value": null,
-   "start": "2026-12-19",
-   "end": "2026-12-24",
-   "ongoing": false,
-   "how": [
-    "app",
-    "online"
-   ],
-   "app_only": false,
-   "rewards": true,
-   "code": null,
-   "fine_print": "Royal Perks members, order ahead. Dec 19 $3 Chicken Fries; Dec 20 free cheeseburger with $5; Dec 21 4x Crowns on breakfast; Dec 22 free hamburger with $3; Dec 23 $2 French Toast Sticks or large hash browns; Dec 24 two cookies for $1. One offer per day.",
-   "source": {
-    "name": "The Krazy Coupon Lady, Dec 19, 2026",
-    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
-   },
-   "official": "https://www.bk.com/",
-   "added": "2026-12-19"
-  },
-  {
    "id": "7eleven-newyear-15-off-7now",
    "chain": "7-Eleven",
    "title": "$15 off a $30 7NOW delivery on Jan 1",
@@ -8733,30 +8375,6 @@
    "source": {
     "name": "The Krazy Coupon Lady, Dec 17, 2026",
     "url": "https://thekrazycouponlady.com/tips/money/new-years-restaurant-freebies"
-   },
-   "official": null,
-   "added": "2026-12-19"
-  },
-  {
-   "id": "biggby-christmas-eve-drink",
-   "chain": "Biggby Coffee",
-   "title": "BOGO or $1 off a large specialty drink, Dec 24",
-   "details": "On Christmas Eve, pick either buy one, get one or $1 off a 20- or 24-oz specialty drink.",
-   "price": "BOGO or $1 off",
-   "price_value": null,
-   "start": "2026-12-24",
-   "end": "2026-12-24",
-   "ongoing": false,
-   "how": [
-    "in-store"
-   ],
-   "app_only": false,
-   "rewards": false,
-   "code": null,
-   "fine_print": "The release gives no other terms; check with your local shop.",
-   "source": {
-    "name": "BIGGBY Coffee press release (PR Newswire), Nov 4, 2026",
-    "url": "https://www.webull.com/news/15866807012072448"
    },
    "official": null,
    "added": "2026-12-19"
@@ -9846,30 +9464,6 @@
    "added": "2026-12-21"
   },
   {
-   "id": "habit-gift-card-bonus-2026",
-   "chain": "Habit Burger & Grill",
-   "title": "$5 bonus with $25 in gift cards",
-   "details": "Buy $25 in gift cards and get a $5 bonus.",
-   "price": "$5 bonus",
-   "price_value": null,
-   "start": "2026-11-27",
-   "end": "2026-12-24",
-   "ongoing": false,
-   "how": [
-    "online"
-   ],
-   "app_only": false,
-   "rewards": false,
-   "code": null,
-   "fine_print": "E-gift cards only. The bonus is good Jan 1 to 30, 2027, at the register only, not at kiosks, online, or in the app.",
-   "source": {
-    "name": "EatDrinkDeals, Dec 18, 2026",
-    "url": "https://www.eatdrinkdeals.com/restaurant-gift-cards-2026-holiday/"
-   },
-   "official": null,
-   "added": "2026-12-21"
-  },
-  {
    "id": "jamba-gift-card-bonus-2026",
    "chain": "Jamba",
    "title": "$5 bonus with $25 in gift cards",
@@ -10010,30 +9604,6 @@
    "rewards": false,
    "code": null,
    "fine_print": "Bought at a restaurant, while supplies last. The source gives no expiration date for the bonus.",
-   "source": {
-    "name": "EatDrinkDeals, Dec 18, 2026",
-    "url": "https://www.eatdrinkdeals.com/restaurant-gift-cards-2026-holiday/"
-   },
-   "official": null,
-   "added": "2026-12-21"
-  },
-  {
-   "id": "carlsjr-20-off-gift-cards",
-   "chain": "Carl's Jr.",
-   "title": "20% back on online gift cards",
-   "details": "Buy $25 or more in online gift cards and get 20% back as a bonus gift card.",
-   "price": "20% back",
-   "price_value": null,
-   "start": "2026-12-02",
-   "end": "2026-12-24",
-   "ongoing": false,
-   "how": [
-    "online"
-   ],
-   "app_only": false,
-   "rewards": false,
-   "code": null,
-   "fine_print": "Up to $20 in bonus cards per customer. The bonus card expires Jan 31, 2027.",
    "source": {
     "name": "EatDrinkDeals, Dec 18, 2026",
     "url": "https://www.eatdrinkdeals.com/restaurant-gift-cards-2026-holiday/"
@@ -10256,31 +9826,6 @@
    "rewards": true,
    "code": null,
    "fine_print": "Rewards members only.",
-   "source": {
-    "name": "The Krazy Coupon Lady, Dec 22, 2026",
-    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
-   },
-   "official": null,
-   "added": "2026-12-22"
-  },
-  {
-   "id": "tacocabana-holideals-12-days",
-   "chain": "Taco Cabana",
-   "title": "Holideals: 12 Days of Savings",
-   "details": "A different deal each day: $3 Mexican pizza Dec 22, $3 flautas Dec 23, and $5 taco salads and $1 select burritos Dec 24.",
-   "price": "From $1",
-   "price_value": null,
-   "start": null,
-   "end": "2026-12-24",
-   "ongoing": false,
-   "how": [
-    "online",
-    "app"
-   ],
-   "app_only": false,
-   "rewards": false,
-   "code": null,
-   "fine_print": "Order on the website or in the MY TC! app. Rewards members also get a BOGO taco on Dec 22. $1 Bean & Cheese Pies run through Dec 31.",
    "source": {
     "name": "The Krazy Coupon Lady, Dec 22, 2026",
     "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
@@ -10852,30 +10397,6 @@
    "added": "2026-12-22"
   },
   {
-   "id": "7brew-gift-card-bonus-2026",
-   "chain": "7 Brew",
-   "title": "free medium drink with $25 in gift cards",
-   "details": "Buy $25 in gift cards and get a free medium drink.",
-   "price": "Free drink",
-   "price_value": null,
-   "start": "2026-11-27",
-   "end": "2026-12-24",
-   "ongoing": false,
-   "how": [
-    "in-store"
-   ],
-   "app_only": false,
-   "rewards": true,
-   "code": null,
-   "fine_print": "Buy at a stand in one transaction. Rewards members only. Use the drink by Jan 31, 2027.",
-   "source": {
-    "name": "The Krazy Coupon Lady, Dec 16, 2026",
-    "url": "https://thekrazycouponlady.com/tips/money/restaurant-gift-cards"
-   },
-   "official": null,
-   "added": "2026-12-22"
-  },
-  {
    "id": "barberitos-gift-card-bonus-2026",
    "chain": "Barberitos",
    "title": "$5 bonus with $25 in gift cards",
@@ -10892,56 +10413,6 @@
    "rewards": false,
    "code": null,
    "fine_print": "The source does not say if it applies online. Bonus card works Jan 1 to Feb 13, 2027.",
-   "source": {
-    "name": "The Krazy Coupon Lady, Dec 16, 2026",
-    "url": "https://thekrazycouponlady.com/tips/money/restaurant-gift-cards"
-   },
-   "official": null,
-   "added": "2026-12-22"
-  },
-  {
-   "id": "blackrock-gift-card-bonus-2026",
-   "chain": "Black Rock Coffee Bar",
-   "title": "$5 bonus with $25 in gift cards",
-   "details": "Buy $25 in gift cards and get a $5 bonus.",
-   "price": "$5 bonus",
-   "price_value": null,
-   "start": null,
-   "end": "2026-12-24",
-   "ongoing": false,
-   "how": [
-    "in-store",
-    "online",
-    "app"
-   ],
-   "app_only": false,
-   "rewards": false,
-   "code": null,
-   "fine_print": "Bonus card works in store through Feb 28, 2027.",
-   "source": {
-    "name": "The Krazy Coupon Lady, Dec 16, 2026",
-    "url": "https://thekrazycouponlady.com/tips/money/restaurant-gift-cards"
-   },
-   "official": null,
-   "added": "2026-12-22"
-  },
-  {
-   "id": "bubbakoos-gift-card-bonus-2026",
-   "chain": "Bubbakoo's Burritos",
-   "title": "$10 bonus with $30 in gift cards",
-   "details": "Buy $30 in gift cards and get a $10 bonus.",
-   "price": "$10 bonus",
-   "price_value": null,
-   "start": "2026-12-20",
-   "end": "2026-12-24",
-   "ongoing": false,
-   "how": [
-    "online"
-   ],
-   "app_only": false,
-   "rewards": false,
-   "code": null,
-   "fine_print": "Digital gift cards only. The source gives no expiration date for the bonus.",
    "source": {
     "name": "The Krazy Coupon Lady, Dec 16, 2026",
     "url": "https://thekrazycouponlady.com/tips/money/restaurant-gift-cards"
@@ -11193,31 +10664,6 @@
    "added": "2026-12-22"
   },
   {
-   "id": "missionbbq-gift-card-bonus-2026",
-   "chain": "Mission BBQ",
-   "title": "$10 bonus with $50 in gift cards",
-   "details": "Buy $50 in gift cards and get a $10 bonus.",
-   "price": "$10 bonus",
-   "price_value": null,
-   "start": null,
-   "end": "2026-12-24",
-   "ongoing": false,
-   "how": [
-    "in-store",
-    "online"
-   ],
-   "app_only": false,
-   "rewards": false,
-   "code": null,
-   "fine_print": "Bonus card works in January.",
-   "source": {
-    "name": "The Krazy Coupon Lady, Dec 16, 2026",
-    "url": "https://thekrazycouponlady.com/tips/money/restaurant-gift-cards"
-   },
-   "official": null,
-   "added": "2026-12-22"
-  },
-  {
    "id": "pinkberry-gift-card-bonus-2026",
    "chain": "Pinkberry",
    "title": "$15 bonus with $50 in gift cards",
@@ -11259,30 +10705,6 @@
    "rewards": false,
    "code": null,
    "fine_print": "The source gives no expiration date for the bonus.",
-   "source": {
-    "name": "The Krazy Coupon Lady, Dec 16, 2026",
-    "url": "https://thekrazycouponlady.com/tips/money/restaurant-gift-cards"
-   },
-   "official": null,
-   "added": "2026-12-22"
-  },
-  {
-   "id": "portillos-gift-card-bonus-2026",
-   "chain": "Portillo's",
-   "title": "$10 bonus with $50 in gift cards",
-   "details": "Buy $50 in gift cards and get a $10 bonus.",
-   "price": "$10 bonus",
-   "price_value": null,
-   "start": null,
-   "end": "2026-12-24",
-   "ongoing": false,
-   "how": [
-    "in-store"
-   ],
-   "app_only": false,
-   "rewards": false,
-   "code": null,
-   "fine_print": "The source does not say if it applies online. Bonus card works Dec 26, 2026 to Mar 31, 2027.",
    "source": {
     "name": "The Krazy Coupon Lady, Dec 16, 2026",
     "url": "https://thekrazycouponlady.com/tips/money/restaurant-gift-cards"
@@ -11605,30 +11027,6 @@
    "added": "2026-12-22"
   },
   {
-   "id": "mooyah-second-burger-free-dec24",
-   "chain": "MOOYAH",
-   "title": "Second burger free with a burger and shareable fry",
-   "details": "Buy a burger and a shareable fry and get a second burger free.",
-   "price": "BOGO",
-   "price_value": null,
-   "start": null,
-   "end": "2026-12-24",
-   "ongoing": false,
-   "how": [
-    "in-store"
-   ],
-   "app_only": false,
-   "rewards": false,
-   "code": null,
-   "fine_print": "The source lists no code and does not say if it works online.",
-   "source": {
-    "name": "The Krazy Coupon Lady, Dec 22, 2026",
-    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
-   },
-   "official": null,
-   "added": "2026-12-22"
-  },
-  {
    "id": "chipotle-gift-card-bonus-2026",
    "chain": "Chipotle",
    "title": "$10 bonus with $50 in eGift cards",
@@ -11673,30 +11071,6 @@
    "source": {
     "name": "QSR Magazine, Dec 21, 2026",
     "url": "https://www.qsrmagazine.com/news/taco-bell-refreshes-luxe-value-menu-with-three-new-items/"
-   },
-   "official": null,
-   "added": "2026-12-22"
-  },
-  {
-   "id": "yesway-12-happy-holidays",
-   "chain": "Yesway / Allsup's",
-   "title": "12 Happy HoliDAYS free daily item",
-   "details": "Rewards members get a free item each day: Mamba Fruit Chews Dec 22, Black Rifle Energy Dec 23, and a 16 oz Mountain Dew Dec 24.",
-   "price": "Free",
-   "price_value": 0,
-   "start": "2026-12-13",
-   "end": "2026-12-24",
-   "ongoing": false,
-   "how": [
-    "in-store"
-   ],
-   "app_only": false,
-   "rewards": true,
-   "code": null,
-   "fine_print": "Participating stores. Enter your rewards mobile number at checkout.",
-   "source": {
-    "name": "Yesway press release (PR Newswire), Nov 5, 2026",
-    "url": "https://finviz.com/news/417547/yesway-brings-holiday-cheer-savings-and-friendly-competition-to-its-stores-this-holiday-season"
    },
    "official": null,
    "added": "2026-12-22"
@@ -13466,32 +12840,6 @@
    "added": "2026-12-23"
   },
   {
-   "id": "lennys-11-days-lenmas",
-   "chain": "Lennys Grill & Subs",
-   "title": "11 Days of Len-mas daily deals",
-   "details": "A new deal each day through Dec 24.",
-   "price": "Varies",
-   "price_value": null,
-   "start": "2026-12-14",
-   "end": "2026-12-24",
-   "ongoing": false,
-   "how": [
-    "in-store",
-    "app",
-    "online"
-   ],
-   "app_only": false,
-   "rewards": false,
-   "code": null,
-   "fine_print": "Check the app for each day's deal. Works in store, online, and in the app.",
-   "source": {
-    "name": "DealsonMeals, Dec 22, 2026",
-    "url": "https://www.dealsonmeals.app/deals/national/lennys-grill-and-subs/lennys-11-days-of-len-mas-2026"
-   },
-   "official": null,
-   "added": "2026-12-23"
-  },
-  {
    "id": "tacobueno-12-days-bueno",
    "chain": "Taco Bueno",
    "title": "12 Days of Bueno rewards gifts",
@@ -14000,30 +13348,6 @@
    "source": {
     "name": "DealsFinders, Dec 22, 2026",
     "url": "https://dealsfinders.com/fastfood-coupons/"
-   },
-   "official": null,
-   "added": "2026-12-23"
-  },
-  {
-   "id": "nafnaf-half-off-holiday-sweater",
-   "chain": "Naf Naf Grill",
-   "title": "Half off an entree in a holiday sweater",
-   "details": "Wear a holiday sweater to the restaurant and get one entree for half price.",
-   "price": "50% off",
-   "price_value": null,
-   "start": "2026-12-23",
-   "end": "2026-12-24",
-   "ongoing": false,
-   "how": [
-    "in-store"
-   ],
-   "app_only": false,
-   "rewards": false,
-   "code": null,
-   "fine_print": "Dec 23 and 24 only. Dine-in; mention the offer when you order. Participating locations.",
-   "source": {
-    "name": "DealsonMeals, Dec 23, 2026",
-    "url": "https://www.dealsonmeals.app/deals/national/naf-naf-grill/half-off-entree-holiday-sweater"
    },
    "official": null,
    "added": "2026-12-23"
@@ -15858,6 +15182,593 @@
    },
    "official": "https://tacojohns.com/building-on-taco-tuesday-taco-johns-expands-daily-deals-to-deliver-even-more-value/",
    "added": "2026-12-24"
+  },
+  {
+   "id": "kungfutea-bogo-holiday-dec25",
+   "chain": "Kung Fu Tea",
+   "title": "BOGO Holiday Series drinks on Dec 25",
+   "details": "Rewards members who buy a Holiday Series drink get a second one free on Christmas Day.",
+   "price": "BOGO",
+   "price_value": null,
+   "start": "2026-12-25",
+   "end": "2026-12-25",
+   "ongoing": false,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Rewards members only. Dec 25 only. Many shops close or cut hours on Christmas, so check first.",
+   "source": {
+    "name": "The Freebie Guy, Dec 24, 2026",
+    "url": "https://thefreebieguy.com/cheap-friday-food-deals/"
+   },
+   "official": null,
+   "added": "2026-12-25"
+  },
+  {
+   "id": "arbys-bogo-sandwich-dec27",
+   "chain": "Arby's",
+   "title": "BOGO sandwich for rewards members",
+   "details": "Arby's Rewards members who buy a sandwich get another one free.",
+   "price": "BOGO",
+   "price_value": null,
+   "start": null,
+   "end": "2026-12-27",
+   "ongoing": false,
+   "how": [
+    "in-store",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Excludes the Cheesesteak and limited-time items. Through Dec 27. The source gives no start date.",
+   "source": {
+    "name": "The Freebie Guy, Dec 24, 2026",
+    "url": "https://thefreebieguy.com/cheap-friday-food-deals/"
+   },
+   "official": null,
+   "added": "2026-12-25"
+  },
+  {
+   "id": "crumbl-12-six-pack",
+   "chain": "Crumbl",
+   "title": "$12 six-pack or 12 minis",
+   "details": "A six-pack of cookies or 12 mini cookies, in Pink Sugar and Milk Chocolate Chip, for $12.",
+   "price": "$12",
+   "price_value": 12,
+   "start": "2026-12-04",
+   "end": "2026-12-31",
+   "ongoing": false,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Offer and availability vary by location.",
+   "source": {
+    "name": "Food Holidays, Dec 2026",
+    "url": "https://foodholidays.app/deals/crumbl-12-dollar-six-pack-or-12-minis-through-december-31-9c004a4b"
+   },
+   "official": null,
+   "added": "2026-12-25"
+  },
+  {
+   "id": "fazolis-new-member-5-off-15",
+   "chain": "Fazoli's",
+   "title": "$5 off $15 for new rewards members",
+   "details": "Join rewards in the app or online and get $5 off an order of $15 or more.",
+   "price": "$5 off",
+   "price_value": null,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "in-store",
+    "app",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "New members. The source gives no end date.",
+   "source": {
+    "name": "Fazoli's, read Dec 25, 2026",
+    "url": "https://www.fazolis.com/rewards"
+   },
+   "official": "https://www.fazolis.com/rewards",
+   "added": "2026-12-25"
+  },
+  {
+   "id": "cicis-399-buffet-new-member",
+   "chain": "Cicis Pizza",
+   "title": "$3.99 adult buffet for new rewards members",
+   "details": "Join Cicis Rewards and get one adult buffet for $3.99.",
+   "price": "$3.99",
+   "price_value": 3.99,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "The reward shows up about 24 hours after joining. One time. The source gives no end date.",
+   "source": {
+    "name": "Cicis, read Dec 25, 2026",
+    "url": "https://www.cicis.com/rewards"
+   },
+   "official": "https://www.cicis.com/rewards",
+   "added": "2026-12-25"
+  },
+  {
+   "id": "mod-new-member-free-pizza",
+   "chain": "MOD Pizza",
+   "title": "Free pizza or salad for new members",
+   "details": "New MOD Rewards members get a free regular pizza or salad after a first regular-size purchase.",
+   "price": "Free with purchase",
+   "price_value": 0,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "in-store",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "New members only. Participating locations. The source gives no end date.",
+   "source": {
+    "name": "DealsFinders, Dec 23, 2026",
+    "url": "https://dealsfinders.com/pizza-deals-coupons-promo-codes-you-can-use-today/"
+   },
+   "official": "https://modpizza.com/rewards/",
+   "added": "2026-12-25"
+  },
+  {
+   "id": "mountainmikes-new-member-5-off",
+   "chain": "Mountain Mike's Pizza",
+   "title": "$5 off a first app order",
+   "details": "New Mountain Rewards members get $5 off their first order.",
+   "price": "$5 off",
+   "price_value": null,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "app"
+   ],
+   "app_only": true,
+   "rewards": true,
+   "code": null,
+   "fine_print": "One per member and device. Participating locations. The source gives no end date.",
+   "source": {
+    "name": "DealsFinders, Dec 23, 2026",
+    "url": "https://dealsfinders.com/pizza-deals-coupons-promo-codes-you-can-use-today/"
+   },
+   "official": "https://www.mountainmikespizza.com/rewards/",
+   "added": "2026-12-25"
+  },
+  {
+   "id": "pizzahut-big-boneless-wings-1799",
+   "chain": "Pizza Hut",
+   "title": "Big Boneless Wings Bundle for $17.99",
+   "details": "Sixteen boneless wings, a double order of fries, and two dips for $17.99.",
+   "price": "$17.99",
+   "price_value": 17.99,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "in-store",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Up to two wing flavors. Prices vary by location. The source gives no end date.",
+   "source": {
+    "name": "DealsFinders, Dec 23, 2026",
+    "url": "https://dealsfinders.com/pizza-deals-coupons-promo-codes-you-can-use-today/"
+   },
+   "official": "https://www.pizzahut.com/c/content/boneless-wing-bundle-deal",
+   "added": "2026-12-25"
+  },
+  {
+   "id": "pizzahut-10-crispy-parm-pan",
+   "chain": "Pizza Hut",
+   "title": "$10 Crispy Parm Pan pizza",
+   "details": "A medium one-topping Crispy Parm Pan pizza for $10.",
+   "price": "$10",
+   "price_value": 10,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "in-store",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Limited time. The source gives no end date.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 25, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
+   },
+   "official": null,
+   "added": "2026-12-25"
+  },
+  {
+   "id": "dominos-999-medium-specialty",
+   "chain": "Domino's",
+   "title": "Medium specialty pizzas for $9.99 each",
+   "details": "Pick two or more medium specialty pizzas for $9.99 each.",
+   "price": "$9.99 each",
+   "price_value": 9.99,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Two-item minimum. Pan and stuffed crust cost extra. Prices vary by store. The source gives no end date.",
+   "source": {
+    "name": "DealsFinders, Dec 23, 2026",
+    "url": "https://dealsfinders.com/pizza-deals-coupons-promo-codes-you-can-use-today/"
+   },
+   "official": "https://www.dominos.com/deals",
+   "added": "2026-12-25"
+  },
+  {
+   "id": "marcos-large-3-topping-1495",
+   "chain": "Marco's Pizza",
+   "title": "Large three-topping pizza for $14.95",
+   "details": "A large pizza with three toppings for $14.95.",
+   "price": "$14.95",
+   "price_value": 14.95,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "in-store",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Limited time. Price and participation vary. The source gives no end date.",
+   "source": {
+    "name": "DealsFinders, Dec 23, 2026",
+    "url": "https://dealsfinders.com/pizza-deals-coupons-promo-codes-you-can-use-today/"
+   },
+   "official": "https://www.marcos.com/primo-deals/",
+   "added": "2026-12-25"
+  },
+  {
+   "id": "jets-15-off-text-order",
+   "chain": "Jet's Pizza",
+   "title": "15% off pizzas ordered by text",
+   "details": "Order menu-priced pizzas by text message and take 15% off.",
+   "price": "15% off",
+   "price_value": null,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Only at stores that take text orders. Message rates may apply. The source gives no end date.",
+   "source": {
+    "name": "DealsFinders, Dec 23, 2026",
+    "url": "https://dealsfinders.com/pizza-deals-coupons-promo-codes-you-can-use-today/"
+   },
+   "official": "https://www.jetspizza.com/text-to-order/",
+   "added": "2026-12-25"
+  },
+  {
+   "id": "papajohns-20-off-menu-price",
+   "chain": "Papa Johns",
+   "title": "20% off regular-price items",
+   "details": "Take 20% off regular menu-price items in an online order.",
+   "price": "20% off",
+   "price_value": null,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Pick a store first. Cannot be combined with other discounts. Exclusions vary by location. The source gives no end date.",
+   "source": {
+    "name": "Papa Johns, read Dec 25, 2026",
+    "url": "https://www.papajohns.com/specials/"
+   },
+   "official": "https://www.papajohns.com/specials/",
+   "added": "2026-12-25"
+  },
+  {
+   "id": "papajohns-899-carryout-large",
+   "chain": "Papa Johns",
+   "title": "Large one-topping carryout pizza from $8.99",
+   "details": "A large one-topping original or thin crust pizza, carryout only.",
+   "price": "From $8.99",
+   "price_value": 8.99,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Carryout only. Price and participation vary by location. The source gives no end date.",
+   "source": {
+    "name": "Papa Johns, read Dec 25, 2026",
+    "url": "https://www.papajohns.com/specials/"
+   },
+   "official": "https://www.papajohns.com/specials/",
+   "added": "2026-12-25"
+  },
+  {
+   "id": "papajohns-papa-pairings-699",
+   "chain": "Papa Johns",
+   "title": "Papa Pairings from $6.99 each",
+   "details": "Pick two or more items, such as personal pizzas, sides, or desserts, from $6.99 each.",
+   "price": "$6.99 each",
+   "price_value": 6.99,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "online",
+    "app"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Two-item minimum. Items and price vary by location. The source gives no end date.",
+   "source": {
+    "name": "Papa Johns, read Dec 25, 2026",
+    "url": "https://www.papajohns.com/specials/"
+   },
+   "official": "https://www.papajohns.com/specials/",
+   "added": "2026-12-25"
+  },
+  {
+   "id": "daves-2-for-22",
+   "chain": "Dave's Hot Chicken",
+   "title": "Two sliders, two fries, and two drinks for $22",
+   "details": "A meal for two in the app: two sliders, two fries, and two drinks for $22.",
+   "price": "$22",
+   "price_value": 22,
+   "start": "2026-12-19",
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "app",
+    "in-store"
+   ],
+   "app_only": true,
+   "rewards": true,
+   "code": null,
+   "fine_print": "App account needed. Participating locations. Cannot be combined with other offers. The source gives no end date.",
+   "source": {
+    "name": "DealsonMeals, Dec 25, 2026",
+    "url": "https://www.dealsonmeals.app/deals/al/daves-hot-chicken/2-for-22"
+   },
+   "official": "https://daveshotchicken.com/rewards/",
+   "added": "2026-12-25"
+  },
+  {
+   "id": "circlek-meal-deals-3-4-5-7",
+   "chain": "Circle K",
+   "title": "Meal deals for $3, $4, $5, and $7",
+   "details": "Pair a hot dog, bakery item, breakfast sandwich, burger, or boneless wings with a drink and a side.",
+   "price": "From $3",
+   "price_value": 3,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "The $4 deal is a breakfast sandwich, hash brown, and drink. Participating stores. The source gives no end date.",
+   "source": {
+    "name": "Circle K, read Dec 25, 2026",
+    "url": "https://www.circlek.com/meal-deals"
+   },
+   "official": "https://www.circlek.com/meal-deals",
+   "added": "2026-12-25"
+  },
+  {
+   "id": "nandos-festive-feast-3999",
+   "chain": "Nando's Peri-Peri",
+   "title": "Festive Feast for $39.99",
+   "details": "A whole chicken, two skewers, and three sides for three or four people.",
+   "price": "$39.99",
+   "price_value": 39.99,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "in-store",
+    "app"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Holiday season offer. The source gives no end date.",
+   "source": {
+    "name": "Nando's, read Dec 25, 2026",
+    "url": "https://www.nandosperiperi.com"
+   },
+   "official": "https://www.nandosperiperi.com",
+   "added": "2026-12-25"
+  },
+  {
+   "id": "elpolloloco-gift-card-bonus-2026",
+   "chain": "El Pollo Loco",
+   "title": "$10 coupon with a $50 eGift card",
+   "details": "Buy a $50 eGift card online and get a coupon for $10 off an online order.",
+   "price": "$10 bonus",
+   "price_value": null,
+   "start": null,
+   "end": "2026-12-31",
+   "ongoing": false,
+   "how": [
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "The coupon works through Mar 31, 2027. Cannot be combined with other offers.",
+   "source": {
+    "name": "EatDrinkDeals, Dec 24, 2026",
+    "url": "https://www.eatdrinkdeals.com/pollo-loco-coupon/"
+   },
+   "official": null,
+   "added": "2026-12-25"
+  },
+  {
+   "id": "elpolloloco-tuesday-2-tacos-5",
+   "chain": "El Pollo Loco",
+   "title": "Two tacos for $5 on Tuesdays",
+   "details": "Any two a la carte tacos for $5 every Tuesday.",
+   "price": "$5",
+   "price_value": 5,
+   "start": null,
+   "end": null,
+   "ongoing": true,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Combos are not included. The source gives no end date.",
+   "source": {
+    "name": "EatDrinkDeals, Dec 24, 2026",
+    "url": "https://www.eatdrinkdeals.com/pollo-loco-coupon/"
+   },
+   "official": null,
+   "added": "2026-12-25"
+  },
+  {
+   "id": "elpolloloco-new-member-chips-guac",
+   "chain": "El Pollo Loco",
+   "title": "Free chips and guac for new members",
+   "details": "Join Loco Rewards in the app and get a free chips and guac coupon after your first purchase.",
+   "price": "Free with purchase",
+   "price_value": 0,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "app",
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "One per person. The chain calls it a welcome offer and does not name the item on its page. The source gives no end date.",
+   "source": {
+    "name": "EatDrinkDeals, Dec 24, 2026",
+    "url": "https://www.eatdrinkdeals.com/pollo-loco-coupon/"
+   },
+   "official": "https://www.elpolloloco.com/rewards",
+   "added": "2026-12-25"
+  },
+  {
+   "id": "yesway-49c-hatch-salsa",
+   "chain": "Yesway / Allsup's",
+   "title": "49-cent Hatch chile salsa",
+   "details": "Add a cup of green or red Hatch chile salsa for 49 cents with any hot food purchase.",
+   "price": "$0.49",
+   "price_value": 0.49,
+   "start": "2026-11-04",
+   "end": "2027-01-05",
+   "ongoing": false,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Participating stores.",
+   "source": {
+    "name": "Food Holidays, Dec 2026",
+    "url": "https://foodholidays.app/deals/hatch-green-chile-salsa-for-49-cents-at-yesway-and-allsups-2b483b1f"
+   },
+   "official": null,
+   "added": "2026-12-25"
+  },
+  {
+   "id": "dq-2-blizzard-upgrade",
+   "chain": "Dairy Queen",
+   "title": "$2 Blizzard upgrade on the $8 Meal Deal",
+   "details": "DQ Rewards members can swap the Meal Deal dessert for any Blizzard for $2 more.",
+   "price": "$2",
+   "price_value": 2,
+   "start": "2026-11-02",
+   "end": "2027-01-03",
+   "ongoing": false,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Limited time at participating locations. The source lists Nov 2 to Jan 3.",
+   "source": {
+    "name": "Food Holidays, Dec 2026",
+    "url": "https://foodholidays.app/deals/dairy-queen-peppermint-bark-blizzard-treat-and-2-dollar-meal-165ff274"
+   },
+   "official": null,
+   "added": "2026-12-25"
+  },
+  {
+   "id": "racetrac-2-slices-5-2-breakfast-6",
+   "chain": "RaceTrac",
+   "title": "Two pizza slices for $5 or two breakfast sandwiches for $6",
+   "details": "Buy two pizza slices for $5 or two breakfast sandwiches for $6.",
+   "price": "From $5",
+   "price_value": 5,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Limited time. The source gives no end date.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 25, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
+   },
+   "official": null,
+   "added": "2026-12-25"
   }
  ]
 }
