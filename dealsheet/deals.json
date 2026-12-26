@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T11:55:51Z",
+ "updated": "2026-12-26T15:55:16Z",
  "chains": [
   {
    "name": "7 Brew",
@@ -16459,6 +16459,209 @@
    "source": {
     "name": "The Krazy Coupon Lady, Dec 25, 2026",
     "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+   },
+   "official": null,
+   "added": "2026-12-26"
+  },
+  {
+   "id": "krispykreme-12-dozen-dec26-27",
+   "chain": "Krispy Kreme",
+   "title": "$12 dozen on Dec 26 and 27",
+   "details": "A dozen Original Glazed or assorted doughnuts for $12.",
+   "price": "$12",
+   "price_value": 12,
+   "start": "2026-12-26",
+   "end": "2026-12-27",
+   "ongoing": false,
+   "how": [
+    "in-store",
+    "drive-thru",
+    "online",
+    "delivery"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": "12",
+   "fine_print": "The code is for online orders. No code is listed for shop or drive-thru orders.",
+   "source": {
+    "name": "Krispy Kreme, read Dec 26, 2026",
+    "url": "https://www.krispykreme.com/offers"
+   },
+   "official": "https://www.krispykreme.com/offers",
+   "added": "2026-12-26"
+  },
+  {
+   "id": "chickfila-blazers-fowl-shot",
+   "chain": "Chick-fil-A",
+   "title": "Free chicken sandwich after missed free throws",
+   "details": "If a visiting team misses two free throws in a row in the second half of a Trail Blazers home game, claim a free sandwich in the app.",
+   "price": "Free",
+   "price_value": 0,
+   "start": "2026-12-11",
+   "end": "2027-04-14",
+   "ongoing": false,
+   "how": [
+    "app"
+   ],
+   "app_only": true,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Oregon and Southwest Washington only. Claim before 10 AM the next business day and use it within three days.",
+   "source": {
+    "name": "DealsonMeals, read Dec 26, 2026",
+    "url": "https://www.dealsonmeals.app/deals/or/chick-fil-a/free-sandwich-blazers-fowl-shot"
+   },
+   "official": "https://www.nba.com/blazers/fowlshot",
+   "added": "2026-12-26",
+   "areas": [
+    "OR",
+    "WA"
+   ]
+  },
+  {
+   "id": "chickfila-sabres-empty-net",
+   "chain": "Chick-fil-A",
+   "title": "Free chicken sandwich after a Sabres empty-net goal",
+   "details": "When the Buffalo Sabres score an empty-net goal at home, claim a free Chicken Sandwich in the app.",
+   "price": "Free",
+   "price_value": 0,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "app"
+   ],
+   "app_only": true,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Four Buffalo-area restaurants only. Claim by 10:30 AM the next business day and use it within three business days. Location services must be on. The source says this season but gives no end date.",
+   "source": {
+    "name": "Buffalo Sabres, Nov 3, 2026",
+    "url": "https://www.nhl.com/sabres/news/buffalo-sabres-announce-chick-fil-a-partnership-free-chicken-sandwich-empty-net-goal"
+   },
+   "official": null,
+   "added": "2026-12-26",
+   "areas": [
+    "NY"
+   ]
+  },
+  {
+   "id": "ljs-6-fish-basket-snack-box",
+   "chain": "Long John Silver's",
+   "title": "$6 Fish Basket or Snack Box",
+   "details": "Two pieces of fish or six fried shrimp, each with a side and two hushpuppies.",
+   "price": "$6",
+   "price_value": 6,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "in-store",
+    "drive-thru"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Participating locations. The source gives no end date.",
+   "source": {
+    "name": "EatDrinkDeals, Dec 26, 2026",
+    "url": "https://www.eatdrinkdeals.com/daily-deals-saturday-restaurant-specials/"
+   },
+   "official": null,
+   "added": "2026-12-26"
+  },
+  {
+   "id": "dickeys-giveme10",
+   "chain": "Dickey's Barbecue Pit",
+   "title": "$10 off a $50 online order",
+   "details": "Take $10 off an online order of $50 or more with a code.",
+   "price": "$10 off",
+   "price_value": null,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": "GIVEME10",
+   "fine_print": "The page gives no end date.",
+   "source": {
+    "name": "Dickey's, read Dec 26, 2026",
+    "url": "https://www.dickeys.com/"
+   },
+   "official": "https://www.dickeys.com/",
+   "added": "2026-12-26"
+  },
+  {
+   "id": "dickeys-classic-meal-885",
+   "chain": "Dickey's Barbecue Pit",
+   "title": "Classic Meal Deal for $8.85",
+   "details": "A smoked ham and cheddar sandwich, a side, and a Big Yellow Cup.",
+   "price": "$8.85",
+   "price_value": 8.85,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Prices can vary by location. The source gives no end date.",
+   "source": {
+    "name": "EatDrinkDeals, Dec 26, 2026",
+    "url": "https://www.eatdrinkdeals.com/daily-deals-saturday-restaurant-specials/"
+   },
+   "official": null,
+   "added": "2026-12-26"
+  },
+  {
+   "id": "hungryhowies-799-lunch",
+   "chain": "Hungry Howie's",
+   "title": "$7.99 lunch specials",
+   "details": "Online coupon lunch specials for $7.99.",
+   "price": "$7.99",
+   "price_value": 7.99,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Pick a store, then look under Howie Deals. The source gives no lunch hours or end date.",
+   "source": {
+    "name": "EatDrinkDeals, Dec 26, 2026",
+    "url": "https://www.eatdrinkdeals.com/daily-deals-saturday-restaurant-specials/"
+   },
+   "official": null,
+   "added": "2026-12-26"
+  },
+  {
+   "id": "tacobell-new-member-quesarito",
+   "chain": "Taco Bell",
+   "title": "Free Quesarito for new rewards members",
+   "details": "Join Taco Bell Rewards and claim a free Quesarito as the welcome reward.",
+   "price": "Free",
+   "price_value": 0,
+   "start": "2026-12-22",
+   "end": "2027-01-06",
+   "ongoing": false,
+   "how": [
+    "app"
+   ],
+   "app_only": true,
+   "rewards": true,
+   "code": null,
+   "fine_print": "App only. Expires 14 days after it is issued and must be used by Jan 6.",
+   "source": {
+    "name": "EatDrinkDeals, Dec 23, 2026",
+    "url": "https://www.eatdrinkdeals.com/taco-bell-coupons-freebies/"
    },
    "official": null,
    "added": "2026-12-26"
