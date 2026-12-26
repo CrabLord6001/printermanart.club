@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T15:55:16Z",
+ "updated": "2026-12-26T19:55:00Z",
  "chains": [
   {
    "name": "7 Brew",
@@ -6965,23 +6965,25 @@
   {
    "id": "littlecaesars-799-cheesy-garlic",
    "chain": "Little Caesars",
-   "title": "$7.99 Cheesy Garlic Pepperoni, 4 to 8 PM",
-   "details": "A large Cheesy Garlic Pepperoni Hot-N-Ready pizza for $7.99 from 4 to 8 PM.",
-   "price": "$7.99",
-   "price_value": 7.99,
-   "start": null,
-   "end": null,
+   "title": "$6.99 Cheesy Garlic Pepperoni pizza",
+   "details": "A large Cheesy Garlic Pepperoni pizza, Hot-N-Ready from 4 to 8 PM or ordered ahead.",
+   "price": "$6.99",
+   "price_value": 6.99,
+   "start": "2026-11-02",
+   "end": "2026-12-27",
    "ongoing": false,
    "how": [
-    "in-store"
+    "in-store",
+    "app",
+    "online"
    ],
    "app_only": false,
    "rewards": false,
    "code": null,
-   "fine_print": "Limited time, no end date given. Higher prices in AK, HI, CA, and parts of NY, OR, and WA.",
+   "fine_print": "Participating locations through Dec 27. Price is higher in some areas; another source lists $7.99.",
    "source": {
-    "name": "TrySpree, Dec 8, 2026",
-    "url": "https://www.tryspree.com/food-deals-today"
+    "name": "DealsonMeals, read Dec 26, 2026",
+    "url": "https://www.dealsonmeals.app/deals/national/little-caesars/little-caesars-6-99-cheesy-garlic-pepperoni-pizza"
    },
    "official": null,
    "added": "2026-12-10"
@@ -16662,6 +16664,389 @@
    "source": {
     "name": "EatDrinkDeals, Dec 23, 2026",
     "url": "https://www.eatdrinkdeals.com/taco-bell-coupons-freebies/"
+   },
+   "official": null,
+   "added": "2026-12-26"
+  },
+  {
+   "id": "juiceitup-bogo-classic-dec31",
+   "chain": "Juice It Up!",
+   "title": "BOGO Classic Smoothie",
+   "details": "Buy any Classic Smoothie and get a second of equal or lesser value free.",
+   "price": "BOGO",
+   "price_value": null,
+   "start": "2026-12-26",
+   "end": "2026-12-31",
+   "ongoing": false,
+   "how": [
+    "in-store",
+    "app"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "One per customer, both in the same order. Not valid on third-party delivery or at Fresh Fill locations.",
+   "source": {
+    "name": "DealsonMeals, read Dec 26, 2026",
+    "url": "https://www.dealsonmeals.app/deals/national/juice-it-up/bogo-classic-smoothie"
+   },
+   "official": null,
+   "added": "2026-12-26"
+  },
+  {
+   "id": "torchys-buy-2-get-1-dec28",
+   "chain": "Torchy's Tacos",
+   "title": "Free taco when you buy two",
+   "details": "Buy two or more tacos and get one of equal or lesser value free.",
+   "price": "Free with 2",
+   "price_value": 0,
+   "start": "2026-12-26",
+   "end": "2026-12-28",
+   "ongoing": false,
+   "how": [
+    "in-store",
+    "app",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Needs a promo code, which the source does not show; ask at the counter or check the app. Excludes kids tacos, Taco Two-Step, and Trailer Park Combo. One per day.",
+   "source": {
+    "name": "DealsonMeals, read Dec 26, 2026",
+    "url": "https://www.dealsonmeals.app/deals/national/torchys-tacos/free-taco-national-taco-day"
+   },
+   "official": null,
+   "added": "2026-12-26"
+  },
+  {
+   "id": "zaxbys-zax-packz-off-dec27",
+   "chain": "Zaxby's",
+   "title": "$5 off one Zax Pack or $12 off two",
+   "details": "Rewards members take $5 off one Zax Pack or $12 off two.",
+   "price": "Up to $12 off",
+   "price_value": null,
+   "start": "2026-12-26",
+   "end": "2026-12-27",
+   "ongoing": false,
+   "how": [
+    "app",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Each reward works once per account at participating locations. Pickup only, no delivery. Cannot be combined.",
+   "source": {
+    "name": "DealsonMeals, read Dec 26, 2026",
+    "url": "https://www.dealsonmeals.app/deals/national/zaxbys/12-off-two-zax-packz"
+   },
+   "official": null,
+   "added": "2026-12-26"
+  },
+  {
+   "id": "mcd-chiefs-sack-bogo-big-mac",
+   "chain": "McDonald's",
+   "title": "BOGO Big Mac after a Chiefs sack",
+   "details": "When the Chiefs record a sack, buy one Big Mac and get one free the next day.",
+   "price": "BOGO",
+   "price_value": null,
+   "start": "2026-09-11",
+   "end": "2027-01-11",
+   "ongoing": false,
+   "how": [
+    "in-store",
+    "app"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Participating Kansas City area restaurants only. Regular season games.",
+   "source": {
+    "name": "DealsonMeals, read Dec 26, 2026",
+    "url": "https://www.dealsonmeals.app/deals/ks/mcdonalds/bogo-big-mac-chiefs-sack"
+   },
+   "official": null,
+   "added": "2026-12-26",
+   "areas": [
+    "KS",
+    "MO"
+   ]
+  },
+  {
+   "id": "carlsjr-rams-interception-star",
+   "chain": "Carl's Jr.",
+   "title": "Free Famous Star after a Rams interception",
+   "details": "When the Rams intercept a pass, get a free Famous Star with Cheese with a large drink purchase.",
+   "price": "Free with drink",
+   "price_value": 0,
+   "start": "2026-09-11",
+   "end": "2027-01-12",
+   "ongoing": false,
+   "how": [
+    "in-store",
+    "app",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Participating Los Angeles area restaurants. Enter the code posted on the Rams promotions page in the app. It unlocks two days after the game and lasts one week.",
+   "source": {
+    "name": "DealsonMeals, read Dec 26, 2026",
+    "url": "https://www.dealsonmeals.app/deals/ca/carls-jr/free-famous-star-rams-interception"
+   },
+   "official": null,
+   "added": "2026-12-26",
+   "areas": [
+    "CA"
+   ]
+  },
+  {
+   "id": "chickfila-clippers-free-throws",
+   "chain": "Chick-fil-A",
+   "title": "Free chicken sandwich after missed free throws",
+   "details": "If a visiting team misses two free throws in a row in the fourth quarter of a Clippers home game, get a free chicken sandwich.",
+   "price": "Free",
+   "price_value": 0,
+   "start": "2026-10-13",
+   "end": "2027-04-11",
+   "ongoing": false,
+   "how": [
+    "app"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Participating Southern California restaurants. The source does not explain how to claim it; check the app.",
+   "source": {
+    "name": "DealsonMeals, read Dec 26, 2026",
+    "url": "https://www.dealsonmeals.app/deals/ca/chick-fil-a/free-chicken-sandwich-clippers-missed-free-throws"
+   },
+   "official": null,
+   "added": "2026-12-26",
+   "areas": [
+    "CA"
+   ]
+  },
+  {
+   "id": "cinnabon-sunday-kids-cinnasweeties",
+   "chain": "Cinnabon",
+   "title": "Free kids CinnaSweeties on Sundays",
+   "details": "Kids 12 and under get a free 5-count CinnaSweeties when you buy any baked good.",
+   "price": "Free",
+   "price_value": 0,
+   "start": null,
+   "end": null,
+   "ongoing": true,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Child must be present. One per visit at participating locations. The source gives no end date.",
+   "source": {
+    "name": "DealsonMeals, read Dec 26, 2026",
+    "url": "https://www.dealsonmeals.app/deals/national/cinnabon/kids-eat-free-sunday"
+   },
+   "official": "https://www.cinnabon.com/offers",
+   "added": "2026-12-26"
+  },
+  {
+   "id": "papamurphys-weekend-half-off",
+   "chain": "Papa Murphy's",
+   "title": "50% off up to 3 pizzas on weekends",
+   "details": "Half off as many as three pizzas ordered online on Saturday or Sunday.",
+   "price": "50% off",
+   "price_value": null,
+   "start": null,
+   "end": null,
+   "ongoing": true,
+   "how": [
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": "SASU50",
+   "fine_print": "Participating locations. Cannot be combined with other offers. The source gives no end date.",
+   "source": {
+    "name": "DealsonMeals, read Dec 26, 2026",
+    "url": "https://www.dealsonmeals.app/deals/national/papa-murphys/50-off-weekend-pizzas"
+   },
+   "official": null,
+   "added": "2026-12-26"
+  },
+  {
+   "id": "ljs-weekend-family-meal-25",
+   "chain": "Long John Silver's",
+   "title": "8-piece family meal for $25 on weekends",
+   "details": "Rewards members get an 8-piece family meal for $25 on Saturdays and Sundays.",
+   "price": "$25",
+   "price_value": 25,
+   "start": null,
+   "end": null,
+   "ongoing": true,
+   "how": [
+    "app",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": "WKNDFAM",
+   "fine_print": "SEAcret Society members at participating locations. The source gives no end date.",
+   "source": {
+    "name": "DealsonMeals, read Dec 26, 2026",
+    "url": "https://www.dealsonmeals.app/deals/national/long-john-silvers/weekend-8pc-family-meal-25-wkndfam"
+   },
+   "official": null,
+   "added": "2026-12-26"
+  },
+  {
+   "id": "wingsnob-sunday-20-wings",
+   "chain": "Wing Snob",
+   "title": "20 wings for $20 on Sundays",
+   "details": "Get 20 wings for $20 every Sunday.",
+   "price": "$20",
+   "price_value": 20,
+   "start": null,
+   "end": null,
+   "ongoing": true,
+   "how": [
+    "in-store",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Participating locations; price may vary. The source gives no end date.",
+   "source": {
+    "name": "DealsonMeals, read Dec 26, 2026",
+    "url": "https://www.dealsonmeals.app/deals/national/wing-snob/20-wings-20-sunday"
+   },
+   "official": null,
+   "added": "2026-12-26"
+  },
+  {
+   "id": "bk-bogo-whopper-jr-delivery",
+   "chain": "Burger King",
+   "title": "BOGO Whopper Jr. with delivery",
+   "details": "Buy one Whopper Jr. and get one free on a delivery order.",
+   "price": "BOGO",
+   "price_value": null,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "app",
+    "online",
+    "delivery"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Order in the BK app or on bk.com. Royal Perks membership may be required. The source gives no end date.",
+   "source": {
+    "name": "DealsonMeals, read Dec 26, 2026",
+    "url": "https://www.dealsonmeals.app/deals/national/burger-king/bogo-whopper-delivery"
+   },
+   "official": null,
+   "added": "2026-12-26"
+  },
+  {
+   "id": "firehouse-survey-free-drink",
+   "chain": "Firehouse Subs",
+   "title": "Free medium drink for a survey",
+   "details": "Finish the customer survey and get a code for a free medium fountain drink with a sub or salad.",
+   "price": "Free with purchase",
+   "price_value": 0,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Needs the code you get after the survey. The source gives no end date.",
+   "source": {
+    "name": "DealsonMeals, read Dec 26, 2026",
+    "url": "https://www.dealsonmeals.app/deals/national/firehouse-subs/firehouse-subs-free-drink-survey"
+   },
+   "official": null,
+   "added": "2026-12-26"
+  },
+  {
+   "id": "firehouse-new-member-half-off",
+   "chain": "Firehouse Subs",
+   "title": "50% off your first online order",
+   "details": "New rewards members get half off a first order in the app or on the website.",
+   "price": "50% off",
+   "price_value": null,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "app",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "New members only, at participating locations. The source gives no end date.",
+   "source": {
+    "name": "DealsonMeals, read Dec 26, 2026",
+    "url": "https://www.dealsonmeals.app/deals/national/firehouse-subs/50-off-check-new-member"
+   },
+   "official": null,
+   "added": "2026-12-26"
+  },
+  {
+   "id": "kfc-holiday-family-meal-1999",
+   "chain": "KFC",
+   "title": "Holiday Family Meal for $19.99",
+   "details": "10 pieces of Original Recipe chicken, a large mashed potatoes and gravy, and four biscuits.",
+   "price": "$19.99",
+   "price_value": 19.99,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Participating stores, December holiday season. Not on third-party delivery. The source gives no exact end date.",
+   "source": {
+    "name": "Fast Food Brief, Dec 18, 2026",
+    "url": "https://fastfoodbrief.com/deals/kfc/weekday-bucket-20"
+   },
+   "official": null,
+   "added": "2026-12-26"
+  },
+  {
+   "id": "kfc-20-weekday-bucket",
+   "chain": "KFC",
+   "title": "$20 Weekday Bucket",
+   "details": "Eight Original Recipe tenders, two large sides, four biscuits, and four sauces.",
+   "price": "$20",
+   "price_value": 20,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "in-store",
+    "app"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Prices vary by store. Not on DoorDash or Uber Eats. The source gives no end date.",
+   "source": {
+    "name": "Fast Food Brief, Dec 18, 2026",
+    "url": "https://fastfoodbrief.com/deals/kfc/weekday-bucket-20"
    },
    "official": null,
    "added": "2026-12-26"
