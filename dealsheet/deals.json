@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T11:57:00Z",
+ "updated": "2026-12-27T16:00:03Z",
  "chains": [
   {
    "name": "7 Brew",
@@ -2358,6 +2358,101 @@
    "web": "https://fuzzystacoshop.com/",
    "types": [
     "Mexican"
+   ]
+  },
+  {
+   "name": "Steak 'n Shake",
+   "osm": [
+    "Steak 'n Shake"
+   ],
+   "types": [
+    "Burgers"
+   ]
+  },
+  {
+   "name": "Sarpino's Pizzeria",
+   "osm": [
+    "Sarpino's Pizzeria",
+    "Sarpino's"
+   ],
+   "types": [
+    "Pizza & Italian"
+   ]
+  },
+  {
+   "name": "Buona",
+   "osm": [
+    "Buona",
+    "Buona Beef"
+   ],
+   "types": [
+    "Sandwiches"
+   ]
+  },
+  {
+   "name": "Juan Pollo",
+   "osm": [
+    "Juan Pollo"
+   ],
+   "types": [
+    "Chicken & Wings"
+   ]
+  },
+  {
+   "name": "Garbanzo Mediterranean Fresh",
+   "osm": [
+    "Garbanzo Mediterranean Fresh",
+    "Garbanzo Mediterranean Grill"
+   ],
+   "types": [
+    "Mediterranean"
+   ]
+  },
+  {
+   "name": "Luna Grill",
+   "osm": [
+    "Luna Grill"
+   ],
+   "types": [
+    "Mediterranean"
+   ]
+  },
+  {
+   "name": "Rapid Fired Pizza",
+   "osm": [
+    "Rapid Fired Pizza"
+   ],
+   "types": [
+    "Pizza & Italian"
+   ]
+  },
+  {
+   "name": "Amato's",
+   "osm": [
+    "Amato's"
+   ],
+   "types": [
+    "Sandwiches",
+    "Pizza & Italian"
+   ]
+  },
+  {
+   "name": "Pita Way",
+   "osm": [
+    "Pita Way"
+   ],
+   "types": [
+    "Mediterranean"
+   ]
+  },
+  {
+   "name": "LaRosa's Pizzeria",
+   "osm": [
+    "LaRosa's Pizzeria",
+    "LaRosa's"
+   ],
+   "types": [
+    "Pizza & Italian"
    ]
   }
  ],
@@ -5325,25 +5420,24 @@
   {
    "id": "freebirds-holiday-hit-list",
    "chain": "Freebirds World Burrito",
-   "title": "Holiday Hit List one-day deals",
-   "details": "One-day offers on Dec 9, 15, 17, 22, and 27.",
-   "price": "Varies",
-   "price_value": null,
-   "start": "2026-12-09",
+   "title": "Free chips and dip with an entree on Dec 27",
+   "details": "Rewards members get free regular chips and dip with an entree on Dec 27, the last Holiday Hit List day.",
+   "price": "Free with entree",
+   "price_value": 0,
+   "start": "2026-12-27",
    "end": "2026-12-27",
    "ongoing": false,
    "how": [
     "in-store",
-    "app",
     "online"
    ],
    "app_only": false,
-   "rewards": false,
+   "rewards": true,
    "code": null,
-   "fine_print": "Each deal is revealed on its day; the source does not list them ahead of time.",
+   "fine_print": "Dec 27 only, one per account, while supplies last. Not on third-party delivery.",
    "source": {
-    "name": "The Krazy Coupon Lady, Dec 6, 2026",
-    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+    "name": "DealsonMeals, read Dec 27, 2026",
+    "url": "https://www.dealsonmeals.app/deals/national/freebirds-world-burrito/free-chips-and-dip-with-entree-dec-27"
    },
    "official": null,
    "added": "2026-12-06"
@@ -8942,7 +9036,7 @@
    "app_only": false,
    "rewards": true,
    "code": null,
-   "fine_print": "Famous Bowl or Mac & Cheese Bowl combos. Redeem in the Deals tab of the app or on KFC.com. The free combo must match the paid one. Participating stores.",
+   "fine_print": "Famous Bowl or Mac & Cheese Bowl combos. Redeem in the Deals tab of the app or on KFC.com. The free combo must match the paid one. Participating stores. One source says the Mac & Cheese Bowl offer runs through Jan 31.",
    "source": {
     "name": "DealsonMeals, Dec 24, 2026",
     "url": "https://www.dealsonmeals.app/deals/national/kfc/bogo-famous-bowl-combo-rewards-members-only"
@@ -17860,6 +17954,1428 @@
    "source": {
     "name": "The Krazy Coupon Lady, Dec 27, 2026",
     "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
+   },
+   "official": null,
+   "added": "2026-12-27"
+  },
+  {
+   "id": "tacobell-1-crunchwrap-dec29",
+   "chain": "Taco Bell",
+   "title": "$1 Crunchwrap Supreme on Dec 29",
+   "details": "Claim it in the app starting at 5 PM Eastern on Tuesday, Dec 29, then place a mobile order.",
+   "price": "$1",
+   "price_value": 1,
+   "start": "2026-12-29",
+   "end": "2026-12-29",
+   "ongoing": false,
+   "how": [
+    "app"
+   ],
+   "app_only": true,
+   "rewards": true,
+   "code": null,
+   "fine_print": "First 20,000 Rewards members, one each. Use it by 11:59 PM Pacific the same night.",
+   "source": {
+    "name": "Dayton937, Dec 26, 2026",
+    "url": "https://dayton937.com/dayton-dining/1-crunchwrap-supreme-at-taco-bell-on-tuesday.html"
+   },
+   "official": null,
+   "added": "2026-12-27"
+  },
+  {
+   "id": "subway-22-bundle-jan10",
+   "chain": "Subway",
+   "title": "Two Footlongs, two drinks, and six cookies for $22",
+   "details": "Sub Club members get a bundle meant to feed two or more.",
+   "price": "$22",
+   "price_value": 22,
+   "start": "2026-12-25",
+   "end": "2027-01-10",
+   "ongoing": false,
+   "how": [
+    "app",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "One use. Excludes Deli Faves, 5 Meat Italian, and Big Hot Pastrami. Fountain drinks are not available for delivery. Participating restaurants.",
+   "source": {
+    "name": "DealsonMeals, read Dec 27, 2026",
+    "url": "https://www.dealsonmeals.app/deals/national/subway/2-footlongs-2-drinks-6-cookies-22"
+   },
+   "official": null,
+   "added": "2026-12-27"
+  },
+  {
+   "id": "subway-399-6inch-with-drink",
+   "chain": "Subway",
+   "title": "6-inch sub for $3.99 with a drink",
+   "details": "Sub Club members get a 6-inch sub for $3.99 when they buy a drink.",
+   "price": "$3.99",
+   "price_value": 3.99,
+   "start": "2026-11-16",
+   "end": "2026-12-31",
+   "ongoing": false,
+   "how": [
+    "app",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": "6SUB",
+   "fine_print": "One use. Excludes wraps, Deli Faves, and 5 Meat Italian. Not in AK or HI. Cannot be combined with other offers.",
+   "source": {
+    "name": "DealsonMeals, read Dec 27, 2026",
+    "url": "https://www.dealsonmeals.app/deals/al/subway/399-6-inch-with-drink"
+   },
+   "official": null,
+   "added": "2026-12-27"
+  },
+  {
+   "id": "pennstation-599-small-sub",
+   "chain": "Penn Station",
+   "title": "Any small sub for $5.99",
+   "details": "Take any small sub for $5.99 with a code.",
+   "price": "$5.99",
+   "price_value": 5.99,
+   "start": "2026-12-26",
+   "end": "2026-12-31",
+   "ongoing": false,
+   "how": [
+    "in-store",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": "599SUB",
+   "fine_print": "Enter the code online or give it to the cashier. No sign-up needed. Can vary by location.",
+   "source": {
+    "name": "DealsonMeals, read Dec 27, 2026",
+    "url": "https://www.dealsonmeals.app/deals/national/penn-station-east-coast-subs/any-small-sub-5-99"
+   },
+   "official": null,
+   "added": "2026-12-27"
+  },
+  {
+   "id": "andpizza-free-pizza-with-wings",
+   "chain": "&pizza",
+   "title": "Free pizza with a wings order",
+   "details": "Order wings and get one free pizza with a code.",
+   "price": "Free with wings",
+   "price_value": 0,
+   "start": "2026-12-23",
+   "end": "2027-01-02",
+   "ongoing": false,
+   "how": [
+    "in-store",
+    "app",
+    "online",
+    "delivery"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": "HOLIDAY",
+   "fine_print": "One use per customer. Not on Mondays or third-party delivery. Cannot be combined. Participating locations.",
+   "source": {
+    "name": "DealsonMeals, read Dec 27, 2026",
+    "url": "https://www.dealsonmeals.app/deals/national/andpizza-andpizza/free-pizza-with-wings-holiday"
+   },
+   "official": null,
+   "added": "2026-12-27"
+  },
+  {
+   "id": "andpizza-5-off-moonstruck",
+   "chain": "&pizza",
+   "title": "$5 off a Moonstruck Pizza",
+   "details": "Take $5 off a Moonstruck Pizza, Tuesday through Sunday.",
+   "price": "$5 off",
+   "price_value": null,
+   "start": null,
+   "end": null,
+   "ongoing": true,
+   "how": [
+    "in-store",
+    "app",
+    "online",
+    "delivery"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": "MOONSTRUCK",
+   "fine_print": "Not on Mondays or third-party delivery. One per order. The source gives no end date.",
+   "source": {
+    "name": "DealsonMeals, read Dec 27, 2026",
+    "url": "https://www.dealsonmeals.app/deals/md/andpizza-andpizza/5-off-moonstruck-pizza"
+   },
+   "official": null,
+   "added": "2026-12-27"
+  },
+  {
+   "id": "panera-tuesday-bakers-dozen",
+   "chain": "Panera Bread",
+   "title": "Baker's Dozen for $8.49 on Tuesdays",
+   "details": "Thirteen bagels for $8.49 every Tuesday.",
+   "price": "$8.49",
+   "price_value": 8.49,
+   "start": null,
+   "end": null,
+   "ongoing": true,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Participating locations; check with your store. The source gives no end date.",
+   "source": {
+    "name": "EatDrinkDeals, Dec 16, 2026",
+    "url": "https://www.eatdrinkdeals.com/panera-bread-specials-and-deals/"
+   },
+   "official": null,
+   "added": "2026-12-27"
+  },
+  {
+   "id": "panera-value-duets-699",
+   "chain": "Panera Bread",
+   "title": "Value Duets for $6.99",
+   "details": "A set pairing of half a sandwich, a soup, and a side.",
+   "price": "$6.99",
+   "price_value": 6.99,
+   "start": null,
+   "end": null,
+   "ongoing": true,
+   "how": [
+    "in-store",
+    "app",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Price at most locations. Some stores offer them only online or in the app. The source gives no end date.",
+   "source": {
+    "name": "EatDrinkDeals, Dec 16, 2026",
+    "url": "https://www.eatdrinkdeals.com/panera-bread-specials-and-deals/"
+   },
+   "official": null,
+   "added": "2026-12-27"
+  },
+  {
+   "id": "kfc-5-tenders-box",
+   "chain": "KFC",
+   "title": "Three-piece Tenders Box for $5",
+   "details": "Three Original Recipe tenders, fries, and two cups of sauce.",
+   "price": "$5",
+   "price_value": 5,
+   "start": null,
+   "end": null,
+   "ongoing": true,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Price and participation vary by location. The source gives no end date or ordering details.",
+   "source": {
+    "name": "The Freebie Guy, Dec 25, 2026",
+    "url": "https://thefreebieguy.com/kfc-coupons-deals/"
+   },
+   "official": null,
+   "added": "2026-12-27"
+  },
+  {
+   "id": "carlsjr-599-build-your-own-bag",
+   "chain": "Carl's Jr.",
+   "title": "Build Your Own Bag for $5.99",
+   "details": "Pick an entree and a side, plus four Chicken Stars.",
+   "price": "$5.99",
+   "price_value": 5.99,
+   "start": null,
+   "end": null,
+   "ongoing": true,
+   "how": [
+    "in-store",
+    "app"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "8 PM to close, or all day in the app. Participating locations. The source last checked it Dec 4 and gives no end date.",
+   "source": {
+    "name": "DealsFinders, Dec 26, 2026",
+    "url": "https://dealsfinders.com/fastfood-coupons/"
+   },
+   "official": "https://www.carlsjr.com/menu/featured/byob---build-your-own-bag",
+   "added": "2026-12-27"
+  },
+  {
+   "id": "dq-2-blizzard-key-tag",
+   "chain": "Dairy Queen",
+   "title": "$2 Blizzard Key Tag for half-price Blizzards",
+   "details": "Buy a $2 tag and get 50% off any size Blizzard from Jan 1 to Mar 31, 2027.",
+   "price": "$2",
+   "price_value": 2,
+   "start": null,
+   "end": "2027-03-31",
+   "ongoing": false,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Only at Dairy Queens run by Fourteen Foods, while supplies last. $1 of each tag goes to a Children's Miracle Network hospital.",
+   "source": {
+    "name": "The Freebie Guy, Dec 26, 2026",
+    "url": "https://thefreebieguy.com/top-weekend-freebies-deals/"
+   },
+   "official": null,
+   "added": "2026-12-27"
+  },
+  {
+   "id": "starbucks-free-mod-monday",
+   "chain": "Starbucks",
+   "title": "Free drink customization one Monday a month",
+   "details": "Rewards members get a coupon for one free drink add-on on one Monday each month.",
+   "price": "Free add-on",
+   "price_value": 0,
+   "start": null,
+   "end": null,
+   "ongoing": true,
+   "how": [
+    "in-store",
+    "app"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Starbucks lists the limit as $2 in one place and $2.25 in another. Cannot be combined with other offers. The source gives no end date.",
+   "source": {
+    "name": "Starbucks, read Dec 27, 2026",
+    "url": "https://about.starbucks.com/starbucks-rewards-faq/"
+   },
+   "official": "https://about.starbucks.com/starbucks-rewards-faq/",
+   "added": "2026-12-27"
+  },
+  {
+   "id": "wingstop-watch-party-2799",
+   "chain": "Wingstop",
+   "title": "Watch Party Bundle for $27.99",
+   "details": "20 classic wings in up to four flavors, a large side, and a large dip.",
+   "price": "$27.99",
+   "price_value": 27.99,
+   "start": null,
+   "end": null,
+   "ongoing": true,
+   "how": [
+    "app",
+    "online",
+    "delivery"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Carryout or delivery, limited time, while supplies last. Prices vary and may be higher in AK, CA, and HI. No end date given.",
+   "source": {
+    "name": "Wingstop, read Dec 27, 2026",
+    "url": "https://www.wingstop.com/location/wingstop-7008-north-hollywood-ca-91601/menu/deals/watch-party-bundle"
+   },
+   "official": "https://www.wingstop.com/location/wingstop-7008-north-hollywood-ca-91601/menu/deals/watch-party-bundle",
+   "added": "2026-12-27"
+  },
+  {
+   "id": "papajohns-2-large-2-liter-2299",
+   "chain": "Papa Johns",
+   "title": "Two large two-topping pizzas and a 2-liter for $22.99",
+   "details": "Two large pizzas with two toppings each, plus a 2-liter drink.",
+   "price": "$22.99",
+   "price_value": 22.99,
+   "start": "2026-09-03",
+   "end": "2026-12-31",
+   "ongoing": false,
+   "how": [
+    "app",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Extra toppings cost more. Participating locations. Cannot be combined.",
+   "source": {
+    "name": "DealsonMeals, read Dec 27, 2026",
+    "url": "https://www.dealsonmeals.app/deals/national/papa-johns/two-large-2-topping-2-liter-22-99"
+   },
+   "official": "https://www.papajohns.com/specials/",
+   "added": "2026-12-27"
+  },
+  {
+   "id": "papajohns-first-saturday-699",
+   "chain": "Papa Johns",
+   "title": "$6.99 large pizza on the first Saturday of the month",
+   "details": "A large one-topping carryout pizza for $6.99 on the first Saturday of each month.",
+   "price": "$6.99",
+   "price_value": 6.99,
+   "start": null,
+   "end": null,
+   "ongoing": true,
+   "how": [
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": "SS699",
+   "fine_print": "Carryout only. Enter the code before you add the pizza. Not every store takes part. The source gives no end date.",
+   "source": {
+    "name": "DealsonMeals, read Dec 27, 2026",
+    "url": "https://www.dealsonmeals.app/deals/national/papa-johns/super-saturday-699-pizza"
+   },
+   "official": null,
+   "added": "2026-12-27"
+  },
+  {
+   "id": "papajohns-falcons-win-50-off",
+   "chain": "Papa Johns",
+   "title": "50% off pizza after a Falcons win",
+   "details": "Half off regular menu-price pizzas the day after each Atlanta Falcons win.",
+   "price": "50% off",
+   "price_value": null,
+   "start": null,
+   "end": "2027-01-11",
+   "ongoing": true,
+   "how": [
+    "in-store",
+    "app",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": "GAWINS",
+   "fine_print": "Participating Metro Atlanta locations only. Cannot be combined.",
+   "source": {
+    "name": "DealsonMeals, read Dec 27, 2026",
+    "url": "https://www.dealsonmeals.app/deals/ga/papa-johns/50-off-falcons-win"
+   },
+   "official": null,
+   "added": "2026-12-27",
+   "areas": [
+    "GA"
+   ]
+  },
+  {
+   "id": "papajohns-heat-win-50-off",
+   "chain": "Papa Johns",
+   "title": "50% off pizza after a Heat win",
+   "details": "Half off regular menu-price pizzas the day after each Miami Heat regular-season win.",
+   "price": "50% off",
+   "price_value": null,
+   "start": "2026-10-27",
+   "end": "2027-04-12",
+   "ongoing": true,
+   "how": [
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": "HEATWIN",
+   "fine_print": "Participating South Florida locations only. Online only; the code can change without notice.",
+   "source": {
+    "name": "DealsonMeals, read Dec 27, 2026",
+    "url": "https://www.dealsonmeals.app/deals/fl/papa-johns/50-off-after-heat-win"
+   },
+   "official": null,
+   "added": "2026-12-27",
+   "areas": [
+    "FL"
+   ]
+  },
+  {
+   "id": "pizzahut-texans-win-50-off",
+   "chain": "Pizza Hut",
+   "title": "50% off after a Texans win",
+   "details": "Half off your online order the day after any Houston Texans win.",
+   "price": "50% off",
+   "price_value": null,
+   "start": null,
+   "end": "2027-01-11",
+   "ongoing": true,
+   "how": [
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": "TEXANS",
+   "fine_print": "Participating Houston-area locations only. Sign-up needed. Cannot be combined.",
+   "source": {
+    "name": "DealsonMeals, read Dec 27, 2026",
+    "url": "https://www.dealsonmeals.app/deals/tx/pizza-hut/50-off-texans-win"
+   },
+   "official": null,
+   "added": "2026-12-27",
+   "areas": [
+    "TX"
+   ]
+  },
+  {
+   "id": "qdoba-wi-green-gold-friday",
+   "chain": "Qdoba",
+   "title": "Free chips and queso on Green & Gold Fridays",
+   "details": "Wear green or gold on a Friday in Packers season and get free chips and queso with an entree.",
+   "price": "Free with entree",
+   "price_value": 0,
+   "start": "2026-09-11",
+   "end": "2027-01-10",
+   "ongoing": true,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Participating Wisconsin locations only. One per person each Friday.",
+   "source": {
+    "name": "DealsonMeals, read Dec 27, 2026",
+    "url": "https://www.dealsonmeals.app/deals/wi/qdoba/green-and-gold-friday-chips-queso"
+   },
+   "official": null,
+   "added": "2026-12-27",
+   "areas": [
+    "WI"
+   ]
+  },
+  {
+   "id": "pdq-victory-mondays",
+   "chain": "PDQ",
+   "title": "Three free tenders on Mondays",
+   "details": "PDQ Rewards members get three free tenders with a combo meal on Mondays in the NFL season.",
+   "price": "Free with combo",
+   "price_value": 0,
+   "start": "2026-09-14",
+   "end": "2027-01-11",
+   "ongoing": true,
+   "how": [
+    "online"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": "VICTORY",
+   "fine_print": "Online only. One per guest each Monday.",
+   "source": {
+    "name": "DealsonMeals, read Dec 27, 2026",
+    "url": "https://www.dealsonmeals.app/deals/national/pdq-chicken/victory-mondays-3-free-tenders"
+   },
+   "official": null,
+   "added": "2026-12-27"
+  },
+  {
+   "id": "cicis-599-buffet-code-23054",
+   "chain": "Cicis Pizza",
+   "title": "$5.99 buffet with code 23054",
+   "details": "Get the unlimited pizza buffet for $5.99 on Mondays and Tuesdays with a code.",
+   "price": "$5.99",
+   "price_value": 5.99,
+   "start": null,
+   "end": "2027-02-10",
+   "ongoing": true,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": "23054",
+   "fine_print": "Mondays and Tuesdays only. Good for up to four guests.",
+   "source": {
+    "name": "DealsonMeals, read Dec 27, 2026",
+    "url": "https://www.dealsonmeals.app/deals/national/cicis-pizza/599-buffet-mon-tue"
+   },
+   "official": null,
+   "added": "2026-12-27"
+  },
+  {
+   "id": "jitb-499-munch-better",
+   "chain": "Jack in the Box",
+   "title": "Munch Better Deal for $4.99",
+   "details": "A Jr. Jumbo Jack Cheeseburger or Jr. Chicken Sandwich with small fries and a small drink.",
+   "price": "$4.99",
+   "price_value": 4.99,
+   "start": null,
+   "end": null,
+   "ongoing": true,
+   "how": [
+    "in-store",
+    "app"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Participating locations; prices vary. A bigger sandwich costs $1.50 more. The source gives no end date.",
+   "source": {
+    "name": "DealsonMeals, read Dec 27, 2026",
+    "url": "https://www.dealsonmeals.app/deals/national/jack-in-the-box/499-munch-better-deal-meal"
+   },
+   "official": null,
+   "added": "2026-12-27"
+  },
+  {
+   "id": "wendys-2-for-3-breakfast",
+   "chain": "Wendy's",
+   "title": "Two breakfast items for $3",
+   "details": "Pick two listed breakfast items for $3.",
+   "price": "$3",
+   "price_value": 3,
+   "start": null,
+   "end": null,
+   "ongoing": true,
+   "how": [
+    "in-store",
+    "drive-thru",
+    "app"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Breakfast hours, limited time. The source gives no end date.",
+   "source": {
+    "name": "DealsonMeals, read Dec 27, 2026",
+    "url": "https://www.dealsonmeals.app/deals/national/wendys/2-for-3-breakfast-biggie-bundles"
+   },
+   "official": null,
+   "added": "2026-12-27"
+  },
+  {
+   "id": "popeyes-5-faves",
+   "chain": "Popeyes",
+   "title": "$5 Faves menu",
+   "details": "Two-piece chicken with a biscuit, three tenders, or two regular sides for $5.",
+   "price": "$5",
+   "price_value": 5,
+   "start": null,
+   "end": null,
+   "ongoing": true,
+   "how": [
+    "in-store",
+    "app"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Limited time. The source gives no end date.",
+   "source": {
+    "name": "DealsonMeals, read Dec 27, 2026",
+    "url": "https://www.dealsonmeals.app/deals/national/popeyes/5-faves-menu"
+   },
+   "official": null,
+   "added": "2026-12-27"
+  },
+  {
+   "id": "popeyes-20-family-style",
+   "chain": "Popeyes",
+   "title": "Family Style Meal for $20",
+   "details": "Five pieces of chicken, five tenders, a side, and four biscuits.",
+   "price": "$20",
+   "price_value": 20,
+   "start": null,
+   "end": null,
+   "ongoing": true,
+   "how": [
+    "in-store",
+    "app",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Limited time. The source gives no end date.",
+   "source": {
+    "name": "DealsonMeals, read Dec 27, 2026",
+    "url": "https://www.dealsonmeals.app/deals/national/popeyes/20-family-meal"
+   },
+   "official": null,
+   "added": "2026-12-27"
+  },
+  {
+   "id": "bk-large-fries-2",
+   "chain": "Burger King",
+   "title": "Large fries for $2",
+   "details": "Get large fries for $2 on an app or online order.",
+   "price": "$2",
+   "price_value": 2,
+   "start": null,
+   "end": null,
+   "ongoing": true,
+   "how": [
+    "app",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "The source gives no end date.",
+   "source": {
+    "name": "DealsonMeals, read Dec 27, 2026",
+    "url": "https://www.dealsonmeals.app/deals/national/burger-king/large-fries-2-dollars"
+   },
+   "official": null,
+   "added": "2026-12-27"
+  },
+  {
+   "id": "dominos-large-3-topping-ny-1099",
+   "chain": "Domino's",
+   "title": "Large three-topping New York style pizza for $10.99",
+   "details": "A large New York style pizza with three toppings for $10.99.",
+   "price": "$10.99",
+   "price_value": 10.99,
+   "start": null,
+   "end": null,
+   "ongoing": true,
+   "how": [
+    "app",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "The source gives no end date.",
+   "source": {
+    "name": "DealsonMeals, read Dec 27, 2026",
+    "url": "https://www.dealsonmeals.app/deals/national/dominos/large-3-topping-ny-style-pizza"
+   },
+   "official": null,
+   "added": "2026-12-27"
+  },
+  {
+   "id": "churchs-tuesday-half-leg-thigh",
+   "chain": "Church's Texas Chicken",
+   "title": "Half-price 2-piece leg and thigh on Tuesdays",
+   "details": "Rewards members get 50% off a two-piece leg and thigh on Tuesdays.",
+   "price": "50% off",
+   "price_value": null,
+   "start": null,
+   "end": null,
+   "ongoing": true,
+   "how": [
+    "in-store",
+    "app",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "One per member. The source gives no end date.",
+   "source": {
+    "name": "DealsonMeals, read Dec 27, 2026",
+    "url": "https://www.dealsonmeals.app/deals/national/churchs-chicken/50-off-2pc-leg-thigh-tuesday"
+   },
+   "official": null,
+   "added": "2026-12-27"
+  },
+  {
+   "id": "papamurphys-tuesday-12",
+   "chain": "Papa Murphy's",
+   "title": "$12 pizzas on Tuesdays",
+   "details": "A medium or large pizza with up to five toppings for $12, all day Tuesday.",
+   "price": "$12",
+   "price_value": 12,
+   "start": null,
+   "end": null,
+   "ongoing": true,
+   "how": [
+    "in-store",
+    "app"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Participating locations. The source gives no end date.",
+   "source": {
+    "name": "DealsonMeals, read Dec 27, 2026",
+    "url": "https://www.dealsonmeals.app/deals/national/papa-murphys/12-pizzas-all-day"
+   },
+   "official": null,
+   "added": "2026-12-27"
+  },
+  {
+   "id": "yoshinoya-tuesday-2-bowls-1399",
+   "chain": "Yoshinoya",
+   "title": "Two regular bowls for $13.99 on Tuesdays",
+   "details": "Rewards members get two regular rice bowls for $13.99 on Tuesdays.",
+   "price": "$13.99",
+   "price_value": 13.99,
+   "start": null,
+   "end": null,
+   "ongoing": true,
+   "how": [
+    "in-store",
+    "app",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Rewards members only. The source gives no end date.",
+   "source": {
+    "name": "DealsonMeals, read Dec 27, 2026",
+    "url": "https://www.dealsonmeals.app/deals/national/yoshinoya/2-regular-bowls-13-99-tuesday"
+   },
+   "official": null,
+   "added": "2026-12-27"
+  },
+  {
+   "id": "elpolloloco-monday-1-chips-guac",
+   "chain": "El Pollo Loco",
+   "title": "$1 chips and guac on Mondays",
+   "details": "Rewards members get chips and guac for $1 with an $11.99 purchase on Mondays.",
+   "price": "$1",
+   "price_value": 1,
+   "start": null,
+   "end": null,
+   "ongoing": true,
+   "how": [
+    "in-store",
+    "app",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Limit one per week. The source does not say if it runs alongside the $2 ChataCoffee offer. The source gives no end date.",
+   "source": {
+    "name": "DealsonMeals, read Dec 27, 2026",
+    "url": "https://www.dealsonmeals.app/deals/national/el-pollo-loco/1-chips-guac-monday"
+   },
+   "official": null,
+   "added": "2026-12-27"
+  },
+  {
+   "id": "elpolloloco-5-pollo-bowl",
+   "chain": "El Pollo Loco",
+   "title": "Original Pollo Bowl for about $5",
+   "details": "An Original Pollo Bowl for about $5, or $5.99 as a combo.",
+   "price": "About $5",
+   "price_value": 5,
+   "start": null,
+   "end": null,
+   "ongoing": true,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Dine-in at participating locations. The source gives no end date.",
+   "source": {
+    "name": "DealsonMeals, read Dec 27, 2026",
+    "url": "https://www.dealsonmeals.app/deals/national/el-pollo-loco/5-original-pollo-bowl"
+   },
+   "official": null,
+   "added": "2026-12-27"
+  },
+  {
+   "id": "velvettaco-monday-chicken-20",
+   "chain": "Velvet Taco",
+   "title": "Whole rotisserie chicken for $20 on Mondays",
+   "details": "A whole rotisserie chicken with tortillas and sides for $20.",
+   "price": "$20",
+   "price_value": 20,
+   "start": null,
+   "end": null,
+   "ongoing": true,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "To go only, ordered in person at the Backdoor Chicken window. The source gives no end date.",
+   "source": {
+    "name": "DealsonMeals, read Dec 27, 2026",
+    "url": "https://www.dealsonmeals.app/deals/national/velvet-taco/whole-rotisserie-chicken-20-mondays"
+   },
+   "official": null,
+   "added": "2026-12-27"
+  },
+  {
+   "id": "whichwich-saturday-kids-free",
+   "chain": "Which Wich",
+   "title": "Kids eat free on Saturdays",
+   "details": "A free kids' meal with any adult meal on Saturdays.",
+   "price": "Free with meal",
+   "price_value": 0,
+   "start": null,
+   "end": null,
+   "ongoing": true,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "The source gives no end date.",
+   "source": {
+    "name": "DealsonMeals, read Dec 27, 2026",
+    "url": "https://www.dealsonmeals.app/deals/national/which-wich/kids-eat-free-saturdays"
+   },
+   "official": null,
+   "added": "2026-12-27"
+  },
+  {
+   "id": "freebirds-saturday-9-nachos",
+   "chain": "Freebirds World Burrito",
+   "title": "$9 nachos on Saturdays",
+   "details": "Freebird-size nachos for $9 on Saturdays.",
+   "price": "$9",
+   "price_value": 9,
+   "start": null,
+   "end": null,
+   "ongoing": true,
+   "how": [
+    "in-store",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Mention the offer in store, or order online. The source gives no end date.",
+   "source": {
+    "name": "DealsonMeals, read Dec 27, 2026",
+    "url": "https://www.dealsonmeals.app/deals/national/freebirds-world-burrito/saturday-9-freebird-nachos"
+   },
+   "official": null,
+   "added": "2026-12-27"
+  },
+  {
+   "id": "mazzios-saturday-buffet",
+   "chain": "Mazzio's",
+   "title": "Saturday pizza buffet for under $10",
+   "details": "Pizza buffet from 5 to 8 PM on Saturdays, under $10 for adults and $5 for kids.",
+   "price": "Under $10",
+   "price_value": 10,
+   "start": null,
+   "end": null,
+   "ongoing": true,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Dine-in at participating locations. The source gives no end date.",
+   "source": {
+    "name": "DealsonMeals, read Dec 27, 2026",
+    "url": "https://www.dealsonmeals.app/deals/national/mazzios/saturday-night-pizza-buffet-under-10"
+   },
+   "official": null,
+   "added": "2026-12-27"
+  },
+  {
+   "id": "rustytaco-3-chicken-tacos-5",
+   "chain": "Rusty Taco",
+   "title": "Three grilled chicken tacos for $5",
+   "details": "Three original grilled chicken tacos for $5.",
+   "price": "$5",
+   "price_value": 5,
+   "start": null,
+   "end": null,
+   "ongoing": true,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Participating locations. The source gives no end date or ordering details.",
+   "source": {
+    "name": "DealsonMeals, read Dec 27, 2026",
+    "url": "https://www.dealsonmeals.app/deals/national/rusty-taco/3-for-5-original-grilled-chicken-tacos"
+   },
+   "official": null,
+   "added": "2026-12-27"
+  },
+  {
+   "id": "wienerschnitzel-2-corn-dogs-4",
+   "chain": "Wienerschnitzel",
+   "title": "Two corn dogs and small fries for $4",
+   "details": "Two corn dogs with small fries for $4.",
+   "price": "$4",
+   "price_value": 4,
+   "start": null,
+   "end": null,
+   "ongoing": true,
+   "how": [
+    "in-store",
+    "app"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Limited time. The source gives no end date.",
+   "source": {
+    "name": "DealsonMeals, read Dec 27, 2026",
+    "url": "https://www.dealsonmeals.app/deals/national/wienerschnitzel/4-all-american-meal-deal-corn-dogs"
+   },
+   "official": null,
+   "added": "2026-12-27"
+  },
+  {
+   "id": "dominos-20-off-text-signup",
+   "chain": "Domino's",
+   "title": "20% off for text sign-up",
+   "details": "Text PIZZA to 366466 and get a code for 20% off your next order.",
+   "price": "20% off",
+   "price_value": null,
+   "start": null,
+   "end": null,
+   "ongoing": true,
+   "how": [
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "The code comes by text message. The source gives no end date.",
+   "source": {
+    "name": "DealsonMeals, Dec 19, 2026",
+    "url": "https://www.dealsonmeals.app/national/category/first_time_app_user"
+   },
+   "official": null,
+   "added": "2026-12-27"
+  },
+  {
+   "id": "freddys-new-member-free-item",
+   "chain": "Freddy's",
+   "title": "Free steakburger or Concrete for new members",
+   "details": "Join Freddy's Rewards and get a free Original Double or Specialty Concrete with a $5 purchase.",
+   "price": "Free with $5",
+   "price_value": 0,
+   "start": null,
+   "end": null,
+   "ongoing": true,
+   "how": [
+    "in-store",
+    "app"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "New members only. The source gives no end date.",
+   "source": {
+    "name": "DealsonMeals, Dec 19, 2026",
+    "url": "https://www.dealsonmeals.app/national/category/first_time_app_user"
+   },
+   "official": null,
+   "added": "2026-12-27"
+  },
+  {
+   "id": "hardees-new-member-free-item",
+   "chain": "Hardee's",
+   "title": "Free sandwich or biscuit for new members",
+   "details": "Sign up in the app and get a free listed item, such as a chicken sandwich or breakfast biscuit, with a $1 purchase.",
+   "price": "Free with $1",
+   "price_value": 0,
+   "start": null,
+   "end": null,
+   "ongoing": true,
+   "how": [
+    "app"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "New members only. The source gives no end date.",
+   "source": {
+    "name": "DealsonMeals, Dec 19, 2026",
+    "url": "https://www.dealsonmeals.app/national/category/first_time_app_user"
+   },
+   "official": null,
+   "added": "2026-12-27"
+  },
+  {
+   "id": "sonic-new-app-free-drink-side",
+   "chain": "Sonic",
+   "title": "Free medium drink, tots, or fries for new app users",
+   "details": "New app users pick a free medium drink, or medium tots or fries, with any purchase.",
+   "price": "Free with purchase",
+   "price_value": 0,
+   "start": null,
+   "end": null,
+   "ongoing": true,
+   "how": [
+    "app"
+   ],
+   "app_only": true,
+   "rewards": false,
+   "code": null,
+   "fine_print": "New app users only. The source gives no end date.",
+   "source": {
+    "name": "DealsonMeals, Dec 19, 2026",
+    "url": "https://www.dealsonmeals.app/national/category/first_time_app_user"
+   },
+   "official": null,
+   "added": "2026-12-27"
+  },
+  {
+   "id": "bojangles-new-app-free-sandwich",
+   "chain": "Bojangles",
+   "title": "Free chicken sandwich for new app users",
+   "details": "Download the app and get a free Bo's Chicken Sandwich at checkout.",
+   "price": "Free",
+   "price_value": 0,
+   "start": null,
+   "end": null,
+   "ongoing": true,
+   "how": [
+    "app"
+   ],
+   "app_only": true,
+   "rewards": false,
+   "code": null,
+   "fine_print": "New app users only. The source lists no purchase rule or end date.",
+   "source": {
+    "name": "DealsonMeals, Dec 19, 2026",
+    "url": "https://www.dealsonmeals.app/national/category/first_time_app_user"
+   },
+   "official": null,
+   "added": "2026-12-27"
+  },
+  {
+   "id": "jitb-new-member-20-off",
+   "chain": "Jack in the Box",
+   "title": "20% off your first app order",
+   "details": "Join The Jack Pack and take 20% off your first app order.",
+   "price": "20% off",
+   "price_value": null,
+   "start": null,
+   "end": null,
+   "ongoing": true,
+   "how": [
+    "app"
+   ],
+   "app_only": true,
+   "rewards": true,
+   "code": null,
+   "fine_print": "New members only. The source gives no end date.",
+   "source": {
+    "name": "DealsonMeals, Dec 19, 2026",
+    "url": "https://www.dealsonmeals.app/national/category/first_time_app_user"
+   },
+   "official": null,
+   "added": "2026-12-27"
+  },
+  {
+   "id": "hungryhowies-new-member-free-pizza",
+   "chain": "Hungry Howie's",
+   "title": "Free pizza for new rewards members",
+   "details": "Join Howie Rewards in the app and get a code for a free pizza by email.",
+   "price": "Free",
+   "price_value": 0,
+   "start": null,
+   "end": null,
+   "ongoing": true,
+   "how": [
+    "app"
+   ],
+   "app_only": true,
+   "rewards": true,
+   "code": null,
+   "fine_print": "New members only. The pizza may vary by location. The source gives no end date.",
+   "source": {
+    "name": "DealsonMeals, Dec 10, 2026",
+    "url": "https://www.dealsonmeals.app/deals/national/hungry-howies/free-pizza-new-member"
+   },
+   "official": null,
+   "added": "2026-12-27"
+  },
+  {
+   "id": "steaknshake-499-meal",
+   "chain": "Steak 'n Shake",
+   "title": "Steakburger meal for $4.99",
+   "details": "A Steakburger with fries, a drink, and a cookie.",
+   "price": "$4.99",
+   "price_value": 4.99,
+   "start": null,
+   "end": null,
+   "ongoing": true,
+   "how": [
+    "in-store",
+    "drive-thru"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Participating locations; prices vary. The source is unclear on whether it is dine-in only. The source gives no end date.",
+   "source": {
+    "name": "DealsonMeals, read Dec 27, 2026",
+    "url": "https://www.dealsonmeals.app/deals/national/steak-n-shake/499-meal-deal"
+   },
+   "official": null,
+   "added": "2026-12-27"
+  },
+  {
+   "id": "sarpinos-calzone-half-off",
+   "chain": "Sarpino's Pizzeria",
+   "title": "Second calzone half off",
+   "details": "Buy a regular-price calzone and get a second one for half price.",
+   "price": "2nd half off",
+   "price_value": null,
+   "start": null,
+   "end": null,
+   "ongoing": true,
+   "how": [
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": "Q4BHO",
+   "fine_print": "One special per order at participating stores. Limited time. The source gives no end date.",
+   "source": {
+    "name": "DealsonMeals, read Dec 27, 2026",
+    "url": "https://www.dealsonmeals.app/deals/national/sarpinos-pizzeria/second-calzone-half-off"
+   },
+   "official": null,
+   "added": "2026-12-27"
+  },
+  {
+   "id": "sarpinos-3-medium-2999",
+   "chain": "Sarpino's Pizzeria",
+   "title": "Three medium pizzas for $29.99",
+   "details": "Three medium one-topping pizzas for $29.99.",
+   "price": "$29.99",
+   "price_value": 29.99,
+   "start": null,
+   "end": null,
+   "ongoing": true,
+   "how": [
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": "Q4TT",
+   "fine_print": "Limited time at participating stores. The source gives no end date.",
+   "source": {
+    "name": "DealsonMeals, read Dec 27, 2026",
+    "url": "https://www.dealsonmeals.app/deals/national/sarpinos-pizzeria/second-calzone-half-off"
+   },
+   "official": null,
+   "added": "2026-12-27"
+  },
+  {
+   "id": "sarpinos-2-large-2899",
+   "chain": "Sarpino's Pizzeria",
+   "title": "Two large pizzas for $28.99",
+   "details": "Two large one-topping pizzas for $28.99.",
+   "price": "$28.99",
+   "price_value": 28.99,
+   "start": null,
+   "end": null,
+   "ongoing": true,
+   "how": [
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": "Q4PP",
+   "fine_print": "Limited time at participating stores. The source gives no end date.",
+   "source": {
+    "name": "DealsonMeals, read Dec 27, 2026",
+    "url": "https://www.dealsonmeals.app/deals/national/sarpinos-pizzeria/second-calzone-half-off"
+   },
+   "official": null,
+   "added": "2026-12-27"
+  },
+  {
+   "id": "buona-monday-burger-fries-799",
+   "chain": "Buona",
+   "title": "Burger and fries for $7.99 on Mondays",
+   "details": "Buona Rewards members get a burger and regular fries for $7.99 on Mondays.",
+   "price": "$7.99",
+   "price_value": 7.99,
+   "start": null,
+   "end": null,
+   "ongoing": true,
+   "how": [
+    "in-store",
+    "app"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Once per Monday. Free sign-up. The source does not say how to order and gives no end date.",
+   "source": {
+    "name": "DealsonMeals, read Dec 27, 2026",
+    "url": "https://www.dealsonmeals.app/deals/national/buona/799-burger-fries-monday"
+   },
+   "official": null,
+   "added": "2026-12-27"
+  },
+  {
+   "id": "juanpollo-tuesday-2-chickens",
+   "chain": "Juan Pollo",
+   "title": "Two rotisserie chickens for $25.99 on Tuesdays",
+   "details": "Two rotisserie chickens with tortillas and salsa for $25.99.",
+   "price": "$25.99",
+   "price_value": 25.99,
+   "start": null,
+   "end": null,
+   "ongoing": true,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "In store only, up to six chickens per order. Some stores offer it on other days too. The source gives no end date.",
+   "source": {
+    "name": "DealsonMeals, read Dec 27, 2026",
+    "url": "https://www.dealsonmeals.app/deals/national/juan-pollo/2599-tuesday-two-chickens"
+   },
+   "official": null,
+   "added": "2026-12-27"
+  },
+  {
+   "id": "garbanzo-wednesday-half-gyros",
+   "chain": "Garbanzo Mediterranean Fresh",
+   "title": "Half-price gyros on Wednesdays",
+   "details": "Rewards members get 50% off a traditional or build-your-own gyro on Wednesdays.",
+   "price": "50% off",
+   "price_value": null,
+   "start": null,
+   "end": null,
+   "ongoing": true,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "One per guest. The source does not say how to order and gives no end date.",
+   "source": {
+    "name": "DealsonMeals, read Dec 27, 2026",
+    "url": "https://www.dealsonmeals.app/deals/national/garbanzo-mediterranean-fresh/50-off-gyros-wednesdays"
+   },
+   "official": null,
+   "added": "2026-12-27"
+  },
+  {
+   "id": "lunagrill-monday-5-off-bowl",
+   "chain": "Luna Grill",
+   "title": "$5 off bowls or $10 off family meals on Mondays",
+   "details": "Club Luna members save on a bowl or a family meal every Monday.",
+   "price": "$5 off",
+   "price_value": null,
+   "start": null,
+   "end": null,
+   "ongoing": true,
+   "how": [
+    "app"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Use the Club Luna app. One discount per order. The source gives no end date.",
+   "source": {
+    "name": "DealsonMeals, read Dec 27, 2026",
+    "url": "https://www.dealsonmeals.app/deals/national/luna-grill/monday-5-off-bowls-10-off-family-meals"
+   },
+   "official": null,
+   "added": "2026-12-27"
+  },
+  {
+   "id": "rapidfired-wednesday-kids-free",
+   "chain": "Rapid Fired Pizza",
+   "title": "Kids eat free on Wednesday nights",
+   "details": "Kids 12 and under eat free with a regular-price adult entree, Wednesdays from 4 to 9 PM.",
+   "price": "Free with entree",
+   "price_value": 0,
+   "start": null,
+   "end": null,
+   "ongoing": true,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Ask when you order. The source gives no end date.",
+   "source": {
+    "name": "DealsonMeals, read Dec 27, 2026",
+    "url": "https://www.dealsonmeals.app/deals/national/rapid-fired-pizza/free-kids-meal-wednesday"
+   },
+   "official": null,
+   "added": "2026-12-27"
+  },
+  {
+   "id": "amatos-pasta-dinner-925",
+   "chain": "Amato's",
+   "title": "Pasta dinner for $9.25 on Wednesdays and Thursdays",
+   "details": "A pasta dinner with two meatballs for $9.25.",
+   "price": "$9.25",
+   "price_value": 9.25,
+   "start": null,
+   "end": null,
+   "ongoing": true,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "All Maine locations. The source gives no end date.",
+   "source": {
+    "name": "DealsonMeals, read Dec 27, 2026",
+    "url": "https://www.dealsonmeals.app/deals/national/amatos/wed-thu-pasta-dinner-9-25"
+   },
+   "official": null,
+   "added": "2026-12-27",
+   "areas": [
+    "ME"
+   ]
+  },
+  {
+   "id": "pitaway-monday-bowl-999",
+   "chain": "Pita Way",
+   "title": "Bowl and a drink for $9.99 on Mondays",
+   "details": "A build-your-own bowl with a drink for $9.99 every Monday.",
+   "price": "$9.99",
+   "price_value": 9.99,
+   "start": null,
+   "end": null,
+   "ongoing": true,
+   "how": [
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Order on the Pita Way website. The source gives no end date.",
+   "source": {
+    "name": "DealsonMeals, read Dec 27, 2026",
+    "url": "https://www.dealsonmeals.app/deals/national/pita-way/999-monday-bowl-drink"
+   },
+   "official": null,
+   "added": "2026-12-27"
+  },
+  {
+   "id": "larosas-buddy-card-20",
+   "chain": "LaRosa's Pizzeria",
+   "title": "$20 Buddy Card with 14 free pizza coupons",
+   "details": "Each coupon gets a free large cheese pizza when you buy a large pizza.",
+   "price": "$20",
+   "price_value": 20,
+   "start": null,
+   "end": null,
+   "ongoing": true,
+   "how": [
+    "in-store",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Buy the card online or in store. Pickup or dine-in only, no delivery. The source gives no end date.",
+   "source": {
+    "name": "DealsonMeals, read Dec 27, 2026",
+    "url": "https://www.dealsonmeals.app/deals/national/larosas-pizzeria/buddy-card-14-bogo-cheese-pizzas"
    },
    "official": null,
    "added": "2026-12-27"
