@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T16:00:03Z",
+ "updated": "2026-12-27T19:55:09Z",
  "chains": [
   {
    "name": "7 Brew",
@@ -14416,7 +14416,7 @@
    "app_only": true,
    "rewards": false,
    "code": null,
-   "fine_print": "App only. The source gives no end date.",
+   "fine_print": "App only. The source gives no end date; EatDrinkDeals says it ended Nov 8, so check the app first.",
    "source": {
     "name": "The Krazy Coupon Lady, Dec 24, 2026",
     "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
@@ -19376,6 +19376,305 @@
    "source": {
     "name": "DealsonMeals, read Dec 27, 2026",
     "url": "https://www.dealsonmeals.app/deals/national/larosas-pizzeria/buddy-card-14-bogo-cheese-pizzas"
+   },
+   "official": null,
+   "added": "2026-12-27"
+  },
+  {
+   "id": "kfc-25-off-12pc-bucket",
+   "chain": "KFC",
+   "title": "25% off a 12-piece bucket meal",
+   "details": "KFC Rewards members get 25% off a 12-piece bucket meal of chicken on the bone.",
+   "price": "25% off",
+   "price_value": null,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "online",
+    "app"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Redeem in the Deals section before checkout. One per order; not combinable with other offers. The source gives no end date.",
+   "source": {
+    "name": "EatDrinkDeals, Dec 27, 2026",
+    "url": "https://www.eatdrinkdeals.com/kfc-coupons-deals-specials/"
+   },
+   "official": null,
+   "added": "2026-12-27"
+  },
+  {
+   "id": "kfc-free-snacker-10",
+   "chain": "KFC",
+   "title": "Free Snacker with a $10 purchase",
+   "details": "Spend $10 online or in the app and get a KFC Snacker free.",
+   "price": "Free with $10",
+   "price_value": 0,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "online",
+    "app"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Offers vary by location and account. The source gives no end date.",
+   "source": {
+    "name": "EatDrinkDeals, Dec 27, 2026",
+    "url": "https://www.eatdrinkdeals.com/kfc-coupons-deals-specials/"
+   },
+   "official": null,
+   "added": "2026-12-27"
+  },
+  {
+   "id": "kfc-25-off-chicken-sandwich",
+   "chain": "KFC",
+   "title": "25% off a Chicken Sandwich",
+   "details": "Take 25% off a KFC Chicken Sandwich online or in the app.",
+   "price": "25% off",
+   "price_value": null,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "online",
+    "app"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Offers vary by location and account. The source gives no end date.",
+   "source": {
+    "name": "EatDrinkDeals, Dec 27, 2026",
+    "url": "https://www.eatdrinkdeals.com/kfc-coupons-deals-specials/"
+   },
+   "official": null,
+   "added": "2026-12-27"
+  },
+  {
+   "id": "sonic-1-app-snacks",
+   "chain": "Sonic",
+   "title": "$1 snacks, 2 to 5 PM",
+   "details": "A corn dog, two mozzarella sticks, or a soft pretzel twist for $1 each in the app.",
+   "price": "$1 each",
+   "price_value": 1,
+   "start": null,
+   "end": null,
+   "ongoing": true,
+   "how": [
+    "app"
+   ],
+   "app_only": true,
+   "rewards": false,
+   "code": null,
+   "fine_print": "App orders only, 2 to 5 PM. The source gives no end date.",
+   "source": {
+    "name": "EatDrinkDeals, Dec 26, 2026",
+    "url": "https://www.eatdrinkdeals.com/sonic-specials-sonic-coupons/"
+   },
+   "official": null,
+   "added": "2026-12-27"
+  },
+  {
+   "id": "7eleven-711treat-7-off",
+   "chain": "7-Eleven",
+   "title": "$7 off your first 7NOW delivery",
+   "details": "New 7NOW customers take $7 off a first delivery order of $11 or more.",
+   "price": "$7 off",
+   "price_value": null,
+   "start": null,
+   "end": "2026-12-31",
+   "ongoing": false,
+   "how": [
+    "delivery",
+    "app"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": "711TREAT",
+   "fine_print": "First order only. Not combinable with other basket discounts. Can vary by store.",
+   "source": {
+    "name": "EatDrinkDeals, Dec 26, 2026",
+    "url": "https://www.eatdrinkdeals.com/7-11-deals-7-eleven-specials/"
+   },
+   "official": null,
+   "added": "2026-12-27"
+  },
+  {
+   "id": "bk-5-sweet-salty-snack",
+   "chain": "Burger King",
+   "title": "Large fries and soft serve for $5",
+   "details": "Large fries and a soft serve cup or cone for $5.",
+   "price": "$5",
+   "price_value": 5,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "app",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Listed on Burger King's offers page. Offers vary by store. The source gives no end date and does not say how to order.",
+   "source": {
+    "name": "EatDrinkDeals, Dec 26, 2026",
+    "url": "https://www.eatdrinkdeals.com/burgerking-menu/"
+   },
+   "official": null,
+   "added": "2026-12-27"
+  },
+  {
+   "id": "bk-breakfast-bundles-4",
+   "chain": "Burger King",
+   "title": "Breakfast bundles from $4",
+   "details": "A biscuit and medium hash browns for $4, or a biscuit, small hash browns, and small coffee for $5.",
+   "price": "From $4",
+   "price_value": 4,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "app",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Breakfast hours only. Larger Croissan'wich bundles are $8 and $9.99. Listed on Burger King's offers page. Offers vary by store. The source gives no end date and does not say how to order.",
+   "source": {
+    "name": "EatDrinkDeals, Dec 26, 2026",
+    "url": "https://www.eatdrinkdeals.com/burgerking-menu/"
+   },
+   "official": null,
+   "added": "2026-12-27"
+  },
+  {
+   "id": "bk-33-ultimate-bundle",
+   "chain": "Burger King",
+   "title": "Ultimate Bundle for $33",
+   "details": "Two Whoppers, two Original Chicken Sandwiches, 10 nuggets, two small fries, and two small drinks.",
+   "price": "$33",
+   "price_value": 33,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "app",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Listed on Burger King's offers page. Offers vary by store. The source gives no end date and does not say how to order.",
+   "source": {
+    "name": "EatDrinkDeals, Dec 26, 2026",
+    "url": "https://www.eatdrinkdeals.com/burgerking-menu/"
+   },
+   "official": null,
+   "added": "2026-12-27"
+  },
+  {
+   "id": "popeyes-2-sandwiches-side-12",
+   "chain": "Popeyes",
+   "title": "Two sandwiches and a side for $12",
+   "details": "A coupon for two sandwiches and one side.",
+   "price": "$12",
+   "price_value": 12,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "app",
+    "online",
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Tap the coupon in the app and show it in the restaurant. Online orders need an account. The source gives no end date.",
+   "source": {
+    "name": "EatDrinkDeals, Dec 21, 2026",
+    "url": "https://www.eatdrinkdeals.com/popeyes-specials-coupons/"
+   },
+   "official": null,
+   "added": "2026-12-27"
+  },
+  {
+   "id": "popeyes-1399-coupon-meals",
+   "chain": "Popeyes",
+   "title": "Coupon meals for $13.99",
+   "details": "Five pieces of chicken, or six tenders, with two sides and two biscuits.",
+   "price": "$13.99",
+   "price_value": 13.99,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "app",
+    "online",
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Tap the coupon in the app and show it in the restaurant. Online orders need an account. The source gives no end date.",
+   "source": {
+    "name": "EatDrinkDeals, Dec 21, 2026",
+    "url": "https://www.eatdrinkdeals.com/popeyes-specials-coupons/"
+   },
+   "official": null,
+   "added": "2026-12-27"
+  },
+  {
+   "id": "littlecaesars-lunch-combo",
+   "chain": "Little Caesars",
+   "title": "Hot-N-Ready Lunch Combo from about $5.99",
+   "details": "Four slices of Detroit-style pepperoni pizza and a 20 oz Pepsi product.",
+   "price": "About $5.99",
+   "price_value": 5.99,
+   "start": null,
+   "end": null,
+   "ongoing": true,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "About 11 AM to 2 PM at participating stores. Price varies by store, about $5.99 to $6.49. The source gives no end date.",
+   "source": {
+    "name": "Fast Food Brief, Dec 25, 2026",
+    "url": "https://fastfoodbrief.com/deals/little-caesars"
+   },
+   "official": null,
+   "added": "2026-12-27"
+  },
+  {
+   "id": "habit-family-char-box-35",
+   "chain": "Habit Burger & Grill",
+   "title": "Family Char Box for $35",
+   "details": "Four charburgers with cheese, four fries, and four ranch sauces.",
+   "price": "$35",
+   "price_value": 35,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "A build-your-own box is $40. The source gives no end date.",
+   "source": {
+    "name": "EatDrinkDeals, Dec 23, 2026",
+    "url": "https://www.eatdrinkdeals.com/habit-burger-grill-specials/"
    },
    "official": null,
    "added": "2026-12-27"
