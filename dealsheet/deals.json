@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T15:55:35Z",
+ "updated": "2026-12-28T19:55:16Z",
  "chains": [
   {
    "name": "7 Brew",
@@ -8551,27 +8551,28 @@
    }
   },
   {
-   "start": null,
+   "start": "2026-12-26",
    "end": "2026-12-31",
    "ongoing": false,
-   "app_only": true,
+   "app_only": false,
    "rewards": true,
    "code": null,
    "official": null,
    "added": "2026-12-21",
    "id": "bubbakoos-holiday-drop",
    "chain": "Bubbakoo's Burritos",
-   "title": "Holiday Drop daily rewards deals",
-   "details": "Rewards members get a loyalty-tier reward on Dec. 21 and daily queso offers Dec. 26 to 31 in the app.",
-   "price": "Varies",
-   "price_value": null,
+   "title": "Free queso add-on, once a day",
+   "details": "Rewards members get a free 2-ounce queso with an entree once a day through Dec 31.",
+   "price": "Free with entree",
+   "price_value": 0,
    "how": [
-    "app"
+    "online",
+    "in-store"
    ],
-   "fine_print": "The Dec. 21 reward is good through Jan. 15. Offers vary by day.",
+   "fine_print": "Use the Daily Queso Pass in your rewards account.",
    "source": {
-    "name": "The Krazy Coupon Lady, Dec 20, 2026",
-    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+    "name": "DealsonMeals, Dec 28, 2026",
+    "url": "https://www.dealsonmeals.app/deals/national/bubbakoos-burritos/daily-free-queso-add-on"
    }
   },
   {
@@ -19279,6 +19280,475 @@
    "source": {
     "name": "EatDrinkDeals, Dec 28, 2026",
     "url": "https://www.eatdrinkdeals.com/tuesday-restaurant-specials-and-deals/"
+   },
+   "official": null,
+   "added": "2026-12-28"
+  },
+  {
+   "id": "krispykreme-2-dozen-2027",
+   "chain": "Krispy Kreme",
+   "title": "Two dozen doughnuts for $20.27",
+   "details": "Two Original Glazed dozens, or one Original Glazed dozen and one assorted dozen.",
+   "price": "$20.27",
+   "price_value": 20.27,
+   "start": "2026-12-30",
+   "end": "2027-01-01",
+   "ongoing": false,
+   "how": [
+    "in-store",
+    "drive-thru",
+    "online",
+    "delivery"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Limit four per order. Delivery is $0.",
+   "source": {
+    "name": "Krispy Kreme press release, Dec 28, 2026",
+    "url": "https://investors.krispykreme.com/news-releases/news-release-details/krispy-kremer-rolls-new-year-new-caramel-cookie-crumble-original"
+   },
+   "official": "https://investors.krispykreme.com/news-releases/news-release-details/krispy-kremer-rolls-new-year-new-caramel-cookie-crumble-original",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "deltaco-el-big-box-dec29",
+   "chain": "Del Taco",
+   "title": "El Big Boxes for $7.99 or $9.99",
+   "details": "The $7.99 box has three chicken items and a bean burrito; the $9.99 box has a Big Fat Taco, two bean burritos, and a mini quesadilla.",
+   "price": "From $7.99",
+   "price_value": 7.99,
+   "start": "2026-12-29",
+   "end": "2027-02-03",
+   "ongoing": false,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Each box comes with a 16-ounce Value Drink. Participating locations.",
+   "source": {
+    "name": "Del Taco press release, Dec 28, 2026",
+    "url": "https://www.globenewswire.com/news-release/2026/12/28/3427682/0/en/del-taco-brings-more-crunch-more-cheese-and-bold-flavor-with-new-double-crunch-pizza.html"
+   },
+   "official": "https://www.globenewswire.com/news-release/2026/12/28/3427682/0/en/del-taco-brings-more-crunch-more-cheese-and-bold-flavor-with-new-double-crunch-pizza.html",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "deltaco-599-digital-box-dec29",
+   "chain": "Del Taco",
+   "title": "$5.99 Digital Exclusive Box",
+   "details": "A bean and cheese burrito, mini cheddar quesadilla, Snack Taco, and 16-ounce Value Drink.",
+   "price": "$5.99",
+   "price_value": 5.99,
+   "start": "2026-12-29",
+   "end": "2027-02-03",
+   "ongoing": false,
+   "how": [
+    "app",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "App or online orders only. Participating locations.",
+   "source": {
+    "name": "Del Taco press release, Dec 28, 2026",
+    "url": "https://www.globenewswire.com/news-release/2026/12/28/3427682/0/en/del-taco-brings-more-crunch-more-cheese-and-bold-flavor-with-new-double-crunch-pizza.html"
+   },
+   "official": "https://www.globenewswire.com/news-release/2026/12/28/3427682/0/en/del-taco-brings-more-crunch-more-cheese-and-bold-flavor-with-new-double-crunch-pizza.html",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "jimmyjohns-5-off-20-jan3",
+   "chain": "Jimmy John's",
+   "title": "$5 off $20 for rewards members",
+   "details": "Rewards members get $5 off one order of $20 or more.",
+   "price": "$5 off",
+   "price_value": null,
+   "start": "2026-12-28",
+   "end": "2027-01-03",
+   "ongoing": false,
+   "how": [
+    "app",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "One per member. The $20 is before tax. No group orders or other discounts. Participating locations.",
+   "source": {
+    "name": "DealsonMeals, Dec 28, 2026",
+    "url": "https://www.dealsonmeals.app/deals/national/jimmy-johns/5-off-20-plus-digital-rewards"
+   },
+   "official": null,
+   "added": "2026-12-28"
+  },
+  {
+   "id": "wingstop-10-free-boneless-jan9",
+   "chain": "Wingstop",
+   "title": "10 free boneless wings with $15",
+   "details": "Spend $15 or more and get 10 boneless wings free.",
+   "price": "Free with $15",
+   "price_value": 0,
+   "start": "2026-12-27",
+   "end": "2027-01-09",
+   "ongoing": false,
+   "how": [
+    "app",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": "10FREE",
+   "fine_print": "Enter the code at checkout on Wingstop.com or in the app. Sign-up required.",
+   "source": {
+    "name": "DealsonMeals, Dec 28, 2026",
+    "url": "https://www.dealsonmeals.app/deals/national/wingstop/10-free-boneless-wings-code-10free"
+   },
+   "official": null,
+   "added": "2026-12-28"
+  },
+  {
+   "id": "lennys-50-off-online-jan3",
+   "chain": "Lennys Grill & Subs",
+   "title": "50% off online orders",
+   "details": "Take half off an order placed online or in the Lennys app.",
+   "price": "50% off",
+   "price_value": null,
+   "start": "2026-12-28",
+   "end": "2027-01-03",
+   "ongoing": false,
+   "how": [
+    "app",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": "CHEERS50",
+   "fine_print": "Sign-up required. DealsFinders lists the code as CHEER50, so try that if CHEERS50 fails. Participating locations.",
+   "source": {
+    "name": "DealsonMeals, Dec 28, 2026",
+    "url": "https://www.dealsonmeals.app/deals/national/lennys-grill-and-subs/50-off-online-orders"
+   },
+   "official": null,
+   "added": "2026-12-28"
+  },
+  {
+   "id": "mod-3-garlic-bread-jan3",
+   "chain": "MOD Pizza",
+   "title": "$3 Cheesy Garlic Bread with a pizza or salad",
+   "details": "Rewards members who buy a regular pizza or salad can add Cheesy Garlic Bread for $3.",
+   "price": "$3",
+   "price_value": 3,
+   "start": "2026-12-28",
+   "end": "2027-01-03",
+   "ongoing": false,
+   "how": [
+    "in-store",
+    "app",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "One per member per day. Not for delivery, phone, or third-party orders.",
+   "source": {
+    "name": "DealsonMeals, Dec 28, 2026",
+    "url": "https://www.dealsonmeals.app/deals/national/mod-pizza/3-cheesy-garlic-bread-with-pizza-or-salad"
+   },
+   "official": null,
+   "added": "2026-12-28"
+  },
+  {
+   "id": "mod-sunday-kids-free",
+   "chain": "MOD Pizza",
+   "title": "Free kids meal on Sundays",
+   "details": "Kids 12 and under get a free Kids Meal when you buy a MOD-size pizza or salad.",
+   "price": "Free with purchase",
+   "price_value": 0,
+   "start": null,
+   "end": null,
+   "ongoing": true,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Sundays only. The source gives no end date.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 28, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
+   },
+   "official": null,
+   "added": "2026-12-28"
+  },
+  {
+   "id": "smashburger-spend-25-get-10",
+   "chain": "Smashburger",
+   "title": "$10 reward when you spend $25",
+   "details": "SmashRewards members who spend $25 by Dec 31 get a $10 reward to use in January.",
+   "price": "$10 back",
+   "price_value": null,
+   "start": "2026-12-28",
+   "end": "2026-12-31",
+   "ongoing": false,
+   "how": [
+    "online"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Not for catering or third-party delivery. One source says the reward is good through Jan 31.",
+   "source": {
+    "name": "DealsonMeals, Dec 28, 2026",
+    "url": "https://www.dealsonmeals.app/deals/national/smashburger/spend-25-get-10-reward-january"
+   },
+   "official": null,
+   "added": "2026-12-28"
+  },
+  {
+   "id": "subway-7-grilled-chicken-salad",
+   "chain": "Subway",
+   "title": "$7 Grilled Chicken Salad",
+   "details": "Sub Club members get a grilled chicken salad for $7 plus tax.",
+   "price": "$7",
+   "price_value": 7,
+   "start": "2026-12-28",
+   "end": "2027-01-03",
+   "ongoing": false,
+   "how": [
+    "app",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Add-ons cost extra. Participating locations.",
+   "source": {
+    "name": "DealsonMeals, Dec 28, 2026",
+    "url": "https://www.dealsonmeals.app/deals/national/subway/grilled-chicken-salad-7-sub-club"
+   },
+   "official": null,
+   "added": "2026-12-28"
+  },
+  {
+   "id": "pickupstix-999-entree-dec30",
+   "chain": "Pick Up Stix",
+   "title": "Any entree for $9.99",
+   "details": "Any entree for $9.99 through Dec 30 with a rewards account.",
+   "price": "$9.99",
+   "price_value": 9.99,
+   "start": "2026-12-28",
+   "end": "2026-12-30",
+   "ongoing": false,
+   "how": [
+    "app",
+    "online",
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "One per guest. Fried rice and noodles cost extra. No catering, family packs, or third-party orders.",
+   "source": {
+    "name": "DealsonMeals, Dec 28, 2026",
+    "url": "https://www.dealsonmeals.app/deals/national/pick-up-stix/any-entree-for-9-99"
+   },
+   "official": null,
+   "added": "2026-12-28"
+  },
+  {
+   "id": "yoshinoya-large-bowl-monday-dec28",
+   "chain": "Yoshinoya",
+   "title": "Discount on large rice bowls, Dec 28",
+   "details": "Money off up to five large Gyudon Beef or Grilled Chicken bowls, today only.",
+   "price": "Up to $13.95 off",
+   "price_value": null,
+   "start": "2026-12-28",
+   "end": "2026-12-28",
+   "ongoing": false,
+   "how": [
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "The discount shows at checkout. The source gives two caps, $13 and $13.95. Participating locations; no third-party delivery.",
+   "source": {
+    "name": "DealsonMeals, Dec 28, 2026",
+    "url": "https://www.dealsonmeals.app/deals/national/yoshinoya/up-to-13-95-off-large-rice-bowls"
+   },
+   "official": null,
+   "added": "2026-12-28"
+  },
+  {
+   "id": "mobettahs-bogo-plate-dec28",
+   "chain": "Mo' Bettahs",
+   "title": "BOGO Regular Plate, Dec 28",
+   "details": "Buy one Regular Plate and get a second one free, today only.",
+   "price": "BOGO",
+   "price_value": null,
+   "start": "2026-12-28",
+   "end": "2026-12-28",
+   "ongoing": false,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Participating locations.",
+   "source": {
+    "name": "DealsonMeals, Dec 28, 2026",
+    "url": "https://www.dealsonmeals.app/deals/national/mo-bettahs/bogo-regular-plate-one-day"
+   },
+   "official": null,
+   "added": "2026-12-28"
+  },
+  {
+   "id": "lamadeleine-15-off-dec28",
+   "chain": "la Madeleine",
+   "title": "15% off French favorites, Dec 28",
+   "details": "Bonjour Rewards members get 15% off select French favorites, today only.",
+   "price": "15% off",
+   "price_value": null,
+   "start": "2026-12-28",
+   "end": "2026-12-28",
+   "ongoing": false,
+   "how": [
+    "online"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "The source does not list which items count.",
+   "source": {
+    "name": "DealsonMeals, Dec 28, 2026",
+    "url": "https://www.dealsonmeals.app/deals/national/la-madeleine/15-off-french-favorites-day-3"
+   },
+   "official": null,
+   "added": "2026-12-28"
+  },
+  {
+   "id": "tacocabana-bogo-quesabirria-dec29",
+   "chain": "Taco Cabana",
+   "title": "BOGO Quesabirria Tacos on Dec 29",
+   "details": "MY TC! Rewards members who buy a 3-pack of Quesabirria Tacos get a second 3-pack free.",
+   "price": "BOGO",
+   "price_value": null,
+   "start": "2026-12-29",
+   "end": "2026-12-29",
+   "ongoing": false,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Beef or poblano chicken. Limit one free 3-pack.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 28, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
+   },
+   "official": null,
+   "added": "2026-12-28"
+  },
+  {
+   "id": "tacocabana-nye-1-tacos-5-bowls",
+   "chain": "Taco Cabana",
+   "title": "$1 tacos and $5 bowls on New Year's Eve",
+   "details": "Bean & Cheese Tacos for $1 each, and shredded chicken or ground beef Cabana Bowls for $5.",
+   "price": "From $1",
+   "price_value": 1,
+   "start": "2026-12-31",
+   "end": "2026-12-31",
+   "ongoing": false,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Limit five $1 tacos. DealsonMeals lists this one as not confirmed by the chain, so check your store.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 28, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
+   },
+   "official": null,
+   "added": "2026-12-28"
+  },
+  {
+   "id": "ljs-6-chicken-basket",
+   "chain": "Long John Silver's",
+   "title": "$6 Chicken Basket",
+   "details": "Two Chicken Planks with one side and two hushpuppies.",
+   "price": "$6",
+   "price_value": 6,
+   "start": null,
+   "end": "2027-02-07",
+   "ongoing": false,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Participation may vary by store.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 28, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
+   },
+   "official": null,
+   "added": "2026-12-28"
+  },
+  {
+   "id": "mcalisters-2-off-end-of-year",
+   "chain": "McAlister's Deli",
+   "title": "$2 off for rewards members",
+   "details": "Rewards members can take $2 off one order with the End of Year Gift.",
+   "price": "$2 off",
+   "price_value": null,
+   "start": null,
+   "end": "2027-01-03",
+   "ongoing": false,
+   "how": [
+    "app",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Apply it at checkout. One per member. No catering or third-party delivery.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 28, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
+   },
+   "official": null,
+   "added": "2026-12-28"
+  },
+  {
+   "id": "85c-bogo-mochi-egg-tarts",
+   "chain": "85°C Bakery Cafe",
+   "title": "BOGO Brown Sugar Mochi Egg Tarts",
+   "details": "Buy one Brown Sugar Mochi Egg Tart in the app and get one free.",
+   "price": "BOGO",
+   "price_value": null,
+   "start": null,
+   "end": "2026-12-31",
+   "ongoing": false,
+   "how": [
+    "app"
+   ],
+   "app_only": true,
+   "rewards": false,
+   "code": null,
+   "fine_print": "App orders only.",
+   "source": {
+    "name": "DealsFinders, Dec 28, 2026",
+    "url": "https://dealsfinders.com/25-food-and-fuel-deals-monday-december-28-2026/"
    },
    "official": null,
    "added": "2026-12-28"
