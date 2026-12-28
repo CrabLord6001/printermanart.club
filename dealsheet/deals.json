@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T11:55:30Z",
+ "updated": "2026-12-28T15:55:35Z",
  "chains": [
   {
    "name": "7 Brew",
@@ -2453,6 +2453,37 @@
    ],
    "types": [
     "Pizza & Italian"
+   ]
+  },
+  {
+   "name": "Ono Hawaiian BBQ",
+   "osm": [
+    "Ono Hawaiian BBQ"
+   ],
+   "web": "https://onohawaiianbbq.com/",
+   "types": [
+    "Asian"
+   ]
+  },
+  {
+   "name": "Love's",
+   "osm": [
+    "Love's",
+    "Love's Travel Stop",
+    "Love's Travel Stops"
+   ],
+   "web": "https://www.loves.com/",
+   "types": [
+    "Convenience"
+   ]
+  },
+  {
+   "name": "Wing Zone",
+   "osm": [
+    "Wing Zone"
+   ],
+   "types": [
+    "Chicken & Wings"
    ]
   }
  ],
@@ -16085,11 +16116,11 @@
    ],
    "app_only": false,
    "rewards": false,
-   "code": null,
-   "fine_print": "Needs a promo code, which the source does not show; ask at the counter or check the app. Excludes kids tacos, Taco Two-Step, and Trailer Park Combo. One per day.",
+   "code": "HUDDLE",
+   "fine_print": "Use the code online, in the app, or at the counter. Participating locations. Excludes kids tacos, Taco Two-Step, and Trailer Park Combo. One per day.",
    "source": {
-    "name": "DealsonMeals, read Dec 26, 2026",
-    "url": "https://www.dealsonmeals.app/deals/national/torchys-tacos/free-taco-national-taco-day"
+    "name": "Mile High on the Cheap, Dec 28, 2026",
+    "url": "https://www.milehighonthecheap.com/torchys-tacos-buy-one-get-one-deal-football-win-promo-code/"
    },
    "official": null,
    "added": "2026-12-26"
@@ -19077,6 +19108,177 @@
    "source": {
     "name": "EatDrinkDeals, Dec 27, 2026",
     "url": "https://www.eatdrinkdeals.com/roundtable-pizza-coupons-specials/"
+   },
+   "official": null,
+   "added": "2026-12-28"
+  },
+  {
+   "id": "ono-7-aloha-plate",
+   "chain": "Ono Hawaiian BBQ",
+   "title": "Chicken Aloha Plate for $7",
+   "details": "Pick a Hawaiian BBQ Chicken or Chicken Katsu Aloha Plate for $7 with a code.",
+   "price": "$7",
+   "price_value": 7,
+   "start": null,
+   "end": "2027-01-10",
+   "ongoing": false,
+   "how": [
+    "online",
+    "app"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": "HNY2027",
+   "fine_print": "Online or app orders only, while supplies last. One per order. Choose Pick One under Aloha Plates. Price and participation vary by location.",
+   "source": {
+    "name": "Slickdeals, Dec 26, 2026",
+    "url": "https://slickdeals.net/f/20592573-ono-hawaiian-bbq-ca-az-pick-one-aloha-plates-7-free-pickup-valid-thru-01-10-27"
+   },
+   "official": null,
+   "added": "2026-12-28",
+   "areas": [
+    "CA",
+    "AZ"
+   ]
+  },
+  {
+   "id": "loves-free-danish-dec28",
+   "chain": "Love's",
+   "title": "Free Danish on Monday, Dec 28",
+   "details": "Love's Rewards members get a free Danish with the app.",
+   "price": "Free",
+   "price_value": 0,
+   "start": "2026-12-28",
+   "end": "2026-12-28",
+   "ongoing": false,
+   "how": [
+    "in-store",
+    "app"
+   ],
+   "app_only": true,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Participating locations. Add the offer in the app on Monday, then show the barcode at checkout.",
+   "source": {
+    "name": "Love's, read Dec 28, 2026",
+    "url": "https://www.loves.com/store-offerings/promos-and-savings"
+   },
+   "official": "https://www.loves.com/store-offerings/promos-and-savings",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "lamadeleine-899-pick-3",
+   "chain": "la Madeleine",
+   "title": "le Pick 3 for $8.99",
+   "details": "Half a sandwich, a side, and a drink for $8.99.",
+   "price": "$8.99",
+   "price_value": 8.99,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "A full-size sandwich costs $2 more, and soup as the side costs extra. The source gives no end date.",
+   "source": {
+    "name": "EatDrinkDeals, Dec 27, 2026",
+    "url": "https://www.eatdrinkdeals.com/la-madeleine-specials-deals/"
+   },
+   "official": null,
+   "added": "2026-12-28"
+  },
+  {
+   "id": "lamadeleine-new-app-treat",
+   "chain": "la Madeleine",
+   "title": "Free treat for new app users",
+   "details": "Download the app and get a free Lemonade Madeleine or butter croissant.",
+   "price": "Free",
+   "price_value": 0,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "app"
+   ],
+   "app_only": true,
+   "rewards": false,
+   "code": null,
+   "fine_print": "The source does not list purchase rules or an end date.",
+   "source": {
+    "name": "EatDrinkDeals, Dec 27, 2026",
+    "url": "https://www.eatdrinkdeals.com/la-madeleine-specials-deals/"
+   },
+   "official": null,
+   "added": "2026-12-28"
+  },
+  {
+   "id": "fuzzys-taco-tuesday-250",
+   "chain": "Fuzzy's Taco Shop",
+   "title": "Tacos from $2.50 on Tuesdays",
+   "details": "Classic Original Tacos start at $2.50 and Premium Original Tacos at $3.50, all day Tuesday.",
+   "price": "From $2.50",
+   "price_value": 2.5,
+   "start": null,
+   "end": null,
+   "ongoing": true,
+   "how": [
+    "in-store",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Participating locations. The page lists no end date.",
+   "source": {
+    "name": "Fuzzy's Taco Shop, read Dec 28, 2026",
+    "url": "https://www.fuzzystacoshop.com/taco-tuesday"
+   },
+   "official": "https://www.fuzzystacoshop.com/taco-tuesday",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "wingzone-monday-70c-boneless",
+   "chain": "Wing Zone",
+   "title": "70¢ boneless wings on Mondays",
+   "details": "Boneless wings cost 70 cents each on Mondays.",
+   "price": "70¢ each",
+   "price_value": 0.7,
+   "start": null,
+   "end": null,
+   "ongoing": true,
+   "how": [],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Specials vary by location, so check your store. The source gives no end date.",
+   "source": {
+    "name": "EatDrinkDeals, Dec 28, 2026",
+    "url": "https://www.eatdrinkdeals.com/daily-deals-monday-restaurant-specials-deals/"
+   },
+   "official": null,
+   "added": "2026-12-28"
+  },
+  {
+   "id": "wingzone-tuesday-109-wings",
+   "chain": "Wing Zone",
+   "title": "$1.09 original wings on Tuesdays",
+   "details": "Original wings cost $1.09 each on Tuesdays.",
+   "price": "$1.09 each",
+   "price_value": 1.09,
+   "start": null,
+   "end": null,
+   "ongoing": true,
+   "how": [],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Weekday specials vary by location; check your store's order page. The source gives no end date.",
+   "source": {
+    "name": "EatDrinkDeals, Dec 28, 2026",
+    "url": "https://www.eatdrinkdeals.com/tuesday-restaurant-specials-and-deals/"
    },
    "official": null,
    "added": "2026-12-28"
