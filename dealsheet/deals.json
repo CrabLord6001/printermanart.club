@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T15:54:38Z",
+ "updated": "2026-12-29T19:54:43Z",
  "chains": [
   {
    "name": "7 Brew",
@@ -2506,6 +2506,59 @@
    "web": "https://buddysbarbq.com/",
    "types": [
     "Sandwiches"
+   ]
+  },
+  {
+   "name": "Leeann Chin",
+   "osm": [
+    "Leeann Chin"
+   ],
+   "web": "https://www.leeannchin.com",
+   "types": [
+    "Asian"
+   ]
+  },
+  {
+   "name": "Flame Broiler",
+   "osm": [
+    "Flame Broiler",
+    "The Flame Broiler"
+   ],
+   "web": "https://order.flamebroilerusa.com",
+   "types": [
+    "Asian"
+   ]
+  },
+  {
+   "name": "Sauce Pizza & Wine",
+   "osm": [
+    "Sauce Pizza & Wine",
+    "Sauce Pizza and Wine"
+   ],
+   "web": "https://www.saucepizzaandwine.com",
+   "types": [
+    "Pizza & Italian"
+   ]
+  },
+  {
+   "name": "Bill Miller Bar-B-Q",
+   "osm": [
+    "Bill Miller Bar-B-Q",
+    "Bill Miller BBQ"
+   ],
+   "web": "https://billmillerbarbq.com",
+   "types": [
+    "Sandwiches"
+   ]
+  },
+  {
+   "name": "Freshii",
+   "osm": [
+    "Freshii"
+   ],
+   "web": "https://www.freshii.com",
+   "types": [
+    "Salads & Smoothies"
    ]
   }
  ],
@@ -19859,6 +19912,335 @@
     "url": "https://www.wienerschnitzel.com/coupons/"
    },
    "official": "https://www.wienerschnitzel.com/coupons/",
+   "added": "2026-12-29"
+  },
+  {
+   "id": "leeannchin-899-entree-dec30",
+   "chain": "Leeann Chin",
+   "title": "Any entree for $8.99",
+   "details": "Rewards members get any entree with steamed rice for $8.99.",
+   "price": "$8.99",
+   "price_value": 8.99,
+   "start": "2026-12-29",
+   "end": "2026-12-30",
+   "ongoing": false,
+   "how": [
+    "in-store",
+    "app",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "One per guest at participating locations. Apply it under Rewards, or print it and bring it in. Not for third-party delivery or catering.",
+   "source": {
+    "name": "DealsonMeals, read Dec 29, 2026",
+    "url": "https://www.dealsonmeals.app/deals/national/leeann-chin/any-entree-8-99"
+   },
+   "official": null,
+   "added": "2026-12-29"
+  },
+  {
+   "id": "flamebroiler-free-delivery-30",
+   "chain": "Flame Broiler",
+   "title": "Free delivery on $30 or more",
+   "details": "Rewards members pay no delivery fee on app or website orders of $30 or more.",
+   "price": "Free delivery",
+   "price_value": null,
+   "start": "2026-12-29",
+   "end": "2026-12-31",
+   "ongoing": false,
+   "how": [
+    "app",
+    "online",
+    "delivery"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": "ELNINO",
+   "fine_print": "Participating California locations. $30 minimum is before tax, tip, and fees. Two uses per member. Not for third-party delivery.",
+   "source": {
+    "name": "DealsonMeals, read Dec 29, 2026",
+    "url": "https://www.dealsonmeals.app/deals/national/flame-broiler/free-delivery-30-rainy-day"
+   },
+   "official": null,
+   "added": "2026-12-29",
+   "areas": [
+    "CA"
+   ]
+  },
+  {
+   "id": "saucepizza-nye-2027-combo",
+   "chain": "Sauce Pizza & Wine",
+   "title": "$20.27 New Year's Eve combo",
+   "details": "A New Year's Eve Countdown Combo costs $20.27 on Dec 31.",
+   "price": "$20.27",
+   "price_value": 20.27,
+   "start": "2026-12-31",
+   "end": "2026-12-31",
+   "ongoing": false,
+   "how": [
+    "in-store",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Tax, tip, and alcohol are not included. Cannot be combined with other offers. The source does not say what comes in the combo.",
+   "source": {
+    "name": "DealsonMeals, read Dec 29, 2026",
+    "url": "https://www.dealsonmeals.app/deals/national/sauce-pizza-and-wine/nye-countdown-combo-20-27"
+   },
+   "official": null,
+   "added": "2026-12-29"
+  },
+  {
+   "id": "saucepizza-8-off-rewards",
+   "chain": "Sauce Pizza & Wine",
+   "title": "$8 off any order",
+   "details": "Sign up in the app and activate $8 off an order under View Rewards.",
+   "price": "$8 off",
+   "price_value": null,
+   "start": "2026-12-28",
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "app"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Needs a free rewards account. The source lists no minimum purchase or end date.",
+   "source": {
+    "name": "DealsonMeals, read Dec 29, 2026",
+    "url": "https://www.dealsonmeals.app/deals/national/sauce-pizza-and-wine/8-off-any-order"
+   },
+   "official": null,
+   "added": "2026-12-29"
+  },
+  {
+   "id": "billmiller-12-cheeseburger-combo",
+   "chain": "Bill Miller Bar-B-Q",
+   "title": "Cheeseburger combo for $12",
+   "details": "A cheeseburger, small fries, and a large iced tea for $12.",
+   "price": "$12",
+   "price_value": 12,
+   "start": "2026-12-28",
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "From 11 AM on weekdays and noon on weekends, while supplies last. Cooked to order, about 12 to 14 minutes. The source gives no end date.",
+   "source": {
+    "name": "DealsonMeals, read Dec 29, 2026",
+    "url": "https://www.dealsonmeals.app/deals/national/bill-miller-bar-b-q/cheeseburger-combo-12"
+   },
+   "official": null,
+   "added": "2026-12-29"
+  },
+  {
+   "id": "freshii-bogo-side-dec29",
+   "chain": "Freshii",
+   "title": "BOGO side on Dec 29",
+   "details": "Buy one side and get a second side free, today only.",
+   "price": "BOGO",
+   "price_value": null,
+   "start": "2026-12-29",
+   "end": "2026-12-29",
+   "ongoing": false,
+   "how": [
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "The free side is the lower-priced one. Order at orders.freshii.com. May vary by location.",
+   "source": {
+    "name": "DealsonMeals, read Dec 29, 2026",
+    "url": "https://www.dealsonmeals.app/deals/national/freshii/bogo-side-today-only"
+   },
+   "official": null,
+   "added": "2026-12-29"
+  },
+  {
+   "id": "larosas-1099-large-dec29",
+   "chain": "LaRosa's Pizzeria",
+   "title": "Large one-topping pizza for $10.99 on Dec 29",
+   "details": "A large one-topping pizza for $10.99, today only.",
+   "price": "$10.99",
+   "price_value": 10.99,
+   "start": "2026-12-29",
+   "end": "2026-12-29",
+   "ongoing": false,
+   "how": [
+    "in-store",
+    "app",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": "UCFAN",
+   "fine_print": "Enter the code online or in the app, or mention it by phone or in the restaurant. Not valid with other offers.",
+   "source": {
+    "name": "DealsonMeals, read Dec 29, 2026",
+    "url": "https://www.dealsonmeals.app/deals/national/larosas-pizzeria/large-1-topping-pizza-10-99"
+   },
+   "official": null,
+   "added": "2026-12-29"
+  },
+  {
+   "id": "portofsubs-free-drink-xl-dec29",
+   "chain": "Port of Subs",
+   "title": "Free fountain drink with an XL sub on Dec 29",
+   "details": "Rewards members who buy an XL Classic Sub get a free fountain drink, today only.",
+   "price": "Free with sub",
+   "price_value": 0,
+   "start": "2026-12-29",
+   "end": "2026-12-29",
+   "ongoing": false,
+   "how": [
+    "app",
+    "online",
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Redeem in the app or your online account. Participating locations.",
+   "source": {
+    "name": "DealsonMeals, read Dec 29, 2026",
+    "url": "https://www.dealsonmeals.app/deals/national/port-of-subs/free-drink-xl-sub"
+   },
+   "official": "https://portofsubs.com/rewards/",
+   "added": "2026-12-29"
+  },
+  {
+   "id": "yogurtland-3-off-6-dec29",
+   "chain": "Yogurtland",
+   "title": "$3 off $6 on Dec 29",
+   "details": "Take $3 off a purchase of $6 or more from 3 to 7 PM, today only.",
+   "price": "$3 off",
+   "price_value": null,
+   "start": null,
+   "end": "2026-12-29",
+   "ongoing": false,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "In store, 3 to 7 PM. The source does not list the redemption steps or participating locations.",
+   "source": {
+    "name": "DealsFinders, Dec 29, 2026",
+    "url": "https://dealsfinders.com/25-food-deals-tuesday-december-29-2026-taco-bell-sonic-and-more/"
+   },
+   "official": null,
+   "added": "2026-12-29"
+  },
+  {
+   "id": "tacojohns-2-off-protein-packed",
+   "chain": "Taco John's",
+   "title": "$2 off the Protein Packed Meal",
+   "details": "Rewards members take $2 off a chicken Super Burrito, chicken softshell taco, and small diet drink.",
+   "price": "$2 off",
+   "price_value": null,
+   "start": "2026-12-29",
+   "end": "2027-01-03",
+   "ongoing": false,
+   "how": [
+    "app",
+    "online",
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "One per member at participating locations. Love's and airport locations do not take rewards. The source does not list the meal's regular price.",
+   "source": {
+    "name": "DealsonMeals, read Dec 29, 2026",
+    "url": "https://www.dealsonmeals.app/deals/national/taco-johns/2-off-protein-packed-meal-rewards"
+   },
+   "official": null,
+   "added": "2026-12-29"
+  },
+  {
+   "id": "tacojohns-new-member-oles",
+   "chain": "Taco John's",
+   "title": "Free medium Potato Olés for new members",
+   "details": "Join TJ Rewards in the app and get free medium Potato Olés.",
+   "price": "Free",
+   "price_value": 0,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "app"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "New members only. Love's and airport locations do not take part. The page gives no end date.",
+   "source": {
+    "name": "Taco John's, read Dec 29, 2026",
+    "url": "https://tacojohns.com/rewards"
+   },
+   "official": "https://tacojohns.com/rewards",
+   "added": "2026-12-29"
+  },
+  {
+   "id": "noahs-free-coffee-online",
+   "chain": "Noah's New York Bagels",
+   "title": "Free coffee with an online order",
+   "details": "Rewards members can add a free hot or iced coffee to an online or app order.",
+   "price": "Free with purchase",
+   "price_value": 0,
+   "start": null,
+   "end": null,
+   "ongoing": true,
+   "how": [
+    "app",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "One per order at participating bakeries. Not for counter orders, third-party delivery, or catering. The source gives no end date.",
+   "source": {
+    "name": "DealsonMeals, read Dec 29, 2026",
+    "url": "https://www.dealsonmeals.app/deals/national/noahs-bagels/free-daily-coffee-with-online-purchase"
+   },
+   "official": null,
+   "added": "2026-12-29"
+  },
+  {
+   "id": "ljs-new-member-fish-sandwich",
+   "chain": "Long John Silver's",
+   "title": "Free fish sandwich for new rewards members",
+   "details": "Sign up for the rewards program and get a coupon for a free fish sandwich.",
+   "price": "Free",
+   "price_value": 0,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "in-store",
+    "app",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "New members only. Can vary by store. The source gives no end date or redemption steps.",
+   "source": {
+    "name": "EatDrinkDeals, Dec 29, 2026",
+    "url": "https://www.eatdrinkdeals.com/long-john-silvers-coupon/"
+   },
+   "official": null,
    "added": "2026-12-29"
   }
  ]
