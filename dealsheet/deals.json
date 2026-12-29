@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T11:57:03Z",
+ "updated": "2026-12-29T15:54:38Z",
  "chains": [
   {
    "name": "7 Brew",
@@ -19760,6 +19760,105 @@
     "url": "https://www.eatdrinkdeals.com/pizza-inn-coupons-promocodes/"
    },
    "official": null,
+   "added": "2026-12-29"
+  },
+  {
+   "id": "habit-free-kids-meal-dec28",
+   "chain": "Habit Burger & Grill",
+   "title": "Free kids meal with a $10 order",
+   "details": "MyHabit members get a free kids meal when the order comes to $10 or more.",
+   "price": "Free with $10",
+   "price_value": 0,
+   "start": "2026-12-28",
+   "end": "2027-01-01",
+   "ongoing": false,
+   "how": [
+    "online",
+    "app",
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Order on the website, in the app, or at a kiosk. Add the kids meal to the cart; the $10 is counted before the discount. No Gotta Habit items in the same order. Participating locations.",
+   "source": {
+    "name": "EatDrinkDeals, Dec 29, 2026",
+    "url": "https://www.eatdrinkdeals.com/habit-burger-grill-specials/"
+   },
+   "official": null,
+   "added": "2026-12-29"
+  },
+  {
+   "id": "whataburger-free-spicy-chicken-dec30",
+   "chain": "Whataburger",
+   "title": "Free Spicy Chicken Sandwich with fries and a drink",
+   "details": "Rewards members who buy medium fries and a medium drink get a Spicy Chicken Sandwich free.",
+   "price": "Free with purchase",
+   "price_value": 0,
+   "start": null,
+   "end": "2026-12-30",
+   "ongoing": false,
+   "how": [
+    "app",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Look for the offer in your Whataburger Rewards account. The source lists no limits or participating locations.",
+   "source": {
+    "name": "DealsFinders, Dec 28, 2026",
+    "url": "https://dealsfinders.com/free-spicy-chicken-sandwich-whataburger-20261230/"
+   },
+   "official": null,
+   "added": "2026-12-29"
+  },
+  {
+   "id": "wienerschnitzel-8-combos",
+   "chain": "Wienerschnitzel",
+   "title": "$8 coupon combos",
+   "details": "Two chili dogs, two corn dogs, and chili cheese fries for $8, or a Deluxe Cheeseburger, small fries, and a small soda for $8.",
+   "price": "$8",
+   "price_value": 8,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Show the coupon when you pay. Participating locations. The page lists no end date.",
+   "source": {
+    "name": "Wienerschnitzel, read Dec 29, 2026",
+    "url": "https://www.wienerschnitzel.com/coupons/"
+   },
+   "official": "https://www.wienerschnitzel.com/coupons/",
+   "added": "2026-12-29"
+  },
+  {
+   "id": "wienerschnitzel-16-27-group",
+   "chain": "Wienerschnitzel",
+   "title": "Group coupons for $16 or $27",
+   "details": "Four chili dogs and two chili cheese fries for $16, or eight chili dogs, four corn dogs, and four small fries for $27.",
+   "price": "From $16",
+   "price_value": 16,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Show the coupon when you pay. Participating locations. The page lists no end date.",
+   "source": {
+    "name": "Wienerschnitzel, read Dec 29, 2026",
+    "url": "https://www.wienerschnitzel.com/coupons/"
+   },
+   "official": "https://www.wienerschnitzel.com/coupons/",
    "added": "2026-12-29"
   }
  ]
