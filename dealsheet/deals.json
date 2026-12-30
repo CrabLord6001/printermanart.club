@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T11:54:54Z",
+ "updated": "2026-12-30T15:56:20Z",
  "chains": [
   {
    "name": "7 Brew",
@@ -2570,21 +2570,21 @@
    "details": "Buy a CinnaPack of any size and get $5 toward a future visit.",
    "price": "$5 back",
    "price_value": null,
-   "end": "2026-12-31",
+   "end": "2026-12-30",
    "how": [
     "in-store"
    ],
    "rewards": true,
-   "fine_print": "Cinnabon Rewards members. Reward is for a future purchase, through December 31.",
+   "fine_print": "Cinnabon Rewards members, one per person, while supplies last. Buy by Dec 30. Not valid on third-party delivery.",
    "source": {
-    "name": "Sporked, Nov 7, 2026",
-    "url": "https://sporked.com/article/every-fast-food-deal-this-week-9/"
+    "name": "Cinnabon offers page, read Dec 30, 2026",
+    "url": "https://www.cinnabon.com/offers"
    },
-   "start": null,
+   "start": "2026-11-04",
    "ongoing": false,
    "app_only": false,
    "code": null,
-   "official": null,
+   "official": "https://www.cinnabon.com/offers",
    "added": "2026-11-26"
   },
   {
@@ -19213,7 +19213,7 @@
    "price": "Free with $15",
    "price_value": 0,
    "start": "2026-12-27",
-   "end": "2026-12-31",
+   "end": "2027-01-09",
    "ongoing": false,
    "how": [
     "app",
@@ -19222,10 +19222,10 @@
    "app_only": false,
    "rewards": true,
    "code": "10FREE",
-   "fine_print": "Only for Club Wingstop members who were sent the offer. Enter the code on Wingstop.com or in the app. One use, carryout or delivery.",
+   "fine_print": "Club Wingstop members; sign in and enter the code on Wingstop.com or in the app. One use. Slickdeals and DealsFinders say through Jan 9; DealsonMeals says Dec 31 and only for members who were sent the offer.",
    "source": {
-    "name": "DealsonMeals, read Dec 29, 2026",
-    "url": "https://www.dealsonmeals.app/deals/national/wingstop/10-free-boneless-wings-code-10free"
+    "name": "Slickdeals, read Dec 30, 2026",
+    "url": "https://slickdeals.net/f/20595897-wingstop-get-10-free-wings-when-you-spend-15-in-app-or-online"
    },
    "official": null,
    "added": "2026-12-28"
@@ -20268,6 +20268,305 @@
    "source": {
     "name": "EatDrinkDeals, read Dec 30, 2026",
     "url": "https://www.eatdrinkdeals.com/thursday-restaurant-deals-and-specials/"
+   },
+   "official": null,
+   "added": "2026-12-30"
+  },
+  {
+   "id": "moes-free-dessert-dec31",
+   "chain": "Moe's Southwest Grill",
+   "title": "Free Churro Fries or Cheesecake Chimichanga",
+   "details": "Get one of the two desserts free with any purchase, using the code for the one you want.",
+   "price": "Free with purchase",
+   "price_value": 0,
+   "start": null,
+   "end": "2026-12-31",
+   "ongoing": false,
+   "how": [
+    "app",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": "Churro26 / Cheesecake26",
+   "fine_print": "Single use at participating locations. Not valid with other offers or third-party delivery. The page does not say if the codes work at the counter.",
+   "source": {
+    "name": "Moe's offers page, read Dec 30, 2026",
+    "url": "https://www.moes.com/offers"
+   },
+   "official": "https://www.moes.com/offers",
+   "added": "2026-12-30"
+  },
+  {
+   "id": "moes-599-loaded-fries",
+   "chain": "Moe's Southwest Grill",
+   "title": "Loaded Fries for $5.99",
+   "details": "One order of Loaded Fries for $5.99 with a code.",
+   "price": "$5.99",
+   "price_value": 5.99,
+   "start": null,
+   "end": "2026-12-31",
+   "ongoing": false,
+   "how": [
+    "app",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": "Fries26",
+   "fine_print": "Single use at participating locations. Add-ons cost extra. Not valid with other offers or third-party delivery. The page does not say if the code works at the counter.",
+   "source": {
+    "name": "Moe's offers page, read Dec 30, 2026",
+    "url": "https://www.moes.com/offers"
+   },
+   "official": "https://www.moes.com/offers",
+   "added": "2026-12-30"
+  },
+  {
+   "id": "moes-catering-10-jan",
+   "chain": "Moe's Southwest Grill",
+   "title": "10% off catering of $250 or more",
+   "details": "Take 10% off a catering order of $250 or more placed Jan 4 to 22.",
+   "price": "10% off",
+   "price_value": null,
+   "start": "2027-01-04",
+   "end": "2027-01-22",
+   "ongoing": false,
+   "how": [
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": "BACKTOWORK27",
+   "fine_print": "One use per customer. The order must be filled by Feb 26, 2027. Not valid with other offers or third-party delivery.",
+   "source": {
+    "name": "Moe's offers page, read Dec 30, 2026",
+    "url": "https://www.moes.com/offers"
+   },
+   "official": "https://www.moes.com/offers",
+   "added": "2026-12-30"
+  },
+  {
+   "id": "moes-tmobile-6-burrito-jan",
+   "chain": "Moe's Southwest Grill",
+   "title": "$6 burrito or bowl from T-Mobile Tuesdays",
+   "details": "Moe Rewards members get a burrito, bowl, or junior burrito for $6 from Jan 12 to 15.",
+   "price": "$6",
+   "price_value": 6,
+   "start": "2027-01-12",
+   "end": "2027-01-15",
+   "ongoing": false,
+   "how": [
+    "in-store",
+    "app",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Listed as a T-Mobile Tuesday offer. Up to two per order, single use. Excludes Homewrecker and Moe Protein items. Premium proteins and extras may cost more.",
+   "source": {
+    "name": "Moe's offers page, read Dec 30, 2026",
+    "url": "https://www.moes.com/offers"
+   },
+   "official": "https://www.moes.com/offers",
+   "added": "2026-12-30"
+  },
+  {
+   "id": "moes-weekly-kids-eat-free",
+   "chain": "Moe's Southwest Grill",
+   "title": "Free kids meal each week",
+   "details": "Moe Rewards members get one free kids meal with each qualifying entree.",
+   "price": "Free with entree",
+   "price_value": 0,
+   "start": null,
+   "end": null,
+   "ongoing": true,
+   "how": [
+    "app",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "A new reward is issued each week and lasts about seven days. Single use at participating locations. No end date given.",
+   "source": {
+    "name": "Moe's offers page, read Dec 30, 2026",
+    "url": "https://www.moes.com/offers"
+   },
+   "official": "https://www.moes.com/offers",
+   "added": "2026-12-30"
+  },
+  {
+   "id": "bk-walmart-plus-25-off",
+   "chain": "Burger King",
+   "title": "25% off for Walmart+ members",
+   "details": "Walmart+ members with a linked Royal Perks account take 25% off one online or app order a day.",
+   "price": "25% off",
+   "price_value": null,
+   "start": null,
+   "end": null,
+   "ongoing": true,
+   "how": [
+    "app",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Turn it on in the Offers tab first. Not valid with other offers, on third-party delivery, or in Alaska and Hawaii. Some Walmart+ plans do not qualify. No end date given.",
+   "source": {
+    "name": "Burger King Walmart+ FAQ, read Dec 30, 2026",
+    "url": "https://campaign.bk.com/partnerships/walmart-faqs"
+   },
+   "official": "https://campaign.bk.com/partnerships/walmart-faqs",
+   "added": "2026-12-30"
+  },
+  {
+   "id": "chipotle-free-delivery-newyear",
+   "chain": "Chipotle",
+   "title": "No delivery fee on $10 or more",
+   "details": "Skip the delivery fee on a delivery order of $10 or more.",
+   "price": "Free delivery",
+   "price_value": null,
+   "start": "2026-12-26",
+   "end": "2026-12-31",
+   "ongoing": false,
+   "how": [
+    "app",
+    "online",
+    "delivery"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": "NEWYEAR",
+   "fine_print": "Chipotle app or website only. Service fees still apply in most states, and delivery menu prices are higher. Not valid on catering.",
+   "source": {
+    "name": "Chipotle, read Dec 30, 2026",
+    "url": "https://www.chipotle.com/zero-dollar-delivery"
+   },
+   "official": "https://www.chipotle.com/zero-dollar-delivery",
+   "added": "2026-12-30"
+  },
+  {
+   "id": "cinnabon-new-member-treat",
+   "chain": "Cinnabon",
+   "title": "Free MiniBon or BonBites for new members",
+   "details": "Join Cinnabon Rewards and get a MiniBon or four Original BonBites free with any purchase.",
+   "price": "Free with purchase",
+   "price_value": 0,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "in-store",
+    "app",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Expires 14 days after it is issued. Single use. Online and app orders have a service fee. No end date given.",
+   "source": {
+    "name": "Cinnabon offers page, read Dec 30, 2026",
+    "url": "https://www.cinnabon.com/offers"
+   },
+   "official": "https://www.cinnabon.com/offers",
+   "added": "2026-12-30"
+  },
+  {
+   "id": "lunagrill-kids-free-mon-thu",
+   "chain": "Luna Grill",
+   "title": "Kids eat free Monday to Thursday",
+   "details": "Club Luna members get a free kids meal with an adult entree, Monday to Thursday.",
+   "price": "Free with entree",
+   "price_value": 0,
+   "start": null,
+   "end": null,
+   "ongoing": true,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Dine-in only, ages 10 and under. Up to two free kids meals per check. Not valid at the San Diego Airport location or with other offers. No end date given.",
+   "source": {
+    "name": "Luna Grill, read Dec 30, 2026",
+    "url": "https://www.lunagrill.com/kids-eat-free"
+   },
+   "official": "https://www.lunagrill.com/kids-eat-free",
+   "added": "2026-12-30"
+  },
+  {
+   "id": "biggby-bigg-deals-5-7-9",
+   "chain": "Biggby Coffee",
+   "title": "Drink and food pairs for $5, $7, or $9",
+   "details": "A 16-ounce coffee with a muffin for $5 or a Turkey & Havarti Bragel for $7, or a Signature Latte with the Bragel for $9.",
+   "price": "From $5",
+   "price_value": 5,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "In-store only at participating shops. No end date given.",
+   "source": {
+    "name": "Biggby Coffee, read Dec 30, 2026",
+    "url": "https://biggby.com"
+   },
+   "official": "https://biggby.com",
+   "added": "2026-12-30"
+  },
+  {
+   "id": "smashburger-hangover-brunch-box",
+   "chain": "Smashburger",
+   "title": "Hangover Brunch Box from $14.99",
+   "details": "A burger with bacon and a fried egg, Smashbrown Tots, and a drink for $14.99.",
+   "price": "From $14.99",
+   "price_value": 14.99,
+   "start": "2026-12-29",
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "app",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Smashburger app or website only at this price. It costs $17.99 on delivery apps, where the double box is $20.27 on Jan 1. Limited time; no end date given.",
+   "source": {
+    "name": "Smashburger press release via Yahoo Finance, Dec 29, 2026",
+    "url": "https://finance.yahoo.com/media-advertising/articles/smashburger-puts-years-resolutions-hold-140000343.html"
+   },
+   "official": "https://smashburger.com/",
+   "added": "2026-12-30"
+  },
+  {
+   "id": "cowboychicken-2-off-bolero-bowl",
+   "chain": "Cowboy Chicken",
+   "title": "$2 off a Bolero Bowl",
+   "details": "Wild West Rewards members take $2 off a $13 Bolero Bowl. Try three by March 7 to earn a $10 reward.",
+   "price": "$2 off",
+   "price_value": null,
+   "start": "2027-01-04",
+   "end": "2027-03-07",
+   "ongoing": false,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "The bowls are sold Jan 4 to March 7. The source calls the $2 discount limited-time and gives it no separate end date. Offers can vary by store.",
+   "source": {
+    "name": "EatDrinkDeals, Dec 30, 2026",
+    "url": "https://www.eatdrinkdeals.com/cowboy-chicken-deals-specials/"
    },
    "official": null,
    "added": "2026-12-30"
