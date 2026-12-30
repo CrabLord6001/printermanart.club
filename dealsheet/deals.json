@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T15:56:20Z",
+ "updated": "2026-12-30T19:57:39Z",
  "chains": [
   {
    "name": "7 Brew",
@@ -2559,6 +2559,25 @@
    "web": "https://www.freshii.com",
    "types": [
     "Salads & Smoothies"
+   ]
+  },
+  {
+   "name": "Philly Pretzel Factory",
+   "osm": [
+    "Philly Pretzel Factory"
+   ],
+   "types": [
+    "Sweets"
+   ]
+  },
+  {
+   "name": "Savvy Sliders",
+   "osm": [
+    "Savvy Sliders"
+   ],
+   "web": "https://savvysliders.com",
+   "types": [
+    "Burgers"
    ]
   }
  ],
@@ -20570,6 +20589,892 @@
    },
    "official": null,
    "added": "2026-12-30"
+  },
+  {
+   "id": "arbys-free-french-dip-10",
+   "chain": "Arby's",
+   "title": "Free Classic French Dip & Swiss with $10",
+   "details": "Rewards members get the sandwich free when an order comes to $10 or more before tax.",
+   "price": "Free with $10",
+   "price_value": 0,
+   "start": "2026-12-30",
+   "end": "2027-01-12",
+   "ongoing": false,
+   "how": [
+    "in-store",
+    "online",
+    "app"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Sign in to Arby's Rewards first. Participating U.S. stores.",
+   "source": {
+    "name": "DealsonMeals, read Dec 30, 2026",
+    "url": "https://www.dealsonmeals.app/deals/national/arbys/free-french-dip-swiss-with-10-purchase"
+   },
+   "official": null,
+   "added": "2026-12-30"
+  },
+  {
+   "id": "arbys-20-off-weekly-app",
+   "chain": "Arby's",
+   "title": "20% off one app order a week",
+   "details": "Rewards members get 20% off one app order every seven days, taken off at checkout.",
+   "price": "20% off",
+   "price_value": null,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "app"
+   ],
+   "app_only": true,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Can't be combined with other offers. Limited time; no end date given.",
+   "source": {
+    "name": "DealsonMeals, read Dec 30, 2026",
+    "url": "https://www.dealsonmeals.app/deals/national/arbys/20-off-weekly-app-order"
+   },
+   "official": null,
+   "added": "2026-12-30"
+  },
+  {
+   "id": "jitb-99c-jr-bacon-dec31",
+   "chain": "Jack in the Box",
+   "title": "Jr. Bacon Cheeseburger for 99 cents",
+   "details": "Jack Pack members get a Jr. Bacon Cheeseburger for 99 cents in the app for National Bacon Day.",
+   "price": "$0.99",
+   "price_value": 0.99,
+   "start": "2026-12-30",
+   "end": "2026-12-31",
+   "ongoing": false,
+   "how": [
+    "app"
+   ],
+   "app_only": true,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Redeem it on the app's offers page before you order. Participating stores.",
+   "source": {
+    "name": "DealsonMeals, read Dec 30, 2026",
+    "url": "https://www.dealsonmeals.app/deals/national/jack-in-the-box/99-cent-jr-bacon-cheeseburger-bacon-day"
+   },
+   "official": null,
+   "added": "2026-12-30"
+  },
+  {
+   "id": "nafnaf-bogo-dec30",
+   "chain": "Naf Naf Grill",
+   "title": "Buy one, get one free with a code",
+   "details": "Use the code to get a second item free, December 30 only.",
+   "price": "BOGO",
+   "price_value": null,
+   "start": "2026-12-30",
+   "end": "2026-12-30",
+   "ongoing": false,
+   "how": [
+    "in-store",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": "BETWEENTHECHAOS",
+   "fine_print": "Participating stores. The source does not say which items count or whether the code works at the counter, so check first.",
+   "source": {
+    "name": "DealsonMeals, read Dec 30, 2026",
+    "url": "https://www.dealsonmeals.app/deals/national/naf-naf-grill/bogo-between-the-chaos-code"
+   },
+   "official": null,
+   "added": "2026-12-30"
+  },
+  {
+   "id": "biggby-bogo-dec30",
+   "chain": "Biggby Coffee",
+   "title": "BOGO any drink, any size",
+   "details": "Buy one drink and get a second one free, December 30 only.",
+   "price": "BOGO",
+   "price_value": null,
+   "start": "2026-12-30",
+   "end": "2026-12-30",
+   "ongoing": false,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "In-store at participating shops. One use; upgrades cost extra. Can't be combined with other offers.",
+   "source": {
+    "name": "DealsonMeals, read Dec 30, 2026",
+    "url": "https://www.dealsonmeals.app/deals/mi/biggby-coffee/bogo-or-1-off-any-drink-mothers"
+   },
+   "official": null,
+   "added": "2026-12-30"
+  },
+  {
+   "id": "wendys-free-small-chili-5",
+   "chain": "Wendy's",
+   "title": "Free small chili with a $5 purchase",
+   "details": "Get a small chili free with a qualifying $5 purchase through the Wendy's app or website.",
+   "price": "Free with $5",
+   "price_value": 0,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "app",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Offers rotate and can't be combined. No end date given.",
+   "source": {
+    "name": "Wendy's, read Dec 30, 2026",
+    "url": "https://www.wendys.com/offers-coupons/"
+   },
+   "official": "https://www.wendys.com/offers-coupons/",
+   "added": "2026-12-30"
+  },
+  {
+   "id": "wendys-99c-soft-drink",
+   "chain": "Wendy's",
+   "title": "99-cent soft drink, any size",
+   "details": "Get any size soft drink for 99 cents each day with a qualifying purchase.",
+   "price": "$0.99",
+   "price_value": 0.99,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "app",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Offers rotate and can't be combined. No end date given.",
+   "source": {
+    "name": "Wendy's, read Dec 30, 2026",
+    "url": "https://www.wendys.com/offers-coupons/"
+   },
+   "official": "https://www.wendys.com/offers-coupons/",
+   "added": "2026-12-30"
+  },
+  {
+   "id": "sonic-9-big-deal-meal",
+   "chain": "Sonic",
+   "title": "$9 Big Deal Meal",
+   "details": "A cheeseburger, medium chicken bites, a medium drink, and medium tots or fries for $9.",
+   "price": "$9",
+   "price_value": 9,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "drive-thru",
+    "app",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Price can change if you alter the order. No end date given.",
+   "source": {
+    "name": "Sonic, read Dec 30, 2026",
+    "url": "https://www.sonicdrivein.com/menu/categories/combos/national-combos/9-big-deal-meal/"
+   },
+   "official": "https://www.sonicdrivein.com/menu/categories/combos/national-combos/9-big-deal-meal/",
+   "added": "2026-12-30"
+  },
+  {
+   "id": "popeyes-25-off-3pc-tenders",
+   "chain": "Popeyes",
+   "title": "25% off a 3-piece tenders combo",
+   "details": "Take 25% off a combo with three tenders, a regular side, a biscuit, and a regular drink.",
+   "price": "25% off",
+   "price_value": null,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "app",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Popeyes app or website only, one per order. Not in AK or HI, and not on third-party delivery. No end date given.",
+   "source": {
+    "name": "DealsFinders, Dec 30, 2026",
+    "url": "https://dealsfinders.com/fastfood-coupons/"
+   },
+   "official": "https://www.popeyes.com/offers/f10efdb7-5a95-4602-a5cf-05d5173cce6b",
+   "added": "2026-12-30"
+  },
+  {
+   "id": "kfc-1-large-side",
+   "chain": "KFC",
+   "title": "$1 large side with a $10 order",
+   "details": "KFC Rewards members get a large side for $1 when they spend $10 or more.",
+   "price": "$1",
+   "price_value": 1,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "app",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Needs a free KFC Rewards account. No end date given.",
+   "source": {
+    "name": "DealNews, Dec 29, 2026",
+    "url": "https://www.dealnews.com/KFC-Large-Side-for-1-w-10-order/22548667.html"
+   },
+   "official": null,
+   "added": "2026-12-30"
+  },
+  {
+   "id": "wayback-football20-sunday",
+   "chain": "Wayback Burgers",
+   "title": "$20 off $100 on Sundays",
+   "details": "Take $20 off an online or app order of $100 or more on Sundays in football season.",
+   "price": "$20 off",
+   "price_value": null,
+   "start": "2026-09-13",
+   "end": "2027-01-10",
+   "ongoing": true,
+   "how": [
+    "app",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": "FOOTBALL20",
+   "fine_print": "Rewards sign-up needed. Participating stores.",
+   "source": {
+    "name": "DealsonMeals, read Dec 30, 2026",
+    "url": "https://www.dealsonmeals.app/deals/national/wayback-burgers/20-off-100-plus-sunday-orders"
+   },
+   "official": null,
+   "added": "2026-12-30"
+  },
+  {
+   "id": "mcd-colts-td-nuggets",
+   "chain": "McDonald's",
+   "title": "Free 10-piece McNuggets after a Colts touchdown",
+   "details": "When the Colts score a touchdown, get 10 McNuggets free with a $2 purchase the following week.",
+   "price": "Free with $2",
+   "price_value": 0,
+   "start": "2026-09-07",
+   "end": "2027-02-15",
+   "ongoing": false,
+   "how": [
+    "app"
+   ],
+   "app_only": true,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Needs a McDonald's Rewards account. Once a week at participating Indiana-area stores. Local offers can change, so check the app.",
+   "source": {
+    "name": "DealsonMeals, read Dec 30, 2026",
+    "url": "https://www.dealsonmeals.app/deals/in/mcdonalds/free-mcnuggets-colts-touchdown"
+   },
+   "official": null,
+   "added": "2026-12-30",
+   "areas": [
+    "IN"
+   ]
+  },
+  {
+   "id": "mcd-ravens-missed-fg-nuggets",
+   "chain": "McDonald's",
+   "title": "Free McNuggets after a missed field goal vs. the Ravens",
+   "details": "When a Ravens opponent misses a field goal, get 6 McNuggets free the next day, or 10 for two or more misses.",
+   "price": "Free",
+   "price_value": 0,
+   "start": "2026-09-11",
+   "end": "2027-02-15",
+   "ongoing": false,
+   "how": [
+    "app"
+   ],
+   "app_only": true,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Participating Baltimore-area stores. A minimum purchase may apply. Local offers can change, so check the app.",
+   "source": {
+    "name": "DealsonMeals, read Dec 30, 2026",
+    "url": "https://www.dealsonmeals.app/deals/md/mcdonalds/free-mcnuggets-ravens-missed-field-goal"
+   },
+   "official": null,
+   "added": "2026-12-30",
+   "areas": [
+    "MD"
+   ]
+  },
+  {
+   "id": "mcd-bills-sack-big-mac",
+   "chain": "McDonald's",
+   "title": "Free Big Mac after a Bills sack",
+   "details": "When the Bills get a sack, get a free Big Mac with a $2 purchase.",
+   "price": "Free with $2",
+   "price_value": 0,
+   "start": "2026-09-10",
+   "end": "2027-01-11",
+   "ongoing": false,
+   "how": [
+    "app"
+   ],
+   "app_only": true,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Needs a McDonald's Rewards account. One per game at participating Western New York stores. Local offers can change, so check the app.",
+   "source": {
+    "name": "DealsonMeals, read Dec 30, 2026",
+    "url": "https://www.dealsonmeals.app/deals/ny/mcdonalds/free-big-mac-bills-sack"
+   },
+   "official": null,
+   "added": "2026-12-30",
+   "areas": [
+    "NY"
+   ]
+  },
+  {
+   "id": "mcd-lions-fg-bogo-big-mac",
+   "chain": "McDonald's",
+   "title": "BOGO Big Mac after a Lions field goal",
+   "details": "When the Lions make a field goal, buy one Big Mac and get one free the next day.",
+   "price": "BOGO",
+   "price_value": null,
+   "start": "2026-09-10",
+   "end": "2027-01-11",
+   "ongoing": false,
+   "how": [
+    "app"
+   ],
+   "app_only": true,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Needs a McDonald's Rewards account. Participating Michigan stores. Local offers can change, so check the app.",
+   "source": {
+    "name": "DealsonMeals, read Dec 30, 2026",
+    "url": "https://www.dealsonmeals.app/deals/mi/mcdonalds/bogo-big-macs-lions-fg"
+   },
+   "official": null,
+   "added": "2026-12-30",
+   "areas": [
+    "MI"
+   ]
+  },
+  {
+   "id": "mcd-lions-int-fries",
+   "chain": "McDonald's",
+   "title": "Free fries after a Lions interception",
+   "details": "When the Lions defense makes an interception, get any size fries free.",
+   "price": "Free",
+   "price_value": 0,
+   "start": "2026-09-10",
+   "end": "2027-01-11",
+   "ongoing": false,
+   "how": [
+    "app"
+   ],
+   "app_only": true,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Needs a McDonald's Rewards account. Participating Michigan stores. Local offers can change, so check the app.",
+   "source": {
+    "name": "DealsonMeals, read Dec 30, 2026",
+    "url": "https://www.dealsonmeals.app/deals/mi/mcdonalds/free-fries-lions-int"
+   },
+   "official": null,
+   "added": "2026-12-30",
+   "areas": [
+    "MI"
+   ]
+  },
+  {
+   "id": "mcd-jets-win-big-mac",
+   "chain": "McDonald's",
+   "title": "Free Big Mac after a Jets win",
+   "details": "When the Jets win, get a free Big Mac with a $1 purchase.",
+   "price": "Free with $1",
+   "price_value": 0,
+   "start": "2026-09-10",
+   "end": "2027-01-11",
+   "ongoing": false,
+   "how": [
+    "app"
+   ],
+   "app_only": true,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Needs a McDonald's Rewards account. Participating NY and NJ area stores. Local offers can change, so check the app.",
+   "source": {
+    "name": "DealsonMeals, read Dec 30, 2026",
+    "url": "https://www.dealsonmeals.app/deals/ny/mcdonalds/free-big-mac-jets-win"
+   },
+   "official": null,
+   "added": "2026-12-30",
+   "areas": [
+    "NY",
+    "NJ"
+   ]
+  },
+  {
+   "id": "mcd-celtics-missed-ft-fries",
+   "chain": "McDonald's",
+   "title": "Free fries after a missed free throw vs. the Celtics",
+   "details": "If the visiting team misses a free throw in the fourth quarter of a Celtics home game, get any size fries free with a $2 purchase the next day.",
+   "price": "Free with $2",
+   "price_value": 0,
+   "start": "2026-10-13",
+   "end": "2027-04-12",
+   "ongoing": false,
+   "how": [
+    "app"
+   ],
+   "app_only": true,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Needs a McDonald's Rewards account. Regular season, participating New England stores. Local offers can change, so check the app.",
+   "source": {
+    "name": "DealsonMeals, read Dec 30, 2026",
+    "url": "https://www.dealsonmeals.app/deals/ma/mcdonalds/free-fries-celtics-miss-for-mcdonalds"
+   },
+   "official": null,
+   "added": "2026-12-30",
+   "areas": [
+    "MA",
+    "CT",
+    "ME",
+    "NH",
+    "RI",
+    "VT"
+   ]
+  },
+  {
+   "id": "mcd-timberwolves-threes-fries",
+   "chain": "McDonald's",
+   "title": "Free fries when the Timberwolves hit 11 threes",
+   "details": "When the Timberwolves make 11 or more three-pointers, get any size fries free with a $2 purchase, starting the next day.",
+   "price": "Free with $2",
+   "price_value": 0,
+   "start": "2026-10-13",
+   "end": "2027-06-30",
+   "ongoing": false,
+   "how": [
+    "app"
+   ],
+   "app_only": true,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Needs a McDonald's Rewards account. Good for two days at participating Minnesota stores. Local offers can change, so check the app.",
+   "source": {
+    "name": "DealsonMeals, read Dec 30, 2026",
+    "url": "https://www.dealsonmeals.app/deals/mn/mcdonalds/free-fries-timberwolves-three-pointers"
+   },
+   "official": null,
+   "added": "2026-12-30",
+   "areas": [
+    "MN"
+   ]
+  },
+  {
+   "id": "mcd-jazz-tipoff-double-cheeseburger",
+   "chain": "McDonald's",
+   "title": "Free Double Cheeseburger after a Jazz tip-off win",
+   "details": "When the Jazz win the opening tip, get a free Double Cheeseburger with a $2 purchase, starting the next day.",
+   "price": "Free with $2",
+   "price_value": 0,
+   "start": "2026-10-13",
+   "end": "2027-04-14",
+   "ongoing": false,
+   "how": [
+    "app"
+   ],
+   "app_only": true,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Needs a McDonald's Rewards account. Good for three days at participating Utah stores. Local offers can change, so check the app.",
+   "source": {
+    "name": "DealsonMeals, read Dec 30, 2026",
+    "url": "https://www.dealsonmeals.app/deals/ut/mcdonalds/free-double-cheeseburger-jazz-tip-off"
+   },
+   "official": null,
+   "added": "2026-12-30",
+   "areas": [
+    "UT"
+   ]
+  },
+  {
+   "id": "mcd-blazers-100-fries",
+   "chain": "McDonald's",
+   "title": "Free medium fries when the Blazers score 100",
+   "details": "When the Trail Blazers score 100 or more, get medium fries free with a $2 purchase the next day.",
+   "price": "Free with $2",
+   "price_value": 0,
+   "start": "2026-10-13",
+   "end": "2027-04-12",
+   "ongoing": false,
+   "how": [
+    "app"
+   ],
+   "app_only": true,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Participating stores in Oregon and Southwest Washington. Local offers can change, so check the app.",
+   "source": {
+    "name": "DealsonMeals, read Dec 30, 2026",
+    "url": "https://www.dealsonmeals.app/deals/or/mcdonalds/free-mcnuggets-blazers-score-100"
+   },
+   "official": null,
+   "added": "2026-12-30",
+   "areas": [
+    "OR",
+    "WA"
+   ]
+  },
+  {
+   "id": "chickfila-76ers-free-throws",
+   "chain": "Chick-fil-A",
+   "title": "Free nuggets after missed free throws",
+   "details": "If an opposing player misses two free throws in a row in the second half of a 76ers home game, get free nuggets the next day.",
+   "price": "Free",
+   "price_value": 0,
+   "start": "2026-10-13",
+   "end": "2027-04-12",
+   "ongoing": false,
+   "how": [
+    "app"
+   ],
+   "app_only": true,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Chick-fil-A app. No purchase needed. Participating Greater Philadelphia restaurants.",
+   "source": {
+    "name": "DealsonMeals, read Dec 30, 2026",
+    "url": "https://www.dealsonmeals.app/deals/pa/chick-fil-a/free-nuggets-bricken-for-chicken-76ers"
+   },
+   "official": null,
+   "added": "2026-12-30",
+   "areas": [
+    "PA"
+   ]
+  },
+  {
+   "id": "chickfila-jazz-free-throws",
+   "chain": "Chick-fil-A",
+   "title": "Free chicken sandwich after missed free throws",
+   "details": "If the visiting team misses two free throws in a row in the fourth quarter of a Jazz home game, get a free sandwich starting that Thursday.",
+   "price": "Free",
+   "price_value": 0,
+   "start": "2026-10-13",
+   "end": "2027-04-11",
+   "ongoing": false,
+   "how": [
+    "app"
+   ],
+   "app_only": true,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Chick-fil-A app. Participating Utah restaurants. Local offers can change, so check the app.",
+   "source": {
+    "name": "DealsonMeals, read Dec 30, 2026",
+    "url": "https://www.dealsonmeals.app/deals/ut/chick-fil-a/free-chicken-sandwich-fowl-play-jazz"
+   },
+   "official": null,
+   "added": "2026-12-30",
+   "areas": [
+    "UT"
+   ]
+  },
+  {
+   "id": "caribou-vikings-int-bogo",
+   "chain": "Caribou Coffee",
+   "title": "BOGO drink after a Vikings interception",
+   "details": "The day after a Vikings interception, buy one drink and get one free.",
+   "price": "BOGO",
+   "price_value": null,
+   "start": "2026-09-11",
+   "end": "2027-01-11",
+   "ongoing": false,
+   "how": [
+    "in-store",
+    "app"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": "BOGOBALL26",
+   "fine_print": "Participating Minnesota shops. One day only after each game. The app code is for Perks members; in-store, show proof of the offer. Not on delivery apps.",
+   "source": {
+    "name": "DealsonMeals, read Dec 30, 2026",
+    "url": "https://www.dealsonmeals.app/deals/mn/caribou-coffee/bogo-ball-vikings-interception"
+   },
+   "official": null,
+   "added": "2026-12-30",
+   "areas": [
+    "MN"
+   ]
+  },
+  {
+   "id": "torchys-chiefs-30-yard-bogo",
+   "chain": "Torchy's Tacos",
+   "title": "BOGO taco after a 30-yard Chiefs play",
+   "details": "When the Chiefs have a play of 30 yards or more, buy one taco and get one free that day and the next two days.",
+   "price": "BOGO",
+   "price_value": null,
+   "start": "2026-09-11",
+   "end": "2027-01-12",
+   "ongoing": false,
+   "how": [
+    "in-store",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": "Torch30",
+   "fine_print": "Kansas City area, one per guest. Not for breakfast tacos, kids tacos, combos, or third-party delivery.",
+   "source": {
+    "name": "DealsonMeals, read Dec 30, 2026",
+    "url": "https://www.dealsonmeals.app/deals/ks/torchys-tacos/bogo-tacos-chiefs-30-yard-play"
+   },
+   "official": null,
+   "added": "2026-12-30",
+   "areas": [
+    "KS",
+    "MO"
+   ]
+  },
+  {
+   "id": "littlecaesars-eagles15",
+   "chain": "Little Caesars",
+   "title": "15% off $15 on Eagles game days",
+   "details": "Take 15% off an online or app order of $15 or more on Eagles game days, up to $5 off.",
+   "price": "15% off",
+   "price_value": null,
+   "start": "2026-09-11",
+   "end": "2027-01-10",
+   "ongoing": false,
+   "how": [
+    "app",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": "EAGLES15",
+   "fine_print": "One per person per day at participating stores. Listed under Pennsylvania; the source does not name the stores. Not on third-party delivery.",
+   "source": {
+    "name": "DealsonMeals, read Dec 30, 2026",
+    "url": "https://www.dealsonmeals.app/deals/pa/little-caesars/little-caesars-eagles-gameday-15-off"
+   },
+   "official": null,
+   "added": "2026-12-30",
+   "areas": [
+    "PA"
+   ]
+  },
+  {
+   "id": "littlecaesars-bengals15",
+   "chain": "Little Caesars",
+   "title": "15% off $15 in Bengals season",
+   "details": "Take 15% off an online or app order of $15 or more in Bengals season, up to $5 off.",
+   "price": "15% off",
+   "price_value": null,
+   "start": "2026-09-09",
+   "end": "2027-01-10",
+   "ongoing": false,
+   "how": [
+    "app",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": "BENGALS15",
+   "fine_print": "One per person per day at participating stores. Listed under Ohio; the source does not name the stores. Not on third-party delivery.",
+   "source": {
+    "name": "DealsonMeals, read Dec 30, 2026",
+    "url": "https://www.dealsonmeals.app/deals/oh/little-caesars/little-caesars-bengals-15-off"
+   },
+   "official": null,
+   "added": "2026-12-30",
+   "areas": [
+    "OH"
+   ]
+  },
+  {
+   "id": "littlecaesars-vikings15",
+   "chain": "Little Caesars",
+   "title": "15% off $15 on Vikings game days",
+   "details": "Take 15% off an online or app order of $15 or more on Vikings game days, up to $5 off.",
+   "price": "15% off",
+   "price_value": null,
+   "start": "2026-11-13",
+   "end": "2027-01-10",
+   "ongoing": false,
+   "how": [
+    "app",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": "VIKINGS15",
+   "fine_print": "One per person per day at participating stores. Listed under Minnesota; the source does not name the stores. Not on third-party delivery.",
+   "source": {
+    "name": "DealsonMeals, read Dec 30, 2026",
+    "url": "https://www.dealsonmeals.app/deals/mn/little-caesars/vikings-15-off-15-gamedays"
+   },
+   "official": null,
+   "added": "2026-12-30",
+   "areas": [
+    "MN"
+   ]
+  },
+  {
+   "id": "culvers-packers-third-curds",
+   "chain": "Culver's",
+   "title": "Free cheese curds after a Packers third-quarter score",
+   "details": "When the Packers score in the third quarter of a home game, get medium cheese curds free with any purchase.",
+   "price": "Free with purchase",
+   "price_value": 0,
+   "start": "2026-10-12",
+   "end": "2027-01-12",
+   "ongoing": false,
+   "how": [
+    "app",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Delicious Rewards members, within 48 hours of the game. Participating Wisconsin restaurants, one per game.",
+   "source": {
+    "name": "DealsonMeals, read Dec 30, 2026",
+    "url": "https://www.dealsonmeals.app/deals/wi/culvers/curds-in-the-third-packers"
+   },
+   "official": null,
+   "added": "2026-12-30",
+   "areas": [
+    "WI"
+   ]
+  },
+  {
+   "id": "culvers-jaguars-third-curds",
+   "chain": "Culver's",
+   "title": "Free cheese curds after a Jaguars third-quarter score",
+   "details": "When the Jaguars score in the third quarter of a home game, get free cheese curds.",
+   "price": "Free",
+   "price_value": 0,
+   "start": "2026-09-11",
+   "end": "2027-01-12",
+   "ongoing": false,
+   "how": [
+    "app",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Claim it in your Culver's rewards account within 48 hours. Participating Jacksonville-area restaurants.",
+   "source": {
+    "name": "DealsonMeals, read Dec 30, 2026",
+    "url": "https://www.dealsonmeals.app/deals/fl/culvers/curds-in-the-third-jaguars"
+   },
+   "official": null,
+   "added": "2026-12-30",
+   "areas": [
+    "FL"
+   ]
+  },
+  {
+   "id": "firehouse-jaguars-fg-free-sub",
+   "chain": "Firehouse Subs",
+   "title": "Free medium sub after a 40-yard Jaguars field goal",
+   "details": "When the Jaguars make a field goal of 40 yards or more, get a medium sub free when you buy a medium sub, chips, and a drink.",
+   "price": "Free with purchase",
+   "price_value": 0,
+   "start": "2026-09-11",
+   "end": "2027-01-11",
+   "ongoing": false,
+   "how": [
+    "app",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Firehouse Rewards members. Participating Northeast Florida shops.",
+   "source": {
+    "name": "DealsonMeals, read Dec 30, 2026",
+    "url": "https://www.dealsonmeals.app/deals/fl/firehouse-subs/free-sub-jaguars-40-yard-field-goal"
+   },
+   "official": null,
+   "added": "2026-12-30",
+   "areas": [
+    "FL"
+   ]
+  },
+  {
+   "id": "phillypretzel-eagles-win-bogo",
+   "chain": "Philly Pretzel Factory",
+   "title": "Buy 5 pretzels, get 5 free after an Eagles win",
+   "details": "The day after each Eagles win, buy five pretzels in the app and get five free.",
+   "price": "Buy 5, get 5",
+   "price_value": null,
+   "start": "2026-09-11",
+   "end": "2027-01-11",
+   "ongoing": false,
+   "how": [
+    "app"
+   ],
+   "app_only": true,
+   "rewards": true,
+   "code": null,
+   "fine_print": "One per customer at participating PA, NJ, and DE shops. Stores inside places like Walmart offer three twists free with three. Not for delivery or stadium shops.",
+   "source": {
+    "name": "DealsonMeals, read Dec 30, 2026",
+    "url": "https://www.dealsonmeals.app/deals/pa/philly-pretzel-factory/birds-bogo-eagles-win"
+   },
+   "official": null,
+   "added": "2026-12-30",
+   "areas": [
+    "PA",
+    "NJ",
+    "DE"
+   ]
+  },
+  {
+   "id": "savvysliders-lions-win-bogo",
+   "chain": "Savvy Sliders",
+   "title": "BOGO combo meal after a Lions win",
+   "details": "The day after a Lions win, buy one combo meal and get one free.",
+   "price": "BOGO",
+   "price_value": null,
+   "start": "2026-09-10",
+   "end": "2027-01-11",
+   "ongoing": false,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "All Michigan locations. The source does not say how to redeem it, so ask before you order.",
+   "source": {
+    "name": "DealsonMeals, read Dec 30, 2026",
+    "url": "https://www.dealsonmeals.app/deals/mi/savvy-sliders/bogo-combo-lions-win"
+   },
+   "official": null,
+   "added": "2026-12-30",
+   "areas": [
+    "MI"
+   ]
   }
  ]
 }
