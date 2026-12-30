@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T19:54:43Z",
+ "updated": "2026-12-30T11:54:54Z",
  "chains": [
   {
    "name": "7 Brew",
@@ -3646,31 +3646,6 @@
    "added": "2026-12-01"
   },
   {
-   "id": "habit-december-weekly",
-   "chain": "Habit Burger & Grill",
-   "title": "Weekly December rewards offers",
-   "details": "A new MyHabit offer each week, such as a free Teriyaki Char or Double Char with an $8 purchase.",
-   "price": "Varies",
-   "price_value": null,
-   "start": "2026-12-02",
-   "end": "2026-12-29",
-   "ongoing": false,
-   "how": [
-    "app",
-    "online"
-   ],
-   "app_only": false,
-   "rewards": true,
-   "code": null,
-   "fine_print": "MyHabit Rewards. Dec. 2 to 8: free Teriyaki Char with $8+. Dec. 9 to 15: free Double Char with $8+. Dec. 16 to 22: 2-for-1 Charburgers. Dec. 23 to 29: Grilled Chicken Sandwich offer with $8+.",
-   "source": {
-    "name": "The Krazy Coupon Lady, Dec 1, 2026",
-    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
-   },
-   "official": null,
-   "added": "2026-12-01"
-  },
-  {
    "id": "noodles-bogo-freestyle",
    "chain": "Noodles & Company",
    "title": "BOGO Freestyle drink with $15",
@@ -4734,7 +4709,7 @@
    "price": "2x points",
    "price_value": null,
    "start": null,
-   "end": "2026-12-29",
+   "end": "2027-01-26",
    "ongoing": true,
    "how": [
     "app",
@@ -4746,8 +4721,8 @@
    "code": null,
    "fine_print": "Excludes catering, third-party delivery, gift cards, and alcohol.",
    "source": {
-    "name": "The Krazy Coupon Lady, Dec 4, 2026",
-    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
+    "name": "The Krazy Coupon Lady, Dec 30, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
    },
    "official": null,
    "added": "2026-12-05"
@@ -5561,30 +5536,6 @@
    "rewards": false,
    "code": null,
    "fine_print": "The source gives few redemption details.",
-   "source": {
-    "name": "The Krazy Coupon Lady, Dec 6, 2026",
-    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
-   },
-   "official": null,
-   "added": "2026-12-06"
-  },
-  {
-   "id": "cowboychicken-tender-tuesday-30",
-   "chain": "Cowboy Chicken",
-   "title": "$30 Tender Tuesdays meal",
-   "details": "A $30 tender meal on Tuesdays after 4 PM in December.",
-   "price": "$30",
-   "price_value": 30,
-   "start": null,
-   "end": "2026-12-29",
-   "ongoing": true,
-   "how": [
-    "in-store"
-   ],
-   "app_only": false,
-   "rewards": false,
-   "code": null,
-   "fine_print": "Tuesdays after 4 PM during December.",
    "source": {
     "name": "The Krazy Coupon Lady, Dec 6, 2026",
     "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
@@ -13837,32 +13788,6 @@
    "added": "2026-12-24"
   },
   {
-   "id": "portofsubs-25-off-dec23",
-   "chain": "Port of Subs",
-   "title": "25% off your order",
-   "details": "Rewards members can take 25% off one order through Dec 29.",
-   "price": "25% off",
-   "price_value": null,
-   "start": "2026-12-23",
-   "end": "2026-12-29",
-   "ongoing": false,
-   "how": [
-    "app",
-    "online",
-    "in-store"
-   ],
-   "app_only": false,
-   "rewards": true,
-   "code": null,
-   "fine_print": "Claim it in the app or your online account. Participating locations. Not for catering.",
-   "source": {
-    "name": "DealsonMeals, Dec 24, 2026",
-    "url": "https://www.dealsonmeals.app/deals/national/port-of-subs/25-off-order-12-days-christmas-day-11"
-   },
-   "official": null,
-   "added": "2026-12-24"
-  },
-  {
    "id": "subway-899-footlong-meal",
    "chain": "Subway",
    "title": "Footlong meal for $8.99",
@@ -17245,30 +17170,6 @@
    "added": "2026-12-27"
   },
   {
-   "id": "tacobell-1-crunchwrap-dec29",
-   "chain": "Taco Bell",
-   "title": "$1 Crunchwrap Supreme on Dec 29",
-   "details": "Claim it in the app starting at 5 PM Eastern on Tuesday, Dec 29, then place a mobile order.",
-   "price": "$1",
-   "price_value": 1,
-   "start": "2026-12-29",
-   "end": "2026-12-29",
-   "ongoing": false,
-   "how": [
-    "app"
-   ],
-   "app_only": true,
-   "rewards": true,
-   "code": null,
-   "fine_print": "First 20,000 Rewards members, one each. Use it by 11:59 PM Pacific the same night.",
-   "source": {
-    "name": "Dayton937, Dec 26, 2026",
-    "url": "https://dayton937.com/dayton-dining/1-crunchwrap-supreme-at-taco-bell-on-tuesday.html"
-   },
-   "official": null,
-   "added": "2026-12-27"
-  },
-  {
    "id": "subway-22-bundle-jan10",
    "chain": "Subway",
    "title": "Two Footlongs, two drinks, and six cookies for $22",
@@ -19480,30 +19381,6 @@
    "added": "2026-12-28"
   },
   {
-   "id": "tacocabana-bogo-quesabirria-dec29",
-   "chain": "Taco Cabana",
-   "title": "BOGO Quesabirria Tacos on Dec 29",
-   "details": "MY TC! Rewards members who buy a 3-pack of Quesabirria Tacos get a second 3-pack free.",
-   "price": "BOGO",
-   "price_value": null,
-   "start": "2026-12-29",
-   "end": "2026-12-29",
-   "ongoing": false,
-   "how": [
-    "in-store"
-   ],
-   "app_only": false,
-   "rewards": true,
-   "code": null,
-   "fine_print": "Beef or poblano chicken. Limit one free 3-pack.",
-   "source": {
-    "name": "The Krazy Coupon Lady, Dec 28, 2026",
-    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
-   },
-   "official": null,
-   "added": "2026-12-28"
-  },
-  {
    "id": "tacocabana-nye-1-tacos-5-bowls",
    "chain": "Taco Cabana",
    "title": "$1 tacos and $5 bowls on New Year's Eve",
@@ -20043,106 +19920,6 @@
    "added": "2026-12-29"
   },
   {
-   "id": "freshii-bogo-side-dec29",
-   "chain": "Freshii",
-   "title": "BOGO side on Dec 29",
-   "details": "Buy one side and get a second side free, today only.",
-   "price": "BOGO",
-   "price_value": null,
-   "start": "2026-12-29",
-   "end": "2026-12-29",
-   "ongoing": false,
-   "how": [
-    "online"
-   ],
-   "app_only": false,
-   "rewards": false,
-   "code": null,
-   "fine_print": "The free side is the lower-priced one. Order at orders.freshii.com. May vary by location.",
-   "source": {
-    "name": "DealsonMeals, read Dec 29, 2026",
-    "url": "https://www.dealsonmeals.app/deals/national/freshii/bogo-side-today-only"
-   },
-   "official": null,
-   "added": "2026-12-29"
-  },
-  {
-   "id": "larosas-1099-large-dec29",
-   "chain": "LaRosa's Pizzeria",
-   "title": "Large one-topping pizza for $10.99 on Dec 29",
-   "details": "A large one-topping pizza for $10.99, today only.",
-   "price": "$10.99",
-   "price_value": 10.99,
-   "start": "2026-12-29",
-   "end": "2026-12-29",
-   "ongoing": false,
-   "how": [
-    "in-store",
-    "app",
-    "online"
-   ],
-   "app_only": false,
-   "rewards": false,
-   "code": "UCFAN",
-   "fine_print": "Enter the code online or in the app, or mention it by phone or in the restaurant. Not valid with other offers.",
-   "source": {
-    "name": "DealsonMeals, read Dec 29, 2026",
-    "url": "https://www.dealsonmeals.app/deals/national/larosas-pizzeria/large-1-topping-pizza-10-99"
-   },
-   "official": null,
-   "added": "2026-12-29"
-  },
-  {
-   "id": "portofsubs-free-drink-xl-dec29",
-   "chain": "Port of Subs",
-   "title": "Free fountain drink with an XL sub on Dec 29",
-   "details": "Rewards members who buy an XL Classic Sub get a free fountain drink, today only.",
-   "price": "Free with sub",
-   "price_value": 0,
-   "start": "2026-12-29",
-   "end": "2026-12-29",
-   "ongoing": false,
-   "how": [
-    "app",
-    "online",
-    "in-store"
-   ],
-   "app_only": false,
-   "rewards": true,
-   "code": null,
-   "fine_print": "Redeem in the app or your online account. Participating locations.",
-   "source": {
-    "name": "DealsonMeals, read Dec 29, 2026",
-    "url": "https://www.dealsonmeals.app/deals/national/port-of-subs/free-drink-xl-sub"
-   },
-   "official": "https://portofsubs.com/rewards/",
-   "added": "2026-12-29"
-  },
-  {
-   "id": "yogurtland-3-off-6-dec29",
-   "chain": "Yogurtland",
-   "title": "$3 off $6 on Dec 29",
-   "details": "Take $3 off a purchase of $6 or more from 3 to 7 PM, today only.",
-   "price": "$3 off",
-   "price_value": null,
-   "start": null,
-   "end": "2026-12-29",
-   "ongoing": false,
-   "how": [
-    "in-store"
-   ],
-   "app_only": false,
-   "rewards": false,
-   "code": null,
-   "fine_print": "In store, 3 to 7 PM. The source does not list the redemption steps or participating locations.",
-   "source": {
-    "name": "DealsFinders, Dec 29, 2026",
-    "url": "https://dealsfinders.com/25-food-deals-tuesday-december-29-2026-taco-bell-sonic-and-more/"
-   },
-   "official": null,
-   "added": "2026-12-29"
-  },
-  {
    "id": "tacojohns-2-off-protein-packed",
    "chain": "Taco John's",
    "title": "$2 off the Protein Packed Meal",
@@ -20242,6 +20019,258 @@
    },
    "official": null,
    "added": "2026-12-29"
+  },
+  {
+   "id": "papamurphys-bogo-dec30",
+   "chain": "Papa Murphy's",
+   "title": "BOGO pizza, Dec 30 to Jan 4",
+   "details": "Buy one medium, large, or family size pizza and get one free with a code.",
+   "price": "BOGO",
+   "price_value": null,
+   "start": "2026-12-30",
+   "end": "2027-01-04",
+   "ongoing": false,
+   "how": [
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": "BOGO",
+   "fine_print": "Online orders only. Offers can vary by store.",
+   "source": {
+    "name": "EatDrinkDeals, Dec 29, 2026",
+    "url": "https://www.eatdrinkdeals.com/papa-murphys-pizza-coupon/"
+   },
+   "official": null,
+   "added": "2026-12-30"
+  },
+  {
+   "id": "insomnia-new-year-party-pack",
+   "chain": "Insomnia Cookies",
+   "title": "Six free cookies when you buy 24",
+   "details": "Buy 24 Classic cookies in the New Year Party Pack and get six more free.",
+   "price": "Buy 24, get 6",
+   "price_value": null,
+   "start": null,
+   "end": "2027-01-31",
+   "ongoing": false,
+   "how": [
+    "online",
+    "app",
+    "delivery"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Pickup or delivery orders. Ends at 6 AM ET on Jan 31. One per guest per day.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 29, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/new-years-restaurant-freebies"
+   },
+   "official": null,
+   "added": "2026-12-30"
+  },
+  {
+   "id": "insomnia-free-classic-newyear",
+   "chain": "Insomnia Cookies",
+   "title": "Free Classic cookie with an order",
+   "details": "Get a free Classic cookie with a qualifying order.",
+   "price": "Free",
+   "price_value": 0,
+   "start": null,
+   "end": "2027-01-01",
+   "ongoing": false,
+   "how": [
+    "in-store",
+    "online",
+    "delivery"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Ends at 6 AM ET on Jan 1. The source does not say which orders qualify.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 29, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/new-years-restaurant-freebies"
+   },
+   "official": null,
+   "added": "2026-12-30"
+  },
+  {
+   "id": "insomnia-free-delivery-15-dec31",
+   "chain": "Insomnia Cookies",
+   "title": "Free delivery on $15 or more",
+   "details": "Rewards members pay no delivery fee on orders of $15 or more.",
+   "price": "Free delivery",
+   "price_value": null,
+   "start": null,
+   "end": "2026-12-31",
+   "ongoing": false,
+   "how": [
+    "delivery"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Rewards members only, through Dec 31.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 29, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/new-years-restaurant-freebies"
+   },
+   "official": null,
+   "added": "2026-12-30"
+  },
+  {
+   "id": "hueymagoos-bonus-points-newyear",
+   "chain": "Huey Magoo's",
+   "title": "Up to 350 bonus points",
+   "details": "Rewards members get 200 bonus points with the $29.99 Family Four Pack or 350 with the $39.99 Feast for Six.",
+   "price": "Bonus points",
+   "price_value": null,
+   "start": "2026-12-30",
+   "end": "2027-01-01",
+   "ongoing": false,
+   "how": [
+    "in-store",
+    "online",
+    "app"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Magoo's Rewards members only. The source does not say how to order, so check that your order counts.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 29, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/new-years-restaurant-freebies"
+   },
+   "official": null,
+   "added": "2026-12-30"
+  },
+  {
+   "id": "parisbaguette-free-croissant-jan30",
+   "chain": "Paris Baguette",
+   "title": "Free plain croissant on Jan 30",
+   "details": "Rewards members get a free plain croissant with any purchase.",
+   "price": "Free",
+   "price_value": 0,
+   "start": "2027-01-30",
+   "end": "2027-01-30",
+   "ongoing": false,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "PB Rewards members, January 30 only. The source does not say if online orders count.",
+   "source": {
+    "name": "Haunted Attraction Network, Dec 29, 2026",
+    "url": "https://hauntedattractionnetwork.com/new-fast-food-items/"
+   },
+   "official": null,
+   "added": "2026-12-30"
+  },
+  {
+   "id": "jerseymikes-turkey-bacon-ranch-995",
+   "chain": "Jersey Mike's",
+   "title": "Grilled Turkey Bacon Ranch regular sub for $9.95",
+   "details": "The new Grilled Turkey Bacon Ranch is $9.95 for a regular sub.",
+   "price": "$9.95",
+   "price_value": 9.95,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "in-store",
+    "app",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Limited time at participating locations. The source gives no end date.",
+   "source": {
+    "name": "Brand Eating, Dec 28, 2026",
+    "url": "https://www.brandeating.com/2026/12/jersey-mikes-new-grilled-turkey-bacon-ranch-sub.html"
+   },
+   "official": null,
+   "added": "2026-12-30"
+  },
+  {
+   "id": "tacobell-slc-2-cheese-tacos",
+   "chain": "Taco Bell",
+   "title": "$2 test tacos in Salt Lake City",
+   "details": "A Cheese Lover's Taco or an Adobo Grilled Cheese Taco for $2.",
+   "price": "$2",
+   "price_value": 2,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "in-store",
+    "drive-thru"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "areas": [
+    "UT"
+   ],
+   "fine_print": "Select Salt Lake City area locations only; each has one of the two tacos. Limited-time test with no end date given.",
+   "source": {
+    "name": "Brand Eating, Dec 28, 2026",
+    "url": "https://www.brandeating.com/2026/12/taco-bell-tests-new-2-dollar-grilled-cheese-inspired-tacos.html"
+   },
+   "official": null,
+   "added": "2026-12-30"
+  },
+  {
+   "id": "7brew-kindness-100-points",
+   "chain": "7 Brew",
+   "title": "100 rewards points for a kindness pledge",
+   "details": "Take the Kindness Resolution and get 100 rewards points.",
+   "price": "100 points",
+   "price_value": null,
+   "start": null,
+   "end": "2027-01-07",
+   "ongoing": false,
+   "how": [
+    "app"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "7 Brew Rewards members, through January 7. The source does not list the steps, so check the app.",
+   "source": {
+    "name": "The Freebie Guy, Dec 29, 2026",
+    "url": "https://thefreebieguy.com/cheap-wednesday-food-deals/"
+   },
+   "official": null,
+   "added": "2026-12-30"
+  },
+  {
+   "id": "wingzone-thursday-20-boneless-15",
+   "chain": "Wing Zone",
+   "title": "20 boneless wings for $15 on Thursdays",
+   "details": "Twenty boneless wings for $15 every Thursday.",
+   "price": "$15",
+   "price_value": 15,
+   "start": null,
+   "end": null,
+   "ongoing": true,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Specials vary by location, so check your store. The source gives no end date.",
+   "source": {
+    "name": "EatDrinkDeals, read Dec 30, 2026",
+    "url": "https://www.eatdrinkdeals.com/thursday-restaurant-deals-and-specials/"
+   },
+   "official": null,
+   "added": "2026-12-30"
   }
  ]
 }
