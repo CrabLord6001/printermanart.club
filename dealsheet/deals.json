@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T19:57:39Z",
+ "updated": "2026-12-31T11:54:21Z",
  "chains": [
   {
    "name": "7 Brew",
@@ -2579,33 +2579,20 @@
    "types": [
     "Burgers"
    ]
+  },
+  {
+   "name": "Stewart's Shops",
+   "osm": [
+    "Stewart's Shops",
+    "Stewart's"
+   ],
+   "web": "https://www.stewartsshops.com",
+   "types": [
+    "Convenience"
+   ]
   }
  ],
  "deals": [
-  {
-   "id": "cinnabon-5-reward",
-   "chain": "Cinnabon",
-   "title": "$5 reward with any CinnaPack",
-   "details": "Buy a CinnaPack of any size and get $5 toward a future visit.",
-   "price": "$5 back",
-   "price_value": null,
-   "end": "2026-12-30",
-   "how": [
-    "in-store"
-   ],
-   "rewards": true,
-   "fine_print": "Cinnabon Rewards members, one per person, while supplies last. Buy by Dec 30. Not valid on third-party delivery.",
-   "source": {
-    "name": "Cinnabon offers page, read Dec 30, 2026",
-    "url": "https://www.cinnabon.com/offers"
-   },
-   "start": "2026-11-04",
-   "ongoing": false,
-   "app_only": false,
-   "code": null,
-   "official": "https://www.cinnabon.com/offers",
-   "added": "2026-11-26"
-  },
   {
    "id": "cinnabon-tue-20",
    "chain": "Cinnabon",
@@ -4361,32 +4348,6 @@
    "added": "2026-12-03"
   },
   {
-   "id": "caltortilla-wednesday-rewards",
-   "chain": "California Tortilla",
-   "title": "Burrito Elito Wednesday rewards",
-   "details": "Members get a different Wednesday perk in December: free taco Dec. 9, free chips and queso Dec. 16, $5 Burrito Bucks Dec. 23, double points Dec. 30.",
-   "price": "Varies",
-   "price_value": null,
-   "start": "2026-12-09",
-   "end": "2026-12-30",
-   "ongoing": true,
-   "how": [
-    "in-store",
-    "online",
-    "app"
-   ],
-   "app_only": false,
-   "rewards": true,
-   "code": null,
-   "fine_print": "Wednesdays only; Burrito Elito membership required.",
-   "source": {
-    "name": "The Krazy Coupon Lady, Dec 2, 2026",
-    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
-   },
-   "official": "https://californiatortilla.com/",
-   "added": "2026-12-03"
-  },
-  {
    "id": "captainds-599-full-meal",
    "chain": "Captain D's",
    "title": "$5.99 Full Meal Deals",
@@ -4843,30 +4804,6 @@
    "source": {
     "name": "The Krazy Coupon Lady, Dec 4, 2026",
     "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
-   },
-   "official": null,
-   "added": "2026-12-05"
-  },
-  {
-   "id": "cicis-599-buffet",
-   "chain": "Cicis Pizza",
-   "title": "$5.99 buffet Mondays and Tuesdays",
-   "details": "Rewards members get the unlimited buffet for $5.99 with an in-app coupon.",
-   "price": "$5.99",
-   "price_value": 5.99,
-   "start": null,
-   "end": "2026-12-30",
-   "ongoing": true,
-   "how": [
-    "in-store"
-   ],
-   "app_only": false,
-   "rewards": true,
-   "code": null,
-   "fine_print": "Mondays and Tuesdays through Dec 30. In-app coupon for rewards members.",
-   "source": {
-    "name": "Hip2Save, Dec 11, 2026",
-    "url": "https://hip2save.com/deals/cheap-eats/"
    },
    "official": null,
    "added": "2026-12-05"
@@ -6334,7 +6271,7 @@
   {
    "price_value": 4,
    "start": null,
-   "end": "2027-01-03",
+   "end": "2027-01-31",
    "ongoing": false,
    "how": [
     "in-store",
@@ -6350,10 +6287,10 @@
    "title": "Two Double Cheese Sliders for $4",
    "details": "Get two Double Cheese Sliders for $4.",
    "price": "$4",
-   "fine_print": "Through Jan 3, 2027. You can also add a sack of fries or a 40-ounce drink to a 20-Slider Crave Clutch for $2. The source does not say if rewards membership is needed.",
+   "fine_print": "Participating restaurants. No app or coupon needed. The Krazy Coupon Lady lists an earlier end date of Jan 3.",
    "source": {
-    "name": "The Krazy Coupon Lady, Dec 25, 2026",
-    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+    "name": "QSR Magazine, Dec 30, 2026",
+    "url": "https://www.qsrmagazine.com/food/burgers/white-castle-kicks-off-2027-with-new-winter-value-deals/"
    }
   },
   {
@@ -6600,32 +6537,6 @@
    },
    "official": "https://www.marcos.com/",
    "added": "2026-12-08"
-  },
-  {
-   "id": "churchs-3-free-biscuits-dec24",
-   "title": "Three free Honey-Butter Biscuits",
-   "details": "Real Rewards members get three Honey-Butter Biscuits free with a $10 or larger purchase.",
-   "price": "Free",
-   "price_value": 0,
-   "start": "2026-12-24",
-   "end": "2026-12-30",
-   "how": [
-    "in-store",
-    "app",
-    "online"
-   ],
-   "fine_print": "Needs a purchase of $10 or more; for Real Rewards members.",
-   "chain": "Church's Texas Chicken",
-   "ongoing": false,
-   "app_only": false,
-   "rewards": true,
-   "code": null,
-   "source": {
-    "name": "The Krazy Coupon Lady, Dec 9, 2026",
-    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
-   },
-   "official": "https://www.churchs.com/",
-   "added": "2026-12-09"
   },
   {
    "start": null,
@@ -7985,30 +7896,6 @@
     "name": "The Krazy Coupon Lady, Dec 16, 2026",
     "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
    }
-  },
-  {
-   "id": "7eleven-125-snacks",
-   "chain": "7-Eleven",
-   "title": "Select snacks and candy for $1.25",
-   "details": "Some snacks and candy cost $1.25 each at 7-Eleven, Speedway, and Stripes stores.",
-   "price": "$1.25",
-   "price_value": 1.25,
-   "start": "2026-12-17",
-   "end": "2026-12-30",
-   "ongoing": false,
-   "how": [
-    "in-store"
-   ],
-   "app_only": false,
-   "rewards": false,
-   "code": null,
-   "fine_print": "Select items only. Source does not list which snacks.",
-   "source": {
-    "name": "The Krazy Coupon Lady, Dec 17, 2026",
-    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
-   },
-   "official": null,
-   "added": "2026-12-17"
   },
   {
    "id": "beyond-duo-deals",
@@ -10919,31 +10806,6 @@
    "added": "2026-12-22"
   },
   {
-   "id": "rushbowls-wednesday-bogo-dec",
-   "chain": "Rush Bowls",
-   "title": "BOGO bowls and smoothies on Wednesdays",
-   "details": "Buy one bowl or smoothie and get another free on Wednesdays in December.",
-   "price": "BOGO",
-   "price_value": null,
-   "start": null,
-   "end": "2026-12-30",
-   "ongoing": true,
-   "how": [
-    "online",
-    "app"
-   ],
-   "app_only": false,
-   "rewards": false,
-   "code": "BOWLRUSH",
-   "fine_print": "Order in the app or online with the code. Offers can vary by store.",
-   "source": {
-    "name": "EatDrinkDeals, Dec 17, 2026",
-    "url": "https://www.eatdrinkdeals.com/rush-bowls-specials-promo-codes/"
-   },
-   "official": null,
-   "added": "2026-12-22"
-  },
-  {
    "id": "rushbowls-friday-half-smoothies",
    "chain": "Rush Bowls",
    "title": "Half-price smoothies on Friday afternoons",
@@ -11462,31 +11324,6 @@
    "source": {
     "name": "Slickdeals, Dec 22, 2026",
     "url": "https://slickdeals.net/f/20574609-smashburger-bogo-single-smashburgers"
-   },
-   "official": null,
-   "added": "2026-12-23"
-  },
-  {
-   "id": "wendys-1-cent-jbc-dec30",
-   "chain": "Wendy's",
-   "title": "Jr. Bacon Cheeseburger for 1 cent",
-   "details": "Rewards members get a Jr. Bacon Cheeseburger for a penny with a purchase on Dec 30.",
-   "price": "$0.01",
-   "price_value": 0.01,
-   "start": "2026-12-30",
-   "end": "2026-12-30",
-   "ongoing": false,
-   "how": [
-    "app",
-    "online"
-   ],
-   "app_only": false,
-   "rewards": true,
-   "code": null,
-   "fine_print": "One day only, for National Bacon Day. Needs an app or online purchase.",
-   "source": {
-    "name": "The Krazy Coupon Lady, Dec 23, 2026",
-    "url": "https://thekrazycouponlady.com/tips/money/wednesday-food-deals"
    },
    "official": null,
    "added": "2026-12-23"
@@ -13955,31 +13792,6 @@
     "url": "https://www.dealsonmeals.app/deals/national/thundercloud-subs/1-dollar-off-meatball-sub"
    },
    "official": "https://thundercloud.com/",
-   "added": "2026-12-24"
-  },
-  {
-   "id": "portofsubs-free-small-classic-dec24",
-   "chain": "Port of Subs",
-   "title": "Free small Classic Sub with any sub",
-   "details": "Rewards members who buy a sub of any size can add a free small Classic Sub.",
-   "price": "Free with sub",
-   "price_value": 0,
-   "start": "2026-12-24",
-   "end": "2026-12-30",
-   "ongoing": false,
-   "how": [
-    "app",
-    "online"
-   ],
-   "app_only": false,
-   "rewards": true,
-   "code": null,
-   "fine_print": "Select the reward at checkout in the app or online account. Participating locations.",
-   "source": {
-    "name": "DealsonMeals, Dec 24, 2026",
-    "url": "https://www.dealsonmeals.app/deals/national/port-of-subs/free-sub-4-visits"
-   },
-   "official": "https://www.portofsubs.com/rewards/",
    "added": "2026-12-24"
   },
   {
@@ -19374,32 +19186,6 @@
    "added": "2026-12-28"
   },
   {
-   "id": "pickupstix-999-entree-dec30",
-   "chain": "Pick Up Stix",
-   "title": "Any entree for $9.99",
-   "details": "Any entree for $9.99 through Dec 30 with a rewards account.",
-   "price": "$9.99",
-   "price_value": 9.99,
-   "start": "2026-12-28",
-   "end": "2026-12-30",
-   "ongoing": false,
-   "how": [
-    "app",
-    "online",
-    "in-store"
-   ],
-   "app_only": false,
-   "rewards": true,
-   "code": null,
-   "fine_print": "One per guest. Fried rice and noodles cost extra. No catering, family packs, or third-party orders.",
-   "source": {
-    "name": "DealsonMeals, Dec 28, 2026",
-    "url": "https://www.dealsonmeals.app/deals/national/pick-up-stix/any-entree-for-9-99"
-   },
-   "official": null,
-   "added": "2026-12-28"
-  },
-  {
    "id": "tacocabana-nye-1-tacos-5-bowls",
    "chain": "Taco Cabana",
    "title": "$1 tacos and $5 bowls on New Year's Eve",
@@ -19738,31 +19524,6 @@
    "added": "2026-12-29"
   },
   {
-   "id": "whataburger-free-spicy-chicken-dec30",
-   "chain": "Whataburger",
-   "title": "Free Spicy Chicken Sandwich with fries and a drink",
-   "details": "Rewards members who buy medium fries and a medium drink get a Spicy Chicken Sandwich free.",
-   "price": "Free with purchase",
-   "price_value": 0,
-   "start": null,
-   "end": "2026-12-30",
-   "ongoing": false,
-   "how": [
-    "app",
-    "online"
-   ],
-   "app_only": false,
-   "rewards": true,
-   "code": null,
-   "fine_print": "Look for the offer in your Whataburger Rewards account. The source lists no limits or participating locations.",
-   "source": {
-    "name": "DealsFinders, Dec 28, 2026",
-    "url": "https://dealsfinders.com/free-spicy-chicken-sandwich-whataburger-20261230/"
-   },
-   "official": null,
-   "added": "2026-12-29"
-  },
-  {
    "id": "wienerschnitzel-8-combos",
    "chain": "Wienerschnitzel",
    "title": "$8 coupon combos",
@@ -19808,32 +19569,6 @@
     "url": "https://www.wienerschnitzel.com/coupons/"
    },
    "official": "https://www.wienerschnitzel.com/coupons/",
-   "added": "2026-12-29"
-  },
-  {
-   "id": "leeannchin-899-entree-dec30",
-   "chain": "Leeann Chin",
-   "title": "Any entree for $8.99",
-   "details": "Rewards members get any entree with steamed rice for $8.99.",
-   "price": "$8.99",
-   "price_value": 8.99,
-   "start": "2026-12-29",
-   "end": "2026-12-30",
-   "ongoing": false,
-   "how": [
-    "in-store",
-    "app",
-    "online"
-   ],
-   "app_only": false,
-   "rewards": true,
-   "code": null,
-   "fine_print": "One per guest at participating locations. Apply it under Rewards, or print it and bring it in. Not for third-party delivery or catering.",
-   "source": {
-    "name": "DealsonMeals, read Dec 29, 2026",
-    "url": "https://www.dealsonmeals.app/deals/national/leeann-chin/any-entree-8-99"
-   },
-   "official": null,
    "added": "2026-12-29"
   },
   {
@@ -20665,55 +20400,6 @@
    "added": "2026-12-30"
   },
   {
-   "id": "nafnaf-bogo-dec30",
-   "chain": "Naf Naf Grill",
-   "title": "Buy one, get one free with a code",
-   "details": "Use the code to get a second item free, December 30 only.",
-   "price": "BOGO",
-   "price_value": null,
-   "start": "2026-12-30",
-   "end": "2026-12-30",
-   "ongoing": false,
-   "how": [
-    "in-store",
-    "online"
-   ],
-   "app_only": false,
-   "rewards": false,
-   "code": "BETWEENTHECHAOS",
-   "fine_print": "Participating stores. The source does not say which items count or whether the code works at the counter, so check first.",
-   "source": {
-    "name": "DealsonMeals, read Dec 30, 2026",
-    "url": "https://www.dealsonmeals.app/deals/national/naf-naf-grill/bogo-between-the-chaos-code"
-   },
-   "official": null,
-   "added": "2026-12-30"
-  },
-  {
-   "id": "biggby-bogo-dec30",
-   "chain": "Biggby Coffee",
-   "title": "BOGO any drink, any size",
-   "details": "Buy one drink and get a second one free, December 30 only.",
-   "price": "BOGO",
-   "price_value": null,
-   "start": "2026-12-30",
-   "end": "2026-12-30",
-   "ongoing": false,
-   "how": [
-    "in-store"
-   ],
-   "app_only": false,
-   "rewards": false,
-   "code": null,
-   "fine_print": "In-store at participating shops. One use; upgrades cost extra. Can't be combined with other offers.",
-   "source": {
-    "name": "DealsonMeals, read Dec 30, 2026",
-    "url": "https://www.dealsonmeals.app/deals/mi/biggby-coffee/bogo-or-1-off-any-drink-mothers"
-   },
-   "official": null,
-   "added": "2026-12-30"
-  },
-  {
    "id": "wendys-free-small-chili-5",
    "chain": "Wendy's",
    "title": "Free small chili with a $5 purchase",
@@ -21475,6 +21161,272 @@
    "areas": [
     "MI"
    ]
+  },
+  {
+   "id": "whitecastle-bogo-crispy-chicken-jan",
+   "chain": "White Castle",
+   "title": "BOGO Crispy Chicken Slider",
+   "details": "Buy one Crispy Chicken Slider and get one free in January.",
+   "price": "BOGO",
+   "price_value": null,
+   "start": "2027-01-01",
+   "end": "2027-01-31",
+   "ongoing": false,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Craver Nation Rewards members (free to join), ordered at the restaurant.",
+   "source": {
+    "name": "QSR Magazine, Dec 30, 2026",
+    "url": "https://www.qsrmagazine.com/food/burgers/white-castle-kicks-off-2027-with-new-winter-value-deals/"
+   },
+   "official": null,
+   "added": "2026-12-31"
+  },
+  {
+   "id": "whitecastle-double-cheese-rings-350-jan",
+   "chain": "White Castle",
+   "title": "Double Cheese Slider and 6 Chicken Rings for $3.50",
+   "details": "A Double Cheese Slider with six Chicken Rings for $3.50 in January.",
+   "price": "$3.50",
+   "price_value": 3.5,
+   "start": "2027-01-01",
+   "end": "2027-01-31",
+   "ongoing": false,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Craver Nation Rewards members (free to join), ordered at the restaurant. $4 in NY, NJ, AZ, and FL.",
+   "source": {
+    "name": "QSR Magazine, Dec 30, 2026",
+    "url": "https://www.qsrmagazine.com/food/burgers/white-castle-kicks-off-2027-with-new-winter-value-deals/"
+   },
+   "official": null,
+   "added": "2026-12-31"
+  },
+  {
+   "id": "whitecastle-1-side-sloppy-joe-jan",
+   "chain": "White Castle",
+   "title": "$1 small side with a Sloppy Joe Combo",
+   "details": "Add a small side for $1 when you buy a Sloppy Joe Combo.",
+   "price": "$1",
+   "price_value": 1,
+   "start": "2027-01-01",
+   "end": "2027-01-31",
+   "ongoing": false,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Craver Nation Rewards members (free to join), ordered at the restaurant.",
+   "source": {
+    "name": "QSR Magazine, Dec 30, 2026",
+    "url": "https://www.qsrmagazine.com/food/burgers/white-castle-kicks-off-2027-with-new-winter-value-deals/"
+   },
+   "official": null,
+   "added": "2026-12-31"
+  },
+  {
+   "id": "whitecastle-2-breakfast-sliders-2-jan",
+   "chain": "White Castle",
+   "title": "Two Breakfast Sliders for $2",
+   "details": "Two Breakfast Sliders on a bun for $2, starting Jan 4.",
+   "price": "$2",
+   "price_value": 2,
+   "start": "2027-01-04",
+   "end": "2027-01-31",
+   "ongoing": false,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Craver Nation Rewards members (free to join), ordered at the restaurant.",
+   "source": {
+    "name": "QSR Magazine, Dec 30, 2026",
+    "url": "https://www.qsrmagazine.com/food/burgers/white-castle-kicks-off-2027-with-new-winter-value-deals/"
+   },
+   "official": null,
+   "added": "2026-12-31"
+  },
+  {
+   "id": "whitecastle-2-off-12-mobile-jan",
+   "chain": "White Castle",
+   "title": "$2 off a $12 mobile order",
+   "details": "Take $2 off a mobile order of $12 or more in January.",
+   "price": "$2 off",
+   "price_value": null,
+   "start": "2027-01-01",
+   "end": "2027-01-31",
+   "ongoing": false,
+   "how": [
+    "app"
+   ],
+   "app_only": true,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Craver Nation Rewards members, mobile app orders only.",
+   "source": {
+    "name": "QSR Magazine, Dec 30, 2026",
+    "url": "https://www.qsrmagazine.com/food/burgers/white-castle-kicks-off-2027-with-new-winter-value-deals/"
+   },
+   "official": null,
+   "added": "2026-12-31"
+  },
+  {
+   "id": "whitecastle-1-mozz-combo-jan",
+   "chain": "White Castle",
+   "title": "$1 Mozzarella Sticks with a combo",
+   "details": "Add three Mozzarella Sticks for $1 when you buy a combo.",
+   "price": "$1",
+   "price_value": 1,
+   "start": "2027-01-01",
+   "end": "2027-01-31",
+   "ongoing": false,
+   "how": [
+    "app"
+   ],
+   "app_only": true,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Craver Nation Rewards members, mobile app orders only.",
+   "source": {
+    "name": "QSR Magazine, Dec 30, 2026",
+    "url": "https://www.qsrmagazine.com/food/burgers/white-castle-kicks-off-2027-with-new-winter-value-deals/"
+   },
+   "official": null,
+   "added": "2026-12-31"
+  },
+  {
+   "id": "daves-bogo-peppermint-shake-jan10",
+   "chain": "Dave's Hot Chicken",
+   "title": "BOGO Peppermint Oreo Shake",
+   "details": "Frequent Fryer members who buy a Top-Loaded Peppermint Oreo Shake get a second one free.",
+   "price": "BOGO",
+   "price_value": null,
+   "start": "2026-12-30",
+   "end": "2027-01-10",
+   "ongoing": false,
+   "how": [
+    "app",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Log in and apply the offer at checkout. One per account, while supplies last, at participating locations. Not on third-party delivery.",
+   "source": {
+    "name": "DealsonMeals, read Dec 31, 2026",
+    "url": "https://www.dealsonmeals.app/deals/national/daves-hot-chicken/bogo-peppermint-oreo-top-loaded-shake"
+   },
+   "official": null,
+   "added": "2026-12-31"
+  },
+  {
+   "id": "bojangles-free-delivery-jan10",
+   "chain": "Bojangles",
+   "title": "Free delivery through Jan 10",
+   "details": "Bojangles is offering free delivery through Jan 10.",
+   "price": "Free delivery",
+   "price_value": 0,
+   "start": null,
+   "end": "2027-01-10",
+   "ongoing": false,
+   "how": [
+    "delivery"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "The source does not list an order minimum or say where to order, so check the fee before you pay.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 31, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/new-years-restaurant-freebies"
+   },
+   "official": null,
+   "added": "2026-12-31"
+  },
+  {
+   "id": "kfc-20-off-8pc-meal",
+   "chain": "KFC",
+   "title": "20% off an 8-piece Chicken Meal",
+   "details": "KFC Rewards members get 20% off an 8-piece Chicken Meal.",
+   "price": "20% off",
+   "price_value": null,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "online",
+    "app"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Online or app orders only. Limited time; the source gives no end date.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 31, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/new-years-restaurant-freebies"
+   },
+   "official": null,
+   "added": "2026-12-31"
+  },
+  {
+   "id": "aromajoes-nye-bogo-tini-2026",
+   "chain": "Aroma Joe's",
+   "title": "BOGO Aroma-Tini or Rush-Tini on New Year's Eve",
+   "details": "Buy a 24 oz Aroma-Tini or Rush-Tini and get one free on Dec 31, from 1 PM to close.",
+   "price": "BOGO",
+   "price_value": null,
+   "start": "2026-12-31",
+   "end": "2026-12-31",
+   "ongoing": false,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "AJ's Rewards members, one per member.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 31, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/new-years-restaurant-freebies"
+   },
+   "official": null,
+   "added": "2026-12-31"
+  },
+  {
+   "id": "stewarts-nye-free-coffee-2026",
+   "chain": "Stewart's Shops",
+   "title": "Free hot coffee on New Year's Eve",
+   "details": "Any size hot coffee, tea, or hot chocolate is free on Dec 31, from 6 PM to close.",
+   "price": "Free",
+   "price_value": 0,
+   "start": "2026-12-31",
+   "end": "2026-12-31",
+   "ongoing": false,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Regional chain. The source lists no purchase rule or limit.",
+   "source": {
+    "name": "Stewart's Shops, read Dec 31, 2026",
+    "url": "https://www.stewartsshops.com/category/coffee"
+   },
+   "official": "https://www.stewartsshops.com/category/coffee",
+   "added": "2026-12-31"
   }
  ]
 }
