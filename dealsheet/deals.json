@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T11:54:21Z",
+ "updated": "2026-12-31T15:55:56Z",
  "chains": [
   {
    "name": "7 Brew",
@@ -9438,7 +9438,7 @@
    "id": "lamadeleine-12-days-after-christmas",
    "chain": "la Madeleine",
    "title": "12 Days After Christmas daily treats",
-   "details": "Bonjour Rewards members get a different treat offer each day, Dec 26 to Jan 6.",
+   "details": "Bonjour Rewards members get a different treat offer each day, Dec 26 to Jan 6. On Dec 31 it is a free baguette with any purchase.",
    "price": "Varies",
    "price_value": null,
    "start": "2026-12-26",
@@ -9450,7 +9450,7 @@
    "app_only": false,
    "rewards": true,
    "code": null,
-   "fine_print": "Rewards members only. The source does not list the daily treats.",
+   "fine_print": "Rewards members only. The baguette is in the cafe only. Sources do not list the other daily treats.",
    "source": {
     "name": "The Krazy Coupon Lady, Dec 22, 2026",
     "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
@@ -21426,6 +21426,230 @@
     "url": "https://www.stewartsshops.com/category/coffee"
    },
    "official": "https://www.stewartsshops.com/category/coffee",
+   "added": "2026-12-31"
+  },
+  {
+   "id": "zaxbys-zax-packz-5-off-jan3",
+   "chain": "Zaxby's",
+   "title": "$5 off a Zax Packz, or $12 off two",
+   "details": "Zax Rewardz members take $5 off one chicken Zax Packz or $12 off two.",
+   "price": "$5 off",
+   "price_value": null,
+   "start": "2026-12-31",
+   "end": "2027-01-03",
+   "ongoing": false,
+   "how": [
+    "online",
+    "app"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Pickup orders only, once per account. Log in and apply the reward at checkout. Participating locations.",
+   "source": {
+    "name": "DealsonMeals, read Dec 31, 2026",
+    "url": "https://www.dealsonmeals.app/deals/national/zaxbys/12-off-two-zax-packz"
+   },
+   "official": "https://www.zaxbys.com/rewards",
+   "added": "2026-12-31"
+  },
+  {
+   "id": "starbucks-free-protein-foam-jan4",
+   "chain": "Starbucks",
+   "title": "Free protein cold foam, Jan 1 to 4",
+   "details": "Rewards members get protein cold foam added free to a cold drink, up to a $2.25 value.",
+   "price": "Free",
+   "price_value": 0,
+   "start": "2027-01-01",
+   "end": "2027-01-04",
+   "ongoing": false,
+   "how": [
+    "in-store",
+    "drive-thru",
+    "app"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Apply the coupon in the app or tell the barista. No bottled drinks, refills, or delivery. Cannot be combined with other offers.",
+   "source": {
+    "name": "DealsonMeals, read Dec 31, 2026",
+    "url": "https://www.dealsonmeals.app/deals/national/starbucks/free-protein-cold-foam-jan-1-4"
+   },
+   "official": "https://www.starbucks.com/rewards",
+   "added": "2026-12-31"
+  },
+  {
+   "id": "freshii-bogo-bowl-dec31-2026",
+   "chain": "Freshii",
+   "title": "BOGO bowls on Dec 31",
+   "details": "Buy one bowl and get a second one free, Dec 31 only.",
+   "price": "BOGO",
+   "price_value": null,
+   "start": "2026-12-31",
+   "end": "2026-12-31",
+   "ongoing": false,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "The source does not say if it works online, so check with your store first. Can vary by location.",
+   "source": {
+    "name": "DealsonMeals, read Dec 31, 2026",
+    "url": "https://www.dealsonmeals.app/deals/national/freshii/buy-one-bowl-get-one-free-weekend"
+   },
+   "official": null,
+   "added": "2026-12-31"
+  },
+  {
+   "id": "tijuanaflats-free-delivery-35-newyear",
+   "chain": "Tijuana Flats",
+   "title": "Free delivery on $35 or more",
+   "details": "Free delivery on orders of $35 or more placed in the app or on the website, Dec 31 and Jan 1.",
+   "price": "Free delivery",
+   "price_value": 0,
+   "start": "2026-12-31",
+   "end": "2027-01-01",
+   "ongoing": false,
+   "how": [
+    "delivery",
+    "app",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Account required. $35 is before tax, and a service fee still applies. No catering or third-party delivery.",
+   "source": {
+    "name": "DealsonMeals, read Dec 31, 2026",
+    "url": "https://www.dealsonmeals.app/deals/national/tijuana-flats/free-delivery-orders-35"
+   },
+   "official": null,
+   "added": "2026-12-31"
+  },
+  {
+   "id": "flamebroiler-2-bowls-20",
+   "chain": "Flame Broiler",
+   "title": "Two bowls and two add-ons for $20",
+   "details": "Two regular chicken or tofu bowls, each with avocado or kimchi, for $20.",
+   "price": "$20",
+   "price_value": 20,
+   "start": "2026-11-30",
+   "end": "2026-12-31",
+   "ongoing": false,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Ask for the 2 for $20 bowl deal. Participating locations, while supplies last.",
+   "source": {
+    "name": "DealsonMeals, read Dec 31, 2026",
+    "url": "https://www.dealsonmeals.app/deals/national/flame-broiler/2-bowls-2-add-ons-for-20"
+   },
+   "official": null,
+   "added": "2026-12-31"
+  },
+  {
+   "id": "cleanjuice-buy-5-juices-get-6th",
+   "chain": "Clean Juice",
+   "title": "Buy five cold-pressed juices, get one free",
+   "details": "Buy five cold-pressed juices and the sixth is free.",
+   "price": "6th free",
+   "price_value": null,
+   "start": "2026-12-29",
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "The source gives no end date or limits, so check with your store.",
+   "source": {
+    "name": "DealsonMeals, read Dec 31, 2026",
+    "url": "https://www.dealsonmeals.app/deals/national/clean-juice/buy-5-get-6th-free-cold-pressed-juice"
+   },
+   "official": null,
+   "added": "2026-12-31"
+  },
+  {
+   "id": "scooters-january-monday-charms",
+   "chain": "Scooter's Coffee",
+   "title": "Two free charms on January Mondays",
+   "details": "Buy two drinks after 11 AM on a Monday in January and get two collectible charms.",
+   "price": "Free charms",
+   "price_value": 0,
+   "start": "2027-01-04",
+   "end": "2027-01-25",
+   "ongoing": true,
+   "how": [
+    "in-store",
+    "drive-thru"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Jan 4, 11, 18, and 25. Limit two per guest. App orders do not guarantee a charm, and third-party delivery does not count.",
+   "source": {
+    "name": "EatDrinkDeals, Dec 30, 2026",
+    "url": "https://www.eatdrinkdeals.com/scooters-coffee-coupons-deals/"
+   },
+   "official": null,
+   "added": "2026-12-31"
+  },
+  {
+   "id": "cinnabon-5-reward-cinnapack-dec31",
+   "chain": "Cinnabon",
+   "title": "$5 reward with a CinnaPack on Dec 31",
+   "details": "Rewards members who buy any CinnaPack on Dec 31 get $5 off a future purchase.",
+   "price": "$5 reward",
+   "price_value": null,
+   "start": "2026-12-31",
+   "end": "2026-12-31",
+   "ongoing": false,
+   "how": [
+    "in-store",
+    "online",
+    "app"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "The reward works once. The source does not list an expiration date for it.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 31, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/new-years-restaurant-freebies"
+   },
+   "official": null,
+   "added": "2026-12-31"
+  },
+  {
+   "id": "whitecastle-2-crave-clutch-add-on",
+   "chain": "White Castle",
+   "title": "$2 fries or drink with a Crave Clutch",
+   "details": "Buy a 20-Slider Crave Clutch and add fries or a 40 oz drink for $2.",
+   "price": "$2",
+   "price_value": 2,
+   "start": null,
+   "end": "2027-01-03",
+   "ongoing": false,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "The source gives few terms, so check with your restaurant.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Dec 31, 2026",
+    "url": "https://thekrazycouponlady.com/tips/money/new-years-restaurant-freebies"
+   },
+   "official": null,
    "added": "2026-12-31"
   }
  ]
