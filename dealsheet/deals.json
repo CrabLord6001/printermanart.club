@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T15:55:56Z",
+ "updated": "2026-12-31T19:55:04Z",
  "chains": [
   {
    "name": "7 Brew",
@@ -2777,16 +2777,16 @@
    "price": "$6",
    "price_value": 6,
    "start": null,
-   "end": null,
+   "end": "2027-02-16",
    "ongoing": false,
    "how": [],
    "app_only": false,
    "rewards": false,
    "code": null,
-   "fine_print": "Limited time at participating shops. Dunkin' says it continues into 2027 and gives no end date.",
+   "fine_print": "Every day through Feb 16 at participating shops. Not valid on Cold Brew or espresso drinks. Prices may vary.",
    "source": {
-    "name": "Dunkin' press release, Dec 2026",
-    "url": "https://news.dunkindonuts.com/news/dunkin-new-menu-december-2026"
+    "name": "EatDrinkDeals, Dec 31, 2026",
+    "url": "https://www.eatdrinkdeals.com/dunkin-donuts-coupon-dunkin-menu/"
    },
    "official": "https://news.dunkindonuts.com/news/dunkin-new-menu-december-2026",
    "added": "2026-11-26"
@@ -5999,8 +5999,8 @@
   {
    "id": "mcd-5-mcmuffin-8-bigmac",
    "chain": "McDonald's",
-   "title": "$5 Sausage McMuffin meal and $8 Big Mac meal",
-   "details": "A Sausage McMuffin with Egg meal for $5 or a Big Mac meal for $8.",
+   "title": "$5 Sausage McMuffin meal and $8 Big Mac or McNuggets meal",
+   "details": "A Sausage McMuffin with Egg meal for $5, or a Big Mac or 10-piece McNuggets meal with medium fries and drink for $8.",
    "price": "$5",
    "price_value": 5,
    "start": null,
@@ -6013,10 +6013,10 @@
    "app_only": false,
    "rewards": false,
    "code": null,
-   "fine_print": "Select locations only. The source gives no end date.",
+   "fine_print": "Participating locations; prices may vary. No end date given. The $5 McMuffin meal is from The Krazy Coupon Lady, Dec 31.",
    "source": {
-    "name": "The Krazy Coupon Lady, Dec 7, 2026",
-    "url": "https://thekrazycouponlady.com/tips/money/best-food-deals-right-now"
+    "name": "EatDrinkDeals, Dec 31, 2026",
+    "url": "https://www.eatdrinkdeals.com/mcdonalds-dollar-menu/"
    },
    "official": null,
    "added": "2026-12-07"
@@ -21651,6 +21651,101 @@
    },
    "official": null,
    "added": "2026-12-31"
+  },
+  {
+   "start": "2026-12-31",
+   "end": "2027-01-01",
+   "ongoing": false,
+   "how": [
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": "NEWYR",
+   "fine_print": "Enter the code at checkout. Premium proteins cost extra. Cannot be combined with other offers. The source does not say if it works in the restaurant.",
+   "official": "https://rubios.com/weekly-deals/",
+   "added": "2026-12-31",
+   "id": "rubios-2-entrees-20-newyr",
+   "chain": "Rubio's",
+   "title": "Two entrees for $20",
+   "details": "Get two entrees for $20 with a code on Dec 31 and Jan 1.",
+   "price": "$20",
+   "price_value": 20,
+   "source": {
+    "name": "DealsonMeals, read Dec 31, 2026",
+    "url": "https://www.dealsonmeals.app/deals/national/rubios-coastal-grill/2-entrees-for-20-new-years"
+   }
+  },
+  {
+   "start": "2026-12-31",
+   "end": "2026-12-31",
+   "ongoing": false,
+   "how": [
+    "online",
+    "delivery"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": "NYE",
+   "fine_print": "Dec 31 only. Participating locations, while supplies last.",
+   "official": null,
+   "added": "2026-12-31",
+   "id": "tacobueno-free-delivery-nye-2026",
+   "chain": "Taco Bueno",
+   "title": "Free delivery on a Wholotta Box on New Year's Eve",
+   "details": "Order a Wholotta Box online on Dec 31 and pay no delivery fee with a code.",
+   "price": "Free delivery",
+   "price_value": null,
+   "source": {
+    "name": "DealsonMeals, read Dec 31, 2026",
+    "url": "https://www.dealsonmeals.app/deals/national/taco-bueno/free-delivery-wholotta-box-nye"
+   }
+  },
+  {
+   "start": "2027-01-07",
+   "end": "2027-01-07",
+   "ongoing": false,
+   "how": [],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "7 AM to 7 PM local time. The source lists no other terms.",
+   "official": null,
+   "added": "2026-12-31",
+   "id": "7brew-free-tote-jan7",
+   "chain": "7 Brew",
+   "title": "Free tote bag with two drinks on Jan 7",
+   "details": "Buy two medium or large drinks on January 7 and get a free tote bag.",
+   "price": "Free with purchase",
+   "price_value": 0,
+   "source": {
+    "name": "The Freebie Guy, read Dec 31, 2026",
+    "url": "https://thefreebieguy.com/7-brew-coupons/"
+   }
+  },
+  {
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "app"
+   ],
+   "app_only": true,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Needs a free Microsoft Rewards account. Eligible members only. Pickup at participating U.S. bakeries. The source gives no end date.",
+   "official": null,
+   "added": "2026-12-31",
+   "id": "cinnabon-microsoft-rewards-minibon",
+   "chain": "Cinnabon",
+   "title": "Free MiniBon for Microsoft Rewards members",
+   "details": "Claim a code in the Microsoft Rewards desktop app and redeem it in the Cinnabon app.",
+   "price": "Free",
+   "price_value": 0,
+   "source": {
+    "name": "The Freebie Guy, Dec 30, 2026",
+    "url": "https://thefreebieguy.com/cheap-thursday-food-deals/"
+   }
   }
  ]
 }
