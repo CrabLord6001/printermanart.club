@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T15:56:44Z",
+ "updated": "2027-01-01T19:55:16Z",
  "chains": [
   {
    "name": "7 Brew",
@@ -2599,6 +2599,16 @@
    "web": "https://www.haagen-dazs.com/",
    "types": [
     "Sweets"
+   ]
+  },
+  {
+   "name": "Pei Wei",
+   "osm": [
+    "Pei Wei",
+    "Pei Wei Asian Diner"
+   ],
+   "types": [
+    "Asian"
    ]
   }
  ],
@@ -10504,7 +10514,7 @@
    "price": "Free",
    "price_value": 0,
    "start": "2026-09-09",
-   "end": "2027-01-10",
+   "end": "2027-01-13",
    "ongoing": false,
    "how": [
     "app"
@@ -10514,7 +10524,7 @@
    "code": null,
    "fine_print": "Puget Sound area restaurants only. Use it within 3 days of claiming.",
    "source": {
-    "name": "DealsonMeals, Dec 23, 2026",
+    "name": "DealsonMeals, read Jan 1, 2027",
     "url": "https://www.dealsonmeals.app/deals/wa/chick-fil-a/free-sandwich-seahawks-red-zone-stop-2026"
    },
    "official": null,
@@ -10585,7 +10595,7 @@
    "price": "Free",
    "price_value": 0,
    "start": "2026-09-11",
-   "end": "2027-01-04",
+   "end": "2027-01-11",
    "ongoing": false,
    "how": [
     "app"
@@ -10595,7 +10605,7 @@
    "code": null,
    "fine_print": "Houston-area restaurants only. A minimum purchase may apply.",
    "source": {
-    "name": "DealsonMeals, Dec 23, 2026",
+    "name": "DealsonMeals, read Jan 1, 2027",
     "url": "https://www.dealsonmeals.app/deals/tx/mcdonalds/free-mcnuggets-texans-passing-td"
    },
    "official": null,
@@ -19237,6 +19247,256 @@
    "source": {
     "name": "Restaurant News Release, read Jan 1, 2027",
     "url": "https://www.restaurantnewsrelease.com/biggby-coffee-kicks-off-2027-with-salted-caramel-favorites-protein-packed-options-and-valentines-day-treats/"
+   },
+   "official": null,
+   "added": "2027-01-01"
+  },
+  {
+   "id": "deltaco-bogo-classic-burrito-jan3",
+   "chain": "Del Taco",
+   "title": "BOGO classic burrito",
+   "details": "Rewards members who buy one classic burrito get a second one free.",
+   "price": "BOGO",
+   "price_value": null,
+   "start": "2027-01-01",
+   "end": "2027-01-03",
+   "ongoing": false,
+   "how": [
+    "app",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Save the offer in your account before ordering. Not valid on boxes, catering, or third-party delivery.",
+   "source": {
+    "name": "DealsonMeals, read Jan 1, 2027",
+    "url": "https://www.dealsonmeals.app/deals/national/del-taco/bogo-classic-burrito-jan-2027"
+   },
+   "official": null,
+   "added": "2027-01-01"
+  },
+  {
+   "id": "juiceitup-second-item-half-off-jan4",
+   "chain": "Juice It Up!",
+   "title": "Second smoothie, juice, bowl, or toast half off",
+   "details": "Buy any smoothie, raw juice, bowl, or toast and get a second of equal or lesser value for half off.",
+   "price": "50% off",
+   "price_value": null,
+   "start": "2027-01-01",
+   "end": "2027-01-04",
+   "ongoing": false,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "One use only. Not valid on third-party delivery or at Fresh Fill locations.",
+   "source": {
+    "name": "DealsonMeals, read Jan 1, 2027",
+    "url": "https://www.dealsonmeals.app/deals/national/juice-it-up/50-off-second-bowl"
+   },
+   "official": null,
+   "added": "2027-01-01"
+  },
+  {
+   "id": "portofsubs-chicken-melt-challenge-jan",
+   "chain": "Port of Subs",
+   "title": "Free small Chicken Melt after buying all three",
+   "details": "Rewards members who order the buffalo, teriyaki, and BBQ Chicken Melts in January get a small one free.",
+   "price": "Free after 3",
+   "price_value": 0,
+   "start": "2027-01-01",
+   "end": "2027-01-30",
+   "ongoing": false,
+   "how": [
+    "app",
+    "online",
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Join the challenge in your account first. The free melt is good for 7 days after you earn it.",
+   "source": {
+    "name": "DealsonMeals, read Jan 1, 2027",
+    "url": "https://www.dealsonmeals.app/deals/national/port-of-subs/free-small-chicken-melt-trio-challenge"
+   },
+   "official": null,
+   "added": "2027-01-01"
+  },
+  {
+   "id": "peiwei-27-off-15-jan3",
+   "chain": "Pei Wei",
+   "title": "27% off orders of $15 or more",
+   "details": "Rewards members get 27% off an order that totals at least $15.",
+   "price": "27% off",
+   "price_value": null,
+   "start": "2027-01-01",
+   "end": "2027-01-03",
+   "ongoing": false,
+   "how": [
+    "app",
+    "online",
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Participating locations. For in-store orders, choose Redeem In-Store in the app.",
+   "source": {
+    "name": "DealsonMeals, read Jan 1, 2027",
+    "url": "https://www.dealsonmeals.app/deals/national/pei-wei/27-off-15-plus-new-year"
+   },
+   "official": null,
+   "added": "2027-01-01"
+  },
+  {
+   "id": "noodles-free-side-jan1",
+   "chain": "Noodles & Company",
+   "title": "Free side with a regular entree on Jan 1",
+   "details": "Buy a regular entree and get a side free.",
+   "price": "Free with entree",
+   "price_value": 0,
+   "start": "2027-01-01",
+   "end": "2027-01-01",
+   "ongoing": false,
+   "how": [
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "January 1 only. The source describes ordering online and does not mention in-store orders.",
+   "source": {
+    "name": "DealsonMeals, read Jan 1, 2027",
+    "url": "https://www.dealsonmeals.app/deals/national/noodles-and-company/free-side-with-entree-today-only"
+   },
+   "official": null,
+   "added": "2027-01-01"
+  },
+  {
+   "id": "noodles-free-delivery-15",
+   "chain": "Noodles & Company",
+   "title": "No delivery fee on $15 or more",
+   "details": "Rewards members pay no delivery fee on orders of $15 or more, every day through February.",
+   "price": "Free delivery",
+   "price_value": null,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "online",
+    "delivery"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "The chain says \"through February\" without naming a year, so no exact end date is listed.",
+   "source": {
+    "name": "Noodles & Company, read Jan 1, 2027",
+    "url": "https://www.noodles.com/coupons"
+   },
+   "official": "https://www.noodles.com/coupons",
+   "added": "2027-01-01"
+  },
+  {
+   "id": "andys-free-topping-jan",
+   "chain": "Andy's Frozen Custard",
+   "title": "Free topping reward after a cookie treat",
+   "details": "Check in with the app on a qualifying January purchase to earn a free classic topping for a later treat.",
+   "price": "Free topping",
+   "price_value": 0,
+   "start": "2027-01-01",
+   "end": "2027-01-31",
+   "ongoing": false,
+   "how": [
+    "app",
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Good on a Concrete, Jackhammer, or Sundae for 14 days after the reward loads.",
+   "source": {
+    "name": "DealsonMeals, read Jan 1, 2027",
+    "url": "https://www.dealsonmeals.app/deals/national/andys-frozen-custard/free-topping-after-cookie-treat-jan"
+   },
+   "official": null,
+   "added": "2027-01-01"
+  },
+  {
+   "id": "velvettaco-free-delivery-30-jan3",
+   "chain": "Velvet Taco",
+   "title": "Free delivery on $30 or more",
+   "details": "Free delivery on online orders of at least $30.",
+   "price": "Free delivery",
+   "price_value": null,
+   "start": "2027-01-01",
+   "end": "2027-01-03",
+   "ongoing": false,
+   "how": [
+    "online",
+    "delivery"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": "STAYIN27",
+   "fine_print": "Enter the code at checkout.",
+   "source": {
+    "name": "DealsonMeals, read Jan 1, 2027",
+    "url": "https://www.dealsonmeals.app/deals/national/velvet-taco/free-delivery-30-plus-orders"
+   },
+   "official": null,
+   "added": "2027-01-01"
+  },
+  {
+   "id": "torchys-free-delivery-30-jan4",
+   "chain": "Torchy's Tacos",
+   "title": "No delivery fee on $30 or more",
+   "details": "Rewards members pay no delivery fee on orders of at least $30.",
+   "price": "Free delivery",
+   "price_value": null,
+   "start": "2026-12-16",
+   "end": "2027-01-04",
+   "ongoing": false,
+   "how": [
+    "app",
+    "online",
+    "delivery"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Service fees still apply. Catering and third-party delivery are excluded.",
+   "source": {
+    "name": "DealsonMeals, read Jan 1, 2027",
+    "url": "https://www.dealsonmeals.app/deals/national/torchys-tacos/0-delivery-fee-orders-30-plus"
+   },
+   "official": null,
+   "added": "2027-01-01"
+  },
+  {
+   "id": "torchys-new-member-queso",
+   "chain": "Torchy's Tacos",
+   "title": "Free queso and chips for new rewards members",
+   "details": "Sign up for rewards and get free queso and chips with any purchase.",
+   "price": "Free with purchase",
+   "price_value": 0,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "app"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Use it within 14 days of signing up. The source gives no end date.",
+   "source": {
+    "name": "DealsonMeals, read Jan 1, 2027",
+    "url": "https://www.dealsonmeals.app/deals/national/torchys-tacos/free-queso-chips-new-member"
    },
    "official": null,
    "added": "2027-01-01"
