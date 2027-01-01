@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T11:55:09Z",
+ "updated": "2027-01-01T15:56:44Z",
  "chains": [
   {
    "name": "7 Brew",
@@ -13036,7 +13036,7 @@
    "price": "$5",
    "price_value": 5,
    "start": null,
-   "end": null,
+   "end": "2027-02-02",
    "ongoing": false,
    "how": [
     "in-store"
@@ -13044,12 +13044,12 @@
    "app_only": false,
    "rewards": false,
    "code": null,
-   "fine_print": "Get the coupon on Wienerschnitzel's coupons page after choosing a store. The source gives no end date.",
+   "fine_print": "Show the coupon when you pay. Good for two orders per visit at participating locations. The chain's page shows the chili dog deal at $6, so check your store.",
    "source": {
-    "name": "EatDrinkDeals, Dec 26, 2026",
-    "url": "https://www.eatdrinkdeals.com/daily-deals-saturday-restaurant-specials/"
+    "name": "The Krazy Coupon Lady, Jan 1, 2027",
+    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
    },
-   "official": null,
+   "official": "https://www.wienerschnitzel.com/coupons/",
    "added": "2026-12-26"
   },
   {
@@ -14307,30 +14307,6 @@
    "added": "2026-12-27"
   },
   {
-   "id": "wienerschnitzel-3-pretzel-dog",
-   "chain": "Wienerschnitzel",
-   "title": "$3 Pretzel Bun Chili Dog",
-   "details": "A chili dog on a pretzel bun for $3 with a coupon.",
-   "price": "$3",
-   "price_value": 3,
-   "start": null,
-   "end": null,
-   "ongoing": false,
-   "how": [
-    "in-store"
-   ],
-   "app_only": false,
-   "rewards": false,
-   "code": null,
-   "fine_print": "Show the coupon when you pay. The chain lists no end date; EatDrinkDeals says the coupon runs through Dec 29.",
-   "source": {
-    "name": "Wienerschnitzel, read Dec 27, 2026",
-    "url": "https://www.wienerschnitzel.com/coupons/"
-   },
-   "official": "https://www.wienerschnitzel.com/coupons/",
-   "added": "2026-12-27"
-  },
-  {
    "id": "wienerschnitzel-10-dogs-20",
    "chain": "Wienerschnitzel",
    "title": "Ten chili cheese dogs for $20",
@@ -14362,7 +14338,7 @@
    "price": "$6",
    "price_value": 6,
    "start": null,
-   "end": null,
+   "end": "2027-02-02",
    "ongoing": false,
    "how": [
     "in-store"
@@ -14370,10 +14346,10 @@
    "app_only": false,
    "rewards": false,
    "code": null,
-   "fine_print": "Show the coupon when you pay. The page lists no end date.",
+   "fine_print": "Show the coupon when you pay. Good for two orders per visit at participating locations.",
    "source": {
-    "name": "Wienerschnitzel, read Dec 27, 2026",
-    "url": "https://www.wienerschnitzel.com/coupons/"
+    "name": "The Krazy Coupon Lady, Jan 1, 2027",
+    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
    },
    "official": "https://www.wienerschnitzel.com/coupons/",
    "added": "2026-12-27"
@@ -16785,7 +16761,7 @@
    "price": "$8",
    "price_value": 8,
    "start": null,
-   "end": null,
+   "end": "2027-02-02",
    "ongoing": false,
    "how": [
     "in-store"
@@ -16793,10 +16769,10 @@
    "app_only": false,
    "rewards": false,
    "code": null,
-   "fine_print": "Show the coupon when you pay. Participating locations. The page lists no end date.",
+   "fine_print": "Show the coupon when you pay. Good for two orders per visit at participating locations.",
    "source": {
-    "name": "Wienerschnitzel, read Dec 29, 2026",
-    "url": "https://www.wienerschnitzel.com/coupons/"
+    "name": "The Krazy Coupon Lady, Jan 1, 2027",
+    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
    },
    "official": "https://www.wienerschnitzel.com/coupons/",
    "added": "2026-12-29"
@@ -18943,6 +18919,324 @@
    "source": {
     "name": "The Freebie Guy, Dec 31, 2026",
     "url": "https://thefreebieguy.com/new-years-freebies-deals/"
+   },
+   "official": null,
+   "added": "2027-01-01"
+  },
+  {
+   "id": "jamba-free-shot-jan10",
+   "chain": "Jamba",
+   "title": "Free shot with a smoothie or açaí bowl",
+   "details": "Rewards members get one free shot when they buy any smoothie or açaí bowl.",
+   "price": "Free with purchase",
+   "price_value": 0,
+   "start": "2027-01-01",
+   "end": "2027-01-10",
+   "ongoing": false,
+   "how": [
+    "app",
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Apply the reward at checkout. One shot per purchase. No third-party delivery. Participating locations.",
+   "source": {
+    "name": "DealsonMeals, Jan 1, 2027",
+    "url": "https://www.dealsonmeals.app/deals/national/jamba/free-shot-with-acai-bowl-or-smoothie"
+   },
+   "official": null,
+   "added": "2027-01-01"
+  },
+  {
+   "id": "timhortons-free-coffee-mondays-jan",
+   "chain": "Tim Hortons",
+   "title": "Free coffee on Mondays in January",
+   "details": "Rewards members get one free coffee on Jan 4, 11, 18, and 25.",
+   "price": "Free",
+   "price_value": 0,
+   "start": "2027-01-04",
+   "end": "2027-01-25",
+   "ongoing": true,
+   "how": [
+    "app",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Activate it in the Offers tab of the app first. One per account each Monday. Can vary by store.",
+   "source": {
+    "name": "DealsonMeals, Jan 1, 2027",
+    "url": "https://www.dealsonmeals.app/deals/national/tim-hortons/free-coffee-mondays-january"
+   },
+   "official": null,
+   "added": "2027-01-01"
+  },
+  {
+   "id": "elpolloloco-3-off-double-chicken-salad",
+   "chain": "El Pollo Loco",
+   "title": "$3 off a Double Chicken Salad",
+   "details": "Take $3 off a Honey Mustard or Southwest Ranch Double Chicken Salad on Jan 1.",
+   "price": "$3 off",
+   "price_value": null,
+   "start": "2027-01-01",
+   "end": "2027-01-01",
+   "ongoing": false,
+   "how": [
+    "app",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Needs a free account. January 1 only. The chain's offers page did not list it when read, so check the app.",
+   "source": {
+    "name": "DealsonMeals, Jan 1, 2027",
+    "url": "https://www.dealsonmeals.app/deals/national/el-pollo-loco/3-off-double-chicken-salad"
+   },
+   "official": null,
+   "added": "2027-01-01"
+  },
+  {
+   "id": "elpolloloco-free-delivery-jan1",
+   "chain": "El Pollo Loco",
+   "title": "No delivery fee on Jan 1",
+   "details": "The delivery fee is waived on orders placed with El Pollo Loco.",
+   "price": "Free delivery",
+   "price_value": 0,
+   "start": "2027-01-01",
+   "end": "2027-01-01",
+   "ongoing": false,
+   "how": [
+    "delivery"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "January 1 only. Can vary by location. The chain's offers page did not list it when read, so check at checkout.",
+   "source": {
+    "name": "DealsonMeals, Jan 1, 2027",
+    "url": "https://www.dealsonmeals.app/deals/national/el-pollo-loco/zero-delivery-fee-through-12-20"
+   },
+   "official": null,
+   "added": "2027-01-01"
+  },
+  {
+   "id": "elpolloloco-strength-band-free-side",
+   "chain": "El Pollo Loco",
+   "title": "Free small chopped chicken side with a gym band",
+   "details": "Pick up a Loco Strength Band at an LA Fitness front desk and scan its QR code for a free small side of chopped chicken breast.",
+   "price": "Free",
+   "price_value": 0,
+   "start": null,
+   "end": "2027-01-31",
+   "ongoing": false,
+   "how": [
+    "app"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Loco Rewards members. Bands are at participating LA Fitness clubs in California, Arizona, and Texas, while supplies last. One per person.",
+   "source": {
+    "name": "El Pollo Loco, read Jan 1, 2027",
+    "url": "https://investor.elpolloloco.com/news-releases/news-release-details/el-pollo-loco-emerges-unlikely-accountability-partner-help-fans"
+   },
+   "official": "https://investor.elpolloloco.com/news-releases/news-release-details/el-pollo-loco-emerges-unlikely-accountability-partner-help-fans",
+   "added": "2027-01-01",
+   "areas": [
+    "CA",
+    "AZ",
+    "TX"
+   ]
+  },
+  {
+   "id": "elpolloloco-new-member-5-off-10",
+   "chain": "El Pollo Loco",
+   "title": "$5 off $10 for select new members",
+   "details": "Some new Loco Rewards members get $5 off a purchase of $10 or more.",
+   "price": "$5 off",
+   "price_value": null,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "in-store",
+    "app",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Good for 14 days after it reaches your account. Not every new member gets it. No third-party delivery. The source gives no end date.",
+   "source": {
+    "name": "El Pollo Loco, read Jan 1, 2027",
+    "url": "https://www.elpolloloco.com/promotions/general-offers"
+   },
+   "official": "https://www.elpolloloco.com/promotions/general-offers",
+   "added": "2027-01-01"
+  },
+  {
+   "id": "elpolloloco-survey-3-off-10",
+   "chain": "El Pollo Loco",
+   "title": "$3 off $10 for a receipt survey",
+   "details": "Fill out the survey on your receipt and get $3 off your next in-store purchase of $10 or more.",
+   "price": "$3 off",
+   "price_value": null,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Use it within 7 days of the receipt date. One survey every 7 days. Not good on family specials. The source gives no end date.",
+   "source": {
+    "name": "El Pollo Loco, read Jan 1, 2027",
+    "url": "https://www.elpolloloco.com/promotions/general-offers"
+   },
+   "official": "https://www.elpolloloco.com/promotions/general-offers",
+   "added": "2027-01-01"
+  },
+  {
+   "id": "whitecastle-bogo-cheese-slider-jan31",
+   "chain": "White Castle",
+   "title": "BOGO Cheese Slider",
+   "details": "Buy one Cheese Slider and get one free with a coupon or code.",
+   "price": "BOGO",
+   "price_value": null,
+   "start": null,
+   "end": "2027-01-31",
+   "ongoing": false,
+   "how": [
+    "in-store",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": "BOGOCHEESE",
+   "fine_print": "Show the coupon in the restaurant or enter the code online. One coupon per customer per visit.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Jan 1, 2027",
+    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+   },
+   "official": null,
+   "added": "2027-01-01"
+  },
+  {
+   "id": "whitecastle-sloppy-joe-six-sack-699",
+   "chain": "White Castle",
+   "title": "Sloppy Joe Six Sack for $6.99",
+   "details": "A sack of six Sloppy Joe Sliders for $6.99 with a coupon.",
+   "price": "$6.99",
+   "price_value": 6.99,
+   "start": null,
+   "end": "2027-01-31",
+   "ongoing": false,
+   "how": [
+    "in-store",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "One coupon per customer per visit.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Jan 1, 2027",
+    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+   },
+   "official": null,
+   "added": "2027-01-01"
+  },
+  {
+   "id": "schlotzskys-january-weekend-bogo",
+   "chain": "Schlotzsky's",
+   "title": "BOGO entree on January weekends",
+   "details": "Select rewards members can buy one entree and get one free on Saturdays and Sundays in January.",
+   "price": "BOGO",
+   "price_value": null,
+   "start": "2027-01-02",
+   "end": "2027-01-31",
+   "ongoing": true,
+   "how": [],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Covers sandwiches, pizzas, salads, flatbreads, calzones, and Mix & Match entrees. Apply the reward at checkout. Not every member gets it.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Jan 1, 2027",
+    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+   },
+   "official": null,
+   "added": "2027-01-01"
+  },
+  {
+   "id": "wienerschnitzel-7-chili-cheese-combo",
+   "chain": "Wienerschnitzel",
+   "title": "$7 chili cheese dog combo",
+   "details": "A chili cheese dog, chili cheese fries, and a small soda for $7 with a coupon.",
+   "price": "$7",
+   "price_value": 7,
+   "start": null,
+   "end": "2027-02-02",
+   "ongoing": false,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Show the coupon when you pay. Good for two orders per visit at participating locations.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Jan 1, 2027",
+    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+   },
+   "official": "https://www.wienerschnitzel.com/coupons/",
+   "added": "2027-01-01"
+  },
+  {
+   "id": "biggby-bagel-day-1-off",
+   "chain": "Biggby Coffee",
+   "title": "$1 off a Bragel sandwich on Jan 15",
+   "details": "Buy any drink on National Bagel Day and take $1 off any Bragel sandwich.",
+   "price": "$1 off",
+   "price_value": null,
+   "start": "2027-01-15",
+   "end": "2027-01-15",
+   "ongoing": false,
+   "how": [],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "January 15 only. The source gives no other terms.",
+   "source": {
+    "name": "Restaurant News Release, read Jan 1, 2027",
+    "url": "https://www.restaurantnewsrelease.com/biggby-coffee-kicks-off-2027-with-salted-caramel-favorites-protein-packed-options-and-valentines-day-treats/"
+   },
+   "official": null,
+   "added": "2027-01-01"
+  },
+  {
+   "id": "biggby-hot-chocolate-half-off",
+   "chain": "Biggby Coffee",
+   "title": "Half-price hot chocolate on Jan 31",
+   "details": "Buy a 24 oz. specialty drink on National Hot Chocolate Day and get any size hot chocolate for half off.",
+   "price": "50% off",
+   "price_value": null,
+   "start": "2027-01-31",
+   "end": "2027-01-31",
+   "ongoing": false,
+   "how": [],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "January 31 only. The source gives no other terms.",
+   "source": {
+    "name": "Restaurant News Release, read Jan 1, 2027",
+    "url": "https://www.restaurantnewsrelease.com/biggby-coffee-kicks-off-2027-with-salted-caramel-favorites-protein-packed-options-and-valentines-day-treats/"
    },
    "official": null,
    "added": "2027-01-01"
