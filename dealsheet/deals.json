@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T11:55:14Z",
+ "updated": "2027-01-02T15:55:24Z",
  "chains": [
   {
    "name": "7 Brew",
@@ -2609,6 +2609,15 @@
    ],
    "types": [
     "Asian"
+   ]
+  },
+  {
+   "name": "Houston TX Hot Chicken",
+   "osm": [
+    "Houston TX Hot Chicken"
+   ],
+   "types": [
+    "Chicken & Wings"
    ]
   }
  ],
@@ -9033,7 +9042,7 @@
    "price": "$1 off",
    "price_value": null,
    "start": null,
-   "end": "2027-03-31",
+   "end": "2027-09-16",
    "ongoing": false,
    "how": [
     "app"
@@ -9043,8 +9052,8 @@
    "code": "1OFFREG4U",
    "fine_print": "Rewards members only. Cannot be combined with other codes or Shore Points.",
    "source": {
-    "name": "DealsFinders, Dec 21, 2026",
-    "url": "https://dealsfinders.com/fastfood-coupons/"
+    "name": "DealsonMeals, read Jan 2, 2027",
+    "url": "https://www.dealsonmeals.app/deals/national/jersey-mikes/1-off-regular-sub"
    },
    "official": null,
    "added": "2026-12-22"
@@ -10879,7 +10888,7 @@
    "price": "Free",
    "price_value": 0,
    "start": "2026-09-10",
-   "end": "2027-01-04",
+   "end": "2027-01-11",
    "ongoing": false,
    "how": [
     "in-store"
@@ -10889,8 +10898,8 @@
    "code": null,
    "fine_print": "Charlotte-area shops only. Details can change, so check with your shop first.",
    "source": {
-    "name": "DealsonMeals, Dec 24, 2026",
-    "url": "https://www.dealsonmeals.app/deals/nc/krispy-kreme/free-donut-panthers-td"
+    "name": "DealsonMeals, read Jan 2, 2027",
+    "url": "https://www.dealsonmeals.app/deals/national/krispy-kreme/free-donut-panthers-td"
    },
    "official": null,
    "added": "2026-12-24",
@@ -19544,6 +19553,484 @@
    },
    "official": null,
    "added": "2027-01-02"
+  },
+  {
+   "id": "freshii-second-juice-half-off-jan2",
+   "chain": "Freshii",
+   "title": "Second juice or elixir half off, Jan 2",
+   "details": "Buy a juice or elixir and take 50% off a second one.",
+   "price": "50% off",
+   "price_value": null,
+   "start": "2027-01-02",
+   "end": "2027-01-02",
+   "ongoing": false,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "January 2 only. Participating locations.",
+   "source": {
+    "name": "DealsonMeals, read Jan 2, 2027",
+    "url": "https://www.dealsonmeals.app/deals/national/freshii/2nd-juice-or-elixir-50-off-today"
+   },
+   "official": null,
+   "added": "2027-01-02"
+  },
+  {
+   "id": "krispykreme-12-dozen-jan3",
+   "chain": "Krispy Kreme",
+   "title": "A dozen doughnuts for $12",
+   "details": "Rewards members get an Original Glazed or Classic Assorted dozen for $12.",
+   "price": "$12",
+   "price_value": 12,
+   "start": "2027-01-02",
+   "end": "2027-01-03",
+   "ongoing": false,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Limit two. Specialty doughnuts cost extra. Scan the app or give your phone number. Participating US shops.",
+   "source": {
+    "name": "DealsonMeals, read Jan 2, 2027",
+    "url": "https://www.dealsonmeals.app/deals/national/krispy-kreme/12-dozen-doughnuts-rewards"
+   },
+   "official": null,
+   "added": "2027-01-02"
+  },
+  {
+   "id": "krispykreme-new-member-doughnut",
+   "chain": "Krispy Kreme",
+   "title": "Free doughnut for new members",
+   "details": "Join Krispy Kreme Rewards and get a free doughnut with your next purchase.",
+   "price": "Free with purchase",
+   "price_value": 0,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "New members only. Participating shops. The source gives no end date.",
+   "source": {
+    "name": "DealsonMeals, read Jan 2, 2027",
+    "url": "https://www.dealsonmeals.app/deals/national/krispy-kreme/free-doughnut-with-purchase-at-signup"
+   },
+   "official": null,
+   "added": "2027-01-02"
+  },
+  {
+   "id": "tacobell-5-classic-luxe-box",
+   "chain": "Taco Bell",
+   "title": "Classic Luxe Box for $5",
+   "details": "A Beefy 5-Layer Burrito, a Crunchy Taco, Cinnamon Twists, and a medium fountain drink.",
+   "price": "$5",
+   "price_value": 5,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "in-store",
+    "online",
+    "app"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Participating locations; prices can vary. The source gives no end date.",
+   "source": {
+    "name": "DealsonMeals, read Jan 2, 2027",
+    "url": "https://www.dealsonmeals.app/deals/national/taco-bell/5-classic-luxe-box"
+   },
+   "official": null,
+   "added": "2027-01-02"
+  },
+  {
+   "id": "tacobell-7-supreme-luxe-box",
+   "chain": "Taco Bell",
+   "title": "Supreme Luxe Box for $7",
+   "details": "A Chicken Chalupa Supreme, Beefy 5-Layer Burrito, Crunchy Taco, Cinnamon Twists, and a medium fountain drink.",
+   "price": "$7",
+   "price_value": 7,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "in-store",
+    "online",
+    "app"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Participating locations; prices can vary. The source gives no end date.",
+   "source": {
+    "name": "DealsonMeals, read Jan 2, 2027",
+    "url": "https://www.dealsonmeals.app/deals/national/taco-bell/7-luxe-cravings-box"
+   },
+   "official": null,
+   "added": "2027-01-02"
+  },
+  {
+   "id": "tacobell-drinks-party-pack-439",
+   "chain": "Taco Bell",
+   "title": "Four medium drinks for $4.39",
+   "details": "The Drinks Party Pack is four medium fountain drinks.",
+   "price": "$4.39",
+   "price_value": 4.39,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "online",
+    "app"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Online and app only. Price can vary by location. The source gives no end date.",
+   "source": {
+    "name": "DealsonMeals, read Jan 2, 2027",
+    "url": "https://www.dealsonmeals.app/deals/national/taco-bell/taco-bell-drinks-party-pack"
+   },
+   "official": null,
+   "added": "2027-01-02"
+  },
+  {
+   "id": "panera-family-feast-23",
+   "chain": "Panera Bread",
+   "title": "Family Feast for four from $23",
+   "details": "A meal bundle for four with a whole French baguette.",
+   "price": "From $23",
+   "price_value": 23,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "online",
+    "app"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Prices vary by market and bundle. Participating locations. The source gives no end date.",
+   "source": {
+    "name": "DealsonMeals, read Jan 2, 2027",
+    "url": "https://www.dealsonmeals.app/deals/national/panera-bread/family-feast-feeds-4"
+   },
+   "official": null,
+   "added": "2027-01-02"
+  },
+  {
+   "id": "sonic-free-delivery-7-jan3",
+   "chain": "Sonic",
+   "title": "Free delivery on $7 or more",
+   "details": "No delivery fee on app or website orders of $7 or more before tax.",
+   "price": "Free delivery",
+   "price_value": null,
+   "start": "2026-11-29",
+   "end": "2027-01-03",
+   "ongoing": false,
+   "how": [
+    "online",
+    "app",
+    "delivery"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Applied at checkout. Participating locations.",
+   "source": {
+    "name": "DealsonMeals, read Jan 2, 2027",
+    "url": "https://www.dealsonmeals.app/deals/national/sonic-drive-in/free-delivery-on-7-dollar-orders"
+   },
+   "official": null,
+   "added": "2027-01-02"
+  },
+  {
+   "id": "qdoba-new-member-chips-queso",
+   "chain": "Qdoba",
+   "title": "Free chips and queso for new members",
+   "details": "Join Qdoba Rewards and get regular chips and queso free with a full-size entree.",
+   "price": "Free with entree",
+   "price_value": 0,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "New members only, one use within 2 months of joining. The source does not say if online orders count. No end date given.",
+   "source": {
+    "name": "DealsonMeals, read Jan 2, 2027",
+    "url": "https://www.dealsonmeals.app/deals/national/qdoba/free-chips-queso-new-member-qdoba"
+   },
+   "official": null,
+   "added": "2027-01-02"
+  },
+  {
+   "id": "smoothieking-new-member-2-off",
+   "chain": "Smoothie King",
+   "title": "$2 off for new members",
+   "details": "Join Healthy Rewards in the app and take $2 off your first order.",
+   "price": "$2 off",
+   "price_value": null,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "app"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "New members only. Participating locations. The source gives no end date.",
+   "source": {
+    "name": "DealsonMeals, read Jan 2, 2027",
+    "url": "https://www.dealsonmeals.app/deals/national/smoothie-king/3-off-new-member"
+   },
+   "official": null,
+   "added": "2027-01-02"
+  },
+  {
+   "id": "firehouse-kids-eat-free",
+   "chain": "Firehouse Subs",
+   "title": "Kids eat free with a medium sub meal",
+   "details": "Buy a medium sub, chips, and a drink and get a free kids meal with a sub, drink, and cookie.",
+   "price": "Free with purchase",
+   "price_value": 0,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Kids 12 and under, dine-in only, one per day. Participating US locations. The source gives no end date.",
+   "source": {
+    "name": "DealsonMeals, read Jan 2, 2027",
+    "url": "https://www.dealsonmeals.app/deals/national/firehouse-subs/firehouse-subs-kids-eat-free"
+   },
+   "official": null,
+   "added": "2027-01-02"
+  },
+  {
+   "id": "pancheros-tuesday-free-delivery-jan",
+   "chain": "Pancheros",
+   "title": "Free delivery on Tuesdays in January",
+   "details": "App orders get free delivery every Tuesday in January.",
+   "price": "Free delivery",
+   "price_value": null,
+   "start": null,
+   "end": "2027-01-26",
+   "ongoing": true,
+   "how": [
+    "app",
+    "delivery"
+   ],
+   "app_only": true,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Order in the Pancheros app.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Jan 2, 2027",
+    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+   },
+   "official": null,
+   "added": "2027-01-02"
+  },
+  {
+   "id": "pancheros-wednesday-3-off-jan",
+   "chain": "Pancheros",
+   "title": "$3 off on Wednesday afternoons",
+   "details": "Take $3 off an order over $15 from 2 to 5 PM on Wednesdays in January.",
+   "price": "$3 off",
+   "price_value": null,
+   "start": null,
+   "end": "2027-01-27",
+   "ongoing": true,
+   "how": [
+    "app",
+    "in-store",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Redeem the reward in the app.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Jan 2, 2027",
+    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+   },
+   "official": null,
+   "added": "2027-01-02"
+  },
+  {
+   "id": "timhortons-double-points-jan",
+   "chain": "Tim Hortons",
+   "title": "Double points through January",
+   "details": "Tims Rewards members earn double points on every order.",
+   "price": "2x points",
+   "price_value": null,
+   "start": null,
+   "end": "2027-01-31",
+   "ongoing": false,
+   "how": [
+    "app",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Activate the offer in the Offers tab before you order.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Jan 2, 2027",
+    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+   },
+   "official": null,
+   "added": "2027-01-02"
+  },
+  {
+   "id": "houstontx-free-soup-20",
+   "chain": "Houston TX Hot Chicken",
+   "title": "Free tortilla soup with $20",
+   "details": "Spend $20 and get a free Chicken Tortilla Soup.",
+   "price": "Free with $20",
+   "price_value": 0,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Limit one per customer. The source gives no end date and does not say if online orders count.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Jan 2, 2027",
+    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+   },
+   "official": null,
+   "added": "2027-01-02"
+  },
+  {
+   "id": "dickeys-monday-smoke-stack-885",
+   "chain": "Dickey's Barbecue Pit",
+   "title": "Build Your Own Smoke Stack for $8.85",
+   "details": "Build Your Own Smoke Stack costs $8.85 on Mondays.",
+   "price": "$8.85",
+   "price_value": 8.85,
+   "start": null,
+   "end": null,
+   "ongoing": true,
+   "how": [
+    "online",
+    "app"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Limit one per person per order. Find it under Deals. The source gives no end date.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Jan 2, 2027",
+    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+   },
+   "official": null,
+   "added": "2027-01-02"
+  },
+  {
+   "id": "tropical-anderson-in-free-smoothie",
+   "chain": "Tropical Smoothie Cafe",
+   "title": "Free smoothie at the Anderson, IN opening",
+   "details": "Get a free smoothie with a food item or bowl at the new Anderson cafe, Jan 22 to 24.",
+   "price": "Free with food",
+   "price_value": 0,
+   "start": "2027-01-22",
+   "end": "2027-01-24",
+   "ongoing": false,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": "NOWBLENDING",
+   "fine_print": "Only at 5621 S. Scatterfield Road, Anderson, Indiana.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Jan 2, 2027",
+    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+   },
+   "official": null,
+   "added": "2027-01-02",
+   "areas": [
+    "IN"
+   ]
+  },
+  {
+   "id": "parisbaguette-arlington-va-pastry",
+   "chain": "Paris Baguette",
+   "title": "Free pastry at the Arlington, VA opening",
+   "details": "Get a free pastry with any purchase, plus free samples, on Jan 9.",
+   "price": "Free with purchase",
+   "price_value": 0,
+   "start": "2027-01-09",
+   "end": "2027-01-09",
+   "ongoing": false,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Only at 2050 S. Bell St., Arlington, Virginia, 10 AM to 3 PM.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Jan 2, 2027",
+    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+   },
+   "official": null,
+   "added": "2027-01-02",
+   "areas": [
+    "VA"
+   ]
+  },
+  {
+   "id": "farmerboys-goodyear-az-free-meal",
+   "chain": "Farmer Boys",
+   "title": "Free Farmstand Meal at the Goodyear, AZ opening",
+   "details": "Donate canned food on Jan 9 and get a free Farmstand Meal.",
+   "price": "Free",
+   "price_value": 0,
+   "start": "2027-01-09",
+   "end": "2027-01-09",
+   "ongoing": false,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Only at 14785 W. McDowell Road, Goodyear, Arizona. Needs a canned food donation.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Jan 2, 2027",
+    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+   },
+   "official": null,
+   "added": "2027-01-02",
+   "areas": [
+    "AZ"
+   ]
   }
  ]
 }
