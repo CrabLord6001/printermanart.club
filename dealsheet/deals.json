@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T19:55:16Z",
+ "updated": "2027-01-02T11:55:14Z",
  "chains": [
   {
    "name": "7 Brew",
@@ -3824,30 +3824,6 @@
    ]
   },
   {
-   "id": "rubios-catering-50",
-   "chain": "Rubio's",
-   "title": "$50 off holiday catering",
-   "details": "Fifty dollars off a catering order of $250 or more.",
-   "price": "$50 off",
-   "price_value": null,
-   "start": null,
-   "end": "2027-01-01",
-   "ongoing": false,
-   "how": [
-    "online"
-   ],
-   "app_only": false,
-   "rewards": false,
-   "code": "CATER50",
-   "fine_print": "Catering only. Pickup by Jan. 1, 2027.",
-   "source": {
-    "name": "The Krazy Coupon Lady, Dec 2, 2026",
-    "url": "https://thekrazycouponlady.com/tips/money/food-promo-codes"
-   },
-   "official": "https://www.rubios.com/",
-   "added": "2026-12-02"
-  },
-  {
    "id": "checkers-wings-dollar",
    "chain": "Checkers",
    "title": "Classic wings for $1 each",
@@ -3946,32 +3922,6 @@
     "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
    },
    "official": "https://www.cicis.com/",
-   "added": "2026-12-03"
-  },
-  {
-   "id": "smashburger-afternoon-bogo-half",
-   "chain": "Smashburger",
-   "title": "Afternoon buy one, get one half off",
-   "details": "Buy one entree and get a second half off, weekdays from 2 to 5 p.m. local time.",
-   "price": "BOGO 50%",
-   "price_value": null,
-   "start": "2026-11-23",
-   "end": "2027-01-01",
-   "ongoing": true,
-   "how": [
-    "in-store",
-    "app",
-    "online"
-   ],
-   "app_only": false,
-   "rewards": false,
-   "code": "SABOGO50",
-   "fine_print": "Monday to Friday, 2-5 p.m. Use the code online or in the app, or mention the offer in the restaurant. No catering or third-party delivery.",
-   "source": {
-    "name": "Smashburger, read Dec 23, 2026",
-    "url": "https://smashburger.com/smash-access-details"
-   },
-   "official": "https://smashburger.com/smash-access-details",
    "added": "2026-12-03"
   },
   {
@@ -4450,31 +4400,6 @@
     "name": "Slickdeals, Dec 1, 2026",
     "url": "https://daily.slickdeals.net/food/best-fast-food-deals-this-week/"
    }
-  },
-  {
-   "id": "teriyakimadness-new-year-20-off",
-   "chain": "Teriyaki Madness",
-   "title": "20% off and double points over New Year's",
-   "details": "Rewards members get 20% off orders plus double points.",
-   "price": "20% off",
-   "price_value": null,
-   "start": "2026-12-30",
-   "end": "2027-01-01",
-   "ongoing": false,
-   "how": [
-    "app",
-    "online"
-   ],
-   "app_only": false,
-   "rewards": true,
-   "code": null,
-   "fine_print": "MAD Rewards members.",
-   "source": {
-    "name": "The Krazy Coupon Lady, Dec 6, 2026",
-    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
-   },
-   "official": null,
-   "added": "2026-12-06"
   },
   {
    "id": "tacojohns-big-bold-deals",
@@ -7056,56 +6981,6 @@
     "name": "The Krazy Coupon Lady, Dec 18, 2026",
     "url": "https://thekrazycouponlady.com/tips/money/friday-food-deals"
    }
-  },
-  {
-   "id": "7eleven-newyear-15-off-7now",
-   "chain": "7-Eleven",
-   "title": "$15 off a $30 7NOW delivery on Jan 1",
-   "details": "Take $15 off a 7NOW delivery order of $30 or more with a promo code.",
-   "price": "$15 off",
-   "price_value": null,
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "ongoing": false,
-   "how": [
-    "delivery",
-    "app"
-   ],
-   "app_only": false,
-   "rewards": false,
-   "code": "NEWYEAR",
-   "fine_print": "7NOW delivery orders of $30 or more. January 1 only.",
-   "source": {
-    "name": "The Krazy Coupon Lady, Dec 17, 2026",
-    "url": "https://thekrazycouponlady.com/tips/money/new-years-restaurant-freebies"
-   },
-   "official": null,
-   "added": "2026-12-19"
-  },
-  {
-   "id": "minskys-nye-2027-pizza",
-   "chain": "Minsky's Pizza",
-   "title": "$20.27 large gourmet pizza, Dec 31 and Jan 1",
-   "details": "VIP members get a large gourmet pizza for $20.27 with a code, plus smaller discounts on other crusts and salads.",
-   "price": "$20.27",
-   "price_value": 20.27,
-   "start": "2026-12-31",
-   "end": "2027-01-01",
-   "ongoing": false,
-   "how": [
-    "online",
-    "delivery"
-   ],
-   "app_only": false,
-   "rewards": true,
-   "code": "NY2027",
-   "fine_print": "Minsky's VIP members, online orders for dine-in, carryout, curbside, or delivery. Other codes: GF2 ($2 off gluten-free crust), ONEOFFC ($1 off cauliflower crust), NYSAL (20% off salads).",
-   "source": {
-    "name": "The Krazy Coupon Lady, Dec 17, 2026",
-    "url": "https://thekrazycouponlady.com/tips/money/new-years-restaurant-freebies"
-   },
-   "official": null,
-   "added": "2026-12-19"
   },
   {
    "id": "carvel-holiday-gift-card-bonus",
@@ -11145,31 +11020,6 @@
    "source": {
     "name": "The Krazy Coupon Lady, Dec 17, 2026",
     "url": "https://thekrazycouponlady.com/tips/money/thirsty-thursday-food-deals"
-   },
-   "official": null,
-   "added": "2026-12-24"
-  },
-  {
-   "id": "sheetz-free-coffee-holidays",
-   "chain": "Sheetz",
-   "title": "Free self-serve coffee, Dec 24 to Jan 1",
-   "details": "Rewards members get one free self-serve hot or iced coffee of any size.",
-   "price": "Free",
-   "price_value": 0,
-   "start": "2026-12-24",
-   "end": "2027-01-01",
-   "ongoing": false,
-   "how": [
-    "app",
-    "in-store"
-   ],
-   "app_only": false,
-   "rewards": true,
-   "code": null,
-   "fine_print": "One per member for the whole period. Add it under the OFFERZ tab in the app first.",
-   "source": {
-    "name": "NACS, Dec 21, 2026",
-    "url": "https://convenience.org/stay-current/news/2026/december/21/sheetz-to-offer-free-holiday-coffee-and-fuel-savings_marketing"
    },
    "official": null,
    "added": "2026-12-24"
@@ -16272,33 +16122,6 @@
    "added": "2026-12-28"
   },
   {
-   "id": "krispykreme-2-dozen-2027",
-   "chain": "Krispy Kreme",
-   "title": "Two dozen doughnuts for $20.27",
-   "details": "Two Original Glazed dozens, or one Original Glazed dozen and one assorted dozen.",
-   "price": "$20.27",
-   "price_value": 20.27,
-   "start": "2026-12-30",
-   "end": "2027-01-01",
-   "ongoing": false,
-   "how": [
-    "in-store",
-    "drive-thru",
-    "online",
-    "delivery"
-   ],
-   "app_only": false,
-   "rewards": false,
-   "code": null,
-   "fine_print": "Limit four per order. Delivery is $0.",
-   "source": {
-    "name": "Krispy Kreme press release, Dec 28, 2026",
-    "url": "https://investors.krispykreme.com/news-releases/news-release-details/krispy-kremer-rolls-new-year-new-caramel-cookie-crumble-original"
-   },
-   "official": "https://investors.krispykreme.com/news-releases/news-release-details/krispy-kremer-rolls-new-year-new-caramel-cookie-crumble-original",
-   "added": "2026-12-28"
-  },
-  {
    "id": "deltaco-el-big-box-dec29",
    "chain": "Del Taco",
    "title": "El Big Boxes for $7.99 or $9.99",
@@ -16738,32 +16561,6 @@
    "added": "2026-12-29"
   },
   {
-   "id": "habit-free-kids-meal-dec28",
-   "chain": "Habit Burger & Grill",
-   "title": "Free kids meal with a $10 order",
-   "details": "MyHabit members get a free kids meal when the order comes to $10 or more.",
-   "price": "Free with $10",
-   "price_value": 0,
-   "start": "2026-12-28",
-   "end": "2027-01-01",
-   "ongoing": false,
-   "how": [
-    "online",
-    "app",
-    "in-store"
-   ],
-   "app_only": false,
-   "rewards": true,
-   "code": null,
-   "fine_print": "Order on the website, in the app, or at a kiosk. Add the kids meal to the cart; the $10 is counted before the discount. No Gotta Habit items in the same order. Participating locations.",
-   "source": {
-    "name": "EatDrinkDeals, Dec 29, 2026",
-    "url": "https://www.eatdrinkdeals.com/habit-burger-grill-specials/"
-   },
-   "official": null,
-   "added": "2026-12-29"
-  },
-  {
    "id": "wienerschnitzel-8-combos",
    "chain": "Wienerschnitzel",
    "title": "$8 coupon combos",
@@ -17003,58 +16800,6 @@
    "rewards": false,
    "code": null,
    "fine_print": "Pickup or delivery orders. Ends at 6 AM ET on Jan 31. One per guest per day.",
-   "source": {
-    "name": "The Krazy Coupon Lady, Dec 29, 2026",
-    "url": "https://thekrazycouponlady.com/tips/money/new-years-restaurant-freebies"
-   },
-   "official": null,
-   "added": "2026-12-30"
-  },
-  {
-   "id": "insomnia-free-classic-newyear",
-   "chain": "Insomnia Cookies",
-   "title": "Free Classic cookie with an order",
-   "details": "Get a free Classic cookie with a qualifying order.",
-   "price": "Free",
-   "price_value": 0,
-   "start": null,
-   "end": "2027-01-01",
-   "ongoing": false,
-   "how": [
-    "in-store",
-    "online",
-    "delivery"
-   ],
-   "app_only": false,
-   "rewards": false,
-   "code": null,
-   "fine_print": "Ends at 6 AM ET on Jan 1. The source does not say which orders qualify.",
-   "source": {
-    "name": "The Krazy Coupon Lady, Dec 29, 2026",
-    "url": "https://thekrazycouponlady.com/tips/money/new-years-restaurant-freebies"
-   },
-   "official": null,
-   "added": "2026-12-30"
-  },
-  {
-   "id": "hueymagoos-bonus-points-newyear",
-   "chain": "Huey Magoo's",
-   "title": "Up to 350 bonus points",
-   "details": "Rewards members get 200 bonus points with the $29.99 Family Four Pack or 350 with the $39.99 Feast for Six.",
-   "price": "Bonus points",
-   "price_value": null,
-   "start": "2026-12-30",
-   "end": "2027-01-01",
-   "ongoing": false,
-   "how": [
-    "in-store",
-    "online",
-    "app"
-   ],
-   "app_only": false,
-   "rewards": true,
-   "code": null,
-   "fine_print": "Magoo's Rewards members only. The source does not say how to order, so check that your order counts.",
    "source": {
     "name": "The Krazy Coupon Lady, Dec 29, 2026",
     "url": "https://thekrazycouponlady.com/tips/money/new-years-restaurant-freebies"
@@ -18494,32 +18239,6 @@
    "added": "2026-12-31"
   },
   {
-   "id": "tijuanaflats-free-delivery-35-newyear",
-   "chain": "Tijuana Flats",
-   "title": "Free delivery on $35 or more",
-   "details": "Free delivery on orders of $35 or more placed in the app or on the website, Dec 31 and Jan 1.",
-   "price": "Free delivery",
-   "price_value": 0,
-   "start": "2026-12-31",
-   "end": "2027-01-01",
-   "ongoing": false,
-   "how": [
-    "delivery",
-    "app",
-    "online"
-   ],
-   "app_only": false,
-   "rewards": true,
-   "code": null,
-   "fine_print": "Account required. $35 is before tax, and a service fee still applies. No catering or third-party delivery.",
-   "source": {
-    "name": "DealsonMeals, read Dec 31, 2026",
-    "url": "https://www.dealsonmeals.app/deals/national/tijuana-flats/free-delivery-orders-35"
-   },
-   "official": null,
-   "added": "2026-12-31"
-  },
-  {
    "id": "cleanjuice-buy-5-juices-get-6th",
    "chain": "Clean Juice",
    "title": "Buy five cold-pressed juices, get one free",
@@ -18593,30 +18312,6 @@
    "added": "2026-12-31"
   },
   {
-   "start": "2026-12-31",
-   "end": "2027-01-01",
-   "ongoing": false,
-   "how": [
-    "online"
-   ],
-   "app_only": false,
-   "rewards": false,
-   "code": "NEWYR",
-   "fine_print": "Enter the code at checkout. Premium proteins cost extra. Cannot be combined with other offers. The source does not say if it works in the restaurant.",
-   "official": "https://rubios.com/weekly-deals/",
-   "added": "2026-12-31",
-   "id": "rubios-2-entrees-20-newyr",
-   "chain": "Rubio's",
-   "title": "Two entrees for $20",
-   "details": "Get two entrees for $20 with a code on Dec 31 and Jan 1.",
-   "price": "$20",
-   "price_value": 20,
-   "source": {
-    "name": "DealsonMeals, read Dec 31, 2026",
-    "url": "https://www.dealsonmeals.app/deals/national/rubios-coastal-grill/2-entrees-for-20-new-years"
-   }
-  },
-  {
    "start": "2027-01-07",
    "end": "2027-01-07",
    "ongoing": false,
@@ -18663,80 +18358,6 @@
    }
   },
   {
-   "id": "dunkin-free-coffee-firstcup-2027",
-   "chain": "Dunkin'",
-   "title": "Free coffee with code FIRSTCUPOF2027",
-   "details": "Rewards members who enter the code in the app on Jan 1 get a certificate for one free hot or iced coffee.",
-   "price": "Free",
-   "price_value": 0,
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "ongoing": false,
-   "how": [
-    "app",
-    "in-store",
-    "drive-thru"
-   ],
-   "app_only": true,
-   "rewards": true,
-   "code": "FIRSTCUPOF2027",
-   "fine_print": "One million available, while they last. Claim on Jan 1; the certificate is good through Jan 3. No XL size. Participating stores.",
-   "source": {
-    "name": "Dunkin', Jan 1, 2027",
-    "url": "https://news.dunkindonuts.com/blog/dunkin-kicks-off-2027-with-1M-free-coffees-2027"
-   },
-   "official": "https://news.dunkindonuts.com/blog/dunkin-kicks-off-2027-with-1M-free-coffees-2027",
-   "added": "2027-01-01"
-  },
-  {
-   "id": "biggby-1-off-specialty-jan1",
-   "chain": "Biggby Coffee",
-   "title": "$1 off a 20 or 24 oz. specialty drink",
-   "details": "Take $1 off any 20 oz. or 24 oz. specialty drink on Jan 1.",
-   "price": "$1 off",
-   "price_value": null,
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "ongoing": false,
-   "how": [
-    "in-store"
-   ],
-   "app_only": false,
-   "rewards": false,
-   "code": null,
-   "fine_print": "Jan 1 only, one use. Ask at the counter. Not with other offers. Participating stores.",
-   "source": {
-    "name": "DealsonMeals, Jan 1, 2027",
-    "url": "https://www.dealsonmeals.app/deals/national/biggby-coffee/1-off-20-24oz-specialty-drink"
-   },
-   "official": null,
-   "added": "2027-01-01"
-  },
-  {
-   "id": "blackrock-2-off-blue-chill-jan1",
-   "chain": "Black Rock Coffee Bar",
-   "title": "$2 off a large Blue Chill Fuel",
-   "details": "Take $2 off a large Blue Chill Fuel energy drink on Jan 1.",
-   "price": "$2 off",
-   "price_value": null,
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "ongoing": false,
-   "how": [
-    "in-store"
-   ],
-   "app_only": false,
-   "rewards": false,
-   "code": null,
-   "fine_print": "Jan 1 only, for orders placed at the shop.",
-   "source": {
-    "name": "DealsonMeals, Jan 1, 2027",
-    "url": "https://www.dealsonmeals.app/deals/national/black-rock-coffee-bar/2-off-large-blue-chill-fuel-jan-1"
-   },
-   "official": null,
-   "added": "2027-01-01"
-  },
-  {
    "id": "haagendazs-27-off-newyear",
    "chain": "Häagen-Dazs",
    "title": "27% off scoops, shakes, and Dazzlers",
@@ -18756,31 +18377,6 @@
    "source": {
     "name": "DealsonMeals, Jan 1, 2027",
     "url": "https://www.dealsonmeals.app/deals/national/haagen-dazs/27-off-dazzlers-shakes-smoothies-new-years"
-   },
-   "official": null,
-   "added": "2027-01-01"
-  },
-  {
-   "id": "beyond-499-smoothie-jan1",
-   "chain": "Beyond Juicery + Eatery",
-   "title": "$4.99 Classic Smoothie on Jan 1",
-   "details": "Rewards members get any 20 oz. Classic Smoothie for $4.99 with a promo code.",
-   "price": "$4.99",
-   "price_value": 4.99,
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "ongoing": false,
-   "how": [
-    "online",
-    "app"
-   ],
-   "app_only": false,
-   "rewards": true,
-   "code": "2027",
-   "fine_print": "Jan 1 only. Specialty Smoothies do not count.",
-   "source": {
-    "name": "The Krazy Coupon Lady, Dec 31, 2026",
-    "url": "https://thekrazycouponlady.com/tips/money/new-years-restaurant-freebies"
    },
    "official": null,
    "added": "2027-01-01"
@@ -18979,55 +18575,6 @@
    "source": {
     "name": "DealsonMeals, Jan 1, 2027",
     "url": "https://www.dealsonmeals.app/deals/national/tim-hortons/free-coffee-mondays-january"
-   },
-   "official": null,
-   "added": "2027-01-01"
-  },
-  {
-   "id": "elpolloloco-3-off-double-chicken-salad",
-   "chain": "El Pollo Loco",
-   "title": "$3 off a Double Chicken Salad",
-   "details": "Take $3 off a Honey Mustard or Southwest Ranch Double Chicken Salad on Jan 1.",
-   "price": "$3 off",
-   "price_value": null,
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "ongoing": false,
-   "how": [
-    "app",
-    "online"
-   ],
-   "app_only": false,
-   "rewards": true,
-   "code": null,
-   "fine_print": "Needs a free account. January 1 only. The chain's offers page did not list it when read, so check the app.",
-   "source": {
-    "name": "DealsonMeals, Jan 1, 2027",
-    "url": "https://www.dealsonmeals.app/deals/national/el-pollo-loco/3-off-double-chicken-salad"
-   },
-   "official": null,
-   "added": "2027-01-01"
-  },
-  {
-   "id": "elpolloloco-free-delivery-jan1",
-   "chain": "El Pollo Loco",
-   "title": "No delivery fee on Jan 1",
-   "details": "The delivery fee is waived on orders placed with El Pollo Loco.",
-   "price": "Free delivery",
-   "price_value": 0,
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "ongoing": false,
-   "how": [
-    "delivery"
-   ],
-   "app_only": false,
-   "rewards": false,
-   "code": null,
-   "fine_print": "January 1 only. Can vary by location. The chain's offers page did not list it when read, so check at checkout.",
-   "source": {
-    "name": "DealsonMeals, Jan 1, 2027",
-    "url": "https://www.dealsonmeals.app/deals/national/el-pollo-loco/zero-delivery-fee-through-12-20"
    },
    "official": null,
    "added": "2027-01-01"
@@ -19353,30 +18900,6 @@
    "added": "2027-01-01"
   },
   {
-   "id": "noodles-free-side-jan1",
-   "chain": "Noodles & Company",
-   "title": "Free side with a regular entree on Jan 1",
-   "details": "Buy a regular entree and get a side free.",
-   "price": "Free with entree",
-   "price_value": 0,
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "ongoing": false,
-   "how": [
-    "online"
-   ],
-   "app_only": false,
-   "rewards": false,
-   "code": null,
-   "fine_print": "January 1 only. The source describes ordering online and does not mention in-store orders.",
-   "source": {
-    "name": "DealsonMeals, read Jan 1, 2027",
-    "url": "https://www.dealsonmeals.app/deals/national/noodles-and-company/free-side-with-entree-today-only"
-   },
-   "official": null,
-   "added": "2027-01-01"
-  },
-  {
    "id": "noodles-free-delivery-15",
    "chain": "Noodles & Company",
    "title": "No delivery fee on $15 or more",
@@ -19384,7 +18907,7 @@
    "price": "Free delivery",
    "price_value": null,
    "start": null,
-   "end": null,
+   "end": "2027-02-28",
    "ongoing": false,
    "how": [
     "online",
@@ -19393,7 +18916,7 @@
    "app_only": false,
    "rewards": true,
    "code": null,
-   "fine_print": "The chain says \"through February\" without naming a year, so no exact end date is listed.",
+   "fine_print": "Needs a rewards account. The chain says \"through February\"; EatDrinkDeals gives Feb 28, 2027 as the end date.",
    "source": {
     "name": "Noodles & Company, read Jan 1, 2027",
     "url": "https://www.noodles.com/coupons"
@@ -19500,6 +19023,527 @@
    },
    "official": null,
    "added": "2027-01-01"
+  },
+  {
+   "id": "subway-2-footlongs-1299-feb15",
+   "chain": "Subway",
+   "title": "Two Footlongs for $12.99",
+   "details": "Sub Club members get two Footlongs for $12.99 with a code.",
+   "price": "$12.99",
+   "price_value": 12.99,
+   "start": "2027-01-01",
+   "end": "2027-02-15",
+   "ongoing": false,
+   "how": [
+    "app",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": "1299FOR2",
+   "fine_print": "In higher-priced areas, use 1399FOR2 ($13.99) or 2FOR1699 ($16.99). Not every store takes the code. Not valid in Alaska or Hawaii. Deli Faves, Sub of the Day, 5 Meat Italian, and Big Hot Pastrami are excluded.",
+   "source": {
+    "name": "DealsonMeals, read Jan 2, 2027",
+    "url": "https://www.dealsonmeals.app/deals/national/subway/two-footlongs-12-99"
+   },
+   "official": null,
+   "added": "2027-01-02"
+  },
+  {
+   "id": "subway-footlong-699-feb15",
+   "chain": "Subway",
+   "title": "Footlong for $6.99",
+   "details": "Sub Club members get a Footlong for $6.99 with a code.",
+   "price": "$6.99",
+   "price_value": 6.99,
+   "start": "2027-01-01",
+   "end": "2027-02-15",
+   "ongoing": false,
+   "how": [
+    "app",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": "699FORFTL",
+   "fine_print": "In higher-priced areas, use 799FORFTL ($7.99) or 899FL ($8.99). Not every store takes the code. Not valid in Alaska or Hawaii. Deli Faves, Sub of the Day, 5 Meat Italian, and Big Hot Pastrami are excluded.",
+   "source": {
+    "name": "DealsonMeals, read Jan 2, 2027",
+    "url": "https://www.dealsonmeals.app/deals/national/subway/699-footlong-rewards"
+   },
+   "official": null,
+   "added": "2027-01-02"
+  },
+  {
+   "id": "subway-footlong-meal-899-feb15",
+   "chain": "Subway",
+   "title": "Footlong meal for $8.99",
+   "details": "Sub Club members get a Footlong, chips, and a small fountain drink for $8.99 with a code.",
+   "price": "$8.99",
+   "price_value": 8.99,
+   "start": "2027-01-01",
+   "end": "2027-02-15",
+   "ongoing": false,
+   "how": [
+    "app",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": "MEALFTL",
+   "fine_print": "In higher-priced areas, use 999MEAL ($9.99) or 1099FORMEAL ($10.99). Not every store takes the code. Not valid in Alaska or Hawaii. Deli Faves, Sub of the Day, 5 Meat Italian, and Big Hot Pastrami are excluded.",
+   "source": {
+    "name": "DealsonMeals, read Jan 2, 2027",
+    "url": "https://www.dealsonmeals.app/deals/national/subway/899-footlong-meal"
+   },
+   "official": null,
+   "added": "2027-01-02"
+  },
+  {
+   "id": "subway-6-inch-399-drink-feb15",
+   "chain": "Subway",
+   "title": "6-inch sub for $3.99 with a drink",
+   "details": "Sub Club members who buy a drink get a 6-inch sub for $3.99 with a code.",
+   "price": "$3.99",
+   "price_value": 3.99,
+   "start": "2027-01-01",
+   "end": "2027-02-15",
+   "ongoing": false,
+   "how": [
+    "app",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": "6INSUB",
+   "fine_print": "In higher-priced areas, use 499FOR6IN ($4.99) or 599SIXINCH ($5.99). Not every store takes the code. Not valid in Alaska or Hawaii. Deli Faves, Sub of the Day, 5 Meat Italian, and Big Hot Pastrami are excluded.",
+   "source": {
+    "name": "DealsonMeals, read Jan 2, 2027",
+    "url": "https://www.dealsonmeals.app/deals/national/subway/399-6-inch-with-drink"
+   },
+   "official": null,
+   "added": "2027-01-02"
+  },
+  {
+   "id": "subway-6-inch-meal-649-feb15",
+   "chain": "Subway",
+   "title": "6-inch meal for $6.49",
+   "details": "Sub Club members get a 6-inch sub, chips, and a small fountain drink for $6.49 with a code.",
+   "price": "$6.49",
+   "price_value": 6.49,
+   "start": "2027-01-01",
+   "end": "2027-02-15",
+   "ongoing": false,
+   "how": [
+    "app",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": "649FORMEAL",
+   "fine_print": "In higher-priced areas, use 699MEAL ($6.99) or 799FORMEAL ($7.99). Not every store takes the code. Not valid in Alaska or Hawaii. Deli Faves, Sub of the Day, 5 Meat Italian, and Big Hot Pastrami are excluded.",
+   "source": {
+    "name": "DealsonMeals, read Jan 2, 2027",
+    "url": "https://www.dealsonmeals.app/deals/national/subway/649-6-inch-meal"
+   },
+   "official": null,
+   "added": "2027-01-02"
+  },
+  {
+   "id": "shakeshack-bogo-shackburger-jan4",
+   "chain": "Shake Shack",
+   "title": "BOGO ShackBurger",
+   "details": "Buy one single ShackBurger and get a second one free.",
+   "price": "BOGO",
+   "price_value": null,
+   "start": null,
+   "end": "2027-01-04",
+   "ongoing": false,
+   "how": [
+    "in-store",
+    "app",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": "OURTREAT",
+   "fine_print": "In the restaurant, order at the kiosk. Not valid at the drive-thru or on third-party delivery apps.",
+   "source": {
+    "name": "Brand Eating, Jan 1, 2027",
+    "url": "https://www.brandeating.com/2027/01/2027-new-years-deals-and-specials.html"
+   },
+   "official": null,
+   "added": "2027-01-02"
+  },
+  {
+   "id": "shakeshack-sunday-free-entree",
+   "chain": "Shake Shack",
+   "title": "Free entree on Sundays with $10",
+   "details": "Spend $10 on other items and get a Chicken Shack, ShackBurger, or Chicken Bites free on Sundays.",
+   "price": "Free with $10",
+   "price_value": 0,
+   "start": null,
+   "end": null,
+   "ongoing": true,
+   "how": [
+    "in-store",
+    "app",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": "SHACKSUNDAY",
+   "fine_print": "Sign in and order in the app, online, or at a kiosk. The source gives no end date.",
+   "source": {
+    "name": "EatDrinkDeals, Jan 2, 2027",
+    "url": "https://www.eatdrinkdeals.com/daily-deals-sunday-restaurant-specials/"
+   },
+   "official": null,
+   "added": "2027-01-02"
+  },
+  {
+   "id": "ljs-2-meals-7-each-jan3",
+   "chain": "Long John Silver's",
+   "title": "Two meals for $7 each",
+   "details": "Get two meals for $7 each online with a code.",
+   "price": "$7 each",
+   "price_value": 7,
+   "start": null,
+   "end": "2027-01-03",
+   "ongoing": false,
+   "how": [
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": "27MEALS",
+   "fine_print": "Up to six discounted meals per order. Participating locations.",
+   "source": {
+    "name": "Brand Eating, Jan 1, 2027",
+    "url": "https://www.brandeating.com/2027/01/2027-new-years-deals-and-specials.html"
+   },
+   "official": null,
+   "added": "2027-01-02"
+  },
+  {
+   "id": "arbys-bogo-side-january",
+   "chain": "Arby's",
+   "title": "BOGO side once a week in January",
+   "details": "Rewards members who buy a side get a second one free, once a week.",
+   "price": "BOGO",
+   "price_value": null,
+   "start": "2027-01-01",
+   "end": "2027-01-31",
+   "ongoing": false,
+   "how": [
+    "app",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Brand Eating says the offer runs all January. DealsonMeals lists the current one through Jan 7.",
+   "source": {
+    "name": "Brand Eating, Jan 1, 2027",
+    "url": "https://www.brandeating.com/2027/01/2027-new-years-deals-and-specials.html"
+   },
+   "official": null,
+   "added": "2027-01-02"
+  },
+  {
+   "id": "dickeys-january-monday-kids-free",
+   "chain": "Dickey's Barbecue Pit",
+   "title": "Kids eat free on Mondays in January",
+   "details": "A free kids' meal plate with a purchase of $15 or more on January Mondays.",
+   "price": "Free with $15",
+   "price_value": 0,
+   "start": "2027-01-04",
+   "end": "2027-01-25",
+   "ongoing": true,
+   "how": [
+    "in-store",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Participating locations. Sundays are included too; see the separate Sunday deal.",
+   "source": {
+    "name": "The Freebie Guy, Jan 1, 2027",
+    "url": "https://thefreebieguy.com/kids-eat-free-meal-deals/"
+   },
+   "official": null,
+   "added": "2027-01-02"
+  },
+  {
+   "id": "capriottis-free-kids-grilled-cheese",
+   "chain": "Capriotti's",
+   "title": "Free kids grilled cheese with an adult entree",
+   "details": "Rewards members get a free kids grilled cheese with each adult entree, every day.",
+   "price": "Free with entree",
+   "price_value": 0,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "in-store",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "The source gives no end date.",
+   "source": {
+    "name": "The Freebie Guy, Jan 1, 2027",
+    "url": "https://thefreebieguy.com/kids-eat-free-meal-deals/"
+   },
+   "official": null,
+   "added": "2027-01-02"
+  },
+  {
+   "id": "stoners-wednesday-kids-free-pizza",
+   "chain": "Stoner's Pizza Joint",
+   "title": "Free small cheese pizza for kids on Wednesdays",
+   "details": "Spend $20 or more on a Wednesday and get a free small cheese pizza for kids.",
+   "price": "Free with $20",
+   "price_value": 0,
+   "start": null,
+   "end": null,
+   "ongoing": true,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Carryout only. Kids must be present. Limit two free pizzas per order. The source gives no end date.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Jan 1, 2027",
+    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+   },
+   "official": null,
+   "added": "2027-01-02"
+  },
+  {
+   "id": "teriyakimadness-tuesday-free-delivery",
+   "chain": "Teriyaki Madness",
+   "title": "Free delivery on Tuesdays",
+   "details": "Rewards members get free delivery every Tuesday.",
+   "price": "Free delivery",
+   "price_value": null,
+   "start": null,
+   "end": null,
+   "ongoing": true,
+   "how": [
+    "delivery"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "The source gives no end date.",
+   "source": {
+    "name": "The Krazy Coupon Lady, Jan 1, 2027",
+    "url": "https://thekrazycouponlady.com/tips/money/food-deals-near-me"
+   },
+   "official": null,
+   "added": "2027-01-02"
+  },
+  {
+   "id": "pokeworks-free-delivery-35",
+   "chain": "Pokeworks",
+   "title": "Free delivery on $35 or more",
+   "details": "No delivery fee on orders of at least $35.",
+   "price": "Free delivery",
+   "price_value": null,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "online",
+    "delivery"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "No code needed. The source gives no end date.",
+   "source": {
+    "name": "DealsonMeals, read Jan 2, 2027",
+    "url": "https://www.dealsonmeals.app/deals/national/pokeworks/free-delivery-35-plus"
+   },
+   "official": null,
+   "added": "2027-01-02"
+  },
+  {
+   "id": "papajohns-specialty-2-liter-1699",
+   "chain": "Papa Johns",
+   "title": "Specialty pizza and a 2-liter for $16.99",
+   "details": "Any specialty pizza with a 2-liter Pepsi product for $16.99.",
+   "price": "$16.99",
+   "price_value": 16.99,
+   "start": "2026-12-10",
+   "end": "2027-02-14",
+   "ongoing": false,
+   "how": [
+    "app",
+    "online"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Needs a free account. Participating locations.",
+   "source": {
+    "name": "DealsonMeals, read Jan 2, 2027",
+    "url": "https://www.dealsonmeals.app/deals/national/papa-johns/specialty-pizza-and-2-liter-16-99"
+   },
+   "official": null,
+   "added": "2027-01-02"
+  },
+  {
+   "id": "papajohns-free-delivery-35",
+   "chain": "Papa Johns",
+   "title": "Free delivery on $35 or more",
+   "details": "No delivery fee on orders of at least $35 with a code.",
+   "price": "Free delivery",
+   "price_value": null,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "online",
+    "delivery"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": "FREEDELIVERY",
+   "fine_print": "May vary by location. The source gives no end date.",
+   "source": {
+    "name": "DealsonMeals, read Jan 2, 2027",
+    "url": "https://www.dealsonmeals.app/deals/national/papa-johns/free-delivery-35-plus"
+   },
+   "official": null,
+   "added": "2027-01-02"
+  },
+  {
+   "id": "dominos-specialty-half-off-select-members",
+   "chain": "Domino's",
+   "title": "50% off specialty pizzas for select members",
+   "details": "Some rewards members have a 50% off specialty pizza offer in the app.",
+   "price": "50% off",
+   "price_value": null,
+   "start": "2026-12-15",
+   "end": "2027-02-14",
+   "ongoing": false,
+   "how": [
+    "app"
+   ],
+   "app_only": true,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Not every account gets it. Look under My Perks. Terms and end date may vary by account.",
+   "source": {
+    "name": "DealsonMeals, read Jan 2, 2027",
+    "url": "https://www.dealsonmeals.app/deals/national/dominos/50-off-specialty-pizzas-targeted-app-offer"
+   },
+   "official": null,
+   "added": "2027-01-02"
+  },
+  {
+   "id": "dominos-parmesan-stuffed-crust-1099",
+   "chain": "Domino's",
+   "title": "Parmesan Stuffed Crust pizzas for $10.99 each",
+   "details": "Large Parmesan Stuffed Crust pizzas are $10.99 each when you order two or more.",
+   "price": "$10.99 each",
+   "price_value": 10.99,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "online"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Two-item minimum. Prices may vary. The source gives no end date.",
+   "source": {
+    "name": "DealsonMeals, read Jan 2, 2027",
+    "url": "https://www.dealsonmeals.app/deals/national/dominos/parmesan-stuffed-crust-mix-match-10-99"
+   },
+   "official": null,
+   "added": "2027-01-02"
+  },
+  {
+   "id": "mcd-2-for-4-mix-match",
+   "chain": "McDonald's",
+   "title": "Mix and match two for $4",
+   "details": "Pick any two of a McChicken, McDouble, or small fries for $4.",
+   "price": "$4",
+   "price_value": 4,
+   "start": "2026-12-16",
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Participating locations. Probably in-store only, the source says. No end date given.",
+   "source": {
+    "name": "DealsonMeals, read Jan 2, 2027",
+    "url": "https://www.dealsonmeals.app/deals/national/mcdonalds/mcdonalds-2-for-4-mix-and-match"
+   },
+   "official": null,
+   "added": "2027-01-02"
+  },
+  {
+   "id": "bk-bogo-croissanwich-delivery",
+   "chain": "Burger King",
+   "title": "BOGO Croissan'wich with delivery",
+   "details": "Buy a Sausage, Egg & Cheese Croissan'wich for delivery and get a second one free.",
+   "price": "BOGO",
+   "price_value": null,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "app",
+    "delivery"
+   ],
+   "app_only": true,
+   "rewards": false,
+   "code": null,
+   "fine_print": "Breakfast hours only. Delivery fees may apply. Offers vary by store. The source gives no end date.",
+   "source": {
+    "name": "DealsonMeals, read Jan 2, 2027",
+    "url": "https://www.dealsonmeals.app/deals/national/burger-king/bogo-sausage-egg-cheese-croissanwich-delivery"
+   },
+   "official": null,
+   "added": "2027-01-02"
+  },
+  {
+   "id": "bk-kids-meal-449",
+   "chain": "Burger King",
+   "title": "King Jr. Kids Meal for $4.49",
+   "details": "Royal Perks members get a King Jr. Kids Meal with Crown Nuggets for $4.49.",
+   "price": "$4.49",
+   "price_value": 4.49,
+   "start": null,
+   "end": null,
+   "ongoing": false,
+   "how": [
+    "app",
+    "in-store"
+   ],
+   "app_only": false,
+   "rewards": true,
+   "code": null,
+   "fine_print": "Participating locations. The source gives no end date.",
+   "source": {
+    "name": "DealsonMeals, read Jan 2, 2027",
+    "url": "https://www.dealsonmeals.app/deals/national/burger-king/399-king-jr-meal-june-2026"
+   },
+   "official": null,
+   "added": "2027-01-02"
   }
  ]
 }
